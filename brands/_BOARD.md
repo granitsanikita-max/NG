@@ -19,4 +19,6 @@ ad-creation → live → scaling
 
 | stand-assist-cane | deep-research DONE → offer & funnel design | READY FOR NEXT (gated) | Research: https://app.notion.com/p/423d53123cd68179a939fa2e00f50d10 (+ brain/01). Lead = family of a parent who can't get up (AU first), runner-up post-op. Mechanism 'the missing armrest'. Offer A$99 / 2 for A$149 / buy-2-get-3rd-free A$198. GATES: sample + spec, TGA check, AU stock/returns; weekly Naxir re-check. | 2026-11-25 | deep-research |
 
+| dog-lift-harness | deep-research (Step 1) | IN PROGRESS | Step 1 research running → Notion folder "Dog Lift Harness". AU first. Economics deferred (price not locked). | 2026-11-28 | deep-research |
+
 <!-- Add new brands below. -->
