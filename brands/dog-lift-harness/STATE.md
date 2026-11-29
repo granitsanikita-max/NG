@@ -9,6 +9,7 @@
 - **Last touched:** 2026-11-29 by deep-research
 
 ## Log (newest first)
+- 2026-11-29 · deep-research (side task) · Mutual Dropship scan: only full-body match = "Pet-Assisted Harness" G202607603251 (US$6.91, 486–509 g, front+rear handles, no patch, XL chest max 96 cm, no XXL). See scratch/dog-lift-harness-mutual-sourcing.md. Needs Nikita: AU shipping quote from his Mutual login + sample.
 - 2026-11-29 · deep-research · Nikita flagged the "BEST FRIEND" patch. It is Velcro (removable): no patch in any ad/photo; ask supplier for blank or custom patch; name-patch order bump = offer idea for the Offer station.
 - 2026-11-29 · deep-research · Step 1 done. 4 docs + §2C Data Bank (1,099 rows) in Notion folder. Ledger 339/351 done, 12 blocked (economics deferred + Ad Library UI). Gate CONDITIONAL PASS. Buyer: big-senior-dog AU household. Positioning: "The get-up harness for Australians with a big old dog."
 - 2026-11-28 · deep-research · Brand created from Nikita's handoff (dog lift harness; AU first; Meta only). Step 1 deep research started; economics deferred per Nikita.
