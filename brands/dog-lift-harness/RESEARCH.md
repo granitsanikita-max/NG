@@ -1,7 +1,12 @@
 # RESEARCH — Dog Lift Harness (Step 1 Deep Market Research)
 > Owned by: DEEP research & offer research. Run 2026-11-28. Verified and self-approved, with TWO boxes unticked: the wedge is a CONDITIONAL pass, and economics are DEFERRED by Nikita.
 
-NOTION_LINKS
+**Notion folder:** [🐕 Dog Lift Harness](https://app.notion.com/p/426d53123cd6817988f6c190ffb98f6b)
+- 📊 [Doc 1 — Market & Competition](https://app.notion.com/p/426d53123cd68147b771e7294f298faf)
+- 👤 [Doc 2 — The Customer](https://app.notion.com/p/427d53123cd681cbb424d853b9a84a9a)
+- 🧠 [Doc 3 — Persuasion](https://app.notion.com/p/427d53123cd68128904cfc21ace7d53f)
+- 🎯 [Doc 4 — Brand, Offer & Funnel](https://app.notion.com/p/427d53123cd6813fad14c34664e744c2)
+- 🗂️ [§2C Data Bank database](https://app.notion.com/p/426d53123cd681eba697c1ab03eb80ef) (1,099 rows, verified 1,099 distinct IDs)
 
 **Local copies** are in `research/` and `brain/01-step1-deep-research/`:
 - the 4 docs
