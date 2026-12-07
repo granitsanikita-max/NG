@@ -26,3 +26,5 @@ ad-creation → live → scaling
 | wake-band | deep-research | PARKED | **Parked by Nikita 2026-11-16** — he is restarting product research to look for a better product. Product (vibrating wake-up wristband) and market (heavy sleepers) were locked; demographic, positioning, offer, price, supplier never locked. Step 1 research drafted but unconfirmed and not in the repo. | 2026-11-16 | product-research |
 
 | bedwetting-alarm | deep-research | IN PROGRESS | Product + avatar locked by Nikita 2026-11-16 (kids' wireless bedwetting alarm, CJ CJJT138169201AZ $18.52 landed; moms of kids 8–12, sleepover/camp angle; US/UK/CA/AU/NZ). Step 1 Deep Research running → Notion. Then economics + offer. | 2026-11-16 | product-research |
+
+| back-traction-massager | deep-research | IN PROGRESS | Product + target + "Not Done Yet" identity positioning locked by Nikita 2026-12-07 (back traction massager, CJ CJYD371888902BY; UK first; older adults 55–75 who refuse to slow down + adult children). Angles NOT locked — research decides. Step 1 Deep Research running (draft, outside repo). Then offer + funnel. | 2026-12-07 | deep-research |
