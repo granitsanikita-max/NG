@@ -27,4 +27,4 @@ ad-creation → live → scaling
 
 | bedwetting-alarm | deep-research | IN PROGRESS | Product + avatar locked by Nikita 2026-11-16 (kids' wireless bedwetting alarm, CJ CJJT138169201AZ $18.52 landed; moms of kids 8–12, sleepover/camp angle; US/UK/CA/AU/NZ). Step 1 Deep Research running → Notion. Then economics + offer. | 2026-11-16 | product-research |
 
-| back-traction-massager | deep-research | IN PROGRESS | Product + target + "Not Done Yet" identity positioning locked by Nikita 2026-12-07 (back traction massager, CJ CJYD371888902BY; UK first; older adults 55–75 who refuse to slow down + adult children). Angles NOT locked — research decides. Step 1 Deep Research running (draft, outside repo). Then offer + funnel. | 2026-12-07 | deep-research |
+| back-traction-massager | offer-design | IN PROGRESS | Offer LOCKED 2026-12-08 (OFFER.md): £89 one price, free UK delivery, free digital guide "The First Fifteen", 90-day returnless Fortnight Promise, 12-month warranty. Store rhoiko.com live with Swipe PDP on home (placeholder copy). NEXT: logo → guide → real PDP copy. Step 1 research still draft (not locked). | 2026-12-08 | offer-design |
