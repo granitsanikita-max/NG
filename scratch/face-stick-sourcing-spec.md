@@ -49,3 +49,15 @@ Ask every factory: full INCI, PDRN % + COA, Volufiline COA, MSDS, stability test
   sodium PCA, PDRN, acetyl hexapeptide-8. Page says "Ships exclusively to US". UK orders for other SKUs need an EORI.
   -> Dead end for a UK face stick. Keep in mind only for a later US launch (serum, not stick).
 - Route stays: Mutual G202410833663 (custom logo) for a quick test, Alibaba OEM (MOQ 3–50) for the real formula.
+
+## Supliful creams (checked 18 Dec 2026, from page data; prices are behind login)
+Format note: Bonjout Le Balm is a pot balm, not a stick. Nikita wants a cream/balm, not a stick.
+| Product | Size | Ships GB? | Key actives | Verdict |
+|---|---|---|---|---|
+| Anti Aging Moisturizer (FMN29ANNO) | 177 ml | yes (GB/AU/US) | acetyl octapeptide-3, tripeptide-29, ceramide NP, shea, meadowfoam, phospholipids, retinol, FRAGRANCE | closest, but generic, no PDRN, big tub |
+| Peptide Moisturizer | 50 ml | yes | copper lysinate/prolinate, botanicals, alcohol, witch hazel | weak fit |
+| Peptide Eye Gel-Cream | 30 ml | yes | acetyl tetrapeptide-5, HA | eye-only add-on |
+| Skin Firming / Skin Hydration / Sleep Plus Collagen | 2 oz | NO (US only) | DMAE/CoQ10; HA; melatonin/collagen | out |
+| PDRN Brightening Serum | 30 ml | NO (US only) | PDRN, acetyl hexapeptide-8 | out |
+| Tallow Cream (3 scents) | 2 oz | yes (GB/AU) | tallow | relevant to product 4 (men's tallow balm) |
+UK orders need an EORI. Supliful is a US maker: check who acts as UK Responsible Person + CPSR before selling in GB.
