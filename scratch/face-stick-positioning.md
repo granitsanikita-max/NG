@@ -33,3 +33,22 @@ Source: Nikita's "7 products" Google Doc (1eft4tsg…), section 1, read in full;
   - Shipping to UK/AU needs Nikita's login.
 - Ask the agent: own-label/blank price + MOQ, full INCI list, MSDS, UK + AU shipping.
 - Gate: UK needs a Responsible Person + CPSR safety report BEFORE selling (needs full INCI). AU needs AICIS importer registration.
+
+---
+## v2 — BRAND-level positioning (Nikita: jab face = an angle, not a brand; TAM too narrow)
+Live check 18 Dec (WinningHunter, GB/IE/AU/NZ/US/CA, last 30 days):
+- "polynucleotide" ad text: 35 ads — Medik8 Exo-PDRN serum "inspired by polynucleotide treatments" (US/CA/AE/CH, + creators via ShopMy US/GB), Rodial salmon DNA, rest are B2B clinic suppliers (Acre, Skin Candy). No DTC brand built on it.
+- "tweakment" ad text: 1 ad — a Medicube creator, "Two years since my last tweakment… replaced injectables with salmon DNA" (PDRN multi balm stick).
+=> The "needle-free alternative to the clinic" frame is being touched at product level (Medik8, Medicube) but no brand owns it.
+
+### Finalist A (RECOMMENDED for the stick): frame lever — the needle-free tweakment brand
+- Compared against the aesthetics clinic (£200-400 a visit), not £20 sticks → pricing power.
+- Every product maps to a clinic treatment: PDRN stick ↔ polynucleotides ("salmon DNA"); later peptide neck stick, microneedle eye patches, LED.
+- Name ideas (unchecked): Unjected · Needless · Swipe Clinic
+- Mottos: "The tweakment you swipe." / "All of the glow. None of the needle." / "Skip the clinic, not the glow."
+- Angles under it: salmon-DNA under-eyes; filler quitters ("I dissolved my filler"); jab face ("clinics sell filler for it, try this first"); never-Botox women; between-appointments (keeps clinic users); cost ("£300 a quarter vs £39"); event prep.
+- Guardrails: never "same results as injections"; use "inspired by / needle-free alternative"; promise visible hydration, plump-LOOKING, glow.
+- Risk: Medik8/Medicube could claim it brand-wide; claims scrutiny (ASA).
+### Finalist B: person lever — women whose face/body changed fast
+- "When your face changes faster than you do." Menopause, weight loss, post-filler, stress. Can also carry products 2 + 5 (same woman). Menopause skin is Frøya's column, so weaker for the stick alone; stronger as a multi-product umbrella.
+### Rejected as brand: anti-routine "one swipe, done" (convenience isn't a deep pain, low price power, everyone claims all-in-one); signal "reapply yourself" (needs custom packaging, phase 2).
