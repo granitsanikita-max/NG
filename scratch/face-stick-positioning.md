@@ -52,3 +52,8 @@ Live check 18 Dec (WinningHunter, GB/IE/AU/NZ/US/CA, last 30 days):
 ### Finalist B: person lever — women whose face/body changed fast
 - "When your face changes faster than you do." Menopause, weight loss, post-filler, stress. Can also carry products 2 + 5 (same woman). Menopause skin is Frøya's column, so weaker for the stick alone; stronger as a multi-product umbrella.
 ### Rejected as brand: anti-routine "one swipe, done" (convenience isn't a deep pain, low price power, everyone claims all-in-one); signal "reapply yourself" (needs custom packaging, phase 2).
+
+### Target + TAM for Finalist A (needle-free tweakment brand) — 2026-12-18
+- Core: UK women 40-60 who've looked into Botox/filler but won't do it (needles, "frozen"/bad-filler horror stories, £200-400 every few months, judgement). Secondary: filler quitters; clinic regulars between appointments. Jab face = an entry angle.
+- Facts: YouGov (fieldwork Aug 2025, pub 19 Nov 2025, n=1,993): 26% of UK women have had a cosmetic treatment, 20% excluding weight-loss drugs → ~80% haven't. Aesthetic Medicine (2023): 49% of women put off treatments by horror stories. ~900k Botox injections/yr UK (PMC12892226). UK anti-ageing products ~US$3.7bn 2025 (Grand View).
+- Estimate (mine): UK women 40-64 ≈ 11M (ONS, rounded) → interested-but-won't ≈ 25-35% ≈ 3-4M → at £120/yr (3 sticks) ≈ £360-480M/yr UK. US/AU/NZ/IE = same woman later.
