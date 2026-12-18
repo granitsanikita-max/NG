@@ -61,3 +61,21 @@ Format note: Bonjout Le Balm is a pot balm, not a stick. Nikita wants a cream/ba
 | PDRN Brightening Serum | 30 ml | NO (US only) | PDRN, acetyl hexapeptide-8 | out |
 | Tallow Cream (3 scents) | 2 oz | yes (GB/AU) | tallow | relevant to product 4 (men's tallow balm) |
 UK orders need an EORI. Supliful is a US maker: check who acts as UK Responsible Person + CPSR before selling in GB.
+
+## DECISION INPUT: no-MOQ, no-samples dropship (Nikita, 18 Dec): pure dropship, never sees product, no MOQ.
+### Best fit: Selfnamed (selfnamed.com, Latvia/EU maker, private label, no minimums, dropships)
+- Ships GB (also EU, US). Listed transit 2–7 days; listed shipping rates US$7.77–13.07 (confirm GB rate in dashboard).
+- UK compliance HANDLED: Selfnamed's UK Responsible Person (MyPure Ltd, Kent) + every product SCPN-notified; RP details printed on our label. EU RP Nord Beauty SIA (CPNP). Source: help.selfnamed.com/en/articles/18696203.
+- Prices excl. VAT, single unit:
+  | Product | Size | Price | Key actives | Notes |
+  |---|---|---|---|---|
+  | Peptide Ageless AM/PM Cream | 50 ml | £10.50 | Hexapeptide-11, Dipalmitoyl Hydroxyproline, hydrolysed HA + sodium hyaluronate, jojoba, mango butter, phytosterols | has fragrance — top pick |
+  | Peptide Anti-Aging Serum | 30 ml | £11.40 | peptide complex + HA | bundle partner |
+  | Retinol Alternative Moisturiser | 50 ml | £9.30 | Bidens pilosa (retinol alt), Dipalmitoyl Hydroxyproline, HA | has fragrance |
+  | Ceramide Barrier Night Cream | 50 ml | £12.70 | ceramides, HA | essential oils |
+  | Collagen Anti-Age Night Cream | 50 ml | £12.70 | algae, Alteromonas ferment, HA | fragrance |
+  | Nourishing Rich Cream, fragrance free | 50 ml | £13.00 | cocoa/shea/argan, cloudberry | richest "balm-like" texture, no actives |
+- Gap: no PDRN / Volufiline anywhere in the no-MOQ catalogue. Hero story must be peptides + routine, not salmon DNA.
+- Rough landed: £10.50 + ~£6–10 ship ≈ £17–21 → at £39 GM ~45–55%, breakeven ROAS ~1.9–2.2 (tighter than plan). Price £45–49 or 2-product routine bundle.
+### Rejected for UK: Supliful (no PDRN/balm to GB), Mutual/CJ generic creams (Collagen Cream $2.48, Blue Copper Peptide $1.68) — no UK RP/SCPN, so not legal to sell in GB under our brand without our own CPSR.
+### Others to check if needed: Blanka (CA, no MOQ), Jubilee (US/CA), DRHC YOURS (US).
