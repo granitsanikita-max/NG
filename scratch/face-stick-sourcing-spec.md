@@ -41,3 +41,11 @@ Ask every factory: full INCI, PDRN % + COA, Volufiline COA, MSDS, stability test
 - One regulatory file (UK RP + CPSR + SCPN notification) instead of five; one currency; one language ("tweakment" is a UK word).
 - Budget concentrates → faster learning on one positioning.
 - Then: AU/NZ (AICIS importer registration, cheap) → US (MoCRA listing, most crowded) → IE/EU last (needs an EU RP + CPNP, not "free" with UK).
+
+## Supplyfill / Supliful check (18 Dec 2026)
+- supplyfill.com = parked Hostinger domain. No supplier by that name found.
+- Supliful (supliful.com, US private-label dropship, no MOQ): no balm stick in the catalogue. Closest is
+  "PDRN Brightening Serum" (SKU NOV38PDRN, 30 ml): water, glycerin, propanediol, panthenol, sodium hyaluronate,
+  sodium PCA, PDRN, acetyl hexapeptide-8. Page says "Ships exclusively to US". UK orders for other SKUs need an EORI.
+  -> Dead end for a UK face stick. Keep in mind only for a later US launch (serum, not stick).
+- Route stays: Mutual G202410833663 (custom logo) for a quick test, Alibaba OEM (MOQ 3–50) for the real formula.
