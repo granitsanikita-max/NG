@@ -1,0 +1,43 @@
+# Face stick — formula spec, sourcing shortlist, launch market (2026-12-18)
+Brand: needle-free tweakment brand (see face-stick-positioning.md).
+
+## What the winners are made of (INCI, verified)
+- Medicube PDRN Pink Collagen Volume Multi Balm (medicube.us): base Cetyl Ethylhexanoate, Synthetic Wax, Polyglyceryl-2 Triisostearate, Diisostearyl Malate, Microcrystalline Wax, Candelilla Wax… Actives: Sodium DNA (PDRN), Anemarrhena Asphodeloides Root Extract (Volufiline, "5%"), Collagen, Sodium Hyaluronate, Adenosine, Caffeine, Retinol, NMN/NAD/ATP, peptides (Acetyl Hexapeptide-8, Copper Tripeptide-1, Palmitoyl Pentapeptide-4, Acetyl Tetrapeptide-5, Palmitoyl Tetrapeptide-7, Palmitoyl Tripeptide-1, sh-oligo/polypeptides). Fragrant essential oils (geranium, ylang, bergamot, rose).
+- Dr.Melaxin Calcium Volume Multi Balm (Ulta): base Caprylic/Capric Triglyceride, Polyglyceryl-2 Triisostearate, Synthetic + Microcrystalline Wax, Octyldodecanol. Actives: Adenosine, Calcium Carbonate, Tremella extract, Collagen Extract, Hydrolyzed Elastin, plant oils (meadowfoam, macadamia, olive, avocado, jojoba, sea buckthorn).
+- KAHI Wrinkle Bounce Multi Balm (CosDNA, 45 ingr.): base Sunflower Oil, Polyglyceryl-2 Triisostearate, Candelilla Wax, Shea Butter. Actives: Hydrolyzed Collagen, Adenosine, Sodium DNA, plant extracts. Fragrance + allergens (benzyl salicylate, hexyl cinnamal, citronellol, BMHCA, hydroxycitronellal).
+- Bonjout Le Balm ($130; first INCI via SkinSignal meta): Polyglyceryl-2 Triisostearate, Caprylic/Capric Triglyceride, Squalane, Mica… + Ceramide NP (full list not retrieved).
+=> The waxy base is the same everywhere (~$1 of material). The price is set by the story and the actives.
+
+## Our spec (each active maps to a clinic treatment)
+| Active (INCI) | Clinic analogue | Note |
+|---|---|---|
+| Sodium DNA (PDRN) | polynucleotides / "salmon DNA" | ask % + COA |
+| Anemarrhena Asphodeloides Root Extract (Volufiline 5%) | filler "volume" | Sederma trademark: ask for COA that it's genuine or don't name it |
+| Acetyl Hexapeptide-8 | anti-wrinkle injection idea | never claim "Botox-like" |
+| Sodium Hyaluronate | skin boosters (HA) | |
+| Copper Tripeptide-1 + Palmitoyl Pentapeptide-4 | "regenerative" | |
+| Adenosine | wrinkle-care active | |
+| Squalane + Ceramide NP | barrier (Bonjout's story) | |
+| Mica | instant visible glow on camera | |
+Must: fragrance-free, no essential oils (45-60 / menopausal skin; competitors are fragranced). No retinol (irritation; "retinol burns after menopause" is Senzio's angle; EU/UK retinol limits). 9-10 g twist-up.
+
+## Sourcing — own label is available (Alibaba, 18 Dec; list prices, MOQ)
+Samples / small test runs:
+- Guangzhou Pinnskin — "5% Volufiline PDRN Collagen Multi Balm" $1.75-2.00, MOQ 3 — id 1601972567423
+- Guangzhou Herbicos — "5% PDRN Collagen Volume Multi Balm" $1.35-2.88, MOQ 10 — id 11000039621881
+- Shenzhen Beauty Secret Tech — "Private Label 5% PDRN Collagen Balm Stick" $1.30-2.00, MOQ 50 — id 1601804419994
+- Shenzhen Zifu — PDRN Pink Collagen Volume Multi Balm $0.99-1.34, MOQ 50 — id 1601866587565
+Production:
+- Guangzhou Keyin Biotech — "PDRN Collagen Multi Balm 5% Volufiline" $0.70-1.50, MOQ 1000 — id 1601823865139
+- Guangzhou Olehana — vegan PDRN glow stick $0.90-1.10, MOQ 200 — id 1601977453881
+- Aidu Biotech — REFILLABLE magnetic PDRN stick $0.80-1.08, MOQ 1000 — id 1601881626131 (refill model later)
+Mutual Dropship (fulfils for us): G202410833663 (Dinkiss print, custom logo OK), G202604249019 (Hoygi print, out of stock).
+Avoid: listings named "Medicube"/"Ikzee"/"YECUCE" (brand copies).
+Est. landed own-label at ~1,000 units: ~$1-2 product + ~$0.40-0.80 label/box + ~$0.50-1 bulk air ≈ $2.50-4 vs £4.50 AliExpress single.
+
+Ask every factory: full INCI, PDRN % + COA, Volufiline COA, MSDS, stability test, fragrance-free version, custom label + box price, lead time, ship to UK/AU, will they send to a 3PL/agent.
+
+## Launch market: ONE country first — UK
+- One regulatory file (UK RP + CPSR + SCPN notification) instead of five; one currency; one language ("tweakment" is a UK word).
+- Budget concentrates → faster learning on one positioning.
+- Then: AU/NZ (AICIS importer registration, cheap) → US (MoCRA listing, most crowded) → IE/EU last (needs an EU RP + CPNP, not "free" with UK).
