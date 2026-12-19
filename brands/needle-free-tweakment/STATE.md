@@ -14,3 +14,4 @@
 - 2026-12-18 · deep-research · Brand created from Nikita's chat decisions (Selfnamed Peptide Ageless Cream; needle-free tweakment positioning; UK first). Step 1 deep research started.
 - 2026-12-19 · daily-tasks · Brand name LOCKED: **Rosenwyn**. Domains rosenwynskin.com + rosenwyn.co.uk free (rosenwyn.com taken). No beauty brand found. Trademark (UK IPO class 3) still to check. Next: Selfnamed label design → Shopify draft.
 - 2026-12-19 · daily-tasks · Wrote brain/01-HANDOFF-nikita-2026-12-19-rosenwyn-brand.md: full brand handoff (positioning, voice, name, offer, ads plan, open items). Supersedes 18 Dec positioning/mottos/names.
+- 2026-12-19 · daily-tasks · Packaging v1 designed: scratch/rosenwyn-design/ (label 2268x2665 + box 4133x5909 PNG/SVG, logos, mockup). Palette Hedgerow green #1F3A32 / Chalk #F3EEE6 / Rose clay #C29A8F / Stone #5F6662. Panel positions ESTIMATED from editor screenshots — need Selfnamed 'Download template' to make pixel-perfect.
