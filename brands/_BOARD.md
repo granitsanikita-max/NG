@@ -21,6 +21,6 @@ ad-creation → live → scaling
 
 | dog-lift-harness | offer & funnel design | READY FOR NEXT (gated) | Step 1 DONE → Notion folder "Dog Lift Harness" (4 docs + 1,099-row data bank). Gate CONDITIONAL. Gates: supplier answers + sample, AU price/landed cost for economics, founder story. | 2026-11-29 | deep-research |
 
-| needle-free-tweakment | deep-research | IN PROGRESS | Step 1 deep research running (UK; Selfnamed Peptide Ageless Cream; needle-free tweakment position). Deliver to Notion folder. | 2026-12-18 | deep-research |
+| needle-free-tweakment | offer-funnel | READY | Step 1 research done (Notion folder). Next: Nikita annotates docs → Offer/Funnel design. Blocked: VAT, Selfnamed plan, fragrance-free check, name/TM. | 2026-12-19 | deep-research |
 
 <!-- Add new brands below. -->

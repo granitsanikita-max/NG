@@ -1,0 +1,37 @@
+competitor	price	best_offer	gap	source_url	cart_status	raw_dir
+Frøya Organics	£37 one-off / £25.90 sub; system £124	Default 30%-off sub + £110 gift ladder + free ship forever + 60-day "better skin"	PDP 60-day vs policy 30-day unopened, customer pays return	https://froyaorganics.com/products/magic-wrinkle-eraser-night-balm-1	walked to checkout — STOPPED before payment	data/offers_raw/
+Scarlette	£22 / 3-pack £36 (£12 each)	99-day "no questions asked" + prepaid label	void once opened; 5–11 days; US returns	https://www.tryscarlette.com/products/collagen-tape	walked to checkout — STOPPED before payment	data/offers_raw/
+KoseonBeauty	$35 (USD) / $29.99 pre-sub	B2G2 + mask + $10 gift card	USD, pre-ticked sub, damage-only refund	https://koseonskincare.com/products/koseon™-deep-collagen-eye-mask	walked to checkout — STOPPED before payment	data/offers_raw/
+Qure	£109 / 6-mo £167	free pillowcase + "save $3,000/yr" anchor	high entry, UK pays ship	https://www.qureskincare.com/products/micro-infusion-1-month-bundle-for-wrinkles	walked to checkout — STOPPED before payment	data/offers_raw/
+Skult	£36 wrap / £24 cream	BOGO via listicle + clinic-cost compare	40-day refunds, low AOV	https://tryskult.com/products/collagen-face-sculpt-wrap-abo	walked to checkout — STOPPED before payment	data/offers_raw/
+Vexivo	£38.94 / £19.47 pre-sub	50% off pre-selected sub	sub-trap reviews, 1st-order-only guarantee	https://vexivo.store/products/organic-castor-oil-no-bogo	walked to checkout — STOPPED before payment	data/offers_raw/
+Botanique Paris	£56	365-day + auto "lifetime warranty" £3	proof/video needed, customer-paid US returns	https://botaniqueparis.com/products/fastest-way-to-remove-dark-circles	walked to checkout — STOPPED before payment	data/offers_raw/
+Next Level Skin	£25 / bundles £46–£106	free £55 oil at spend threshold	no UK ship offer, customer pays returns	https://nextlevelskin.com.au/products/immortal-elixir	walked to checkout — STOPPED before payment	data/offers_raw/
+Korean Skin Therapy	£32	BOGO 2-month (£96 anchor) + 90-day	$9.99 restocking, 8 days	https://koreanskintherapy.com/products/korean-silk-collagen-ampoule	walked to checkout — STOPPED before payment	data/offers_raw/
+Navaro	£36 / £29.99 shown	B2G2 £59.99 + 60-day + label	pre-ticked 45-day sub, paid ship	https://trynavaro.com/products/navaro-peptide-deep-collagen-lifting-ampoule	walked to checkout — STOPPED before payment	data/offers_raw/
+Shoponlygo	n/a (product removed)	Buy 2 5% / Buy 3 10%	general store, China returns	https://shoponlygo.com/products/peptide-collagen-firming-essence-cream	product unavailable — cart not walked	data/offers_raw/
+Hey Bud	£21 / £17 sub	free serum + $40 voucher	AU returns	https://heybudskincare.com/products/collagen-hemp-neck-firming-serum	walked to checkout — STOPPED before payment	data/offers_raw/
+Bare Ritual	£56	BOGO + sub keeps sale price, 90-day	guarantee excludes sale/sub orders	https://bare-ritual.com/products/tallow-balm	walked to checkout — STOPPED before payment	data/offers_raw/
+Eyeam	£26 / £23.40 sub	15% welcome + guide	no guarantee	https://eyeamworld.com/products/caffeine-peptide-cool-and-sculpt-eye-serum-for-puffy-eyes	walked to checkout — STOPPED before payment	data/offers_raw/
+Medicube	£222 set (US store); £9.45 Amazon	4 free gifts + 20% holiday	no UK store	https://medicube.us/products/complete-pink-glow-skincare-set-booster-pro-x2-pdrn-essentials	walked to checkout — STOPPED before payment	data/offers_raw/
+Dr.Melaxin UK	£17	3 for £40 + free gift at £40	no results guarantee	https://drmelaxin.uk/products/eyebag-cream	walked to checkout — STOPPED before payment	data/offers_raw/
+Elixa	£88 / 3-mo £117 sub	55%-off 3-month + free £32 mask, 90-day covers opened	customer pays return, 8–15 days	https://elixaskincare.com/products/pdrn-micro-infusion-system	walked to checkout — STOPPED before payment	data/offers_raw/
+Youth Skin	$39.90	code YOUTHME 10%	USD, 30 days	https://try-youth.com/products/youth-neck-lifting-cream-new	walked to checkout — STOPPED before payment	data/offers_raw/
+Aurkina	£23.83 / B2G2	71%-off tiers + £1.58 protection	guarantee vs policy conflict	https://aurkina.com/products/astaxanthin-glp-1	walked to checkout — STOPPED before payment	data/offers_raw/
+Trinny London	£29	WELCOMEGIFT mini + tiered gifts	makeup, no results promise	https://trinnylondon.com/products/miracle-blur	walked to checkout — STOPPED before payment	data/offers_raw/
+Tryserava	£26 / 3 for £66	"results in 4–6 weeks or money back. No needles."	no refund policy page	https://tryserava.net/products/serava-collagen-wand	walked to checkout — STOPPED before payment	data/offers_raw/
+Puredose	£48 / £36 sub	gifts on next 5 orders + 365-day	PDP vs 30-day policy	https://puredoseskin.com/products/astaxanthin-ampoule-serum	walked to checkout — STOPPED before payment	data/offers_raw/
+Bonjout	£124 / £105.40 sub	"replaces 8 products worth $510", free sample	ceiling price, US-centric	https://www.bonjoutbeauty.com/products/le-balm-skin-savior-solid-serum	walked to checkout — STOPPED before payment	data/offers_raw/
+Medik8	£59–£82	15% first order + free ship £25	no results guarantee	https://www.medik8.com/products/liquid-peptides-advanced-mp	walked to checkout — STOPPED before payment	data/offers_raw/
+Rodial	£88 set; £32.50 night gel	"worth" sets + 2 free samples	no guarantee seen	https://www.rodial.com/products/salmon-dna-edit	walked to checkout — STOPPED before payment	data/offers_raw/
+Kojeva	£13.99 / 3+2 £32.99	2 free gifts + countdown	refunds only after trial	https://kojeva.com/products/kojeva-lymphatic-face-brush	walked to checkout — STOPPED before payment	data/offers_raw/
+OF NATURE.	£38	100-day guarantee + free gift at £100	no bundles/sub	https://ofnature.co.uk/products/the-night-cream-1	walked to checkout — STOPPED before payment	data/offers_raw/
+Ayurveda Exp. UK	£40 / 2 for £80	30-day incl. opened + free gifts	clearance pricing	https://theayurvedaexperience.co.uk/products.json	cart not walked — handle redirected to US homepage; prices from products.json	data/offers_raw/
+NIDA	$66.99 set	35% off sets	USD, customer-paid returns	https://nida.co/products/skincare-set-7	walked to checkout — STOPPED before payment	data/offers_raw/
+Derma Science (k-medicube)	£48.90 ("was £351")	free UK delivery + £10 code	implausible was-price	https://dermascienceuk.com/products/ultimate-pdrn-2x-glow	walked to checkout — STOPPED before payment	data/offers_raw/
+Elavate	£49 / £39 sub	90-day, no need to return first 3 bags	supplement, not topical	https://uk.elavate.com/products/collagen	walked to checkout — STOPPED before payment	data/offers_raw/
+Skin Candy	3 for £65 ex VAT	multi-buy syringes	pro only	https://skincandy.shop/products/lumi-pn-face-3-for-59	walked to checkout — STOPPED before payment	data/offers_raw/
+No7 (Boots)	£37.95 (offer £30.36)	Subscribe & Save 20% + free next-day £45	promo-led, no results promise	https://www.no7beauty.co.uk/p/future-renew-damage-reversal-night-cream-for-dry-skin-and-uneven-skin-tone/14251780/	retail — not walked (price/sub/returns only)	data/offers_raw/
+Charlotte Tilbury	£79	15% + free delivery first order, 2 minis at £80	prestige	https://www.charlottetilbury.com/uk/product/charlottes-magic-cream	retail — not walked	data/offers_raw/
+Elemis	£100	15% off every 3rd sub order	prestige	https://elemis.com/uk/product/pro-collagen-marine-cream	retail — not walked	data/offers_raw/
+Clinic toxin	£155–£420/session; £660–£1,680/yr	— (no money-back)	needles, recurring cost	https://www.themediclinics.co.uk/price-list	indirect — price list only	data/offers_raw/
