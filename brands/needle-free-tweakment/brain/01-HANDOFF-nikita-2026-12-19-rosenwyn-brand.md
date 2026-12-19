@@ -117,7 +117,11 @@ no to the clinic + check-ins + own-photo proof.
   - "No needles" only as a format descriptor ("Nothing injected. Nothing to book. Nothing to top up."), never followed by "same result".
 - **The product itself is never called "a tweakment".** The word only describes her world.
 
-### Look (NOT locked, direction only, for the label-design session to confirm with Nikita)
+### Look — colours LOCKED 19 Dec: Deep rose #6B2E3A · Chalk #F5EEE9 · Blush #E2BFB3 · Stone #6E5F60
+- Packaging v1 files: scratch/rosenwyn-design/rose/ (label 2268x2665, box 4133x5909). Fonts: Cormorant Garamond (name, tagline) + Inter (small text). Logo: five-petal heraldic white rose.
+- Panel positions estimated from screenshots; get Selfnamed's 'Download template' to make them pixel-perfect.
+
+### Look (original direction notes)
 - Quiet luxury, clinic-calm: think a private Harley Street clinic crossed with an old Cornish house. Not pink, not glittery, not K-beauty cute.
 - Lots of white space; a white-rose mark fits the name. Serif or refined wordmark.
 - Must read premium at £45–69 next to Bonjout / Frøya, but British, not French or Nordic.
