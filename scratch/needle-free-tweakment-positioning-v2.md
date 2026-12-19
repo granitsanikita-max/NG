@@ -23,3 +23,8 @@ Creative plan: AI for speed (hooks, problem talk, product b-roll, statics), neve
 - Milestones (course design, not result claims): Tonight → Week 2 check-in → Week 6 halfway photo → Week 12 review photo.
 - Entry: 1 bottle (~6 weeks). Default: the course (2 bottles, £69).
 - Where it shows: ad (3-sec hook + same end card) → advertorial → page above the fold → comparison table → timeline → guarantee → texts after purchase.
+
+## Names v1 (2026-12-19), not trademark-checked
+Fettle · No. 84 · Elsewhere · Loveday · Ottoline · Kept · Hale · Lately · Rested & Co. · Twice Daily
+Killed on first check: Wimpole (Wimpole Skincare, Harley St retailer), Unbooked (Kiss "UNBOOKED" campaign), The Interval (used by Ikou + aftercare term).
+WARNING: Renew + Me (UK, renewandme.com) already runs a "visible difference by week 12 or money back" guarantee, so the 12-week guarantee alone is NOT our differentiator. Ours = the clinic-course frame + needle refusers + check-ins + own-photo proof.
