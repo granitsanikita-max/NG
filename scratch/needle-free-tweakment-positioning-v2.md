@@ -28,3 +28,9 @@ Creative plan: AI for speed (hooks, problem talk, product b-roll, statics), neve
 Fettle · No. 84 · Elsewhere · Loveday · Ottoline · Kept · Hale · Lately · Rested & Co. · Twice Daily
 Killed on first check: Wimpole (Wimpole Skincare, Harley St retailer), Unbooked (Kiss "UNBOOKED" campaign), The Interval (used by Ikou + aftercare term).
 WARNING: Renew + Me (UK, renewandme.com) already runs a "visible difference by week 12 or money back" guarantee, so the 12-week guarantee alone is NOT our differentiator. Ours = the clinic-course frame + needle refusers + check-ins + own-photo proof.
+
+
+## Name LOCKED (2026-12-19): Rosenwyn
+- Cornish for "white rose". Domains: rosenwynskin.com + rosenwyn.co.uk free; rosenwyn.com taken.
+- Final shortlist that passed domain + no-beauty-brand checks: Ottoline, Rosenwyn, Morwenna, Tamsin, Honoria, Demelza, Wrenna, Hester, Somerley, Sudeley, Penhallow, Fairleigh, Trevelyan, Ashcombe, Wakehurst, Kiftsgate, Albemarle, Ellesmere, Kelmscott.
+- Still to do: UK IPO class 3 search, IG/TikTok handles.
