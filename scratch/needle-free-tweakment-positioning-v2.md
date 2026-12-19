@@ -16,3 +16,10 @@ Stand-out devices:
 
 Creative plan: AI for speed (hooks, problem talk, product b-roll, statics), never AI faces showing results or AI
 "customers" giving testimonials (ASA 2021 filter rulings; DMCC fake-review ban, in force Apr 2025). Ship to 5 UK creators 45+ in week 1 in parallel (Selfnamed ships direct, 2–7 days).
+
+## v2.1 — fixing "12 weeks is too long" + how the position shows up (2026-12-19)
+- Never lead with 12 weeks. Lead with tonight: 2 pumps, morning and night, in place of her moisturiser. Zero extra steps.
+- Reframe: a clinic top-up also lasts ~3–4 months, then you pay again. Ours is the same 12 weeks, and nothing wears off and sends you back to the clinic.
+- Milestones (course design, not result claims): Tonight → Week 2 check-in → Week 6 halfway photo → Week 12 review photo.
+- Entry: 1 bottle (~6 weeks). Default: the course (2 bottles, £69).
+- Where it shows: ad (3-sec hook + same end card) → advertorial → page above the fold → comparison table → timeline → guarantee → texts after purchase.
