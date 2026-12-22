@@ -35,3 +35,14 @@ Stock shows 0 on most (normal: agent sources on order). Per-SKU price and UK shi
 **Checked, nothing relevant**: Blanka (134 products: makeup/face/hair), Jubilee (US/CA only, makeup/skincare), BeautyBoss, Onoxa (min 12, catalog not readable), Sarati (blocked).
 
 **Read:** nobody offers no-MOQ + per-order dropship + magnesium/arnica. Best real formula at tiny MOQ = Private Label Products (12 units) -> needs a 3PL or forwarder to reach UK customers, plus UK RP + CPSR.
+
+## Round 4 (2026-12-22): "easy, connects to Shopify" only
+Nikita's rule: must be a Supliful/Selfnamed-style supplier (no MOQ, own label, Shopify app), else move product.
+- **Supliful** (Shopify app, no MOQ, own label). Catalog sitemap = 188 products. Page data shows these ship to **GB and AU** (also CA, NZ, EU):
+  - **Recovery Cream** (`/catalog/recovery-cream`): menthol + aloe + shea, 113 g. Only joint/muscle topical in the catalog.
+  - **Joint Support capsules** (`/catalog/joint-support-capsules`): MSM, vegetal glucosamine HCl, turmeric, white willow bark, boswellia (65% boswellic acids), black pepper extract, hyaluronic acid. 60 caps. Made in USA.
+  - **Magnesium Glycinate capsules** (`/catalog/magnesium-glycinate-capsules`): 275 mg magnesium, 90 caps.
+  - Prices need login. Earlier note: Supliful UK orders need an EORI number.
+- No magnesium/arnica cream on any Shopify-connected no-MOQ platform (Selfnamed, Supliful, Blanka, Jubilee, BeautyBoss, Dr.HC checked). Rocktomic / Productifi = supplements only, pages gave no topical info.
+- **Workable route:** menopause joint kit on Supliful = Joint Support capsules (proven format: Nova, Plants Basically sell menopause joint supplements) + Recovery Cream (instant relief) + optional Magnesium Glycinate (night).
+- To do: prices from Supliful dashboard; check UK food-supplement rules for white willow bark and for claims wording.
