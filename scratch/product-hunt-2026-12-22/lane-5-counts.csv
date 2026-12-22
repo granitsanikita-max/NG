@@ -1,0 +1,196 @@
+keyword,country,total,total_relation,distinct_advertisers_page1,longest_running_days,oldest_started,top_advertiser_page1,top_advertiser_page_ads,sort,source_file
+bed rail,GB,299,eq,7,19,2026-12-03,Eupasy,15,relevance,mcp-WinningHunter-search_facebook_ads-bmpohovtmllo.txt
+bed rail,AU,356,eq,9,254,2026-04-12,Dr. Sandra Keller,0,longestrunning,toolu_01PiyvUmC1pB2CQqcoATi9Ln.txt
+"""bed rail""",GB,299,eq,7,19,2026-12-03,Eupasy,15,relevance,mcp-WinningHunter-search_facebook_ads-xfnqjdqzbctq.txt
+car door handle,GB,27,eq,4,157,2026-07-18,Canily,10,relevance,toolu_01Q5opXvPoPAZ9WQbRCvCAsy.txt
+car door handle,AU,44,eq,5,310,2026-02-15,Caroyzx,6,longestrunning,mcp-WinningHunter-search_facebook_ads-gehadguaaxfi.txt
+bed assist handle,GB,0,eq,0,,,,,relevance,inline result (not saved to file)
+bed assist handle,AU,0,eq,0,,,,,longestrunning,inline result (not saved to file)
+couch standing aid,GB,0,eq,0,,,,,relevance,inline result (not saved to file)
+couch standing aid,AU,0,eq,0,,,,,longestrunning,inline result (not saved to file)
+toilet safety rail,GB,4,eq,2,25,2026-11-27,Moonbeamt UK,27,relevance,inline result (not saved to file)
+toilet safety rail,AU,0,eq,0,,,,,longestrunning,inline result (not saved to file)
+reacher grabber,GB,2,eq,2,10,2026-12-12,Blessrich (£15.99 grabber),1138,relevance,inline result (not saved to file)
+reacher grabber,AU,2,eq,2,16,2026-12-06,Norbbshop (4.99 grabber),1121,longestrunning,inline result (not saved to file)
+bed alarm,GB,1,eq,1,57,2026-10-26,unrelated (shilajit gummies advertorial),20,relevance,inline result (not saved to file)
+shower chair,GB,288,eq,4,66,2026-10-17,Casa & Beyond,1456,relevance,toolu_01755M8rXrybmP6dzGvD7DoL.txt
+shower chair,AU,259,eq,6,312,2026-02-13,COPD and Me,194,longestrunning,mcp-WinningHunter-search_facebook_ads-ufjacvzrvhou.txt
+sock aid,GB,238,eq,14,19,2026-12-03,Leooish.co.uk,261,relevance,mcp-WinningHunter-search_facebook_ads-joqfflekhrtq.txt
+sock aid,AU,120,eq,7,195,2026-06-10,Comfort Fresh,13,longestrunning,mcp-WinningHunter-search_facebook_ads-ibdnabszfgde.txt
+pill dispenser,GB,204,eq,12,36,2026-11-16,Adoringfor.Pro,240,relevance,toolu_013rRk9AdHRZhjAbwFqRQJg8.txt
+pill dispenser,AU,1025,eq,5,42,2026-11-10,Adoringfor.Pro,240,longestrunning,mcp-WinningHunter-search_facebook_ads-alrgayiqfhkq.txt
+bed alarm,AU,19,eq,5,57,2026-10-26,Your Health Journal,575,longestrunning,mcp-WinningHunter-search_facebook_ads-ypkzmcxxemzl.txt
+fall alarm,GB,5,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+fall alarm,AU,5,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dementia clock,GB,8,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dementia clock,AU,54,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dementia tracker,GB,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dementia tracker,AU,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+TV headphones,GB,9,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+TV headphones,AU,1,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+lift cushion,GB,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+lift cushion,AU,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+swivel seat cushion,GB,65,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+swivel seat cushion,AU,64,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+transfer belt,GB,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+transfer belt,AU,8,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+pressure cushion,GB,37,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+pressure cushion,AU,3,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+incontinence bed pads,GB,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+incontinence bed pads,AU,1,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+hip protectors,GB,6,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+hip protectors,AU,78,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+non slip socks,GB,79,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+leg lifter,GB,5,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+leg lifter,AU,3,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+non slip socks,AU,1316,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+leg elevation pillow,GB,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+leg elevation pillow,AU,2,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+wheelchair cushion,GB,25,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+wheelchair cushion,AU,27,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+adult bib,GB,653,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+adult bib,AU,942,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+walker accessories,GB,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+walker accessories,AU,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+elderly phone,GB,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+elderly phone,AU,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+bed handle,GB,10,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+bed handle,AU,3,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+jar opener,GB,2665,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+jar opener,AU,8229,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+arthritis grip,GB,4,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+arthritis grip,AU,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+button hook,GB,145,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+button hook,AU,60,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+lotion applicator,GB,75,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+lotion applicator,AU,58,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+long handled sponge,GB,2,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+long handled sponge,AU,2,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+toenail clipper,GB,20,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+magnifying glass,GB,915,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+magnifying glass,AU,766,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+easy grip cutlery,GB,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+easy grip cutlery,AU,1,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+toenail clipper,AU,31,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+zipper pull,GB,255,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+zipper pull,AU,489,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+key turner,GB,45,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+key turner,AU,61,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog wheelchair,GB,3,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog wheelchair,AU,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog ramp,GB,392,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog ramp,AU,371,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog stairs,GB,12,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog stairs,AU,22,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog knee brace,GB,19,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog knee brace,AU,80,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog hip brace,GB,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog hip brace,AU,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog back brace,GB,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog back brace,AU,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog diapers,GB,19,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+belly band,GB,236,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+belly band,AU,305,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog diapers,AU,17,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog recovery suit,GB,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog recovery suit,AU,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog cone,GB,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog cone,AU,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+paw balm,GB,42,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+paw balm,AU,52,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+toe grips,GB,14,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+toe grips,AU,39,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog boots,GB,109,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog boots,AU,127,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog socks,GB,23,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog socks,AU,55,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+orthopedic dog bed,GB,8,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+orthopedic dog bed,AU,184,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog anxiety,GB,22,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog anxiety,AU,15,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+calming dog bed,GB,8,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+calming dog bed,AU,67,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+itchy dog,GB,735,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+itchy dog,AU,678,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog ear infection,GB,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog ear infection,AU,2,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog nail grinder,GB,5,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog nail grinder,AU,1,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog dental,GB,320,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog dental,AU,581,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+blind dog,GB,78,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+blind dog,AU,345,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+senior dog,GB,970,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+senior dog,AU,2136,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+cat arthritis,GB,4,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+cat arthritis,AU,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+cat calming,GB,42,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+cat calming,AU,40,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+cat incontinence,GB,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+cat incontinence,AU,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog car ramp,GB,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog car ramp,AU,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog stroller,GB,19,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog stroller,AU,9,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog sling,GB,6,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog sling,AU,13,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog hot spot,GB,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+shoe horn,GB,297,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+shoe horn,AU,303,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog hot spot,AU,0,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog halo,GB,32,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog halo,AU,46,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+raised toilet seat,GB,65,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+raised toilet seat,AU,84,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+grab bar,GB,289,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+grab bar,AU,395,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+garden kneeler,GB,28,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+garden kneeler,AU,42,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+hip dysplasia,GB,157,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog knee brace,GB,19,eq,2,50,2026-11-02,ZoRixey,151,relevance,toolu_01Vgbojs7iwdjDArynrW1mQs.txt
+dog knee brace,AU,80,eq,2,68,2026-10-15,ZoRixey,151,relevance,toolu_01CGEFWTJ2MmMLN2YoNSnQ8v.txt
+dog ramp,GB,392,eq,4,253,2026-04-13,Sakertool,133,relevance,mcp-WinningHunter-search_facebook_ads-qquldtsewvdy.txt
+dog knee brace,US,129,eq,3,497,2025-08-12,Wag Wize,503,relevance,toolu_016NNPAJ6otFziHYZJ6d2tVT.txt
+dog knee brace,AU,80,eq,2,68,2026-10-15,ZoRixey,151,relevance,toolu_01VmCUebjPT9XuxxbVZMWUZp.txt
+dog knee brace,GB,19,eq,2,50,2026-11-02,ZoRixey,151,relevance,toolu_01SSvNU74DkFWpRz25mGcsaG.txt
+dog knee brace,US,129,eq,3,497,2025-08-12,Wag Wize,503,relevance,toolu_017SmBSE5Y4sTwxywuapxDZ2.txt
+pill dispenser,GB,204,eq,12,36,2026-11-16,Adoringfor.Pro,240,relevance,toolu_01Tdm4fRLi5SSqeFiQ957Wtx.txt
+dementia clock,GB,8,eq,1,362,2025-12-25,Tech For Independence,21,relevance,toolu_013GDFiJMghKFaXL91JzpNDQ.txt
+dementia clock,AU,54,eq,2,1099,2023-12-19,Simply Big,190,relevance,mcp-WinningHunter-search_facebook_ads-ghxtpfxkhdil.txt
+dementia clock,US,13,eq,2,986,2024-04-10,Tech For Independence,21,relevance,toolu_01S4WmSMi7UBRKEQAf9DNHBc.txt
+hip protectors,AU,78,eq,3,64,2026-10-19,Glevane,82,longestrunning,mcp-WinningHunter-search_facebook_ads-qircnrdwjlor.txt
+dementia clock,AU,54,eq,2,1099,2023-12-19,Simply Big,190,longestrunning,mcp-WinningHunter-search_facebook_ads-qxjikbtcpnya.txt
+dog ramp,AU,371,eq,7,984,2024-04-12,Mindy-fa,75,longestrunning,mcp-WinningHunter-search_facebook_ads-ckheeyylmcmw.txt
+orthopedic dog bed,AU,184,eq,2,590,2025-05-11,Dog Friendly Co.,5306,longestrunning,mcp-WinningHunter-search_facebook_ads-dyezxfcolwld.txt
+blind dog,AU,345,eq,4,78,2026-10-05,Linda Hartley,815,longestrunning,toolu_01X6k8PBQkbK5q1SJu1rPJKN.txt
+dog knee brace,AU,80,eq,2,134,2026-08-10,Canine Health Blog,74,longestrunning,toolu_01B8aXDa1ffrBXswnvtZzDLE.txt
+bed alarm,US,56,eq,8,62,2026-10-21,Dr. May Garcia,57,relevance,mcp-WinningHunter-search_facebook_ads-wwtojlcbclcj.txt
+bed alarm,AU,19,eq,5,57,2026-10-26,Your Health Journal,575,relevance,mcp-WinningHunter-search_facebook_ads-wxeqolcetbpr.txt
+swivel seat cushion,AU,64,eq,11,14,2026-12-08,Vigourgagem02,995,longestrunning,mcp-WinningHunter-search_facebook_ads-tjvyummpwogq.txt
+raised toilet seat,AU,84,eq,11,201,2026-06-04,Locomo,64,longestrunning,toolu_01DKqGHmhgeUSbF286eHbLEU.txt
+grab bar,GB,289,eq,6,116,2026-08-28,Oribath,45,longestrunning,mcp-WinningHunter-search_facebook_ads-dzrzcjdivvds.txt
+garden kneeler,AU,42,eq,7,73,2026-10-10,Vego Garden,364,longestrunning,mcp-WinningHunter-search_facebook_ads-fjqrdgtffdaz.txt
+toe grips,AU,39,eq,4,119,2026-08-25,Konjoun Barefoot,506,longestrunning,toolu_01D4CbdoZSR2iGiFctBiuqRq.txt
+dog boots,AU,127,eq,7,122,2026-08-22,Pinkdiyprint-C,448,longestrunning,mcp-WinningHunter-search_facebook_ads-dihffvlmqevb.txt
+dog halo,AU,46,eq,7,42,2026-11-10,Comparisonk-,1868,longestrunning,mcp-WinningHunter-search_facebook_ads-erjtctsrwpem.txt
+pressure cushion,GB,37,eq,1,18,2026-12-04,Lisa O'Reilly,458,longestrunning,toolu_017gyo879apjcZRyxZQLe78M.txt
+hip dysplasia,GB,157,eq,11,187,2026-06-18,Clara Vance,292,longestrunning,toolu_0137dLjKUM7RXmXUYuFY2MiJ.txt
+pressure sores,AU,921,eq,5,367,2025-12-20,Caregiver Today,27,longestrunning,mcp-WinningHunter-search_facebook_ads-uotetzulitta.txt
+belly band,AU,305,eq,5,568,2025-06-02,BellyBands,11,longestrunning,mcp-WinningHunter-search_facebook_ads-piebdkpiijca.txt
+cat calming,GB,42,eq,5,225,2026-05-11,Zesty Paws UK,54,longestrunning,toolu_018yjwEWtbUv5P6Au2VYbMJd.txt
+wheelchair cushion,AU,27,eq,8,203,2026-06-02,Medigel,215,longestrunning,mcp-WinningHunter-search_facebook_ads-uppdlpwdvybe.txt
+bed rail,US,1186,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+pressure sores,GB,281,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+pressure sores,US,970,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+gel seat cushion,GB,243,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+gel seat cushion,AU,144,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+gel seat cushion,US,710,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+grab bar,US,1266,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+bed handle,US,2,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+dog halo,US,43,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+car door handle,US,305,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+red light therapy for dogs,GB,12,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+red light therapy for dogs,AU,5,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+red light therapy for dogs,US,6,eq,,,,,,relevance,count-only call (exhausted scroll cursor; total field only)
+red light therapy for dogs,US,6,eq,4,28,2026-11-24,Hunters Doggy Shop & Daycare,69,relevance,toolu_015ipnaNByet8yu9WxnvhAPj.txt
+gel seat cushion,GB,243,eq,11,257,2026-04-09,ComforaX,20,longestrunning,mcp-WinningHunter-search_facebook_ads-acvidtcadsec.txt
