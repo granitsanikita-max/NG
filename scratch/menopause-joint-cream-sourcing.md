@@ -14,3 +14,11 @@ Stock shows 0 on most (normal: agent sources on order). Per-SKU price and UK shi
 ## To do (not blockers)
 - Ask Mutual agent for #1: INCI list, custom label/logo (and MOQ for it), UK shipping cost + days, MSDS.
 - UK own-label from China needs a UK Responsible Person + CPSR (safety report) before selling.
+
+## Round 2 (Nikita wants a Selfnamed/Supliful-style no-MOQ branded supplier, not Mutual)
+- Selfnamed full catalog re-checked: no magnesium/arnica/joint cream. Has a "Custom Formulations" service (MOQ not public - ask sales).
+- Supliful: Recovery Cream (menthol, aloe, 113 g, made in USA) is the only muscle/joint product. Also tallow creams.
+- BeautyBoss (US, $67/mo, POD skincare, launch.beautyboss.com): face skincare line, no joint cream seen, US-focused.
+- Blanka: site blocked automated access, not checked.
+- CJ Dropshipping: no public result for magnesium + arnica cream.
+- Conclusion: no no-MOQ POD platform carries magnesium + arnica today. Options: (a) Supliful Recovery Cream as no-MOQ test, (b) Selfnamed Custom Formulations quote, (c) China agent own-label jar.
