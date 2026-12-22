@@ -22,3 +22,16 @@ Stock shows 0 on most (normal: agent sources on order). Per-SKU price and UK shi
 - Blanka: site blocked automated access, not checked.
 - CJ Dropshipping: no public result for magnesium + arnica cream.
 - Conclusion: no no-MOQ POD platform carries magnesium + arnica today. Options: (a) Supliful Recovery Cream as no-MOQ test, (b) Selfnamed Custom Formulations quote, (c) China agent own-label jar.
+
+## Round 3 (2026-12-22): more branded suppliers
+**Has the right formula**
+- **Private Label Products (privatelabelproducts.us)**, US, GMP / ISO 22716. "Terminator Magnesium Pain Creme": 6000 mg magnesium chloride, arnica, MSM, capsaicin, vitamins D3/K2, turmeric, ginger. Also "Magnesium Boost Pain Cream w/ Vitamin D" and a whole "Magnesium Boost Menopause" line (hot flash creme, spray, soak, soap). **MOQ 12 per scent/container/label.** Jars 2/4/8 oz or tubes. Made to order; they do label art. Ships worldwide (buyer pays duties/VAT); ships to 3PLs. No per-order dropship stated, no Shopify app. Prices not public: phone 1.478.475.0039 / contact form.
+- **Accupack Midwest** (US): private label arnica cream, menthol 3.7% + arnica + MSM + B6. **MOQ 48.** Bulk to you, no dropship. US OTC-style pain product.
+- **Pravada Private Label** (Florida): "Arnica Wellness Gel" (arnica, MSM, aloe, menthol) and "Cooling Muscle Recovery Gel" (menthol, camphor, MSM, arnica). **MOQ 50/SKU. States they do NOT dropship.**
+
+**True no-MOQ + your label + ships per order**
+- **Dr.HC "YOURS" Private Label Dropshipping** (drhc-cosmetics.com, US, organic): zero MOQ, your logo on each bottle, ships worldwide via USPS (7-21 days intl), Shopify auto-ordering via a ~$40/mo 3rd-party app. Membership $120/mo + $100 setup; product cost = 50% of public price. Relevant items: "Natural Therapy Hot Gel" 60 g ($52 public -> ~$26) and "Chili Ginger Ultra-Hot Gel" 60 g ($43 -> ~$21.50): menthol, camphor, capsicum, ginger. No arnica, no magnesium. Small 60 g, high cost.
+
+**Checked, nothing relevant**: Blanka (134 products: makeup/face/hair), Jubilee (US/CA only, makeup/skincare), BeautyBoss, Onoxa (min 12, catalog not readable), Sarati (blocked).
+
+**Read:** nobody offers no-MOQ + per-order dropship + magnesium/arnica. Best real formula at tiny MOQ = Private Label Products (12 units) -> needs a 3PL or forwarder to reach UK customers, plus UK RP + CPSR.
