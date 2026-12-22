@@ -46,3 +46,18 @@ Nikita's rule: must be a Supliful/Selfnamed-style supplier (no MOQ, own label, S
 - No magnesium/arnica cream on any Shopify-connected no-MOQ platform (Selfnamed, Supliful, Blanka, Jubilee, BeautyBoss, Dr.HC checked). Rocktomic / Productifi = supplements only, pages gave no topical info.
 - **Workable route:** menopause joint kit on Supliful = Joint Support capsules (proven format: Nova, Plants Basically sell menopause joint supplements) + Recovery Cream (instant relief) + optional Magnesium Glycinate (night).
 - To do: prices from Supliful dashboard; check UK food-supplement rules for white willow bark and for claims wording.
+
+## Round 5 (2026-12-22): margins + saturation for the Supliful joint kit
+**Supliful costs (public help centre, updated 16 Dec 2026)**
+- Ships from US only. Per order: US $5.29 (≤0.5 lb) / $6.19 / $7.49 (≤1 lb). UK (zone 2) $20 ≤1 lb, $21 ≤2 lb. AU/NZ (zone 3) $25 ≤1 lb, $27 ≤2 lb. FedEx 3-5 business days.
+- International = Delivery Duties Unpaid: customer may be charged import VAT/duties on delivery. UK needs EORI.
+- Plan: $29/mo shown on pricing page (Capterra lists from $49). Product unit costs need login ("View price"). Proxy: Rocktomic lists Magnesium Glycinate at $8.97/unit.
+**Competitor retail prices (store JSON, 22 Dec)**: Nova "She Again" $34 (compare-at $48) · Uvera Tart Cherry $44.99 · Plants Basically Juicy Joint $59.99 / 30 days, $119.98 / 60, $179.97 / 90 · Osteva $59-147 (from the 7-product doc).
+**First-order maths at $45, assuming $12 product cost (unverified)**: US ≈ $26 left before ads (break-even ROAS ~1.7). UK ≈ $11 left (ROAS ~4.0). AU ≈ $6 left. UK 3-bottle at $99 ≈ $40 left (ROAS ~2.5).
+**Saturation (WinningHunter, ad text contains "menopause joint", last seen 22 Nov-22 Dec 2026)**
+- GB: 60 ads (all 60 read). Advertisers: Nova (hernovabottle/thenovabottle via 5 pages), Osteva/Rejuveen, Uvera tart cherry (2 pages), Zion's Organics (1 ad).
+- AU: 171 ads (40 read): Osteva, Nova, Verniqo, Zion's Organics.
+- US: 202 ads (20 read, all Osteva).
+- Benchmarks GB same window: "hair loss" 12,636 ads; "joint supplement" 1,349 ads.
+**Read:** not saturated, but Supliful's $20-25 shipping kills first-order margin in UK/AU. Works on margin only in the US. Same shipping applies to any Supliful product (tallow cream included).
+- UK-based own-label supplement suppliers seen, not checked in depth: Nutribl (low MOQ ~10, no native Shopify app), Specialist Supplements Ltd (dropshipwebhosting.co.uk, on-demand own-label dropship).
