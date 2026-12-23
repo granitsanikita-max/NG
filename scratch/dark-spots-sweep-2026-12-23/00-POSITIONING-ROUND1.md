@@ -25,3 +25,9 @@ Read: first 20 ads by 30-day reach for "black skin" (1,299 GB) and "black women"
 - Same audience, other problems: Navaro (sagging, 50+), Verlo ("K-beauty stick made for Black skin", GBP 29.99 for 2), Orena (eye bags), Nylah/Avmelo (hair).
 - Verdict: audience is actively targeted in the UK; dark marks has small/new sellers and no clear leader seen.
 - TAM (assistant's memory of Census 2021, NOT looked up): ~2.4M Black people in England & Wales, so ~1.2M women and girls.
+
+## US entry vs Earthly Derm, 23 Dec 2026 (draft, not locked)
+- Correction: "keep your colour" is not unclaimed. Earthly Derm's 10-month-old ads carry "Melanin-safe (no bleaching, ever)" as a bullet
+  and name kojic soaps and niacinamide among things that failed. It is a bullet there, not the brand.
+- Its 20 longest-running US ads (of 1,230) sell results/penetration ("90% of skincare barely penetrates"), started Jan-Apr 2026, price field USD 28.
+- Draft wedge: soap rinses off, ours stays on. Product-truth contrast; never name the rival or claim superiority without evidence.
