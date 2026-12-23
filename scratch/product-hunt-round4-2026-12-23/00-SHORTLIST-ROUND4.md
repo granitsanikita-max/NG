@@ -12,7 +12,7 @@ Checked by main session: every store's revenue and every supplier price below. N
 | 5 | Persimmon soap (ageing body odour) | kakiyucare.com | 1.4-2.6M | 4 for $59.80 | 4 x $4.59 | 3.3x | 3256812493711213 |
 | 6 | Cordless tyre inflator | getairmoto.com | 1.6-2.9M (Oct 260-480K) | $79.99 | $17.19 | 4.7x | 3256806824118508 |
 | 7 | Streak-free glass cloths | jeavercloth.com | 550-850K | 3 for $59.95 | 3 x $5.25 (size unread) | 3.8x | 3256809840690364 |
-| 8 | Rodent/insect repellent pouches | trybravion.com | 5.0-8.1M | $44.99 | $11.78 for 10 | 3.8x | 3256812408071561 |
+| 8 | Rodent/insect repellent pouches | trybravion.com | 5.0-8.1M | $44.99 | $11.78 for 10 | 3.8x | 3256812408071561 (WRONG: tablets, see soap-vs-pouches-2026-12-23) |
 | 9 | Seamless drop-cup nursing bra | maternique.com | 650K-1.2M | $49.95 | $15.25 | 3.3x | 3256808656724256 |
 | 10 | Windproof reverse umbrella | breliio.com (whole umbrella range) | 320-600K | $47.99 | $12.29 (no clip handle) | 3.9x | 3256806825449599 |
 
