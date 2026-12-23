@@ -17,3 +17,11 @@ it, but our kojic product has perfume + citrus oils); melasma/lost summers (form
 Risks: community calls out non-Black/dropship stores posing as Black-owned and AI models. Openly non-Black owner is
 untested. UK customer evidence is thin (24 people). Real creators only. Describe product/speaker, never viewer, on Meta.
 Open: Black women only vs all darker skin; UK (~GBP 40 left at 79) vs US ($49-58 left at $89-99).
+
+## UK check, later on 23 Dec 2026 (corrects "UK nearly empty")
+Read: first 20 ads by 30-day reach for "black skin" (1,299 GB) and "black women" (1,479 GB), plus 20 of 62 for page "Earthy Derm".
+- Earthy Derm (earthyderm.com; different domain from US Earthly Derm, link unknown): turmeric soap GBP 24.90, 62 GB-reaching ads,
+  AU+GB, ads since at least 5 Nov 2026, "Dark spots on black skin just don't fade." Best ad read: 19,667 views. Missed in lane A.
+- Same audience, other problems: Navaro (sagging, 50+), Verlo ("K-beauty stick made for Black skin", GBP 29.99 for 2), Orena (eye bags), Nylah/Avmelo (hair).
+- Verdict: audience is actively targeted in the UK; dark marks has small/new sellers and no clear leader seen.
+- TAM (assistant's memory of Census 2021, NOT looked up): ~2.4M Black people in England & Wales, so ~1.2M women and girls.
