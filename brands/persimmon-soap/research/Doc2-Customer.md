@@ -355,10 +355,10 @@ Every failed fix in the data, ranked:
 - **Laundry.** Like: "…it has lipase, which seems to be the only thing that will get the nonenal off…" (C-0126) [S72] Dislike: "…I had tried every other laundry soap on the market, they just covered the smell.…" (B-0243, 5★) [S154]
 - **More showers.** Like: "…she showers, washers her hair daily…" (C-0020) [S14] (said of a mother of 76 with no smell) Dislike: "…I’m exhausted from washing myself and my clothes." (C-0665) [S139]
 
-- **Cleaning the room.** Like: "…HE WILL CLEAN YOUR CARPET FOR FREE! It worked." (C-0625) [S135] Dislike: "…one thing that’s quietly seeped in is the old pers…" (C-0259) [S155]on smell (moved a father-in-law in)
+- **Cleaning the room.** Like: no quote says it lasted (C-0625 got a parent's carpet cleaned) Dislike: "…one thing that’s quietly seeped in is the old pers…" (C-0259) [S155]on smell (moved a father-in-law in)
 - **Antibacterial soap.** Like: none found. Dislike: "…He used an anti-bacterial soap. Yet, I still smelled an odor that I could not describe.…" (B-0190, 5★) [S156]
 - **Acid washes.** Like: "…CeraVe SA cleanser used on my stinky parts gets rid of all odor.…" (C-0370) [S119] Dislike: "I found the persimmon soap was more effective than glycolic acid for me.…" (C-0209) [S157]
-- **Lume.** Like: "…Menopause changed all the things and the smells went along for the ride.…" (B-0510, 5★, other brand) [S140] Dislike: "…cant be worn because the smell is so unpleasant…" (B-0305, 1★) [S158]
+- **Lume.** Like: "I LOVE Lume. Menopause changed all the things and the smells went along for the ride.…" (B-0510, 5★, other brand) [S140] Dislike: "…cant be worn because the smell is so unpleasant…" (B-0305, 1★) [S158]
 
 **Horror stories**
 - **Cleaning the room:** "…I am on an ongoing battle with that old people smell…" (C-0408) [S159]

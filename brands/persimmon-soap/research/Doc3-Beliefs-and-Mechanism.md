@@ -231,7 +231,7 @@
 # 13B · Discovery story
 **Built from the 1987 perfumer story and the 1980s persimmon patent (number 2 under lost solutions in section 18B).**
 
-**Core desire it speaks to:** identity, still me. The perfumer spent years on a smell people had only whispered about, and it turned out to be ordinary skin.
+**Core desire it speaks to:** identity, still me. The point of the story is that the smell comes from skin, not from being dirty.
 
 1. **1987, Japan.** Shoji Nakamura, chief perfumer at Shiseido, notices a smell on middle-aged and older men [S48].
 2. **It stays on Nakamura's mind for about ten years.**
@@ -285,7 +285,7 @@
 2. **Lifebuoy's "B.O.", from 1926.** The ads' message, in a historian's words: "the offender was the last to know" [S53].
 3. **Japan, 1999.** The products were announced before the paper came out [S48].
 
-**A group without the problem:** none proven. We looked for low-odor or odor-free older groups in the 2-nonenal studies cited above and in the discussion quotes. The US study that found the molecule in nobody (Gallagher, section 13) is the closest, and it isn't about a group's habits. 22 quotes say older people don't smell, but that isn't a study.
+**A group without the problem:** none proven. No dedicated search was run for one. The closest thing in the studies we read is the US one that found the molecule in nobody (Gallagher, section 13), and it isn't about a group's habits. 22 quotes say older people don't smell, but that isn't a study.
 
 **So What → do this:** the enemy is 100 years of ads that made people ashamed of their bodies. If we use it, we can never shame anyone ourselves.
 
