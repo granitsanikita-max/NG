@@ -2,7 +2,7 @@
 
 **In short:** the draft offer (3 bars $39.99, 6 bars $59.99) is the market standard, not a difference. Swarva, Sap Skin, Odorable and Vitavia charge exactly that, and Kaori, Ironbark and Sayaka are within a few cents. The openings are in the terms: saying "one-time, no subscription" next to the button (Kaori and Mirai default to one-time but do not say so; Swarva, Kakiyu and Sap Skin default to a subscription), a guarantee that covers used bars, and stating what is in the bar.
 
-**How it was read:** pages opened 23 Dec 2026 in a phone-size browser, usually carried to the checkout page. I stopped before payment and entered no personal data. Prices and quotes are VERBATIM from pages, or DATA from public Shopify product files. Screenshots and text are in `offers-raw/`. Post-purchase offers cannot be seen without buying.
+**How it was read:** pages opened 23 Dec 2026 in a phone-size browser, usually carried to the checkout page. I stopped before payment and entered no personal data. Prices and quotes are VERBATIM from pages, or DATA from public Shopify product files. Post-purchase offers cannot be seen without buying.
 
 ## Summary
 | Competitor | Price | Best offer | Gap |
@@ -23,7 +23,7 @@
 | Step | Per bar | Source |
 |---|---|---|
 | Alibaba factory | $1.25-2.35 | listings 1601603216782 and 1601867238039 |
-| AliExpress | $4.33; also $5.91 and 3 for $10.43 ($3.48) | https://www.aliexpress.com/item/3256810300172896.html (DATA); the last two are SNIPPET from AliExpress search pages. A $1.09-1.33 price also appears; treat it as a teaser |
+| AliExpress | $2.78 to $5.91: 3 for $8.33 ($2.78), 5 for $14.85 ($2.97), 3 for $10.43 ($3.48), singles at $4.33 and $5.91 | https://www.aliexpress.com/item/3256810300172896.html (DATA); the last two are SNIPPET from AliExpress search pages. A $1.09-1.33 price also appears; treat it as a teaser |
 | CJ | NOT PROVEN | no CJ persimmon soap price found |
 | Amazon generic | $1.24-4.65 | OAKDOLCHE 5 for $6.19; SAIZSE 2 for $9.29 |
 | Amazon brands | $15.00-19.95 | Swarva 2 for $29.99; Mirai $19.95 |
@@ -35,7 +35,7 @@
 **What this means:** Amazon sells five bars for less than one bar costs in any brand store. The buyer can find that in seconds, so the page has to explain the price. Swarva and Kakiyu already do this by attacking "$10" Amazon soaps.
 
 ## Table stakes (needed just to look normal)
-1. 3 bars for about $40 and 6 for about $60.
+1. 3 bars for about $40 and 6 for about $60. It is the most common price: about 7 of the 31 sellers read.
 2. A 60-day guarantee. 30 days now looks short.
 3. A free soap dish or bag.
 4. Free shipping on bundles.
@@ -43,14 +43,14 @@
 
 ## Best in class
 - **Guarantee terms:** Kakiyu. 60 days, used bars covered, nothing to send back, shipping refunded.
-- **Guarantee length:** Sana, 365 days (ads stopped).
+- **Longest guarantee, used bars kept:** Sana, 365 days (ads stopped).
 - **Lowest one-time price per bar at 6:** Sayaka $9.97 and Kaori $9.99.
 - **Clear buying terms:** Trovon and Sayaka say on the page that there is no subscription.
 - **Delivery:** Sana says 2-4 business days, Cachi 3-5.
 
 ## What nobody (or almost nobody) offers
 Checked on the pages listed below. It covers only the pages read.
-- **No live US ad in the sample says "no subscription"** (0 sellers). Some pages do: Trovon, Sayaka, Lumavay, Nemirei, Kakiyu.
+- **"No subscription" is rare in ads.** Kaori and Ironbark say it. Some pages do: Trovon, Sayaka, Lumavay, Nemirei, Kakiyu.
 - **No husband-and-wife set** as a named product. Closest: Hadaki's "one for each side of the bed" ad line and a shared bar message.
 - **No test tool in the box.** Reiku, Qora and Sayaka describe a pillowcase test on the page, but none includes anything for it.
 - **Almost no document behind the strength claim.** Reiku is the exception: it links an "Ingredient report (PDF)" and says 5% "In the finished soap" (PDF not opened). "97%" at Mirai is "Per Mirai Clinical testing". The Kakiyu 90%+ figure is about the extract, not the bar.
@@ -65,6 +65,15 @@ Checked on the pages listed below. It covers only the pages read.
 ---
 
 # Seller blocks
+### Hush & Fruit (new, 3 live US ads on 23 Dec)
+- **Site:** https://hushandfruit.com, read 24 Dec 2026
+- **For:** perimenopause body odor. Headline: "Showered at 7. Smell's back by noon."
+- **Offer:** "You pay once. No subscription." Free ebook with every order. Pack prices not read (home page only)
+- **Guarantee:** 60 days, opened bars covered
+- **Apps and add-ons:** not checked
+- **Watch out:** several "verified customer" reviews match, word for word, Reddit comments in our quote bank (C-0161, C-0164, C-0180, C-0132), with new names added. Never do this: it is a fake review under US rules
+- **Good idea to borrow:** it prints its own failure count and links it to the refund
+
 ### Swarva (direct pick)
 https://swarva.com/products/deodorizing-persimmon-soap · walked to checkout, stopped before payment
 - **One-time price:** 2 bars $29.99 (was $39.98). One bar $19.99 in product data
@@ -428,6 +437,10 @@ https://lumedeodorant.com · cart not walked: home page only. Prices from the pa
 | Megamaree, Taveriax, Cresomall, Glumi, Storevibee, Fenriko, Parmint | — | — | cart not walked: product page returned 404 |
 | Shopberia | — | — | cart not walked: store returned 402 (closed) |
 | Skin Science Insider, Minnesota Health Center | — | — | cart not walked: page returned 403; review and article sites |
-| Pawndify, Gratitudet, The Beauty Cart, Hush & Fruit, Blissal, Shebloom, Second Bloom, Free-Daze, Mademoiselle Soap, Saguwork, Amazon-only brands | not read | not read | cart not walked: not reached; tiny ad counts or outside the US |
+| Pawndify, Shebloom, Second Bloom, Free-Daze, Mademoiselle Soap, Saguwork, Amazon-only brands | not read | not read | tiny ad counts or outside the US |
+| Blissal https://blissal.com | towels, not soap, are its main line (home page read 24 Dec) | 30 days | a shower-towel store that ran one persimmon ad |
+| Gratitudet https://www.gratitudet.com | general store priced in pounds | not read | not a persimmon brand |
+| The Beauty Cart https://the-beauty-cart.com | general store priced in Philippine pesos | not read | not a persimmon brand; many wrong-item complaints on its own page |
+| Reploedge https://reploedge.com | – | – | page host for Mirai ads, home page returns 404 |
 
-**So what → do this:** keep the price, change the terms. A visible one-time purchase, a used-bar guarantee that matches the policy page, and a stated bar weight are the three offer points rivals leave open or do badly.
+**In short:** keep the price, change the terms. A visible one-time purchase, a used-bar guarantee that matches the policy page, and a stated bar weight are the three points the big four mostly do badly. Smaller sellers already do some: one-time purchase at Trovon, Sayaka, Nemirei, Vitavia, Odorable, Lumavay and Hush & Fruit; used-bar refunds at Kakiyu, Trovon, Sayaka, Nemirei, Sana and Hush & Fruit.

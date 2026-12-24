@@ -23,6 +23,6 @@ ad-creation → live → scaling
 
 | needle-free-tweakment (Rosenwyn) | offer-funnel | READY | Step 1 research done (Notion folder). Next: Nikita annotates docs → Offer/Funnel design. Blocked: VAT, Selfnamed plan, fragrance-free check, name/TM. | 2026-12-19 | deep-research |
 
-| persimmon-soap | deep-research | IN PROGRESS | Step 1 running: 4 of 5 evidence parts in. Next: competitor part, then 4 docs. Blocked: duty-paid quote, ingredient list. | 2026-12-23 | daily-tasks |
+| persimmon-soap | deep-research | DONE, waiting on supplier | Step 1 docs done. Next: duty-paid quote (6 bars at $20 or less), then article, offer page, 3 ads. | 2026-12-24 | daily-tasks |
 
 <!-- Add new brands below. -->

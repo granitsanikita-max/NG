@@ -2,7 +2,7 @@
 
 **In short:** 70 advertiser domains found in the ad data after removing unrelated brands. 42 of them had an ad live in the US between 14 and 23 Dec 2026. Four take most of the traffic: Kakiyu, Kaori, Swarva and Mirai, each at about 194,000-216,000 November visits.
 
-**How it was built.** WinningHunter (WH) Meta ad searches: 500 queries, about 6,900 ads saved, read 23 Dec 2026. Then `brief_competitor` on Swarva and Mirai, and `find_similar_shops` on Swarva, Kaori, Mirai and Kakiyu. Then Meta's own Ad Library for pages WH missed.
+**How it was built.** WinningHunter (WH) Meta ad searches: the saved pool also holds searches from other products. After filtering, 1,563 ads were about this smell or soap. Read 23 Dec 2026. Then `brief_competitor` on Swarva and Mirai, and `find_similar_shops` on Swarva, Kaori, Mirai and Kakiyu. Then Meta's own Ad Library for pages WH missed.
 
 **How to read the numbers**
 - All figures are DATA (tool estimates). "Live US ads" means ads in my WH sample last seen 14 Dec or later. It is a sample, so it is a floor.
@@ -107,7 +107,7 @@ Traffic is November 2026 visits. Revenue is a 30-day estimate for the whole stor
 | Michelle R. | hoshikaki.com | US ad: "Never a Bar. Always a Gel." https://www.facebook.com/ads/library/?id=1902600951009931 |
 | Karen Evans | lavenacosmetics.com | US ad since 12 Dec: https://www.facebook.com/ads/library/?id=3451103858611695 |
 | Gyrah (sohwa.co), Yora, Kivora | sohwa.co, yoracare.com, trykivora.co | Stores found by similar-shop search; no live US ad seen |
-| Amazon-only brands | see A-competitors.md | SAIZSE, OAKDOLCHE, Pelican and others |
+| Amazon-only brands | see section 1 | SAIZSE, OAKDOLCHE, Pelican and others |
 
 `find_similar_shops` mostly returned shops with a similar name, not similar products. Only Saguwork and the Kakiyu sister stores were useful.
 
@@ -156,34 +156,34 @@ One line per seller: owned angle · region · active or not. The angle comes fro
 - **blissal.com**: "My grandmother never had this smell" · US · ACTIVE in US
 - **gratitudet.com**: Plain cleansing claim · US · ACTIVE in US
 - **nookvely.com**: Plain cleansing claim · US · ACTIVE in US
-- **aurealface.com**: Body scent changes with age; real story · US · no live US ad since 14 Dec in this data (last seen 2026-12-05)
-- **tryodorable.com**: "Wash away stubborn odor. Get close again." · US · no live US ad since 14 Dec in this data (last seen 2026-11-26)
-- **bellaviashop.com**: Kakiyu sister store: "Is your persimmon soap real?" · US · no live US ad since 14 Dec in this data (last seen 2026-12-22)
-- **torvaniofficial.com**: "Why my doctor tested my soap" · US · no live US ad since 14 Dec in this data (last seen 2026-12-08)
-- **earthyderm.com**: Real kakishibu · not US: AU/GB · active outside US only (last seen 2026-12-22)
-- **earthonskin.com**: "#1 aging odor solution" · US · no live US ad since 14 Dec in this data (last seen unknown)
-- **glumi.co**: "People can smell you but you can't" · US · no live US ad since 14 Dec in this data (last seen 2026-03-26)
-- **shopberia.com**: "Know you smell good" · US · no live US ad since 14 Dec in this data (last seen 2026-05-14)
-- **parmint.com**: Showering twice a day does not fix it · not US: CA · active outside US only (last seen 2026-05-10)
-- **tryarmonialabs.com**: "Nobody warned you": internal capsules · not US: CA/GB · active outside US only (last seen 2026-12-22)
-- **amazon.com**: Swarva sending ads to Amazon: "The #1 aging odor solution" · US · no live US ad since 14 Dec in this data (last seen 2026-12-05)
+- **aurealface.com**: Body scent changes with age; real story · US · no US ad seen live since 14 Dec; last seen in any country 2026-12-05
+- **tryodorable.com**: "Wash away stubborn odor. Get close again." · US · no US ad seen live since 14 Dec; last seen in any country 2026-11-26
+- **bellaviashop.com**: Kakiyu sister store: "Is your persimmon soap real?" · US · no US ad seen live since 14 Dec; last seen in any country 2026-12-22
+- **torvaniofficial.com**: "Why my doctor tested my soap" · US · no US ad seen live since 14 Dec; last seen in any country 2026-12-08
+- **earthyderm.com**: Real kakishibu · not US: AU/GB · live outside the US; one US ad also found in Meta\'s own library
+- **earthonskin.com**: "#1 aging odor solution" · US · no US ad seen live since 14 Dec; last seen in any country unknown
+- **glumi.co**: "People can smell you but you can't" · US · no US ad seen live since 14 Dec; last seen in any country 2026-03-26
+- **shopberia.com**: "Know you smell good" · US · no US ad seen live since 14 Dec; last seen in any country 2026-05-14
+- **parmint.com**: Showering twice a day does not fix it · not US: CA · live outside the US; one US ad also found in Meta\'s own library
+- **tryarmonialabs.com**: "Nobody warned you": internal capsules · not US: CA/GB · live outside the US; one US ad also found in Meta\'s own library
+- **amazon.com**: Swarva sending ads to Amazon: "The #1 aging odor solution" · US · no US ad seen live since 14 Dec; last seen in any country 2026-12-05
 - **lavenacosmetics.com**: "He said I fell apart. Then he saw me."; discount · not US: GB/AU/NZ · ACTIVE in US (official library, 12 Dec start)
-- **hoshikaki.com**: "Bars slide over it": gel instead of bar · not US: CA · active outside US only (last seen 2026-12-22)
-- **free-daze.com**: Discount only · not US: ZA/GB/MT · active outside US only (last seen 2026-12-17)
-- **second-bloom.uk**: UK bundle · not US: GB · active outside US only (last seen 2026-12-22)
-- **amazon.co.uk**: Swarva-style UK Amazon launch · US · no live US ad since 14 Dec in this data (last seen 2026-11-21)
-- **gethersync.com**: "If it's neon orange, it's dye" · not US: NZ/GB · active outside US only (last seen 2026-12-05)
-- **skinscienceinsider.com**: "Is your persimmon soap real?" review site · US · no live US ad since 14 Dec in this data (last seen 2026-12-20)
-- **kakisato.com**: UK copy of Kakiyu · not US: GB · active outside US only (last seen 2026-12-18)
-- **sanaclinical.com**: "Did Mom smell like a nursing home?" · US · no live US ad since 14 Dec in this data (last seen 2026-12-07)
-- **fenriko.com**: A nurse told me the truth · not US: CA/IE/BE · active outside US only (last seen 2026-12-22)
-- **aomiskin.com**: "Still on persimmon soap?" leave-on cream · US · no live US ad since 14 Dec in this data (last seen 2026-12-10)
-- **minnesotahealthcenter.com**: "Is aging odor real?" health-style article · US · no live US ad since 14 Dec in this data (last seen 2026-12-02)
-- **akinomi.com**: "Grandma, you smell nice" · not US: GB · active outside US only (last seen 2026-12-22)
-- **tryshebloom.com**: 30-day trial (Nordic) · not US: GB/NL/SE · active outside US only (last seen 2026-12-22)
-- **trybotanic.com**: Fresh daily care · US · no live US ad since 14 Dec in this data (last seen 2026-12-07)
-- **pawndify.com**: Cheap body wash, plain claim · US · no live US ad since 14 Dec in this data (last seen 2026-12-05)
-- **mademoisellesoap.com**: Ageing odour outlasts a shower · not US: GB · active outside US only (last seen 2026-12-20)
+- **hoshikaki.com**: "Bars slide over it": gel instead of bar · not US: CA · live outside the US; one US ad also found in Meta\'s own library
+- **free-daze.com**: Discount only · not US: ZA/GB/MT · live outside the US; one US ad also found in Meta\'s own library
+- **second-bloom.uk**: UK bundle · not US: GB · live outside the US; one US ad also found in Meta\'s own library
+- **amazon.co.uk**: Swarva-style UK Amazon launch · US · no US ad seen live since 14 Dec; last seen in any country 2026-11-21
+- **gethersync.com**: "If it's neon orange, it's dye" · not US: NZ/GB · live outside the US; one US ad also found in Meta\'s own library
+- **skinscienceinsider.com**: "Is your persimmon soap real?" review site · US · no US ad seen live since 14 Dec; last seen in any country 2026-12-20
+- **kakisato.com**: UK copy of Kakiyu · not US: GB · live outside the US; one US ad also found in Meta\'s own library
+- **sanaclinical.com**: "Did Mom smell like a nursing home?" · US · no US ad seen live since 14 Dec; last seen in any country 2026-12-07
+- **fenriko.com**: A nurse told me the truth · not US: CA/IE/BE · live outside the US; one US ad also found in Meta\'s own library
+- **aomiskin.com**: "Still on persimmon soap?" leave-on cream · US · no US ad seen live since 14 Dec; last seen in any country 2026-12-10
+- **minnesotahealthcenter.com**: "Is aging odor real?" health-style article · US · no US ad seen live since 14 Dec; last seen in any country 2026-12-02
+- **akinomi.com**: "Grandma, you smell nice" · not US: GB · live outside the US; one US ad also found in Meta\'s own library
+- **tryshebloom.com**: 30-day trial (Nordic) · not US: GB/NL/SE · live outside the US; one US ad also found in Meta\'s own library
+- **trybotanic.com**: Fresh daily care · US · no US ad seen live since 14 Dec; last seen in any country 2026-12-07
+- **pawndify.com**: Cheap body wash, plain claim · US · no US ad seen live since 14 Dec; last seen in any country 2026-12-05
+- **mademoisellesoap.com**: Ageing odour outlasts a shower · not US: GB · live outside the US; one US ad also found in Meta\'s own library
 - **blackgirlvitamins.co** (indirect): deodorize from the inside with chlorophyll drops · US · ACTIVE
 - **lumedeodorant.com** (indirect): an OB/GYN explains menopause and "elder odor" · US · ACTIVE
 
