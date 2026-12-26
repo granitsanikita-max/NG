@@ -46,7 +46,7 @@ Photos: https://oss-cf.cjdropshipping.com/product/2025/09/18/06/b68a1b92-92a1-4d
 | Head | Wide shallow U, fat round tips | Square-armed Y fork, set at an angle | **No** |
 | Front | Diamond button (not claimed) | Long oval panel with mode lights | Not relevant |
 
-**In the box (reseller page):** device, 2 nozzles, 50 floss heads, USB-C cable, manual. 3 modes, 2-minute timer, 30-second beeps. This fills a gap in the brief. Confirm with the supplier.
+**In the box (reseller page):** device, 2 nozzles, 50 floss heads, USB-C cable, manual. 3 modes, 2-minute timer, 30-second beeps.  Confirm with the supplier.
 
 **The one to avoid:** an AliExpress unit at US$26.98, "Electric Flosser Vibrating Interdental Cleaner 3 Modes", photo https://ae-pic-a1.aliexpress-media.com/kf/S480dca0ceb4d466c83fd9a79cabc659cn.png. Smooth tube, S-neck, horseshoe head. Very close to USD992822. (INFERENCE)
 
@@ -70,7 +70,7 @@ Photos: https://oss-cf.cjdropshipping.com/product/2025/09/18/06/b68a1b92-92a1-4d
 
 Slate list: https://patents.justia.com/assignee/slate-dental-inc. **Name fix:** Slate's inventor is Daniel "Danny" **Snyder**, a dentist, not Danny Peterson.
 
-**Old patents that may help you:** powered real-floss holders were patented in 1970 (US 3,534,745), 1972 (US 3,667,483) and 1980 (US 4,235,253). They have long run out, and they may limit how wide row 6 can go. Only a patent lawyer can say. Details in D-history.md.
+**Old patents that may help you:** powered real-floss holders were patented in 1970 (US 3,534,745), 1972 (US 3,667,483) and 1980 (US 4,235,253). They have long run out, and they may limit how wide row 6 can go. Only a patent lawyer can say. Doc 3, section 18B has the history.
 
 **So What → do this:** in the US, set an alert on row 6 and have a lawyer read its latest claims before you spend real money.
 

@@ -7,11 +7,11 @@ Read 26 Dec 2026. Views as shown that day. YouTube quotes are from **auto captio
 - Reach is small. The biggest video found has about 67,000 views. No famous dental creator owns this topic.
 - Much of the praise is tied to a brand.
 
-## A. Independent or no link shown (9 rows)
+## A. Independent, or no link shown
 | # | Person | Reach | View | Quote | Paid? | Source |
 |---|---|---|---|---|---|---|
 | 1 | **Dr Joe Nemeth**, gum specialist, Southfield, Michigan | 66,907 views (9 Aug 2023); also a Flaus review with 34,519 | For | "the electronic flossers massage the gums as well as clean" and "the vibration of it enables it to slide between the teeth easily". He also says of picks between teeth: "I like the interproximal picks even better" | Says he bought the Slate; none shown | https://www.youtube.com/watch?v=G1IfSWBB-YY |
-| 2 | **Dr Brett Langston**, dentist, Georgia, US | 16,034 views (16 Oct 2024) | Strongly for | "it really motivated me to" floss; "especially the older patients that have difficulty getting back there or have manual dexterity issues"; warns "you can definitely do some damage to that gum tissue" | "I'm not sponsored by anybody I don't get any reimbursements", but the video has an Amazon link | https://www.youtube.com/watch?v=LHBOGuDaVr4 |
+| 2 | **Dr Brett Langston**, dentist, Georgia, US | 16,034 views (16 Oct 2024) | Strongly for | "it really motivated me to" floss; "especially the older patients that have difficulty getting back there or have manual dexterity issues"; warns "you can definitely do some damage to that gum tissue" | Says "I'm not sponsored by anybody"; the description links to Amazon, Slate's own store and a third-party Slate seller | https://www.youtube.com/watch?v=LHBOGuDaVr4 |
 | 3 | **Malia**, dental hygienist, Hygiene Edge | 9,851 views (8 Jan 2026); channel 127,000 subscribers | For, with technique | "I think they're a great option to help uh help you floss and keep you motivated to flossing"; "it's not just an in and out, you're going to push against the side of the tooth" | No paid flag | https://www.youtube.com/watch?v=RU0XXCtFoZ8 |
 | 4 | **Dr Patrice Smith**, orthodontist, Infinity Orthodontics | 4,331 views (3 Jun 2024) | For, likes Slate for braces | "as an orthodontist I really really love that" (brace head) | None shown | https://www.youtube.com/watch?v=E27uJpayX9k |
 | 5 | **Guy M. Lewis, DDS**, cosmetic dentist, Houston | Magazine, reach not found | Mixed | "Electric flossers have the potential to be as effective as traditional floss if used correctly"; "At the end of the day, traditional floss is still the best option for cleaning between the teeth." | Described as "unaffiliated with the brand"; page earns commission | https://www.newbeauty.com/view/flaus-electric-flosser-review |
@@ -20,7 +20,7 @@ Read 26 Dec 2026. Views as shown that day. YouTube quotes are from **auto captio
 | 8 | **Gemma Evans**, healthHackers | 7,239 views (19 Mar 2024); 25,400 subscribers | Tested 6 weeks, then saw a dentist. Outcome not read | "I paid for my Slate Flosser Starter Kit just like any other customer." | Company sent a replacement; 10% code, "not an affiliate code" | https://www.youtube.com/watch?v=cN7whzlICnM |
 | 9 | **TheTryRDH** | 4,201 views | Not read | None taken | Not known | https://www.youtube.com/watch?v=f4A3Ep0Z13I |
 
-Row 2 caption note: the caption reads "it really motivated me to flop". Quote only the first five words.
+
 
 **So What → do this:** row 3 is the best model for a how-to video: a hygienist showing "push against each side". Rows 5 and 6 are the objection to answer on the page.
 

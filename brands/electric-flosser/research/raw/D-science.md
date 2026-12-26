@@ -3,7 +3,7 @@
 All pages read 26 Dec 2026. Tags: VERBATIM = page or abstract opened. SNIPPET = search text only. INFERENCE = my reading. PubMed link = https://pubmed.ncbi.nlm.nih.gov/ + PMID. I read abstracts, not full papers, unless I say so.
 
 ## Short answer
-1. **Powered flossers match hand floss. They do not clearly beat it.** 6 of the 8 trials below found no gain on plaque or gums. 2 found less plaque. None of the 8 found healthier gums than hand floss.
+1. **Powered flossers match hand floss. They do not clearly beat it.** Five of the 8 trials below found no difference. One found a plaque difference under 2%, too small to matter. Two found less plaque. None found healthier gums than hand floss.
 2. **People like them more.** That is the steadiest finding. Liking is not the same as doing it every day.
 3. **No trial proves people floss more often** with an electric flosser. The closest proof is an old survey about a plain, non-electric floss holder.
 4. **Flaus has one company trial.** It was single uses, 45 people, plaque only. **Slate says it has none.**
@@ -14,9 +14,9 @@ All pages read 26 Dec 2026. Tags: VERBATIM = page or abstract opened. SNIPPET = 
 |---|---|---|---|---|---|---|
 | A1 | Anderson 1995, J Clin Dent | 60 people, 1 month, Univ. of Alabama | Electromechanical flosser | No difference: gums p=0.91, plaque p=0.59. No injury seen | Not stated in abstract | PMID 8694982 VERBATIM |
 | A2 | Gordon 1996 | 52 people, 4 weeks | Braun Oral-B Interclean ID2 (a moving filament, not strung floss) | No significant difference. 69.5% liked ID2 best, 24.5% liked floss best | Maker's device; funding not stated in abstract | PMID 9238868 VERBATIM |
-| A3 | Cronin 1997 | 59 people | Interclean ID2 (filament) | Same: bleeding fell 52.2% vs 51.7% | Same | PMID 9487832 VERBATIM |
-| A4 | Isaacs 1999, JADA | 6 months, the longest here | Interclean type (filament) | No difference | A co-author is linked to Braun/Oral-B (INFERENCE from name); funding not confirmed | PMID 9919039 VERBATIM |
-| A5 | Shibly/Ciancio 2001, SUNY Buffalo | 70 people, 30 days | Automatic flosser | No difference. "Marked preference" for the device | Not stated in abstract | PMID 11505962 VERBATIM |
+| A3 | Cronin 1997 | 59 people | Interclean ID2 with a Flexi-Tip gum-massage attachment | Same: bleeding fell 52.2% vs 51.7% | Same | PMID 9487832 VERBATIM |
+| A4 | Isaacs 1999, JADA | 6 months, the longest here | Braun Oral-B Interclean, model ID2 | No difference | A co-author is linked to Braun/Oral-B (INFERENCE from name); funding not confirmed | PMID 9919039 VERBATIM |
+| A5 | Shibly/Ciancio 2001, SUNY Buffalo | 70 people, 30 days | Automatic flosser | Gums: no difference. Plaque between teeth: a significant but under-2% difference, "no apparent impact on gingival health". "Marked preference" for the device | Not stated in abstract | PMID 11505962 VERBATIM |
 | A6 | Cronin 2005 | 84 joined, 78 finished, 30 days | **Oral-B Hummingbird, vibrating strung floss: closest to our product** | Floss head = hand floss on plaque, gums and bleeding. Its pick head did worse on plaque | Gillette-linked author (Gillette owned Oral-B) | PMID 16170973 VERBATIM |
 | A7 | Hague 2007, Ohio State | 76 people, 30 days | Automated flosser | Less plaque than hand floss at day 30 (p=0.022). Gums better than brushing alone (p=0.034). 2 people hurt gums by using it wrong | Not stated in abstract | PMID 17508623 VERBATIM |
 | A8 | Hague & Carr 2007 | 102 people, crossover | Automated flosser | Less plaque in all areas. "There was no significant difference in interdental inflammation between groups." | Not stated in abstract | PMID 17668972 VERBATIM |
@@ -25,7 +25,7 @@ All pages read 26 Dec 2026. Tags: VERBATIM = page or abstract opened. SNIPPET = 
 - Isaacs 1999: "Although it was not shown to be an improvement over dental floss, the cleaning device was comparable in every respect. Since it can be used with one hand and does not require as much dexterity as floss, the device warrants consideration by those who lack the motivation or are unable to use dental floss." (PMID 9919039)
 - Shibly 2001: "Since there was a marked preference for the automatic flosser, patient compliance with the automatic flossing device may be better than with manual floss" (PMID 11505962). Note the word **may**: they did not measure it.
 
-**Strength:** weak to fair. Trials are small (52 to 102 people), mostly 30 days, about 20 to 30 years old, and on other devices. A2 to A4 used a filament, not floss.
+**Strength:** weak to fair. Trials are small (52 to 102 people), mostly 30 days, about 20 to 30 years old, and on other devices. A2 and A4 used a filament and A3 a massage tip, not strung floss (INFERENCE from the model; the abstracts don't say "filament").
 
 **So What → do this:** say "as good as string floss, with one hand" only as background on powered flossers in general, and only after a lawyer clears it. Never say "better than floss" for our unit.
 
@@ -78,11 +78,11 @@ Why D1 looks odd: hand floss added about 1 point over brushing (4.3% vs 3.3%). I
 | E3 | NHS (reviewed 30 June 2025) | "Regular flossing may also reduce gum disease, tooth decay and bad breath by removing plaque that forms along the gum line." | https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/ VERBATIM |
 | E4 | Australian Dental Association | "Cleaning between your teeth with floss at least once a day works to remove plaque and food particles from the spaces your brush can not reach." | https://teeth.org.au/ SNIPPET (home page text via search tool) |
 | E5 | UK public health toolkit | "Patient adherence to plaque control is central to periodontal care" | https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention/chapter-5-periodontal-diseases VERBATIM |
-| E6 | Hujoel 2006, 808 children | Floss done **by a professional** on school days cut decay risk 40%. Floss done by the child: no effect. "self-flossing has failed to show an effect." | PMID 16567548 VERBATIM |
+| E6 | Hujoel 2006, 808 children | Review of 6 trials: professional flossing on school days was linked to 40% lower decay risk. Three-monthly professional flossing and self-flossing showed no effect. "self-flossing has failed to show an effect." | PMID 16567548 VERBATIM |
 | E7 | Brazil cohort, Oct 2026, 260 adults, 10 years | Never-flossers had more gum bleeding (1.36 times) and slightly more tooth loss (1.07 times) | PMID 42823829 VERBATIM. Shows a link, not a cause |
-| E8 | CDC survey 2011–14, 8,356 US adults | 31.6% floss daily | PMID 29644699 VERBATIM |
+| E8 | CDC survey 2011–14, 8,356 US adults aged 30 and over | 31.6% floss daily | PMID 29644699 VERBATIM |
 
-E6 is useful: floss worked when done well by someone trained, and not when self-done. That fits "the problem is the doing", but it was in children and does not prove a gadget fixes it. (INFERENCE)
+E6 is useful: floss worked only when a professional did it every school day, and not when self-done. That fits "the problem is the doing", but it was in children and does not prove a gadget fixes it. (INFERENCE)
 
 **So What → do this:** quote E2 to E4 for "clean between your teeth daily". They back the habit, not our product.
 

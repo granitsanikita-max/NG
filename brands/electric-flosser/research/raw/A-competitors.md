@@ -11,14 +11,14 @@ Read 26 Dec 2026. Tags as in A-longlist.md. Ads: A-ad-log.csv. Offers in full: A
 - Most duplicated: 1641930753269194 (5 copies, 2024); recent: 9157528344342708 (4 copies, 11 Jul–9 Sep 2026).
 - Other pages to the same domain: NewBeauty (14 logged), Marina Rossa (3), The Curated Edit (2), usmagazine, Scary Mommy, The Best Gifts of 2024. INFERENCE: paid partner ads; some copy carries "#ad".
 
-**Ads (132 logged):** 66 lead with social proof, 57 with an offer, 4 plain claim, 3 upgraded mechanism, 2 identity. 71 are dynamic (DCO), 43 video, 15 image.
+**Ads (132 logged):** 66 lead with social proof, 57 with an offer, 4 plain claim, 3 upgraded mechanism, 2 identity. 71 are dynamic (Meta mixes the parts itself), 43 video, 15 image.
 - Repeating hooks: "As seen on Shark Tank! 🦈 It's time to stop flossing like it's 1823..." · "Are you REALLY still flossing with your fingers?!" · Oprah and awards · "Hate flossing? Like savings? 👀"
 - Pain: string is annoying and slow. Mechanism: "like an electric toothbrush, but for flossing", sonic vibration. Avatar: broad skippers and gift buyers.
 
 **Funnel:** mostly straight to the product page (about 80 of 132), then sale collection, bundles, /pages/bad-breath (a 7-reason listicle whose job is to turn bad breath into the reason to buy) and shop.goflaus.com/sharktank-listicle. That last link now redirects to a purple variant that is unavailable, with a waitlist (VERBATIM).
 
 **Offer:** $119, or $99 with a 90-day refill subscription. 30-day guarantee.
-**Weak points:** buyer pays return post; no returns on sale items; review counts disagree across pages; ships to the US only; about $60–76 a year in heads.
+**Weak points:** buyer pays return post; no returns on sale items; review counts disagree across pages; ships to the US only; about $53–76 a year in heads.
 
 ## Direct 2 · Slate (US) — https://slateflosser.com
 **Shop signals (DATA)**
@@ -36,10 +36,10 @@ Read 26 Dec 2026. Tags as in A-longlist.md. Ads: A-ad-log.csv. Offers in full: A
 
 ## Direct 3 · Tahir (UK) — https://tahiroralcare.com
 **Shop signals (DATA)**
-- Visits: 13,958 in Nov, 11,124 in Oct. Shop created 2024-09-25. Trustpilot: 154 reviews.
-- 1,021 active ads on the page, all UK. Longest: 90 days and live, 1467011271939771. No duplicates above 1 in WH; it runs many near-identical versions instead.
+- Visits: 13,958 in Nov, 11,124 in Oct. Shop created 2024-09-25. Trustpilot: 191 reviews.
+- 1,021 active ads on the page, all UK. Longest: 90 days and live, 1467011271939771. No duplicates above 1 in Winning Hunter; it runs many near-identical versions instead.
 
-**Ads (41 logged):** 32 offer, 5 mechanism, 3 identity, 1 upgraded mechanism. Every one sells the £199 Tahir One; none found for the flosser alone.
+**Ads (41 logged):** 32 offer, 5 mechanism, 3 identity, 1 upgraded mechanism. Every one sells the Tahir One. It lists at £199, but the ads' landing pages now show it with the UV dock for £99 (was £259). None found for the flosser alone. 35 are dynamic, 4 video, 2 image. Avatar: 30 general, 8 gift buyers. 37 of 41 push "make flossing quick, easy, kept up". No other page was logged running Tahir ads.
 - Hooks: "Tahir One is the world's first Total Oral Care System" · code WELCOME60 · founder story: "After years of managing IBD…"
 
 **Funnel:** discount link, then a launch-offer or Christmas-offer page.
@@ -53,7 +53,7 @@ Read 26 Dec 2026. Tags as in A-longlist.md. Ads: A-ad-log.csv. Offers in full: A
 - NZ$139, weekly heads. Gave no AU shipping rate at checkout although its ads target AU. Product page blocked my US connection; price, cart and checkout were read.
 
 ## Indirect: who already sells to the pain
-WH copy search totals: "bleeding gums" 336, "gum disease" 247, "hate flossing" 131.
+Winning Hunter copy search totals: "bleeding gums" 336, "gum disease" 247, "hate flossing" 131.
 
 **1 · LIVFRESH — https://getlivfresh.com (bleeding gums)**
 - Gel toothpaste, $34.99; 3-pack $69.99. Visits 465,058 Nov, 454,749 Oct; Nov revenue $3–5M; page count 298 ads (DATA).
@@ -72,7 +72,7 @@ WH copy search totals: "bleeding gums" 336, "gum disease" 247, "hate flossing" 1
 
 Hating flossing, not gums: Flosii (NZ, water, NZ$68), "Hate flossing? Try water instead.", ads 4 Oct–16 Nov 2026, stopped, 0 visits. Colgate, AU, 28 Oct–3 Nov: "Hate flossing? Just blast away plaque…"
 
-**Reading for the draft market.** The gum-worried, dentist-warned buyer clearly gets spent on, in AU too. But in 444 real-floss rows only 13 ads lead with gums, 13 with being told off by the dentist, and 1 with a large treatment bill. That lane is thin among flossers and crowded among toothpastes.
+**What this means for a gum-worried buyer.** The gum-worried, dentist-warned buyer clearly gets spent on, in AU too. But in 444 real-floss rows only 13 ads lead with gums, 13 with being told off by the dentist, and 1 with a large treatment bill. That lane is thin among flossers and crowded among toothpastes.
 
 ## TAKEN map
 | Seller | Owned angle | Region | State |

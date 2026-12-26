@@ -25,6 +25,6 @@ ad-creation → live → scaling
 
 | persimmon-soap | deep-research | DONE, waiting on supplier | Step 1 docs done. Next: duty-paid quote (6 bars at $20 or less), then article, offer page, 3 ads. | 2026-12-24 | daily-tasks |
 
-| electric-flosser | deep-research | IN PROGRESS | Step 1 research running (5 lanes). No country, buyer or angle chosen yet. | 2026-12-26 | deep-research |
+| electric-flosser | deep-research | PARKED | Step 1 done. Verdict: don't sell this CJ unit. Reopen only if Doc 1 section 2 conditions are met. | 2026-12-26 | deep-research |
 
 <!-- Add new brands below. -->

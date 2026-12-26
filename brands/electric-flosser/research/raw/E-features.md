@@ -21,7 +21,7 @@ Sources: CJ listing mirror https://ralphiesfunhouse.com/products/electric-flosse
 | 15 | IPX7 | Rinse it, use it in the shower | Easy cleaning | Fear of water damage | "Is it certified?" | Ask for the report | **UNPROVEN:** no report shown |
 | 16 | 2-minute timer, 30-second prompts | Paces the mouth | Know when it is done | Rushing | "Two minutes is long" | Say it is a guide | OK |
 | 17 | "Dentist" endorsement | Trust | Safety | Doubt | "Which dentist?" | **Do not use** without a named, consenting dentist | **WEAK:** Oravia says "Trusted by Australian Dentists" without naming one |
-| 18 | Treats gum disease or stops bleeding | - | - | - | - | **Do not claim** | **WEAK:** no evidence for this unit; lane D covers the law |
+| 18 | Treats gum disease or stops bleeding | - | - | - | - | **Do not claim** | **WEAK:** no evidence for this unit; the legal line is in Doc 4, section 2B |
 
 ## CJ unit against Flaus and Slate
 

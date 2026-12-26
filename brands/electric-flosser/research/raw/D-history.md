@@ -3,7 +3,7 @@
 Read 26 Dec 2026. VERBATIM = page or patent opened. SNIPPET = search text. INFERENCE = my view.
 
 ## Short answer
-1. Electric real-floss flossers are **not new**. The earliest patent I found is from **1970**. "World's first electric flosser" is false. Never say it.
+1. Electric real-floss flossers are **not new**. The earliest powered one I found was filed in 1966 and granted in **1969**. "World's first electric flosser" is false. Never say it.
 2. Big brands tried and quit. The lesson is **refills**: when a maker stopped, owners were stuck.
 3. The best true story is a **1918** one-handed floss holder that few people know.
 4. There is **no real "suppressed cure"** here. I looked and will not dress one up.
@@ -14,10 +14,10 @@ Read 26 Dec 2026. VERBATIM = page or patent opened. SNIPPET = search text. INFER
 | 1 | 1819 | Levi Spear Parmly, dentist, New Orleans | Told people to pass waxed silk "in the interstices, and round the necks of the teeth" | https://time.com/4435267/dental-floss-history VERBATIM |
 | 2 | 1874 / 1882 / 1898 | First floss patent / Codman & Shurtleff sell silk floss / Johnson & Johnson | Floss becomes a shop product | 1874: AP VERBATIM. 1882, 1898: SNIPPET |
 | 3 | **1918** | **Nicholas A. Kristmann**, US 1,274,423, "Dental Floss Case", 6 Aug 1918 | Y-shaped fork on a handle, with a refillable spool inside. By hand | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/1274423 VERBATIM, drawing viewed |
-| 4 | **1970** | **William A. Waters**, Tulsa, US 3,534,745, filed as a follow-on to a 1966 application | "Dental Tape Holder for Power Driven Tooth Cleaning Devices". **Earliest powered real-floss design I found** | USPTO PDF VERBATIM |
+| 4 | **1969, then 1970** | **William A. Waters**, Tulsa, US 3,421,524 (filed 1966, granted 14 Jan 1969: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3421524 ), then US 3,534,745 | "Dental Tape Holder for Power Driven Tooth Cleaning Devices". **Earliest powered real-floss design I found** | USPTO PDF VERBATIM |
 | 5 | 1972 | James B. McCabe, Birmingham, Alabama, US 3,667,483 | "Dental Floss Reciprocator" | VERBATIM |
-| 6 | 1980 | Dawae A. Moore, Dallas, US 4,235,253 | "Electric Dental Flosser". Fork end, moves 1 to 2 mm, thumb button to suit the elderly | VERBATIM |
-| 7 | 1990s | Braun Oral-B Interclean | Electric, but a filament rather than strung floss | Trials A2 to A4 in D-science.md |
+| 6 | 1980 | Dawne A. Moore, Dallas, US 4,235,253 | "Electric Dental Flosser". Fork end, moves 1 to 2 mm, thumb button. Written for people with arthritis who can't handle floss | VERBATIM |
+| 7 | 1990s | Braun Oral-B Interclean | Electric, but a filament or massage tip rather than strung floss | Trials A2 to A4 in D-science.md |
 | 8 | 2004 | Oral-B Hummingbird | Battery handle, clip-on strung floss head | https://www.nature.com/articles/4811516 (SNIPPET today: site returned an error) |
 
 Whether rows 4 to 6 were ever sold: NOT PROVEN. Patents show an idea, not a product in shops.
@@ -30,7 +30,7 @@ Whether rows 4 to 6 were ever sold: NOT PROVEN. Patents show an idea, not a prod
 | 1 | Oral-B Hummingbird | Listed as discontinued. Owners could not get heads. "Please bring this product back!!!" and "Then I tried to get refills and apparently they are no longer available in Australia." | https://www.productreview.com.au/listings/oral-b-hummingbird VERBATIM. **Australian buyers** |
 | 2 | Same | Not everyone liked it: "I found that this hummingbird was more annoying than helpful." | Same |
 | 3 | Braun Interclean | Trials showed it matched floss. Not found on sale now | Trials VERBATIM; end of sale is INFERENCE |
-| 4 | Water Pik Flosser (about 2001) | A vibrating nylon tip, not strung floss | https://rulings.cbp.gov/ruling/H80036 VERBATIM |
+| 4 | Water Pik Flosser (about 2001) | A vibrating nylon tip, not strung floss | https://rulings.cbp.gov/ruling/H80036 SNIPPET (the page now says the ruling is not available) |
 
 **Why did they stop?** NOT PROVEN. No sales figures or company statement found.
 
@@ -64,13 +64,13 @@ Whether rows 4 to 6 were ever sold: NOT PROVEN. Patents show an idea, not a prod
 | # | Candidate | What is true | Verdict |
 |---|---|---|---|
 | 1 | **Kristmann's 1918 one-handed flosser** | Patented, now obscure | "Forgotten" is fair (INFERENCE). "Suppressed" is false |
-| 2 | **Dr Charles C. Bass, Tulane, 1948** | Argued for thin **unwaxed** floss: "If the filaments are held together by the usual waxing treatment, the spaces between them are filled by the wax. The floss has the effect, in this regard, of a single solid cord." https://personaloralhygiene.net/online6.html VERBATIM | Weak. Later studies found waxed and unwaxed about equal (SNIPPET). A 1990 patent says makers ignored him (SNIPPET), but that is a seller talking. **And our heads may be waxed** |
+| 2 | **Dr Charles C. Bass, Tulane** (date about 1948, NOT PROVEN) | Argued against heavily waxed floss: "If the filaments are held together by the usual waxing treatment, the spaces between them are filled by the wax. The floss has the effect, in this regard, of a single solid cord." https://personaloralhygiene.net/online6.html VERBATIM | Weak. Later studies found waxed and unwaxed about equal (SNIPPET). A 1990 patent says makers ignored him (SNIPPET), but that is a seller talking. **And our heads may be waxed** |
 | 3 | A suppressed cure | None found | Do not claim one |
 
 ## G. Section 18B: "Fall from Eden", groups with less gum disease
 | # | Candidate | What is true | Verdict |
 |---|---|---|---|
-| 1 | **Hunter-gatherers before farming.** Study of 34 skeletons | "the transition from hunter-gatherer to farming shifted the oral microbial community to a disease-associated configuration". Decay and gum disease "were rare in pre-Neolithic hunter-gatherer societies". https://pmc.ncbi.nlm.nih.gov/articles/PMC3996550/ VERBATIM | True story. Points to **food**, not floss |
+| 1 | **Hunter-gatherers before farming.** Study of 34 European skeletons, from before farming to Medieval times | "the transition from hunter-gatherer to farming shifted the oral microbial community to a disease-associated configuration". Decay and gum disease "were rare in pre-Neolithic hunter-gatherer societies". https://pmc.ncbi.nlm.nih.gov/articles/PMC3996550/ VERBATIM | True story. Points to **food**, not floss |
 | 2 | **Hadza, Tanzania**, 75 people, 2017 | Village women had more disease than bush women. **Bush men had more than village men.** https://pmc.ncbi.nlm.nih.gov/articles/PMC5351833/ VERBATIM | Mixed. Do not use as "they have perfect gums" |
 | 3 | Tsimane, Bolivia | None found | None |
 

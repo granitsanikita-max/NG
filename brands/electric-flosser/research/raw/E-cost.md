@@ -14,7 +14,7 @@
 | Extra shipping, head box | A$3.00 | **ASSUMED** |
 | Extra shipping, second unit | A$6.00 | **ASSUMED** |
 | Payment processing | 3% of price | Given in the task |
-| US import charge | 16.7% of goods (4.2% + 12.5%) | 4.2% read on the US tariff schedule; 12.5% is a secondary report; whether CJ's price already includes it is **UNKNOWN** |
+| US import charge | 16.7% of goods (4.2% + 12.5%) | 4.2% read on the US tariff schedule; 12.5% read in the official US notice of 28 July 2026; whether this product code is exempt was not checked; whether CJ's price already includes it is **UNKNOWN** |
 | CA import charge | 5% of goods | ASSUMED federal GST only. Provinces can add more |
 | UK VAT | one-sixth of price | gov.uk: due from the first sale for sellers outside the UK |
 | AU, NZ GST | zero in the main rows | Due once turnover passes A$75,000 or NZ$60,000; last row shows the effect. **If the business is already GST-registered, use the last row now** |

@@ -21,7 +21,7 @@ Read 26 Dec 2026. Tags as in D-science.md. Trial numbers (A6, B1 and so on) poin
 |---|---|---|
 | 11 | String floss | Two hands, fingers in mouth, skill needed (rows 1, 7, 10) |
 | 12 | Floss picks | Still by hand; short handle makes back teeth awkward |
-| 13 | Water flosser | Tank, spray, counter space. Results are as good or better (D-science C3), so the gap is mess, not cleaning |
+| 13 | Water flosser | Tank, spray, counter space. Water may reduce gum swelling a little more at 1 month (low to very low certainty), so the gap is mess, not cleaning |
 | 14 | Interdental brushes | Good evidence, but may not fit tight gaps |
 | 15 | Electric toothbrush | Bristles do not get between touching teeth. NHS and ADA both tell people to clean between as well |
 
@@ -51,7 +51,7 @@ Classic proof that plaque build-up causes gum swelling: Löe 1965, "Experimental
 | 16 | Helps floss slip through tight teeth | Said by 2 clinicians who used one: Dr Joe Nemeth, "the vibration of it enables it to slide between the teeth easily" (https://www.youtube.com/watch?v=G1IfSWBB-YY); Malia, hygienist, "this can help you uh get in between the contacts especially if you have tight contacts" (https://www.youtube.com/watch?v=RU0XXCtFoZ8). VERBATIM captions. **No measured test** |
 | 17 | Massages gums | Opinion and brand copy. Health benefit NOT PROVEN |
 | 18 | Breaks up plaque better | Flaus's single-use test only. No on/off test found |
-| 19 | "Sonic" cleans beyond the touch of the floss | NOT PROVEN for floss. Evidence for sonic brushes (Cochrane, PMID 24934383) is about brushes and is only an analogy |
+| 19 | "Sonic" cleans beyond the touch of the floss | NOT PROVEN for floss. Evidence for powered brushes in general (Cochrane, PMID 24934383), strongest for rotating-oscillating ones, is about brushes and is only an analogy |
 | 20 | Higher speed is better | NOT PROVEN. Brands quote 10,000 to 30,000 a minute with no comparison |
 
 **So What → do this:** use vibration as a feel ("it eases through"), never as a cleaning number.
@@ -72,10 +72,10 @@ Classic proof that plaque build-up causes gum swelling: Löe 1965, "Experimental
 | Pair | Problem mechanism | Solution mechanism | Proof | Gaps | Already claimed by |
 |---|---|---|---|---|---|
 | **P1 Two-hand trap** | String floss needs two hands, wrapped fingers and a mirror. The back teeth lose | A handle holds the floss tight, so one hand reaches every gap | Isaacs 1999 ("can be used with one hand and does not require as much dexterity"); Kleber 1990 | Not tested on our unit. A cheap hand pick also holds floss tight | Novora (one hand, nothing round fingers) https://mynovora.com.au/products/electric-flosser ; Flaus ("Comfortably reach your molars") |
-| **P2 The orphan habit** | Brushing has a tool, a timer and a place. Floss sits in a drawer, so it is skipped | Stand it by the brush, press one button, follow a 2-minute timer with 30-second beeps, right after brushing | Judah 2013 (after brushing = stronger habit); Sniehotta 2007; Schüz 2009; Kleber 1990. The timer is on the CJ listing copy | No trial of an electric flosser on habit. The timer itself is untested | **Partly taken.** Orthoclean: "Your New Flossing Habit Starts Here." Tahir: "Made to turn a task into a routine." Slate argues weekly heads suit a routine because "every extra step is another chance to skip it". None found that explains the habit with trials or gives an after-brushing plan |
+| **P2 The orphan habit** | Brushing has a tool, a timer and a place. Floss sits in a drawer, so it is skipped | Stand it by the brush, press one button, follow a 2-minute timer with 30-second beeps, right after brushing | Judah 2013 (after brushing = stronger habit); Sniehotta 2007; Schüz 2009; Kleber 1990. The timer is on the CJ listing copy | No trial of an electric flosser on habit. The timer itself is untested. The NHS page says the opposite order: "It's best to floss before brushing your teeth." | **Partly taken.** Orthoclean: "Your New Flossing Habit Starts Here." Tahir: "Made to turn a task into a routine." Slate argues weekly heads suit a routine because "every extra step is another chance to skip it". None found that explains the habit with trials or gives an after-brushing plan |
 | **P3 The snap** | Tight teeth grip the floss. You push, it snaps down and hurts | Gentle vibration eases it through | 2 clinicians' opinion (row 16); 16% find flossing painful | No measured test. A bad unit could still snap or stall | Flaus ("glides between tight teeth"); Slate ("The vibration also helps the floss slide into tight contacts") |
 | **P4 The missed sides** | A brush cannot get between touching teeth | Real floss touches those sides | ADA, NHS | True of all floss. Not special | Everyone |
-| **P5 Water vs touch** | Water rinses, floss wipes | Real string scrapes the film | None that favours floss; Cochrane shows no plaque difference | **Do not use as a superiority claim** | Hinted by several |
+| **P5 Water vs touch** | Water rinses, floss wipes | Real string scrapes the film | One small braces trial (17 people, PMID 37022527) slightly favours floss. Cochrane shows no plaque difference | **Do not use as a superiority claim** | Hinted by several |
 
 ### Checks
 | Pair | 90% true / 10% new | Clear to an 11-year-old | Plain words | Honest |

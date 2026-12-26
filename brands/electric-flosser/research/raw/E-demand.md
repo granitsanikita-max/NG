@@ -4,7 +4,7 @@
 
 ## 1. Google Trends, 5 years, web search, weekly (261 weeks)
 
-Direct trends.google.com returned 429 (too many requests), and nothing was done to get past it. Numbers come from Firecrawl's `firecrawl-trends` provider, which returns Google Trends data per country. Tag: DATA. Source page per country: https://trends.google.com/trends/explore?date=today%205-y&geo=US (swap geo for AU, GB, CA, NZ).
+Direct trends.google.com returned 429 (too many requests), and nothing was done to get past it. Numbers come from a paid data service that returns Google Trends data per country. Tag: DATA. Source page per country: https://trends.google.com/trends/explore?date=today%205-y&geo=US (swap geo for AU, GB, CA, NZ).
 
 How to read it: 0-100 is relative to the busiest week **in the same country and same group**. Do not compare countries. "Weeks" = weeks with any reading above zero. Yearly averages run oldest to newest.
 
@@ -44,7 +44,7 @@ How to read it: 0-100 is relative to the busiest week **in the same country and 
 
 ## 2. Google monthly searches
 
-Average month / Nov 2026 / cost per click in US$. DATA, Google Ads volumes via DataForSEO (Composio AnyAPI keyword tool, no public page). Google rounds these into bands. November includes Black Friday.
+Average month / Nov 2026 / cost per click in US$. DATA, Google Ads volumes via a paid keyword tool (no public page). Google rounds these into bands. November includes Black Friday.
 
 | Keyword | US | UK | AU | CA | NZ |
 |---|---|---|---|---|---|

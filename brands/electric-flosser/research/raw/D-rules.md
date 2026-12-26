@@ -8,7 +8,7 @@
 | **UK** | Yes | **Normally no** | Low to medium | VAT registration from the first sale |
 | **Australia** | Yes | **No, if you claim only cleaning** | Low | Gum-disease claims flip it. Get the regulator's written view |
 | **New Zealand** | Probably | **Unclear** | Low to medium | Regulator does not name flossers |
-| **US** | Yes, but heavy | **Yes**, lowest class | High | US$13,785 yearly fee question, stacked duty, new entry rules from 20 Jan 2027 |
+| **US** | Yes, but heavy | **Yes**, lowest class | High | US$13,785 yearly fee question, stacked duty, new postal entry rules from 20 Jan 2027 |
 | **Canada** | Hard | **Yes**, maybe Class II | High | Device licence question |
 
 Ranking is INFERENCE from the rows below.
@@ -16,7 +16,7 @@ Ranking is INFERENCE from the rows below.
 ## 1. Medical device or consumer good? (9 rows)
 | # | Country | What the regulator says | Source and page date |
 |---|---|---|---|
-| 1 | AU | Not a therapeutic good if it is an "oral hygiene product for the care of the teeth and the mouth" and "the only benefits claimed to result from the use of the product is consequential on improvements to oral hygiene, including for the prevention of tooth decay" and "benefits in relation to such other diseases or ailments, such as gum or other oral disease periodontal condition, are not claimed" | Excluded Goods Determination 2018, 1 Jul 2024 version, Sch. 2 item 6: https://www.legislation.gov.au/F2018L01350/2024-07-01/2024-07-01/text/original/epub/OEBPS/document_1/document_1.html VERBATIM |
+| 1 | AU | Not a therapeutic good if it is an "oral hygiene product for the care of the teeth and the mouth" and "the only benefits claimed to result from the use of the product is consequential on improvements to oral hygiene, including for the prevention of tooth decay" and "benefits in relation to such other diseases or aliments, such as gum or other oral disease or periodontal condition, are not claimed to result from use of the product" ("aliments" is the law's own spelling). It must also contain no substance in Schedules 2, 3, 4 or 8 of the Poisons Standard. Latest version: Compilation 11, 8 August 2024 | Excluded Goods Determination 2018, 1 Jul 2024 version, Sch. 2 item 6: https://www.legislation.gov.au/F2018L01350/2024-07-01/2024-07-01/text/original/epub/OEBPS/document_1/document_1.html VERBATIM |
 | 2 | AU | Same wording in the official decision tool. Flossers are not named | https://www.tga.gov.au/resources/decision-trees/my-product-medical-device (content 21 June 2024, page changed 4 Dec 2026) VERBATIM |
 | 3 | UK | "toothbrushes, dental sticks, dental floss" are on the list of things "not normally considered to be medical devices" | https://www.gov.uk/government/publications/borderlines-with-medical-devices/borderlines-with-medical-devices-and-other-products-in-great-britain (29 June 2026) VERBATIM |
 | 4 | CA | "FLOSS \| 76JES \| 1 \| FLOSS, DENTAL". Powered toothbrush is 76JEQ, class **2** | https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/application-information/guidance-documents/guidance-industry-keyword-assist-manufacturers-class-medical-devices.html (19 Mar 2021) VERBATIM |
@@ -93,7 +93,7 @@ The CJ unit ships with a USB-C cable and no wall plug, going by the reseller pag
 | | **Total** | **about 16.7%, or about 24.2% if row 3 applies** | INFERENCE |
 
 - **No more US$800 free pass.** The suspension stayed in force after the Supreme Court ended the emergency tariffs on 20 Feb 2026. Rules: https://www.federalregister.gov/documents/2026/06/24/2026-12669/ and https://www.federalregister.gov/documents/2026/06/24/2026-12670/ (24 Jun 2026) VERBATIM.
-- **From 20 January 2027** goods regulated by the FDA, or carrying these extra duties, need a fuller customs entry even when small. Date set 22 Oct 2026: https://www.federalregister.gov/documents/2026/10/22/2026-21600/ VERBATIM. That is about 4 weeks away. Expect broker fees per parcel. (INFERENCE)
+- **From 20 January 2027** goods arriving by international post that are regulated by the FDA, or carry these extra duties, need a formal customs entry. Parcels sent any other way have needed a formal or informal entry since 24 June 2026. Date set 22 Oct 2026: https://www.federalregister.gov/documents/2026/10/22/2026-21600/ VERBATIM. That is about 4 weeks away. Expect broker fees per parcel. (INFERENCE)
 
 **Worked example (INFERENCE):** a unit declared at US$20 owes about US$3.34 to US$4.84 in duty, before broker or carrier fees. Those fees may be larger than the duty. Get CJ's all-in delivered price in writing.
 
