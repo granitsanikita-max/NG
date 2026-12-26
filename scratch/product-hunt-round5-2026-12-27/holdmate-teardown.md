@@ -1,0 +1,11 @@
+# Holdmate teardown (tool data read 26 Dec 2026)
+- Est. revenue Nov 2026: US$450-850K (WinningHunter). Client heard ~$2M; not confirmed by this tool.
+- Visits: Jan 10K, Jun 45K, Sep 92K, Oct 114K, Nov 81K. 99% US. First product Dec 2025. Swedish owner.
+- Two Facebook pages: 2,756 + 852 active ads.
+- Price: 1 = $35, 2 = $54, 3 = $75, 4 = $84. Older model $29.
+- A page per group: hiking, tourists, fishing, plus ski ads. Hooks: "Ask any hiker", "Ask any skier", baggage-claim theft story.
+- Complaints (Trustpilot 4/5, 221): slow delivery, patch/ring failing, pull too strong. The Aug 2026 "ratchet lock" version fixes the pull.
+- Supply: AliExpress 1005012147803312 "31.5in steel retractable cord" GBP2.30, shipping not shown; MoKo steel tether 1005012277905531 GBP8.09 free shipping.
+- Copycats now: usetethr.co (827 ads, opened Sep 2026, est. $2-3K Oct), mygrandhearth.com, heynookly.com, ripplimpactgear.com, unsnatchable.com (first ad 25 Dec).
+- "phone tether" ads last 30 days: US 462, AU 396 (12 of 20 read were Holdmate's), GB 127.
+- UK theft demand: Met Police recorded 71,391 phone thefts in London in 2025, down 12% (BBC). "phone stolen" ads aimed at GB: 5, all Holdmate or Tethr travel ads.
