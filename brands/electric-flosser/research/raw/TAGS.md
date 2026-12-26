@@ -1,0 +1,14 @@
+# Shared tag rules (lanes B and C must use the same words)
+- CSV columns exactly as databank-header.csv. IDs: B-0001... (reviews), C-0001... (discussion). Quote fields with csv module, UTF-8.
+- Tags: snake_case, joined with ";". Blank = the quote doesn't support a tag. Never infer.
+- New tag needed? Add it, then list it in your *-tags.md with a one-line meaning and count. Re-use before inventing.
+- quote: exact text, trimmed with "..." only at the ends. solidity: VERBATIM or SNIPPET.
+- source_type: reddit | amazon_review | store_review | walmart_target_review | trustpilot | forum | youtube_comment | tiktok_comment | x | app_store | other
+- awareness: unaware | problem | solution | product | most
+- burned: yes, only when they say products/sellers let them down
+- age_signal: only the poster's own words (a number, retired, woman, man, mum, etc.)
+- buyer_group (multi allowed): dentist_warned; bleeding_or_gum_disease; adhd_or_executive_function; depression_or_fatigue; no_habit_lazy; arthritis_or_hand_limits; disability_other; small_mouth_or_gag; big_hands; tight_or_crowded_teeth; braces; retainer_or_aligner; bridge_implant_crown; older_adult; parent_for_child; carer_for_adult; gift_buyer; traveller; dental_professional; existing_flosser_wants_easier
+- pain starters: bleeding_gums; gum_disease_fear; dentist_lecture_shame; cavities; hates_flossing; forgets_or_no_routine; hands_in_mouth_gross; hurts_fingers; cannot_reach_back; floss_shreds_or_sticks; food_stuck; bad_breath; water_flosser_mess; dental_bill
+- objection starters: price; refill_cost; proprietary_refills; no_better_than_pick; durability_broke; battery_or_charging; vibration_weak; head_pops_off; floss_snaps; head_too_big; waste_plastic; needs_dentist_proof; water_flosser_is_better; customer_service; shipping_delay; hard_to_fit_tight_teeth
+- outcome in belief column: outcome_worked; outcome_flosses_more_now; outcome_no_difference; outcome_worse; outcome_stopped_using; outcome_unsure
+- incentivised: put the word incentivised in collected_by after your lane letter if the post says gifted, sponsored, affiliate or free product.
