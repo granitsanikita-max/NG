@@ -36,3 +36,9 @@ Still running: rivals/ads, reviews, discussions. Four docs not started.
 Reviews lane done (men/M3-*): men as main buyers NOT SETTLED, leans for; bag-fee/short-trip idea WEAKENED (fees or savings in 1.5% of male-name reviews); gift-for-him is a side route (2.6%). Reads as nice-to-have. No Australian reviewer states he is a man. Still running: rivals/ads, discussions.
 
 Discussions lane done (men/M4-*): no male group stands out. Hand-picked posts lean against vacuum/compression bags 72 to 33 (weight still counts); vacuum backpacks 47 against, 12 for. Best lead: work travellers (52 rows, 4 for vacuum, 0 against, but 19 say their current way works). Bulky winter/ski clothes is the best product fit (6 for, 1 against). Highest AU price paid seen: $150. Still running: rivals/ads. Verdict after that.
+
+Rivals lane done (men/M2-*). ALL FOUR LANES IN. VERDICT (27 Dec 2026): size passes, want does not. Do not build a full brand on the vacuum backpack for men in Australia.
+- Ads already reach mostly men (13 of 13 with a gender split, EU/UK reach). Airback launched "gift he'll actually use" and "one bag for business trips" on 18 Dec, both reaching Australia.
+- Only Airback clears US$300K in a normal month. Amazon AU VENATIN A$57.86 is about our delivered cost.
+- ArvoPack A$199.99 with pump, 2-5 day delivery, already uses the Jetstar 7 kg rule.
+- Workaround if the user still wants it: one small test, work-trip angle first. Four docs NOT written; waiting on the user's call.
