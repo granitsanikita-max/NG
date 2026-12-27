@@ -18,3 +18,12 @@ Link: https://us.wellnessnest.co/pages/ageaura-renewal-protocol-k . Revenue = to
 - **Landed US:** 1 bottle $14.93; 3 bottles $32.81. (Assumes pick/pack is charged on top of the tier price.)
 - **1 at $59.99:** 4.0x, about $43 left before ads, break-even ROAS about 1.4. **3 at $119.99:** 3.7x, about $83 left, about 1.4.
 - Supliful has no astaxanthin in its catalogue list.
+
+## Buyer check (27 Dec, after Nikita asked who AgeAura targets and who is more proven)
+- **Rovina does sell the NMN bundle:** page live at https://tryrovina.com/products/anti-aging-bundle-nmn-astaxanthin , $79.99. Nikita's screenshot is its astaxanthin page (main product).
+- **AgeAura buyer:** US women 50+ after menopause, crepey neck/sagging skin, creams failed. 28 different ad texts read: collagen 19, cream 19, neck 11, menopause 10, joint/bone 7.
+- **Most proven buyer for ageing skin:** women 40+ with "mature skin", broad. Froya est. $8.2-14.2M Nov, bestseller "Complete System for Mature Women's Skin". Very crowded: 26,568 US ads contain "mature skin".
+- **Best candidate: women who lost weight on GLP-1 drugs and now have loose, crepey skin.** Running ads to her now: SpoiledChild (liquid collagen you drink; est. $63-110M, June data, non-Shopify so weaker), GODA (body oil, own page /pages/women-glp1; $15-28.5M Nov whole store), Smooche (foundation; $78-145M Nov whole store). Whole-store figures, NOT sales from this buyer. 1,738 US beauty/health ads match "GLP-1 skin" loosely (includes hair).
+- **Size:** KFF poll: 15% of US women currently take a GLP-1; highest age group 50-64 (22%, both sexes). About 20M women if roughly 135M adult women (my arithmetic).
+- **Nikita rejected GLP-1 users before for the face stick (TAM too small, an angle not a brand).** The poll number is the new information.
+- **Product fit gap:** the only big ingestible seller to her uses collagen, not NMN. No evidence found that NMN tightens loose skin after weight loss. Supliful lists collagen peptide powders and beauty collagen strips (not priced/checked).
