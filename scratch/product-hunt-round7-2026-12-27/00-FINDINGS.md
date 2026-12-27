@@ -1,3 +1,31 @@
+# RE-CHECK (27 Dec 2026, later) - THIS SECTION OVERRIDES EVERYTHING BELOW
+Revenue = tool estimates, USD. AU ads last seen 27 Nov-27 Dec. First pages of results read, not every ad.
+
+## Dial knee sleeve: NOT open in Australia
+- Earlier claim of "room in Australia" was wrong. Dial knee supports advertised to AU by at least 11 sellers: SoftHour, Kegulo, Whitoo Smile, Shop Serelle, Londyx, VMHR, Relaxrich, Pinkdiyprint, Kinlevo, Zentro, Norbbshop. Most of the ads read started late Nov-Dec.
+- Stores looked up (SoftHour, Kegulo, Whitoo Smile, Serelle, Zentro): 0 measured visits/revenue through Nov. No proven big AU seller found. December not in the data yet.
+- "dial knee" product-name totals: AU 226, GB 173, US 566 (loose; includes dog braces and plain straps).
+- UK: Nuvya (66 page ads, 2 for GBP 34.90), Norolia, Aurenos, Zentro. Also new.
+- TGA: knee supports are on the ARTG under individual suppliers ("Orthosis, leg, knee, unit", e.g. 527595, 526028, 303034). Expect to need an entry before selling for knee pain in AU. Cost/time and this exact sleeve NOT confirmed.
+- Patent NOT cleared (BOA holds many dial/lacing patents; supplier image says "patented").
+- Supplier A$9.40 is the listed price; full listing (sizes, seller, delivery) would not load.
+
+## LuxeLight headlamp (new link)
+- Est. $4.5-8.5M Nov. Visits 36K Sept, 338K Oct, 885K Nov; 20-50K most of 2026. Very seasonal. ~8,400 page ads. US 73%, CA 15%, GB 7%, AU 2.4%.
+- $35 for 1, $50.99 for 2. AliExpress similar from A$10.49. Passes the 3 rules on listed prices.
+- Already advertises to AU; many copycat pages too. Amazon AU 230-degree versions from A$10.99.
+
+## Supplements: earlier NO verdicts withdrawn (rejected for the wrong reasons)
+- Auniva: est. $1.45-2.5M Nov, US 71%. Passes proof and demand. UK copies already: Restela (est. $4-8K Nov), Hartwell, Vorna. No amla supplier found; pomegranate A$13.49 before shipping, thin sales. Several UK ads tell people to skip statins/metformin/BP drugs: do not copy that.
+- Mirelia: est. $1.9-3.4M Nov, DE 61% AT 39%. Lymphoria is the giant: est. $30-57M Nov, 4.7M visits, already in AU and GB. UK newcomers: Clario, Vitanex (has a men page). Supplier A$12-36.
+- AU: supplements making health claims generally need an AUST L listing.
+- Mycora: no measured visits or sales, so unproven, not disproven.
+
+## Unchanged
+- Penrose: est. $8.7-14.8M Oct, already big in AU and UK. PrimeDrum: est. $2.6-4.6M Nov, GB 88%.
+
+---
+# ORIGINAL NOTES (superseded where they conflict)
 # Round 7: WinningHunter filter sweep (27 Dec 2026)
 Out: pets, fashion. Revenue = tool estimates (USD). Store, advertorial, listicle, quiz and long-video filters used.
 
