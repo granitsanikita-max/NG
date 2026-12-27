@@ -25,3 +25,9 @@
 - Running: 5 problem-only lanes (ads/competitors, offers/audit, her own words, problem science/history/authority, demand/audience) + 3 gap lanes (reviews B2, ingredient evidence D2, sophistication A3). Outputs land in research/ and research/p2/.
 - Reddit rows from the paid data provider stay OUT (not approved). New lanes use search snippets only.
 - Next action (this station): when lanes report, check each against the page text, write the four docs + data bank in page order, run §20 fact-check, create a NEW Notion folder with sub-pages, then recommend the product. Slug rename (drop "nmn") after lanes finish.
+
+## Update 2026-12-27 late (deep-research) — overnight instructions from Nikita
+- Finish Step 1 overnight and put everything in a NEW Notion folder with sub-pages. He pre-approved all Notion writes: create pages directly, no suggested edits, nothing that needs his approval. If Notion cannot be written without approval, deliver as Google Docs instead.
+- He has (separately) picked magnesium glycinate from Supliful as the product. He said NOT to change the research because of it: the docs stay problem-first with the product open. Raise tomorrow: the one trial found (../research/D2-candidates.md) showed no effect of magnesium glycinate on fatigue (p=0.391); 17 advertisers already use magnesium as the cause.
+- Status: four docs drafted (research/p2/docs/), Doc 4 positioning locked; three fact-checkers and the checklist auditor running. Then: apply corrections, lock line in Doc 1 §2, Top 5 takeaways, §20 report, Notion.
+- Tomorrow morning: positioning session with Nikita.
