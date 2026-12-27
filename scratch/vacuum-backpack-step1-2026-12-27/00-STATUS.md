@@ -32,3 +32,5 @@ Gate before the four docs: a sourced male group of 1M+ people, needing about 3% 
 PASS on size: about 6.4M Australian men flew in the past year (inference from Treasury + government flyer survey, range 6.0-6.8M). US$300K/month = 2,579 bags = 0.48% of them a year.
 Demand NOT PROVEN: 720 AU searches/month for "vacuum backpack"; most short trips are by car (2019). Fallback country: UK. Details in men/M1-tam.md.
 Still running: rivals/ads, reviews, discussions. Four docs not started.
+
+Reviews lane done (men/M3-*): men as main buyers NOT SETTLED, leans for; bag-fee/short-trip idea WEAKENED (fees or savings in 1.5% of male-name reviews); gift-for-him is a side route (2.6%). Reads as nice-to-have. No Australian reviewer states he is a man. Still running: rivals/ads, discussions.
