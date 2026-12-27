@@ -22,3 +22,8 @@ Lead to decide on: garment travel bag for women 40/50/60+ (Luhxe).
 - Fit at 40x30x20 when full: about 53 yes, 24 no, 4 paid a fee (script-tagged).
 - The Foldie: 440 women vs 79 men; 75% of 1,040 AU reviewers who gave an age are 55+. Brand-hosted, mostly incentivised.
 - This supports older AU women buying FOLDABLE bags. It is not proof for a garment bag.
+
+## Restarted for MEN, 27 Dec 2026
+Owner chose the vacuum backpack for men, with one condition: the TAM must be big enough. Foldable bag dropped.
+Four collection lanes running: M1 market size, M2 rivals and ads, M3 reviews, M4 discussions. Lanes A-E above are reused.
+Gate before the four docs: a sourced male group of 1M+ people, needing about 3% or less to buy per year for US$300K a month (my threshold).
