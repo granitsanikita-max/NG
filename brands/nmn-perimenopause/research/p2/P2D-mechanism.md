@@ -103,7 +103,7 @@ Six explanations have real human evidence behind them. One popular explanation (
 **Strongest human evidence**
 - SWAN, 2,329 US women, daily calendars: three or more heavy episodes in six months "was positively associated with feeling tired (odds ratio [OR] = 1.62, 95% CI = 1.11 to 2.38)" after adjusting for sleep, mood, stress and hormone use (C9, PMID 40067756).
 - How common: 3+ days of heavy bleeding, at least three times, "by 34.5%" of women across the transition (C10, PMID 24735184).
-- Low iron in US women: 17.3% of women 20-45 (older method), 27.4% of women 18-49 (WHO 2020 method) (C12, C13).
+- Low iron in US women: 17.3% of women 20-45 (older method), 27.4% of women 18-49 (WHO 2020 method) (C12, C13); women 35-49: 33.0% with ferritin under 30 by lane D2's NHANES calculation (C17, DATA).
 - Missed by screening: "Screening for iron deficiency typically relies on identifying anemia, despite anemia's low sensitivity" (C14, CDC authors).
 - After heavy bleeding was treated, energy rose more in the women who had been anaemic; "Serum ferritin took 5 years to reach normal levels" (B1, PMID 24912842, Finland).
 - Iron trials in tired, non-anaemic women: lane D2 (`../D2-candidates.md` sections 1(a)-1(d)).
@@ -145,7 +145,7 @@ Six explanations have real human evidence behind them. One popular explanation (
 
 **Weakest point**
 - Every direct study is about **mood**, not tiredness. Hormone swings → fatigue is NOT PROVEN (C32).
-- Seattle found sleep and mood severity "not correlated with E(1)G, FSH, or T" (N6).
+- Seattle found sleep and mood severity "not correlated with E(1)G, FSH, or T" (N6). SWAN did find falling estradiol linked to trouble sleeping (C31a), which supports hormones → sleep, not hormones → tiredness directly.
 - Hormone therapy, the direct test of "fix the hormones", showed no vitality gain in WHI (H1, H2), in older women.
 - Some women appear not to be sensitive to the swings at all (C30, hypothesis paper).
 - The only thing proven to steady the swing in trials is prescription hormones. A non-prescription product claiming to "balance hormones" has no such evidence here.
@@ -211,7 +211,7 @@ Six explanations have real human evidence behind them. One popular explanation (
 - Dr. Lisa Mosconi, in her own words: "What we find consistently is that brain energy levels are reduced. The brain seems to be under stress." and "They just feel tired, like their brains are tired." (Let's Talk Menopause podcast page, https://www.letstalkmenopause.org/podcast-episodes/menopause-and-the-female-brain, VERBATIM).
 
 **Weakest point**
-- No study links the scan findings to felt tiredness. A 2025 study in 156 women found women with memory complaints had **higher** energy markers, and "no overall differences in Pi/ATP, PCr/Pi, volume, or cerebral blood flow" (PMID 40067757 https://pubmed.ncbi.nlm.nih.gov/40067757/, VERBATIM).
+- No study links the scan findings to felt tiredness. A 2025 study of 156 women compared those with memory complaints to controls: "the SCD group showed higher PCr/ATP in precuneus, posterior cingulate, and parietal regions compared to controls ... and no overall differences in Pi/ATP, PCr/Pi, volume, or cerebral blood flow measures" (PMID 40067757 https://pubmed.ncbi.nlm.nih.gov/40067757/, VERBATIM). That is a difference in one energy ratio in some regions, with the other measures unchanged, and the outcome was memory complaints, not tiredness.
 - The same papers say the brain adapts and stabilises after menopause.
 - No human trial shows any product raising brain energy in perimenopausal women. The leap from scan to capsule is the weakest in this file.
 - The "30% drop in brain energy" figure circulating online: I saw it only in search snippets (Washington Post Live transcript; a Reddit thread title). Source paper not verified. Do not print.

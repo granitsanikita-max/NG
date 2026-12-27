@@ -48,7 +48,7 @@ Every candidate carries one of three labels:
 | 2025 | Heavy bleeding re-linked to tiredness | "positively associated with feeling tired (odds ratio [OR] = 1.62 ...)" | Harlow 2025, PMID 40067756 | VERBATIM |
 | Today | The specialist society's perimenopause page does not use the words fatigue, tired or exhaust | 0 matches | https://menopause.org/patient-education/menopause-topics/perimenopause | DATA (my count) |
 
-NOT PROVEN: the first use of the word "perimenopause", and the first medical description of fatigue as a perimenopause symptom. Searched PubMed: perimenopause[ti] AND (definition OR nomenclature OR terminology OR staging OR STRAW); (menopause OR climacteric OR perimenopause)[ti] AND (history OR historical). Utian's 1999 "An historical perspective of natural and surgical menopause" (PMID 10374211) has no abstract and was not opened.
+NOT PROVEN: the first use of the word "perimenopause", and the first medical description of fatigue as a perimenopause symptom. Searched PubMed: `(perimenopause[ti]) AND (definition[ti] OR nomenclature[ti] OR terminology[ti] OR "staging"[ti] OR STRAW[ti])` (2 hits); a title search for (menopause OR climacteric OR perimenopause) with (history OR historical) limited to history-of-medicine records (16 hits, titles screened). Utian's 1999 "An historical perspective of natural and surgical menopause" (PMID 10374211) has no abstract and was not opened.
 
 ---
 
@@ -172,7 +172,7 @@ Honest limits: the payment detail is press-sourced. This story indicts confident
 | Nature editorial title, 2025: "Menopause research is globally underfunded. It's time to change that." | PMID 39843592 https://pubmed.ncbi.nlm.nih.gov/39843592/ (no abstract) | VERBATIM (title) |
 
 Story shape: women her mother's age were left out of the studies on purpose, and the catch-up has been slow.
-Honest limits: the popular line "women were banned from all trials until 1993" is **LEGEND**. The documented fact is narrower: a 1977 recommendation covering women who could become pregnant, in early-phase drug trials. The share of NIH money spent on menopause specifically: NOT PROVEN (searched PubMed: menopause AND funding/underfunded/portfolio; found only the two items above).
+Honest limits: the popular line "women were banned from all trials until 1993" is **LEGEND**. The documented fact is narrower: a 1977 recommendation covering women who could become pregnant, in early-phase drug trials. The share of NIH money spent on menopause specifically: NOT PROVEN (searched PubMed: `(menopause[ti] OR perimenopause[ti]) AND (funding[tiab] OR "National Institutes of Health"[tiab]) AND (research gap*[tiab] OR underfunded[tiab] OR "research priorities"[ti] OR portfolio[tiab])`: 2 hits, the Nature editorial above and a 2026 European commentary, Michel, PMID 42282252, neither with a figure).
 
 ### K6. Doctors are not taught this. DOCUMENTED, with counter-evidence.
 
