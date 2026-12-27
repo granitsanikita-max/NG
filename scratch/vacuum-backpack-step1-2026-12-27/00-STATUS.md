@@ -34,3 +34,5 @@ Demand NOT PROVEN: 720 AU searches/month for "vacuum backpack"; most short trips
 Still running: rivals/ads, reviews, discussions. Four docs not started.
 
 Reviews lane done (men/M3-*): men as main buyers NOT SETTLED, leans for; bag-fee/short-trip idea WEAKENED (fees or savings in 1.5% of male-name reviews); gift-for-him is a side route (2.6%). Reads as nice-to-have. No Australian reviewer states he is a man. Still running: rivals/ads, discussions.
+
+Discussions lane done (men/M4-*): no male group stands out. Hand-picked posts lean against vacuum/compression bags 72 to 33 (weight still counts); vacuum backpacks 47 against, 12 for. Best lead: work travellers (52 rows, 4 for vacuum, 0 against, but 19 say their current way works). Bulky winter/ski clothes is the best product fit (6 for, 1 against). Highest AU price paid seen: $150. Still running: rivals/ads. Verdict after that.
