@@ -27,3 +27,9 @@ Link: https://us.wellnessnest.co/pages/ageaura-renewal-protocol-k . Revenue = to
 - **Size:** KFF poll: 15% of US women currently take a GLP-1; highest age group 50-64 (22%, both sexes). About 20M women if roughly 135M adult women (my arithmetic).
 - **Nikita rejected GLP-1 users before for the face stick (TAM too small, an angle not a brand).** The poll number is the new information.
 - **Product fit gap:** the only big ingestible seller to her uses collagen, not NMN. No evidence found that NMN tightens loose skin after weight loss. Supliful lists collagen peptide powders and beauty collagen strips (not priced/checked).
+
+## Who NMN sellers themselves target (27 Dec; Nikita: compare same-product sellers, not creams)
+Top 20 US ads by longest-running with NMN as product name (1,487 total): all sell ENERGY / brain fog / "ageing cells" to tired adults 40+. Simply Nootropics (ad live since Jun 2025), Vitasave (since Aug 2025; "many women feel drained"), For Youth, AlphaCell ("women in their 40s and 50s"), Genetic Labs AU. Cata-Kor (est. $440-740K Nov, 91% US): "hit a wall by 2 PM". Rovina bundle: anti-ageing + energy. Only AgeAura sells NMN on skin. Stores other than Cata-Kor/Rovina not sized.
+
+## UltimaPeak link (ultimapeak.com daily gummies)
+Shilajit gummies for men 40+, bedroom drive/stamina. 1 for $29.99, 3 for $59.99, 5 for $89.99. Store est. $1.8-3.1M Nov ($2.0-3.2M Sept), 52% US, 4,003 ads in 30 days. Top complaint: unwanted subscriptions. Supliful lists shilajit-adaptogen-complex and adaptogen-vitality-gummies (formula, price not checked).
