@@ -31,3 +31,9 @@
 - He has (separately) picked magnesium glycinate from Supliful as the product. He said NOT to change the research because of it: the docs stay problem-first with the product open. Raise tomorrow: the one trial found (../research/D2-candidates.md) showed no effect of magnesium glycinate on fatigue (p=0.391); 17 advertisers already use magnesium as the cause.
 - Status: four docs drafted (research/p2/docs/), Doc 4 positioning locked; three fact-checkers and the checklist auditor running. Then: apply corrections, lock line in Doc 1 §2, Top 5 takeaways, §20 report, Notion.
 - Tomorrow morning: positioning session with Nikita.
+
+## Update 2026-12-27 night — Notion delivery in progress
+- Notion folder (private, top level): https://app.notion.com/p/443d53123cd681d38350c2a65794372b  ("Perimenopause Tiredness: Step 1 Research (2026-12-27)")
+- Quote bank sub-page (full CSV attached): https://app.notion.com/p/443d53123cd6812db3c8cc5d095bdc65 ; database of 290 target-buyer rows: https://app.notion.com/p/443d53123cd6816fb91dcd0f2021c6af (data source collection://443d5312-3cd6-812f-9995-000b6e7dfd4e), rows being loaded from research/p2/notion/bank-batch-*.json.
+- Docs 2 and 3 corrected; Docs 1 and 4 being corrected (fact-check FC1–FC3, AUDIT.md, CANON.md, gap files P2G-*). Then: Top 5 takeaways, §20 report, publish four doc sub-pages, attach .md copies.
+- Notion file uploads work from bash: notion-create-file-upload → curl -F file=@… to upload_url with the returned authorization header → put the returned <file source="file-upload://…"/> on a page within the hour.
