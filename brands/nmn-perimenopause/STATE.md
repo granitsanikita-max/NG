@@ -46,3 +46,4 @@
 - Notion: folder + "Start here" page + 4 doc pages (Top 5 + whole-doc .md attached) + 17 section sub-pages published chunk by chunk and word-checked against the source with research/p2/notion/verify.py + quote bank page (full CSV, low-star CSV, 290-row database).
 - The session's worker restarted mid-run (about 12:13 → 19:00 UTC); publishing resumed after it.
 - Not done: knee-sleeve patent/ARTG checks from an earlier thread; slug rename.
+- 2026-12-27 · deep-research · All 17 section sub-pages published and word-checked against the source (research/p2/notion/verify.py). 0 wording differences left. 4 link fixes made by the publishers: a Wikipedia URL with underscores cut short on pages 3.3 and 3.4, and two app.notion.com URLs turned into page mentions on 4.4. Notion auto-links bare domain names (cdc.gov etc.); visible text unchanged. Notion file-upload URLs expire about 10 minutes after they are created: upload straight away.
