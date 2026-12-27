@@ -17,3 +17,7 @@ User is already running the persimmon soap; this is the backup.
 - Crowding fast. Rivals make health claims (lymph, blood flow): do not copy.
 - There is small print inside the neck in the supplier photo: check for a logo.
 - Not checked: real supplier sizes in cm, delivery days, design rights, AU demand from searches.
+
+## Correction and CJ option (user's screenshots, 27 Dec)
+- AliExpress 1005012814506720 is titled "Autumn ... Thermal Vest": likely too warm for an Australian summer. Do NOT lead with it. Lead with 1005009298491290 (A$13.42, M-4XL, fixed cups, not titled thermal; fabric unconfirmed). 3 at A$119 = about 3.0x.
+- CJ CJYD326437123WD: A$3.94 + shipping = A$14.38 for one to AU, S-3XL, 100% nylon. Same style as Maggie's (68% nylon / 32% spandex) but listing says "fleece-lined interior", supplier has no size chart, 0 buyer reviews, one merchant complains of an order pending 6 days. Label removal A$0. Not recommended as is.
