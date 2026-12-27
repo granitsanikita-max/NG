@@ -11,12 +11,15 @@ How to read this doc: every claim has a source tag like [S1] that matches the So
 
 ## Conflicts with the spine
 
-None that changes a pick. Four places where the evidence is narrower than the spine's wording:
+None that changes a pick. Seven places where the evidence is narrower than the spine's wording. Notes 1 and 4 were rewritten and notes 5 to 7 were added at the lock, after Doc 3 was read [S80]:
 
-1. **"0 of 209 ads" use the pile-up.** That count comes from the earlier 209-ad sample [S10]. It was not re-counted on the 274-ad base. My own check: 0 of 650 rows in the ad log match a pile-up phrase ("not one thing", "more than one", "combination of", "several causes" and similar) in the hook line, the mechanism field or the pain field [S1] DATA. That check reads three short fields, not the full ad text. So the honest wording is "none found", not "none exist".
+1. **"0 of 209 ads use the pile-up" holds only as "no ad OPENS on it".** The zero is a phrase count on the earlier 209-ad sample [S10]. In the 650-row ad log, 0 first lines say the tiredness has more than one cause [S80]; my own phrase check of the hook, mechanism and pain fields also found 0 [S1] DATA. But a list of causes inside one ad is common: 150 of the 650 logged ads, from 35 advertisers, are coded with three or more causes. That is Doc 3's count [S80]; I re-ran it on the mechanism field and got the same 150 / 35 [S1] DATA. It is a keyword upper bound, and Doc 3 reads most of those ads as a list of what one product covers or what her doctor tested [S80]. The log holds first lines and coded fields, not full ad text or video. So: the opening was not found; the parts of the idea are common.
 2. **"Build a brand people JOIN" (§4B) meets a limit.** Only 13 of 209 ads lead with identity, and 0 of the 93 ads that ran 90+ days do [S6] DATA. At Level 4 the mechanism and its proof have to lead. Identity sits under them. §4B is written that way.
 3. **The self-check / quiz is a gap to test, not a proven format.** The Funnel Selection Board describes the Quiz Pre-sell page for "warm skeptical traffic" [S13]; her traffic is cold (spine §7). The Funnel Map below picks the Board's default stack and names the self-check as the first test.
-4. **"It isn't just hormones" is not new.** At least 7 advertisers already say it [S1]. The pile-up differs because it names no single replacement cause. That difference is my reading of their ads (INFERENCE), not a count.
+4. **"It isn't just hormones" is not new.** At least 7 advertisers already open with it, and each swaps in one other cause [S1]. The pile-up differs because it names no single replacement cause. That difference is my reading of their ads (INFERENCE), not a count.
+5. **Iron as a cause is crowded.** The spine's runner-up (heavier periods → iron) is tied to heavier periods by one advertiser (Doc 3's reading [S80]). But iron or ferritin as a cause is in 64 ads / 11 advertisers, and it opens 43 ads from 3 advertisers, 34 of them from the most-advertised tiredness seller [S1] DATA. So iron is a named drain and a backup angle in this doc, not a clear opening.
+6. **No trial shows that dealing with several drains together beats dealing with one** [S10]. The spine says a product must "address more than one drain, or help her find which drain is hers" [S14]. Only the second half can be promised. The locked promise in §4B is "find which drains are yours", not "close several at once".
+7. **"Within two weeks" is a review-only figure:** 120 of 201 review rows that name a time, mostly brand-hosted [S9] DATA. A timed result also cannot be promised (§2B, R7). It is used here only as what she expects.
 
 **Corrections on record that this doc uses** (from SPINE.md [S14]): the field is not "nearly empty" (274 ads / 80 advertisers); identity leads are 13 of 209, not 153; the work scene is in 94 ads / 28 advertisers, not 3 ads / 1 advertiser.
 
@@ -40,16 +43,18 @@ None that changes a pick. Four places where the evidence is narrower than the sp
 | **R1 · Who it is for.** Describe the product and the group, or tell a first-person story. E.g. "For women in perimenopause who are tired all day." · "At 44 I was falling asleep at my desk." · "Women in their 40s…" | A line that tells the viewer she has it. E.g. "Are you in perimenopause and exhausted?" · "Your hormones are draining you." **Rule (Meta, VERBATIM):** "ads must not contain content that asserts or implies personal attributes. This includes ... physical or mental health (including medical conditions)"; "❌ Using the word "you/your/other" to reference a personal attribute". Not allowed: "Depression getting you down? Get help now." Allowed: "Depression counseling". Ads may "Contain passing reference to ... gender, age groups or age ranges" [S23]. Violating example: "If you are tired of dealing with depression, call us for free therapy sessions." [S24]. Reading for perimenopause is INFERENCE: Meta gives no menopause example; whether its reviewers treat "perimenopause" as a health condition is NOT PROVEN [S15]. |
 | **R2 · Tiredness words.** Ordinary tiredness in plain words: "tired", "worn out", "occasional tiredness". Her own story may say "exhausted". | Tiredness as a medical condition the product fixes: "chronic fatigue", "adrenal fatigue", "ends exhaustion". **Rule (FDA, VERBATIM):** "helps restore mental alertness or wakefulness when experiencing fatigue or drowsiness" is acceptable "because occasional fatigue and drowsiness are not characteristic symptoms of a specific disease ... FDA notes, however, that chronic fatigue or daytime drowsiness can be symptoms of chronic fatigue syndrome and narcolepsy" [S18]. A disease claim is one that "(i) Has an effect on a specific disease or class of diseases" [S17]. Endocrine Society (VERBATIM): "No scientific proof exists to support adrenal fatigue as a true medical condition." [S27]. That a story may say "exhausted" while the product promise may not is INFERENCE. |
 | **R3 · Naming perimenopause.** Name it as a normal life stage with common symptoms. E.g. "the years before menopause". | Perimenopause as an illness the product treats: "treats perimenopause", "reverses", "cures". **Rule (FDA, VERBATIM):** "Common conditions associated with natural states or processes that do not cause significant or permanent harm will not be treated as diseases under the final rule. For example, hot flashes, common symptoms associated with the menstrual cycle..." [S18]. Disease claim if it "(iii) Has an effect on an abnormal condition associated with a natural state or process, if the abnormal condition is uncommon or can cause significant or permanent harm" [S17]. Meta lists "The effects of menopause" as an allowed topic for 18+ [S25]. |
-| **R4 · Why she is tired.** Say what studies found, with the study named. E.g. "In a study of 3,302 US women, vitality scores were unrelated to menopause stage." · "It is often more than one thing." | One cause for every viewer: "You're tired because of your iron / cortisol / hormones." **Rule (court order, VERBATIM):** ads implying help for "tiredness, loss of strength, run-down feeling" had to say that "in the great majority of persons who experience such symptoms, these symptoms are not caused by a deficiency"; penalties "$456,000" and "$356,000" [S20]. **FTC Example 7:** where a deficiency causes fatigue in "less than 2% of the general population", the claim must be limited to those people [S19] (VERBATIM as recorded in the lane file; the FTC page returned 404 when the lane tried to re-open it). **FTC (VERBATIM):** "Advertisers should consider all relevant well-conducted research" [S19]. |
+| **R4 · Why she is tired.** Say what studies found, with the study named. E.g. "In a study of 3,302 US women, vitality scores were unrelated to menopause stage." · "It is often more than one thing." | One cause for every viewer: "You're tired because of your iron / cortisol / hormones." Added at the lock: any line saying that dealing with several causes together works better than dealing with one, because no trial shows it [S10]. **Rule (court order, VERBATIM):** ads implying help for "tiredness, loss of strength, run-down feeling" had to say that "in the great majority of persons who experience such symptoms, these symptoms are not caused by a deficiency"; penalties "$456,000" and "$356,000" [S20]. **FTC Example 7:** where a deficiency causes fatigue in "less than 2% of the general population", the claim must be limited to those people [S19] (VERBATIM as recorded in the lane file; the FTC page returned 404 when the lane tried to re-open it). **FTC (VERBATIM):** "Advertisers should consider all relevant well-conducted research" [S19]. |
 | **R5 · Proof words.** Name the study, how many people, who paid, what was measured, and say if it was not on our product. | "Clinically proven", "science-backed", "doctor-approved" with no human trial of the product itself; an ingredient study standing in for the product; "cellular energy" as a way round proof. **Rule (FTC, VERBATIM):** "substantiation of health-related benefits will need to be in the form of randomized, controlled human clinical testing"; "How do the dosage and formulation of the advertised product compare to the product used in the study?" [S19]. **Ad self-regulator, 20 Aug 2024 (VERBATIM):** a menopause supplement brand "did not have a reasonable basis for the unqualified claims ... as there was no testing on the product itself", and "agreed to voluntarily discontinue certain claims including “Relieves mood swings and boosts energy”" [S21]. **Appeal board, 2026 (VERBATIM from a law-firm summary):** "supplement advertisers cannot rely on "cellular," "structure/function," or mechanistic framing to avoid substantiating the broader health-benefit messages" [S22]. |
 | **R6 · Hedged claims.** A narrow claim that matches the evidence: who was studied, what was tested, what was found. E.g. "In [the group studied], a trial of [what was tested] found [the result]." | "May help", "helps support" used as a shield for a benefit we cannot prove. **Rule (FTC, VERBATIM):** "Vague qualifying terms are inadequate. For example, it's not enough to say that the product "may" have the claimed benefit or "helps" achieve the claimed benefit." Also: "the DSHEA disclaimer or similar statements won't cure an otherwise deceptive ad" [S19]. |
-| **R7 · Time.** State a refund window as a policy. If a study gives a time, say whose study and add the qualifier. | A promised result by a date: "Energy back in 14 days." **Rule (Meta, VERBATIM):** ads can't "Employ clickbait tactics in a health, weight loss, or weight gain context, such as sensational language with exaggerated or extreme claims, or promises of specific outcomes within a set timeframe without disclaimers or qualifiers." [S25]. FTC proof rule in R5 also applies. |
+| **R7 · Time.** State a refund window as a policy. If a study gives a time, say whose study and add the qualifier. Added at the lock: a "give it this many weeks before you judge" line is guidance, not a promised result (INFERENCE; the number needs the product: BLOCKED). | A promised result by a date: "Energy back in 14 days." Added at the lock: "most women feel it within two weeks" is not a claim either. That figure is 120 of 201 review rows that name a time, mostly brand-hosted [S9]; it is what buyers wrote, not a trial. **Rule (Meta, VERBATIM):** ads can't "Employ clickbait tactics in a health, weight loss, or weight gain context, such as sensational language with exaggerated or extreme claims, or promises of specific outcomes within a set timeframe without disclaimers or qualifiers." [S25]. FTC proof rule in R5 also applies. |
 | **R8 · Customer stories and numbers.** Real buyers, typical results, gifts disclosed, saying only what we could prove ourselves. | A dramatic story with "results not typical"; a survey number used as proof ("83% had more energy"). **Rule (FTC, VERBATIM):** "advertisers should not make claims through consumer testimonials or expert endorsements that would be deceptive or couldn't be substantiated if the advertiser made them directly."; "attempts to disclaim dramatic results with statements like "Results not typical" don't cure the deception."; a survey where "more than 75% of customers noticed memory improvement" "isn't adequate to substantiate" [S19]. |
 | **R9 · Experts.** Cite the study and the institution. Use a real, named, qualified person only with a real, disclosed deal. | A made-up "Dr." page; a well-known menopause doctor's name or face without a deal; "doctor recommended". **Rule:** FTC endorsement line in R8 [S19]; FTC Example 17 on borrowed prestige ("Nobel Prize-Winning" research that "has nothing to do with the claimed health benefits") [S19]. **Meta (VERBATIM):** "Broader protections against brand- and celebrity-bait scams"; Meta can "extend penalties beyond a single ad account to associated users, Pages and business portfolios with repeat violations" [S26]. |
 | **R10 · Other conditions.** Tell her what can be checked: "Ask your doctor about iron stores (ferritin), thyroid and sleep apnea." | Any promise about a named condition: "fixes your thyroid", "treats anemia", "cures insomnia". **Rule:** FDA disease-claim test [S17]. Meta lists "Thyroid" among conditions an ad cannot claim to "cure, heal, or eliminate" [S25] VERBATIM. |
-| **R11 · Her care and her medicine.** "This does not replace your doctor or any medicine you take." | "Skip the blood test", "instead of HRT", "no need to see a doctor", "no side effects", "safe with HRT". **Rule:** the owner's standing health-wording rule for this research (never tell anyone to skip medication). The lane file reads the FTC guidance the same way; that reading is INFERENCE [S15]. |
+| **R11 · Her care and her medicine.** "This does not replace your doctor or any medicine you take." Added at the lock: list everything in the product in full, and print a plain "who should ask a doctor or pharmacist first" list (Doc 3 §11 [S80]; detail BLOCKED: product not chosen). | "Skip the blood test", "instead of HRT", "no need to see a doctor", "no side effects", "safe with HRT". **Rule:** the owner's standing health-wording rule for this research (never tell anyone to skip medication). The lane file reads the FTC guidance the same way; that reading is INFERENCE [S15]. |
 | **R12 · The required lines (supplement).** Print next to each claim, in bold: "This statement has not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease." Notify FDA within 30 days of first marketing the claim. | A structure/function claim with no disclaimer, or with no proof on file. **Rule (FDA, VERBATIM):** the maker "must have substantiation that the claim is truthful and not misleading" [S16]; disclaimer and 30-day notice [S17]. |
 | **R13 · Age and audience.** A passing mention of age or sex ("women 40+"). Target adults only. | An age or body line aimed at "you". Meta's own not-allowed example: "Ready to upgrade your skin to look younger?" [S23]. **Rule (Meta, VERBATIM):** "Ads promoting or marketing dietary, health, or weight loss or weight gain products and services must be targeted to people at least 18 years or older." [S25] |
+
+**Changed at the lock (after Doc 3's §11):** rows R4, R7 and R11 each gained one line, marked "Added at the lock" in the row. No other row changed.
 
 ### Which rows change with the product category
 
@@ -68,7 +73,7 @@ None that changes a pick. Four places where the evidence is narrower than the sp
 
 ## §4 · Contrast — the opposite of the market
 
-**Status: DRAFT — lock pending §11** (details under "Lock status" at the end of §4B). This section is about execution (how the ad and page look and behave). Identity is §4B.
+**Status: LOCKED after §11** (27 Dec 2026; "What changed at the lock" is listed under "Lock status" at the end of §4B). Locked at problem level: the offer-shape opposite and the look of the ads are still open, as marked. This section is about execution (how the ad and page look and behave). Identity is §4B.
 
 Base for the counts: 274 ads from 80 advertisers that pair a tiredness word with perimenopause, menopause or a midlife woman, all running in the US [S1] DATA. It is a keyword slice, not a census. One advertiser (Haima) supplies 40 of the 274 ads, so advertiser counts are the safer number. Offer counts come from 26 product offers read on 27 Dec 2026 [S2].
 
@@ -88,37 +93,39 @@ Base for the counts: 274 ads from 80 advertisers that pair a tiredness word with
 
 ### 3. Claim type
 
-- **What nearly all do:** "it's your hormones, here is the natural fix, feel like yourself again." Hormone words: 115 ads / 45 advertisers. "Natural / no hormones / no pills": 97 / 23. "Balance": 56 / 18. "Feel like yourself again": 29 / 14, plus Winona and Midi on their pages. Tiredness is one item in a list: it sits outside the first 300 characters in 171 of 274 ads [S1] DATA. Among the 10 largest sellers' 200 longest-running ads, tiredness opens 20 (13 of them one brand). Across three hormone clinics, 0 of 150 link titles read name tiredness [S1] DATA.
-- **Our exact opposite:** tiredness is the first line and the only subject. No single villain: "it isn't one thing". No "balance", no "natural", no "feel like yourself again". The claim is about what gets checked and found, not a promised feeling.
-- **Evidence for:** three US cohorts and her most-followed doctor's own site point the same way (Funnel Map, pre-sell stage) [S10] [S34].
-- **Evidence against / limits:** opening on tiredness is **NOT PROVEN** to pay; big sellers may avoid it because weight or sleep converts better [S1]. Among long-running ads that do name tiredness in the first two lines, 36 of 42 use a plain or bigger claim, not a mechanism [S6] DATA. At least 7 advertisers already run "it isn't just hormones" [S1].
+- **What nearly all do:** "it's your hormones, here is the natural fix, feel like yourself again." Hormone words: 115 ads / 45 advertisers. "Natural / no hormones / no pills": 97 / 23. "Balance": 56 / 18. "Feel like yourself again": 29 / 14, plus Winona and Midi on their pages. Tiredness is one item in a list: it sits outside the first 300 characters in 171 of 274 ads [S1] DATA. Among the 10 largest sellers' 200 longest-running ads, tiredness opens 20 (13 of them one brand). Across three hormone clinics, 0 of 150 link titles read name tiredness [S1] DATA. Inside the ad, a list of causes is common: 150 of the 650 logged ads / 35 advertisers are coded with three or more causes (the full ad log, a wider base than the 274), mostly as a list of what one product covers [S80] DATA. No ad was found that opens by saying it is more than one thing: 0 of 650 first lines [S80]. Iron as the one answer is crowded too: 64 ads / 11 advertisers [S1] DATA.
+- **Our exact opposite (changed at the lock):** tiredness is the first line and the only subject. The opening says it is usually more than one thing, and the next thing the page says is the limit: this will not fix every kind of tired. The claim is about finding which drains are hers, not a promised feeling, not "balance" and not one new villain. Whatever the product is, everything in it is shown in full (for a supplement: every dose on the label, no blends; "Nearly half (45%) contained proprietary blends", from a study of the supplements promoted in 1,000 top Instagram menopause posts [S39] VERBATIM).
+- **Kept, but not our contrast (lock):** "natural" and "no hormones" are in 97 ads / 23 advertisers, so they are an entry ticket [S1]. Review buyers do ask for a non-hormonal option (52 review rows, 0 discussion rows [S7] DATA). If the product is non-hormonal, say so once as a plain fact (BLOCKED: product not chosen). "Feel like myself again" is something she wants (79 desire rows, 8 of them discussion rows [S7] DATA) but it is the crowd's line (29 / 14), so it can be a result she names, not our headline.
+- **Evidence for:** three US cohorts and her most-followed doctor's own site point the same way (Funnel Map, pre-sell stage) [S10] [S34]. The two loudest complaints from unhappy buyers are "it did nothing" (23 of 31 unhappy review rows) and side effects (10 of 31; in 7 of those 10 she says the product left her more tired, sleepy or groggy) [S9] DATA. A page that says the limit first says what those buyers were not told (INFERENCE, from Doc 3 §11 [S80]).
+- **Evidence against / limits:** opening on tiredness is **NOT PROVEN** to pay; big sellers may avoid it because weight or sleep converts better [S1]. Among long-running ads that do name tiredness in the first two lines, 36 of 42 use a plain or bigger claim, not a mechanism [S6] DATA. At least 7 advertisers already run "it isn't just hormones" [S1]. Saying "it is more than one thing" is not proof that a product should act on more than one: no trial shows that dealing with several drains together beats dealing with one [S10]. So the contrast is in the opening and the honesty, not in a "covers everything" claim.
 
 ### 4. Offer shape
 
 - **What nearly all do:** risk reversal plus a discount, on a subscription. Money-back wording in the ad: 66 ads / 26 advertisers; on the page: 12 of 13 store pages opened [S1]. Free gift, free month or free shipping in the ad: 65 / 25. Discount in the ad: 26 / 14 [S1] DATA. On the pages: subscription is pre-selected at 19 of 26; a money-back promise is printed at 19 of 26 (30 days at 11 of them); policy text shrinks the promise at 11 of 26; a sale banner at 13 of 26 [S2] VERBATIM counts.
 - **Our exact opposite (problem level):** nothing pre-ticked; the same price on order two as on order one; a promise that names the result she wants and still stands after the product is opened. See §15 "Nobody offers".
+- **Kept, but not our contrast (lock):** the money-back promise itself. It is in 66 ads / 26 advertisers and on 19 of 26 pages [S1] [S2], so it is table stakes. The contrast is what the promise names and that it has no conditions. It should also run longer than the "give it this many weeks" line we print (INFERENCE from Doc 3 §11 [S80]; the length is BLOCKED: product not chosen).
 - **BLOCKED:** the actual offer needs the product, our price and our cost (owner's instruction).
 - **Evidence against / limits:** the owner's own Offer Build reference recommends the market's shape: "make subscription the obvious deal" and "jack the price, stack the value, make it subscription-only" [S13]. So the opposite here cuts against the reference. Step 2 has to choose; §15 gives both sides.
 
 ### 5. Page format
 
 - **What nearly all do:** the ad goes straight to a product page (164 ads / 53 advertisers) or to a "reasons" page on the store (87 ads: advertorial 24 / 6 advertisers, listicle 14 / 6, other 49 / 16). Quiz: 1 ad / 1 advertiser outside the clinics. Video sales letter: none identified (NOT PROVEN for pages not opened) [S1] DATA.
-- **Our exact opposite:** never send cold traffic to a product page. Send her to a page under the brand's own name that explains the pile-up with named studies, and that puts a short self-check of her own tiredness before any offer. A self-check built on tiredness: 0 found [S1].
+- **Our exact opposite:** never send cold traffic to a product page. Send her to a page under the brand's own name that says the limit first, explains the pile-up with named studies, and puts a short self-check of her own tiredness before any offer. A self-check built on tiredness: 0 found [S1]. Added at the lock: the self-check answers three of her worries in one move: "is this for someone like me", "there are too many choices" and "is it something else" (Doc 3 §11 [S80]). The page also carries a plain "who should ask a doctor or pharmacist first" list, because side effects is her top objection (§4B).
 - **Evidence against / limits:** a format nobody runs may be a format that loses. The nearest things running are about hormone therapy (6 of 50 Winona titles are quizzes; Evernow's home page has 4 quiz buttons) [S1]. The advertorial page type itself is not a contrast (6 advertisers use it); the contrast is the self-check, the brand name on the page and the sources shown.
 
 **Also near-universal:** the buyer is a generic "woman in perimenopause / over 40" with no role (144 ads / 54 advertisers) [S1]. The spine's scene ("my tests are normal and I'm still exhausted") is not a contrast on its own: the dismissed patient is already in 113 ads / 30 advertisers [S1].
 
-**So What → do this:** The exact contrast is five switches: (1) short copy, not a wall of text; (2) the brand's own level voice, not a confession from a "Dr." page; (3) tiredness first with no single villain, not "balance your hormones"; (4) nothing pre-ticked and a promise that survives opening the box, not a 30-day guarantee with conditions; (5) a sourced explainer with a self-check, not a product page. Switches 1, 3 and 5 can be tested now with ads and a page. Switch 4 waits for the product. The look of the ads waits for someone to view the creatives.
+**So What → do this:** The exact contrast is five switches: (1) short copy, not a wall of text; (2) the brand's own level voice, not a confession from a "Dr." page; (3) tiredness first, said as usually more than one thing with the limit stated straight after, not "balance your hormones" and not one new villain; (4) nothing pre-ticked and a promise that survives opening the box, not a 30-day guarantee with conditions; (5) a sourced explainer with a self-check, not a product page. Switches 1, 3 and 5 can be tested now with ads and a page. Switch 4 waits for the product. The look of the ads waits for someone to view the creatives. Do not count "natural", "no hormones" or the money-back promise as contrast: keep them, everyone has them.
 
 ---
 
 ## §4B · Brand Positioning System
 
-**Status: DRAFT — lock pending §11** (details under "Lock status" at the end of this section). Built on the spine's wedge: tiredness first + "it isn't one thing" + the scene "my tests are normal and I'm still exhausted" [S14].
+**Status: LOCKED after §11** (27 Dec 2026; "What changed at the lock" is listed under "Lock status" at the end of this section). Built on the spine's wedge: tiredness first + "it isn't one thing" + the scene "my tests are normal and I'm still exhausted" [S14], as sharpened by Doc 3's §11 note, its rewritten One Belief and its conflicts list [S80]. Locked at problem level: every line that needs the product stays BLOCKED.
 
 **The playbook's frame (VERBATIM):** "A different ad angle is not enough in a saturated market. When you can't outspend the incumbents, you win by owning a whole-brand IDENTITY they structurally can't copy. Don't sell the product's benefit — build a brand people JOIN. Model: Liquid Death — a zero-differentiation commodity (canned water) that beat billion-dollar giants on identity + attitude alone, not on product."
 
-**How far the evidence lets that frame go:** the field is crowded (274 ads / 80 advertisers) and no large seller leads on tiredness [S1], so an identity is needed. But this market is at Level 4, where a better mechanism with proof leads; identity-led ads are 13 of 209 and none has lasted 90 days [S6] DATA. So the identity below is carried by the mechanism ("it isn't one thing"), not by attitude alone. The Liquid Death tone (loud, funny) is not supported: see The Attitude.
+**How far the evidence lets that frame go:** the field is crowded (274 ads / 80 advertisers) and no large seller leads on tiredness [S1], so an identity is needed. But this market is at Level 4, where a better mechanism with proof leads; identity-led ads are 13 of 209 and none has lasted 90 days [S6] DATA. So the identity below is carried by the mechanism ("it isn't one thing") and by saying its limits out loud, not by attitude alone. The Liquid Death tone (loud, funny) is not supported: see The Attitude.
 
 ### The Enemy
 
@@ -140,12 +147,14 @@ Base for the counts: 274 ads from 80 advertisers that pair a tiredness word with
 
 Review counts are low-star-poor: only 27 of 786 review rows are 1–3★, and 694 are brand-hosted [S7] [S9]. A wider check of 92 more 1–3★ perimenopause reviews, sorted by word pattern and not hand-read, gave: no effect 34 · packaging 23 · billing, subscription, refund or return 22 · side effects 16 · price 13 · taste 12 [S9] DATA.
 
+**Side effects is the top objection overall: 37 rows (19 / 18), ahead of "it did nothing" at 31 (8 / 23)** [S7] DATA. What the rows say: of the 10 unhappy review rows that give a side effect, 7 say the product left her more tired, sleepy or groggy [S9] DATA. Of the 23 discussion rows that name progesterone, 10 report it made her worse [S8] DATA. Most of the discussion objections are about hormone therapy, not about something bought online [S80].
+
 **What the category does that feeds those complaints** (pages and ads read 27 Dec 2026):
-- **One cause, one fix, sold to everyone.** Hormone words in 115 ads / 45 advertisers; the sellers who say "it isn't just hormones" (at least 7) each put another cause in its place [S1] (the second half is INFERENCE from the examples listed).
+- **One answer, sold to everyone.** Hormone words in 115 ads / 45 advertisers; the sellers who say "it isn't just hormones" (at least 7) each put another cause in its place [S1] (the second half is INFERENCE from the examples listed). Many ads list several causes further down (150 of 650 logged ads / 35 advertisers are coded with three or more), but none was found that opens by saying it is more than one thing, and Doc 3 reads most of those lists as what one product covers [S80].
 - **Borrowed authority.** 108 ads / 31 advertisers run from a page named after a person or a "Dr."; real or not was not checked [S1]. In 1,000 top Instagram menopause posts, "661 (66.1%) promoted branded menopause supplements. Only 18.3% were authored by credentialed clinicians" and "Nearly half (45%) contained proprietary blends" [S39] VERBATIM.
 - **Promises that shrink in the small print.** Conditions cut the guarantee at 11 of 26 offers. At two stores the page says "money back" and the policy says unopened only. Subscription is pre-ticked at 19 of 26. The price jumps on the second order at several (one by 39%) [S2].
 - **Proof that does not carry the claim.** One large seller's own study note says "the placebo group also improved, and differences between groups were not statistically significant." [S41] VERBATIM. One clinic's patient quotes come from people who "became Midi Ambassadors and may receive free products and/or swag" [S4] VERBATIM.
-- **On the medical side: "it's normal."** The top trigger group in her own words is a doctor visit or test result that sends her away with nothing: 36 of 108 trigger moments [S8] DATA. A US poll of 3,845 women found 24% had to push to be taken seriously [S38] VERBATIM (as recorded by the lane).
+- **On the medical side: "it's normal."** The top trigger group in her own words is a doctor visit or test result that sends her away with nothing: 36 of 108 trigger moments [S8] DATA. A US poll of 3,845 women found 24% had to push to be taken seriously [S38] VERBATIM (as recorded by the lane). This is her experience and it is the scene in the ad. It is not the enemy (see below).
 
 **Her words (VERBATIM, row id and link):**
 - "It's really insane the HRT miracle cure bandwagon. It's expensive, exhausting, experimental, and marketing is really deceptive." — P2C-0551, Substack comment, age 61, post-menopause · https://vajenda.substack.com/p/is-it-perimenopause-or-is-it-aging/comment/109009004
@@ -155,17 +164,24 @@ Review counts are low-star-poor: only 27 of 786 review rows are 1–3★, and 69
 - "ultimately it’s just another super greens product. No difference to digestion, skin, energy, peri menopause symptoms all as promised" — B2-0197, 2★ brand-hosted review, perimenopause stated · https://www.welleco.com/products/welleco-super-elixir-greens
 - "I was driven to try this product after seeing incessantly their ads on Instagram making huge claims." … "I'm done wasting money." — B2-0694, Trustpilot, 3★, perimenopause stated · https://www.trustpilot.com/reviews/65ac731fc8ec387c6cbb1514
 - "Maybe its just me... nothing ever works." — B2-0012, 3★ brand-hosted review · https://thisisneeded.com/products/perimenopause-multivitamin
+- "I have to stop taking these because I'm more sleepy than before, and I'm less attentive at work." — B2-0765, Target review, 1★, US · https://www.target.com/p/-/A-94919465
+- "HRT made me feel like a zombie." — P2C-0406, forum (DC Urban Moms), US, stage not stated · https://www.dcurbanmom.com/jforum/posts/list/1333683.page#32499269
 
-**The enemy (DRAFT): the one-answer brush-off.** It is the habit, on both sides of her, of handing a tired woman one answer and sending her on her way. The ad says "it's your hormones" (or cortisol, or iron) and sells the one fix. The visit ends at "your tests are normal." Either way nobody looks at the whole of it, and she pays for the next single fix.
+**The enemy (LOCKED): the one-answer sale.** A big claim, one cause, one bottle, sold to every tired woman. Then it does nothing for her ("did absolutely nothing", B2-0694), or it leaves her more tired than before ("more sleepy than before", B2-0765). It is a pattern, not a named company.
+
+**What changed from the draft:** the draft called it "the one-answer brush-off" and put her doctor's "your tests are normal" inside it. At the lock the doctor half came out, and the second ending (it made her feel worse) went in. Source: Doc 3's §11 note [S80].
 
 **Why this enemy and not the others (INFERENCE from the counts above):**
 - "Fake experts" and "subscription traps" are real category habits, but few women in the bank name them (hype 4 rows; subscription and billing words show up mainly in the wider low-star check, 22 of 92). They work as proof points under the enemy, not as the enemy.
-- "Doctors" cannot be the enemy. Her anger at being dismissed is the biggest pattern she voices (51 + 47 rows), but healthcare providers are also her most trusted source (75.3% rated them trustworthy in the survey above [S37]), and the position below tells her to get checked. The enemy is the brush-off, not the person.
+- "Dismissed by doctors" is not the enemy. It is real in the bank (55 rows: 51 discussion, 4 review [S7]), but it is already in 113 ads / 30 advertisers [S1], and her own doctor is also someone she trusts: healthcare providers were rated trustworthy by 75.3% in the survey above [S37]. The position below tells her to get checked. So the dismissal stays as the scene, and the enemy is the sale.
+- Side effects belongs inside the enemy. The draft enemy rested on "it did nothing" and on being dismissed. The top objection by rows is side effects (37), and what those rows describe is the same sale ending badly.
 - The link from "it did nothing" to "one fix was sold to everyone" is my reading. The reviews say the product did not work; they do not say why.
 
 ### What we stand FOR
 
-**The truth the category won't tell (DRAFT): it is rarely one thing, so check before you buy.** Tiredness in these years usually has more than one drain. Some of them can be tested for. No single product, ours included, covers all of them.
+**The truth the category won't tell (LOCKED): it is usually more than one thing; find which are yours; and here is what this will not fix.** In large US studies, tiredness in these years is tied to more than one thing, and the stage of menopause alone does not explain it. Some of those things can be checked. No single product, ours included, covers all of them, and some women should get something checked before they buy anything.
+
+**What changed from the draft:** "check before you buy" stays. Added: the limit is said first ("this will not fix every kind of tired"), and she is sent to get checked when her answers point elsewhere (Doc 3 §11 [S80]). Removed: any hint that covering several drains at once works better; no trial shows that [S10]. Wording rule from Doc 3: always "usually" and "in large US studies", never "caused by" [S80].
 
 **Evidence that it is true:**
 - SWAN, 3,289 US women followed 16 years, a paper titled "It is not just menopause": "one-quarter of midlife women were highly or moderately symptomatic across all domains in the pre-menopause" [S28] VERBATIM.
@@ -173,9 +189,9 @@ Review counts are low-star-poor: only 27 of 786 review rows are 1–3★, and 69
 - Seattle Midlife Women's Health Study, 301 women: symptoms "are not all attributed to the changing hormone patterns ... Many other events in a midlife woman's life can account for these symptoms including life stress and acute and chronic illnesses." [S30] VERBATIM.
 - Her most-followed doctor's own site: "persistent fatigue shouldn't automatically be attributed to perimenopause." [S34] VERBATIM.
 
-**Evidence the category does not say it:** 0 of 26 product offers include a test or any way to check a cause [S2]. 0 of 209 sampled ads use the pile-up [S10] (see Conflicts, note 1).
+**Evidence the category does not say it:** 0 of 26 product offers include a test or any way to check a cause [S2]. No ad was found that opens on it: 0 of 209 in the phrase sample [S10] and 0 of 650 first lines [S80]. A list of several causes inside an ad is common (150 ads / 35 advertisers), so the gap is the framing and the honesty, not the ingredients (Conflicts, note 1). A self-check built on tiredness: 0 found [S1]. Whether any ad or page says who should not buy was not counted by any lane (NOT PROVEN either way).
 
-**Where it costs us a sale (this is the test the playbook sets):** some women who read it will learn their answer is a ferritin test, a thyroid check or a sleep study, not a purchase from us. Saying so anyway is the identity she adopts: *I stopped guessing.*
+**Where it costs us a sale (this is the test the playbook sets):** some women who read it will learn their answer is a ferritin test, a thyroid check or a sleep study, not a purchase from us. Saying so anyway is the identity she adopts: *I stopped guessing.* Some will read the "who should ask a doctor or pharmacist first" list and not buy. That list stays on the page.
 
 ### The Attitude
 
@@ -185,7 +201,7 @@ Review counts are low-star-poor: only 27 of 786 review rows are 1–3★, and 69
 - Expert and clinical words: 141 / 49 [S1].
 - Soft reassurance from the clinics: "It’s not you. It’s your hormones."; "start feeling like yourself again" [S4] VERBATIM.
 
-**What nobody occupies (DRAFT): level and plain, with the working shown.** Short sentences. Says what is known, what is not, and when the product will not help. No confession, no outrage, no white coat, no "you've got this".
+**What nobody occupies (LOCKED): level and plain, with the working shown and the limit said first.** Short sentences. Says what is known, what is not, and when the product will not help. No confession, no outrage, no white coat, no "you've got this". (Unchanged at the lock, except that "the limit first" is now part of it.)
 
 **Why not funny or loud (the Liquid Death tone):** humour is empty in the ads (1 ad / 1 advertiser) [S1], but her state is fear (31 rows), relief (28), desperation (26), frustration (24), despair (21); humor is 1 row [S8] DATA. A joke lands badly on fear. This choice is INFERENCE from those counts.
 
@@ -197,56 +213,103 @@ Review counts are low-star-poor: only 27 of 786 review rows are 1–3★, and 69
 
 There is no single #1 for this problem. The test is run on the three largest patterns:
 
-| Who (pattern) | If they said "it's rarely one thing; check first" tomorrow | Result |
+| Who (pattern) | If they said tomorrow: "it's usually more than one thing; here is what ours does not cover and who should not buy" | Result |
 |---|---|---|
 | Single-cause product sellers (the most-advertised: 40 of the 274 ads, cause "Your iron isn't low, it stopped flowing.", sold from a "Dr." page) [S1] [S73] | It would contradict the one cause the product is built on, and the persona page it is sold from | Indicts them |
 | Cash hormone clinic with the most ads (645 active; "It’s not in your head. It’s hormonal."; "does not require any type of bloodwork or hormone testing") [S1] [S76] | It would contradict the headline and the no-testing promise | Indicts them |
 | Insurance clinic with the most traffic (3.1M visits, SimilarWeb, lower confidence (method)); ad titles already say "Find The Root Cause" and "Your Symptoms Are Connected"; care plans list "Thyroid & B12 labs" [S4] [S5] | It could say most of this credibly; it can order tests and prescribe for more than one cause | Does NOT pass against this one |
+| Sellers with a wide range or a "hormone balance" promise (pattern) | Saying "this fixes one part, and here is who should not buy" would undercut the rest of the range (Doc 3's reading, INFERENCE [S80]) | Indicts them |
 
-**Verdict (DRAFT): a partial moat.** The words can be bolted on by anyone ("it isn't just hormones" is already in at least 7 advertisers' ads [S1]; "get tested" in 5 ads / 3 advertisers [S1]). What cannot be bolted on by a one-cause seller is the behaviour: naming what the product does not cover, putting a check before the sale, and a guarantee with no conditions. Whether we can do those things is **BLOCKED: product not chosen.** Until then this is a strong angle and a draft position, not yet a locked moat. The playbook's instruction for that case is "keep digging".
+**Verdict (LOCKED, with the weakness written down): a partial moat.** The words are even easier to bolt on than the draft said: a list of three or more causes is already in 150 ads / 35 advertisers [S80], "it isn't just hormones" opens at least 7 advertisers' ads, and "get tested" is in 5 ads / 3 advertisers [S1]. What a one-answer seller cannot bolt on is the behaviour: the limit said first, a plain "who should not buy" line, a self-check that can end at "get this checked" and not at "buy", everything in the product shown in full, and a guarantee with no conditions. Whether we can do those things is **BLOCKED: product not chosen.** So this is locked as the position to build on, and the moat is not proven until the product exists. It still does not pass against the insurance-clinic pattern.
 
 ### Whole-store thread
 
-Where the position must show, surface by surface. Everything is DRAFT and at problem level.
+Where the position must show, surface by surface. Locked at problem level; every product line is BLOCKED.
 
 - **Name:** BLOCKED: no brand name chosen. What the evidence says it must avoid: "balance", "harmony", "meno-" and hormone words (the crowd's claim, §4 item 3) and any "Dr." persona.
 - **About page:** says plainly that the brand began with the problem and read what women said before picking a product. That is true of this project: 567 discussion rows and 786 review rows were read first [S7].
 - **Proof on the page:** each study named with its size and funder, and a plain "what we don't know" block. Her trusted critic's test, VERBATIM: "What is wrong is for a medical provider, coach, or person with a supplement store to misrepresent supplements as being "science-backed," "doctor-approved," or "expert-recommended" when quality studies supporting effectiveness and safety are lacking." [S35]. Product proof itself: BLOCKED.
 - **Offer and guarantee:** nothing pre-ticked; the promise names tiredness; it holds after opening. Detail BLOCKED (price, cost). See §15.
+- **Label and safety block (added at the lock):** everything in the product listed in full, and a plain "who should ask a doctor or pharmacist first" list. This is the answer to her top objection that can be built before launch [S80]. Detail BLOCKED: product not chosen.
+- **Time (added at the lock):** an honest "give it this many weeks" line, no promised date, and a guarantee that runs longer than that line. The number is BLOCKED: product not chosen. "Within two weeks" is a review-only figure and is not used as a promise [S9].
 - **Which reviews we show:** the middling and "did not work for me" ones too, and every gifted review marked. The category's review walls are 88% brand-hosted and mostly 4–5★ [S7].
 - **Voice:** level and plain (above). The full voice guide is §14 in Doc 3.
-- **The self-check:** the position in action. It tells her which drains fit her answers and what to ask a doctor to check. It must not diagnose (§2B, R1 and R10).
+- **The self-check:** the position in action. It tells her which drains fit her answers and what to ask a doctor to check. It must not diagnose (§2B, R1 and R10). Added at the lock: it must be able to end at "get this checked first", not only at "buy".
 
 ### Weakness-as-weapon
 
 **Our limits:** new, small, no doctor-founder, no clinic, no patient database, no review count, and at this moment no product.
 
-**How they become the story (DRAFT, INFERENCE):** the incumbents each began with a product or a prescription and then gave her a reason to need it. We began with her tiredness and have nothing to defend: no single-cause product line, no founder's formula. That lets us say what a one-cause seller cannot: "it may not be this." It stays true only if the product is chosen from the evidence and not the other way round.
+**How they become the story (INFERENCE; unchanged at the lock):** the incumbents each began with a product or a prescription and then gave her a reason to need it. We began with her tiredness and have nothing to defend: no single-cause product line, no founder's formula. That lets us say what a one-cause seller cannot: "it may not be this." It stays true only if the product is chosen from the evidence and not the other way round.
 
 **What must not be claimed from this:** that we are doctors, that we tested anything, or that 1,353 women were surveyed. They are rows collected from public pages, not a survey [S7].
 
 ### Guardrails
 
-1. **Be what we claim.** The position fails harder than none if: the product turns out to be one ingredient sold as the answer; the checkout pre-ticks a subscription; the guarantee has conditions; any page uses a made-up expert; or the self-check always ends at "buy". Each of these is the exact habit the brand says it is against.
+1. **Be what we claim.** The position fails harder than none if: the product turns out to be one ingredient sold as the answer; the checkout pre-ticks a subscription; the guarantee has conditions; any page uses a made-up expert; or the self-check always ends at "buy". Each of these is the exact habit the brand says it is against. Added at the lock (Doc 3 §11 [S80]): a brand that sells one product and attacks one-answer selling is a hypocrite unless the product, the page and the self-check all admit the limit. And if the product is a supplement, the brand sits inside the same supplement rush it criticises (66.1% of 1,000 top Instagram menopause posts promoted a branded supplement [S39]); it earns the position only by behaving differently.
 2. **Attack the pattern, never a named company.** This doc names sellers as evidence for internal use. Public copy names habits only ("one cause for everyone", "tests normal, go home"). Nothing here says any named seller broke a rule.
 
-### Output — the one line (DRAFT)
+### The promise and the proof (LOCKED at problem level)
 
-> **We are the plain-spoken brand that stands FOR "it's rarely one thing, so check before you buy" and AGAINST the one-answer brush-off — the [category: BLOCKED, product not chosen] for women in perimenopause who are done guessing why they're tired.**
+**The promise:** she finds out which two or three everyday drains fit her tiredness, and gets a fix matched to them. This is Doc 3's rewritten One Belief (VERBATIM from Doc 3 [S80]): "This new opportunity — finding out which two or three everyday drains are behind my tiredness — is the key to getting my energy back and feeling like myself again, and it's only attainable through a fix matched to my drains." The last clause is **BLOCKED: product not chosen (owner's instruction).** If the product acts on one drain, that clause must name the drain and who it is for [S80]. Her word is "drained"; "drains" is our step from it (INFERENCE) [S80].
 
-Everything downstream (§13B story, §14 voice, the offer, the store) executes this line once it is locked.
+**Not promised:**
+- That dealing with several drains together works better than dealing with one. No trial shows it [S10].
+- A result by a date. "Within two weeks" comes only from reviews (120 of 201 rows that name a time, mostly brand-hosted) [S9], and a timed result cannot be promised (§2B, R7).
+- That it will work for her. OPEN: no trial and no review of any product of ours exists [S80].
+- That it has no side effects (§2B, R11).
+
+**The proof (each claim matched to what exists today):**
+
+| Claim | Proof we have now | Gap |
+|---|---|---|
+| It is usually more than one thing | Three US cohorts [S28] [S29] [S30]; her most-followed doctor's site [S34] | A link seen in groups of women, not a cause |
+| The stage of menopause alone does not explain it | "Menopause status was unrelated to bodily pain, vitality, role-emotional, or social functioning." [S29] VERBATIM | Doc 3 notes that vitality stayed linked to status until hormone users were removed [S80] |
+| Broken sleep is one drain | Sleep lab, 34 perimenopausal women [S33]; CDC rest figures [S32] | Small study; Doc 3 lists two studies against [S80] |
+| Heavier periods are one drain | SWAN, 2,329 women [S31] | Iron was not measured [S10] |
+| One fix was often not enough | Her own reports: hormone therapy, 89 rows: no difference 27, worked 20, partly 19 [S8] | "Because other drains were open" is INFERENCE; fixes did work for many |
+| Dealing with several together works better | **None.** No trial [S10] | **GAP: do not claim** |
+| Our product works, and is safe | BLOCKED: product not chosen | DON'T HAVE |
+
+**Side effects, her top objection (37 rows): marked OPEN.**
+- *What can be said now:* the worry is well founded. 7 of 10 unhappy review rows with a side effect say the product left her more tired, sleepy or groggy [S9]; 10 of 23 discussion rows on progesterone report it made her worse [S8] DATA.
+- *What can be built before launch:* the full label and the "who should ask a doctor or pharmacist first" list (Whole-store thread, below) [S80].
+- *What we do not have:* any safety record for a product of ours. **BLOCKED: product not chosen (owner's instruction).**
+- *What the evidence says the product must do:* have a known, mild side-effect record and not cause sleepiness [S80]. Never say "no side effects" (§2B, R11).
+
+**Also still OPEN after the lock** (Doc 3 §11 [S80]): will it work · price · time to results · trust ("is this another scam") · "it worked, then it stopped" · "is it for someone like me". None can be closed until a product is chosen.
+
+### Output — the one line (LOCKED)
+
+> **We are the plain-spoken brand that stands FOR "it's usually more than one thing: find which are yours, and know what this won't fix" and AGAINST the one-answer sale — the [category: BLOCKED, product not chosen] for women in perimenopause who are done guessing why they're tired.**
+
+Draft line, for the record: stood FOR "it's rarely one thing, so check before you buy" and AGAINST "the one-answer brush-off".
+
+Everything downstream (§13B story, §14 voice, the offer, the store) executes this line. The category slot is filled when the product is chosen.
 
 ### Lock status (§4 and §4B)
 
-**DRAFT — lock pending §11.**
+**LOCKED after §11** (27 Dec 2026).
 
-- The playbook locks §2, §4 and §4B at the end of §11, once the 1★ reviews and objections are mined. Doc 3's writer ends §11 with a note headed "What the objections change" [S14].
-- When this doc was finished, `docs/Doc3.md` did not exist (checked on 27 Dec 2026 at the start of writing, again after the sections were drafted, and again at the end). So the note could not be applied, and nothing here is locked.
-- **What to check at lock:** (a) do the ranked objections change the enemy; (b) does "check before you buy" still hold against them; (c) does the offer-shape contrast (§4 item 4) survive; then write down what changed and mark §4 and §4B LOCKED.
-- **One thing already visible in the bank (not a lock):** side effects is the top objection by rows (19 discussion, 18 review), ahead of "it did nothing" (8 / 23) [S7] DATA. The draft enemy is built on "it did nothing" and on being dismissed. It does not yet speak to side effects. That is a gap for the lock and for the product choice.
+- **How it was locked:** the playbook locks §2, §4 and §4B at the end of §11, once the 1★ reviews and objections are mined. `docs/Doc3.md` now exists. Its §11 ends with the note "What the objections change for §2, §4 and §4B". That note, the One Belief rewritten at the end of its §13, and its "Conflicts with the spine" list were applied here [S80].
+- **How strong the lock is:** thin. It rests on 114 objection rows and 27 low-star reviews, and most discussion objections are about hormone therapy [S80].
+- **Scope:** problem level only. Every product line is still BLOCKED. Doc 3 keeps the mechanism itself unlocked until the first ad test, and says to re-run the mechanism steps if the chosen product acts on a single drain [S80]. If that happens, re-open this section too.
+- **§2 and §9:** the §2 lock is Doc 1's and the One Belief rewrite is Doc 3's. Doc 3 found no reason to change the market or the buyer [S80].
 
-**So What → do this:** Use the enemy and the "check before you buy" truth in the first test ads now; they need no product. Do not print the one-line position on a store until two things exist: a product that covers more than one drain or helps her find hers, and an offer with nothing pre-ticked and no conditions. If the product chosen cannot do that, rewrite this section before building, because the position would then accuse us.
+**What changed at the lock**
 
+1. **Enemy:** "the one-answer brush-off" became "the one-answer sale". The doctor half came out: "dismissed by doctors" is in 113 ads / 30 advertisers, and she trusts her own doctor.
+2. **Side effects** (her top objection, 37 rows) is now inside the enemy and inside what we stand for. The answer for our own product is marked OPEN.
+3. **Stand FOR:** added the limit said first and "get checked when the signs point elsewhere". Removed any hint that covering several drains at once works better (no trial).
+4. **Promise:** now "find which drains are yours, and a fix matched to them" (Doc 3's rewritten One Belief). Not "close more than one at a time". No date: "two weeks" is review-only.
+5. **The pile-up claim was narrowed:** "no ad opens on it". Lists of causes are common (150 ads / 35 advertisers). Iron as a cause is crowded (64 ads / 11 advertisers), so it is a named drain and a backup angle.
+6. **§4:** switch 3 reworded (limit first, no new villain, everything in the product shown). "Natural", "no hormones" and the money-back promise are kept as entry tickets, not counted as contrast. The self-check gained three jobs.
+7. **Uncopyable test:** re-run on the new wording, one pattern added. Still a partial moat; still fails against the insurance-clinic pattern.
+8. **Proof:** a claim-by-claim table was added, with the one gap that must never be claimed.
+9. **Outside §4 and §4B:** §2B rows R4, R7 and R11; one line in §15 (natural bundles); Funnel Map stages 2 to 5.
+10. **Unchanged:** the attitude, weakness-as-weapon, guardrail 2, the funnel pick, the market and the buyer.
+
+**So What → do this:** Use the enemy and the locked truth in the first test ads now; they need no product. Open every page with the limit. Build four things before launch, none of which needs a price: the self-check, the full label, the "who should ask a doctor or pharmacist first" list and the guarantee wording. Do not print the one-line position on a store until two things exist: a product whose page can say which drain it acts on and who it is not for, with a known, mild side-effect record and a human study behind its main claim; and an offer with nothing pre-ticked and no conditions. If the product chosen cannot do that, re-open this section before building, because the position would then accuse us.
 ---
 
 ## §15 · Competitor Offers + Price Ladder
@@ -745,7 +808,7 @@ Seen on the sellers' pages [S2]: a subscription she may not be able to leave (19
 
 **2. The guarantee gap.** The common promise is 30 days (11 of 19). The longest (365 days) costs her postage and covers only the last order. A promise that is long, covers an opened product, needs no return and names her tiredness is on no page read [S2]. The reference's rule for the guarantee: "long, specific, with confidence stat" [S13]. Our guarantee: BLOCKED (needs the product and our cost). Constraint from §2B, R7: a guarantee window is a policy and may be stated; a promised result by a date may not.
 
-**3. The natural bundles.** Seen in the market [S2]: day + night pairs ($66.50); a multi plus sleep or stress "plan" ($107 / 4 weeks); product + container gifts (jar, pill case); a "Brain Fog Bundle" ($166.46). Not seen: product + test. For us: BLOCKED: product not chosen. What the mechanism says a bundle must do: cover more than one drain, or pair the product with a way to find her drain [S14].
+**3. The natural bundles.** Seen in the market [S2]: day + night pairs ($66.50); a multi plus sleep or stress "plan" ($107 / 4 weeks); product + container gifts (jar, pill case); a "Brain Fog Bundle" ($166.46). Not seen: product + test. For us: BLOCKED: product not chosen. What the mechanism says a bundle must do: cover more than one drain, or pair the product with a way to find her drain [S14]. Changed at the lock (§4B): no trial shows that covering several drains together beats covering one [S10], so a multi-drain bundle cannot be sold as "works better together". Product + a way to find her drain is the half the evidence supports.
 
 **4. The price point to test.** BLOCKED: our price and our cost do not exist yet (owner's instruction). Where the crowd is: drugstore $17–22; Amazon perimenopause brands $21–30; DTC capsules $30–54 with the cluster at $30–41; premium $59–119 [S3]. The Pre-0 KPI table re-run at the test price (Doc 1): BLOCKED for the same reason.
 
@@ -780,14 +843,14 @@ Seen on the sellers' pages [S2]: a subscription she may not be able to leave (19
 
 **Pick: the Discovery Stack — Advertorial → Offer Page.** Reasons:
 1. It is the Board's match for cold, problem-aware traffic, and the Board's default [S13].
-2. The wedge needs one belief to move ("it isn't one thing") before any product makes sense. Moving a belief is the advertorial's job on the Board ("shift beliefs via third-party story") [S13].
+2. The wedge needs one belief to move (it is usually more than one thing, and she can find which are hers: the locked promise in §4B) before any product makes sense. Moving a belief is the advertorial's job on the Board ("shift beliefs via third-party story") [S13].
 3. The page type is already being paid for on this exact problem: 24 ads / 6 advertisers send her to an advertorial [S1], and the most-advertised seller's "7 reasons" lander had 27 active ads and 91 days of running [S73] DATA.
 4. It works with any single product, so it does not force the product choice.
 
 **What makes ours different from the market's advertorials (from §4):** the brand's own name on the page, not a persona; sources shown; no single cause; and a short self-check of her tiredness at the end, before the offer. The self-check inside the page is INFERENCE and is the first thing to test.
 
 **First test against the pick: the Personalization Stack, built on a tiredness self-check** (Quiz Pre-sell → Quiz → Offer Page).
-- *For:* the spine says a product must "address more than one drain, or help her find which drain is hers" [S14], and a self-check does the second part; a quiz or self-check on tiredness was found 0 times (1 hormone quiz in the 274-ad base; 6 of 50 Winona titles; 4 quiz buttons on Evernow's home page) [S1]. Quiz tools are already installed at several stores as pop-ups (page sniff) [S2].
+- *For:* the spine says a product must "address more than one drain, or help her find which drain is hers" [S14], and a self-check does the second part. At the lock the second part became the promise itself (§4B) [S80], so this test matters more; a quiz or self-check on tiredness was found 0 times (1 hormone quiz in the 274-ad base; 6 of 50 Winona titles; 4 quiz buttons on Evernow's home page) [S1]. Quiz tools are already installed at several stores as pop-ups (page sniff) [S2].
 - *Against:* the Board describes the Quiz Pre-sell for "warm skeptical traffic" [S13] and hers is cold; nobody running it may mean it loses [S1]; a quiz needs different results to send her to, which depends on the product (BLOCKED); a result must not tell her what she has (§2B, R1 and R10).
 - *When it becomes the main funnel:* if the product chosen changes with her answers (more than one version, or a test, or a programme). BLOCKED until then.
 
@@ -800,7 +863,7 @@ Each page continues the conversation. It never repeats what the last one said.
 | Stage | She arrives knowing | This step adds | Product-dependent part |
 |---|---|---|---|
 | Ad | Only her own tiredness | Normal tests and still exhausted is common, and it is often more than one thing | BLOCKED: any product line |
-| Pre-sell page | That more than one thing may be behind it | What the things are, the studies, why past fixes missed, her own self-check | BLOCKED: "how THIS product does it" |
+| Pre-sell page | That more than one thing may be behind it | The limit first, then what the things are, the studies, why one fix was often not enough, her own self-check | BLOCKED: "how THIS product does it" |
 | Offer page | Her likely drains and what to get checked | The product, what it covers and what it does not, the offer | BLOCKED: all of it but the rules |
 | Cart | She has decided | A reason to take more, with nothing pre-ticked | BLOCKED: bundle, price, cost |
 | After purchase | She has paid and is waiting | What to expect and when, what to check meanwhile, the easy way back | BLOCKED: upsell and refill |
@@ -820,8 +883,8 @@ Each page continues the conversation. It never repeats what the last one said.
 
 #### 2 · Pre-sell page (advertorial) — the mechanism and the proof
 
-- **What it does:** explains the pile-up, shows the studies, shows why the fixes she tried missed, then lets her check her own drains. It does not repeat the "tests normal" scene beyond one line.
-- **The mechanism it uses** [S10] [S14]: **A, the pile-up** — it is not one thing; several ordinary drains land in the same years. Named drains inside it: **B, sleep with holes in it**, and **C, heavier periods that take out more than food puts back** (the iron step in C is not measured in the cohort). Also on the page: **the look-alikes worth checking** (thyroid, sleep apnea, low iron, low mood). **Left out:** cortisol / "adrenal fatigue", which the evidence contradicts [S10] [S27].
+- **What it does:** opens with the limit ("this will not fix every kind of tired"), explains the pile-up in her own word ("drained": 13 rows, 7 discussion and 6 review [S80]), shows the studies, shows why one fix was often not enough, then lets her check her own drains. It does not repeat the "tests normal" scene beyond one line. (Limit-first opening added at the lock, §4B.)
+- **The mechanism it uses** [S10] [S14]: **A, the pile-up** — it is not one thing; several ordinary drains land in the same years. Named drains inside it: **B, sleep with holes in it**, and **C, heavier periods that take out more than food puts back** (the iron step in C is not measured in the cohort). Also on the page: **the look-alikes worth checking** (thyroid, sleep apnea, low iron, low mood). **Left out:** cortisol / "adrenal fatigue", which the evidence contradicts [S10] [S27]. **Changed at the lock:** iron as a cause is crowded (64 ads / 11 advertisers; it opens 34 ads from the most-advertised tiredness seller) [S1], so C is a named drain and a backup angle, not the opening. The page never says that dealing with several drains together works better than dealing with one: no trial shows it [S10].
 - **The proof it uses (what each study found; none proves cause):**
   - SWAN, 3,289 US women, 16 years, titled "It is not just menopause": "vasomotor symptoms tended to cluster with sleep disturbances and fatigue"; "one-quarter of midlife women were highly or moderately symptomatic across all domains in the pre-menopause" [S28] VERBATIM.
   - SWAN, 3,302 women: "Menopause status was unrelated to bodily pain, vitality, role-emotional, or social functioning." [S29] VERBATIM.
@@ -830,10 +893,10 @@ Each page continues the conversation. It never repeats what the last one said.
   - Sleep lab, 34 perimenopausal women: "A total of 69.4% of hot flashes were associated with an awakening." [S33] VERBATIM.
   - CDC, US women aged 40–59: "Nearly one in two nonpregnant women aged 40–59 did not wake up feeling well rested 4 days or more in the past week (48.9%)"; 49.9% among perimenopausal women [S32] VERBATIM · lower confidence (method): SPINE.md flags one CDC page without naming it.
   - Her most-followed doctor's site: "persistent fatigue shouldn't automatically be attributed to perimenopause." [S34] VERBATIM. Use the sentence as a pointer to the same view, not as an endorsement (§2B, R9).
-- **Why the fixes she tried missed (her own reports, discussion rows)** [S8] DATA: hormone therapy, 89 rows: no difference 27, worked 20, partly 19 · blood tests, 27 rows: 21 no difference (the "normal" result) · exercise, 27 rows: 17 no difference · diet change, 24 rows: 14 no difference · more sleep, 12 rows: 11 no difference · supplements not named, 9 rows: 8 no difference. Say both sides: hormone therapy helped some of them.
-- **Evidence against the mechanism, to keep on the page:** these are links seen in groups of women, not proof of what causes one woman's tiredness. How common tiredness caused by perimenopause is: NOT PROVEN [S14]. "No ad uses it" is from a 209-ad sample (Conflicts, note 1).
-- **The self-check at the end (INFERENCE, to test):** a handful of questions on sleep, periods, and what has been tested. The result names the drains her answers fit and what to ask a doctor to check. It must not diagnose and must not always end at "buy" (§4B guardrail 1).
-- **BLOCKED:** "how THIS product does it" (the UMS). Needed: the product. What the evidence says the product must do: address more than one drain, or help her find which drain is hers [S14].
+- **Why the fixes she tried missed (her own reports, discussion rows)** [S8] DATA: hormone therapy, 89 rows: no difference 27, worked 20, partly 19 · blood tests, 27 rows: 21 no difference (the "normal" result) · exercise, 27 rows: 17 no difference · diet change, 24 rows: 14 no difference · more sleep, 12 rows: 11 no difference · supplements not named, 9 rows: 8 no difference. Say both sides: hormone therapy helped some of them. Word it as "one fix was not enough for me", not as "they failed" (Doc 3 §13 [S80]).
+- **Evidence against the mechanism, to keep on the page:** these are links seen in groups of women, not proof of what causes one woman's tiredness. How common tiredness caused by perimenopause is: NOT PROVEN [S14]. "No ad opens on it" is as far as the evidence goes: 0 of 209 in the phrase sample and 0 of 650 first lines, while 150 ads / 35 advertisers list three or more causes inside the ad (Conflicts, note 1).
+- **The self-check at the end (INFERENCE, to test):** a handful of questions on sleep, periods, and what has been tested. The result names the drains her answers fit and what to ask a doctor to check. It must not diagnose, and it must be able to end at "get this checked first" and not only at "buy" (§4B guardrail 1).
+- **BLOCKED:** "how THIS product does it" (the UMS). Needed: the product. What the evidence says the product must do (changed at the lock): help her find which drain is hers and act on a named drain. If it acts on one drain, the page names that drain and who it is for [S80]. "More than one drain" cannot be sold as working better, because no trial shows it [S10]. It must also have a known, mild side-effect record and not cause sleepiness [S80].
 
 #### 3 · Offer page — sells this product and the offer
 
@@ -842,9 +905,9 @@ Each page continues the conversation. It never repeats what the last one said.
   - It does not re-explain the pile-up. It starts from her self-check result.
   - It says which drain or drains the product covers and which it does not (§4B, stand FOR).
   - Proof carries the study's size and funder; no "science-backed" without the study on the page (§2B, R5; [S35]).
-  - Offer inputs it will sell, from §15: a guarantee that names tiredness and survives opening; no price jump on order two; a way to check a cause with the product; the subscription question settled in Step 2.
+  - Offer inputs it will sell, from §15: a guarantee that names tiredness, survives opening and runs longer than the "give it this many weeks" line (length BLOCKED); no price jump on order two; a way to check a cause with the product; the subscription question settled in Step 2.
   - Table stakes to match unless there is a stated reason not to: a money-back promise printed on the page (19 of 26), free shipping on the default (at least 19 of 26), "cancel anytime" wording if there is a subscription (16 of 18) [S2].
-  - Objections it must answer (ranked list is in Doc 3): side effects 37 rows, "it did nothing" 31, price 19 [S7] DATA.
+  - Objections it must answer (ranked list is in Doc 3): side effects 37 rows, "it did nothing" 31, price 19 [S7] DATA. Side effects stays OPEN until the product exists. What the page can carry now: everything in the product listed in full, and a plain "who should ask a doctor or pharmacist first" list (§4B) [S80].
   - The required lines for the category (§2B, R12): BLOCKED until the category is known.
 - **What the evidence says the page must avoid:** "balance", "feel like yourself again" (§4 item 3); a result by a date (R7); a review wall of only 5★ (§4B).
 
@@ -853,14 +916,15 @@ Each page continues the conversation. It never repeats what the last one said.
 - **BLOCKED:** how our cart raises order value needs the product, the price, the cost and the natural bundle.
 - **What the market does** [S2]: an order bump at cart or checkout at 6 of 26 (shipping protection $4.95, package protection $4.47, returns cover $2.98, add-on products, a 3-pack, a subscribe upgrade); a multi-month supply pre-selected at 7 of 26; cart nudges such as "Add a Bottle, Save $10", "1 product away from 15% off", free-shipping lines from $30 up, and a gift line at $45.
 - **What nobody does:** a product + test at one price (0 of 26) [S2].
-- **What the evidence says our cart must do or avoid:** nothing pre-ticked (§4B guardrail 1). A paid "returns cover" bump would fight a no-conditions guarantee (INFERENCE). The natural add-on under this mechanism is something for a second drain or a way to check one, not more of the same bottle (INFERENCE from [S14]).
+- **What the evidence says our cart must do or avoid:** nothing pre-ticked (§4B guardrail 1). A paid "returns cover" bump would fight a no-conditions guarantee (INFERENCE). The natural add-on under this mechanism is something for a second drain or a way to check one, not more of the same bottle (INFERENCE from [S14]). Changed at the lock: a second-drain add-on cannot be sold as "works better together" (no trial [S10]); a way to check a drain is the add-on the evidence supports.
 
 #### 5 · After purchase — kill regret, upsell, repeat buys
 
 - **Kill regret (problem level):**
-  - Tell her what to expect and when, honestly. What buyers say they expect: of 201 review rows that name a time to first change, 120 (60%) say within two weeks and 175 (87%) within about five weeks [S9] DATA. These are self-reports on mostly brand-hosted reviews. They show what she expects, not what is true. A promised result by a date is not allowed (§2B, R7).
+  - Tell her what to expect and when, honestly. What buyers say they expect: of 201 review rows that name a time to first change, 120 (60%) say within two weeks and 175 (87%) within about five weeks [S9] DATA. These are self-reports on mostly brand-hosted reviews. They show what she expects, not what is true. A promised result by a date is not allowed (§2B, R7). Changed at the lock: this is a review-only figure (Doc 3, conflict 5 [S80]). Print an honest "give it this many weeks" line instead, with a guarantee that runs longer than it; the number is BLOCKED: product not chosen.
   - The regret to head off is "it did nothing": 23 of the 27 reviews at 1–3★ [S7] DATA. One of them (VERBATIM): "Since WelleCo is asking me to review the product after 24 days of taking it - I can’t tell a big difference." — B2-0183, 1★ brand-hosted review, perimenopause stated · https://www.welleco.com/products/welleco-super-elixir-greens. So do not ask for a review before the window we have told her about.
   - Keep the "check it" promise going: a short note on what to ask a doctor to test while she waits.
+  - Say plainly what she should do if it does not suit her, and how she gets her money back. Side effects is her top objection (37 rows [S7]). The wording is BLOCKED: product not chosen.
   - The way back is one step, with no conditions (§15, guarantee gap).
 - **Repeat buys (problem level):** 19 review rows carry the trigger `ran_out_and_noticed` (she saw the difference when she ran out) [S9] DATA, brand-hosted. A reminder before she runs out is supported by that; it must not be a silent re-bill. Price is the worry on repeat (VERBATIM): "I don’t know if I’ll be able to afford to keep purchasing the monthly subscription at almost $80/month" — B2-0450, 5★ brand-hosted review, perimenopause stated · https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0OTc5MDY1NQ2
 - **Upsell:** BLOCKED: needs the product and a second product. What the market does is INFERENCE from installed apps (AfterSell, Zipify, Rebuy) [S2]; no post-purchase page was seen because nothing was ordered.
@@ -890,6 +954,7 @@ Every page below was read by the research lanes on 27 Dec 2026 unless a date is 
 - [S13] notion-refs.md · Funnel Selection Board https://app.notion.com/p/3e0d53123cd681bda4d6fbc54fd7b296 (last edited 2026-09-30) · Reference — Offer Build (Grand Slam Offer) https://app.notion.com/p/3d9d53123cd681dabc18f09e90184c44 (last edited 2026-11-15) · Notion · opened 27 Dec 2026
 - [S14] SPINE.md · the lead's picks, corrections and confidence flags · 27 Dec 2026
 - [S15] ../D2-candidates.md (section 4) and ../D-rules.md (sections 3–8) · rules lanes · 27 Dec 2026
+- [S80] docs/Doc3.md · this project's Doc 3 (persuasion), read for the lock on 27 Dec 2026: its "Conflicts with the spine" list; §11 (ranked objections, open objections, and the note "What the objections change for §2, §4 and §4B"); §13 Steps 6 and 7 (scores, proof list, the One Belief rewritten, lifespan). Doc 3 has its own Sources list; a number tagged [S80] here is Doc 3's count or reading. The 150 ads / 35 advertisers count was re-run by this writer on P2A-ad-log.csv (mechanism field, three or more coded causes) and matched
 
 **Rules**
 - [S16] FDA, Structure/Function Claims · https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/structurefunction-claims · FDA · 27 Dec 2026
@@ -960,7 +1025,7 @@ Every page below was read by the research lanes on 27 Dec 2026 unless a date is 
 - [S78] Joi + Blokes · https://joiandblokes.com/
 - [S79] Hers; Gennev; Elektra · https://www.forhers.com/menopause · https://gennev.com/ · https://www.elektrahealth.com/
 
-**Customer rows quoted** (all in DATABANK.csv [S7]; each quote carries its row id and link where it appears): P2C-0022, P2C-0039, P2C-0079, P2C-0096, P2C-0293, P2C-0530 (SNIPPET), P2C-0551, B2-0003, B2-0012, B2-0183, B2-0197, B2-0450, B2-0694.
+**Customer rows quoted** (all in DATABANK.csv [S7]; each quote carries its row id and link where it appears): P2C-0022, P2C-0039, P2C-0079, P2C-0096, P2C-0293, P2C-0530 (SNIPPET), P2C-0551, B2-0003, B2-0012, B2-0183, B2-0197, B2-0450, B2-0694, B2-0765, P2C-0406.
 
 ---
 

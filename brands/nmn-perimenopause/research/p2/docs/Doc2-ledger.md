@@ -39,9 +39,9 @@ L223 | done | §10B → "What she hates" line in each solution
 L224 | done | §10B → "Horror story" line in each solution (none exists in the bank for vitamin D, testosterone, B12 "worse"; stated there)
 L225 | done | §10B → "Does she believe it works?" in each solution and the closing "Do they believe these solutions work?"
 L226 | done | §10B → "How this section is counted" → Source note (forums, groups, Reddit snippets, Trustpilot, brand reviews used; Amazon 1★/5★ full reviews NOT obtained, stated there)
-L227 | done | §10B → ranked 1–18 by tried count. Quote rule met in part: every one of the 18 has a like or dislike quote; a horror quote is missing where the bank has none (vitamin D, testosterone, B12) and is a cross-reference for exercise-likes and more sleep; the tail table has counts only
+L227 | done | §10B → ranked 1–18 by tried count. Quote rule met in part: every one of the 18 has a like or dislike quote; a horror quote is missing where the bank has none (vitamin D, testosterone, B12) and is a cross-reference to §10 for more sleep; the tail table has counts only
 L284 | done | §14 · Voice
-L285 | done | §14 → "Emotional journey" (stage placement is INFERENCE; entry point from awareness counts)
+L285 | done | §14 → "Emotional journey" (stage placement is INFERENCE; a fifth stage, "no relief", 36 rows, is added from the lane's tally; entry point from awareness counts)
 L286 | done | §14 → "Swipe file — 77 short phrases" (★ = 3+ snippets)
 L287 | done | §14 → "Quote buckets" (5 buckets)
 L288 | done | §14 → "Quote buckets" (none of the bucket rows is quoted in §10; the swipe file does reuse short phrases from rows quoted in §10, stated there)

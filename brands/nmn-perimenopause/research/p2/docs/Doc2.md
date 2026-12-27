@@ -839,7 +839,7 @@ Counts are discussion · reviews [S2] DATA.
 - **Push (away from today):** tired all day 378 · 231; can't do her job 47 · 7; brushed off 51 · 4; fear 31 discussion rows. “...having no energy is killing me...” (P2C-0534, Reddit, search snippet, stated) [S237] SNIPPET
 - **Pull (toward something new):** energy back 8 · 597; feel like herself 8 · 71; relief 28 discussion rows. “...I have my energy and vitality back...” (P2C-0336, YouTube comment, stated) [S238] VERBATIM
 - **Anxiety (about the new thing):** side effects 19 · 18; did nothing 8 · 23; afraid of hormones 5 · 0; price 3 · 16; hype or scam 2 · 2; burned 17 · 25. Answered in §11 (Doc 3).
-- **Habit (what she does now instead):** pushes through (5 · 2 by text); naps 19 · 16; coffee and energy drinks (11 rows tried); decides to live with it (6 · 1 by text); waits for an appointment or has no insurance (4 · 4 by text). “I have enough energy for a small workout and I am done...” (P2C-0108, Facebook group, venue-only) [S239] VERBATIM Answered in §11 (Doc 3).
+- **Habit (what she does now instead):** pushes through (3 · 2 by text); naps 19 · 16; coffee and energy drinks (11 rows tried); decides to live with it (4 · 1 by text); can't afford it, has no insurance or is waiting for an appointment (3 · 1 by text). The search words are listed in §10B, "Doing nothing". “I have enough energy for a small workout and I am done...” (P2C-0108, Facebook group, venue-only) [S239] VERBATIM Answered in §11 (Doc 3).
 
 **So What → do this:** Push is strong and already felt; do not spend the ad proving she is tired. The sale is lost on Anxiety ("another thing that won't work or will make me worse") and Habit ("I'll just push through"). BLOCKED: product not chosen (owner's instruction), so the answers to Anxiety cannot be written. What the evidence says a product must do: be low-risk to try, not add to the pill pile, and show her why this is different from the blends she already tried.
 
@@ -914,7 +914,7 @@ Counts are discussion · reviews [S2] DATA.
 → **CORE: IDENTITY / SELF-IMAGE**
 
 **14. Not be alone in it (1 · 0)**
-→ because she thought it was only her: "not alone" or "just me" in 7 discussion and 8 review rows; feeling validated 8 rows; loneliness 5. “...I'm so glad it's not just me!...” (P2C-0089, Facebook group, venue-only) [S200] VERBATIM
+→ because she thought it was only her: "not alone" or "just me" in 6 discussion and 4 review rows; feeling validated 8 rows; loneliness 5. “...I'm so glad it's not just me!...” (P2C-0089, Facebook group, venue-only) [S200] VERBATIM
 → **CORE: BELONGING / CONNECTION**
 
 **15. Be believed (1 · 0)**
@@ -997,9 +997,9 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 ### 3. Exercise — 27 discussion rows (strength training: 8 more)
 
 - **Outcome:** worked 3 · partly 4 · no difference 17 · worse 1 · unsure 2. Strength training: partly 3 · no difference 2 · unsure 3.
-- **What she likes:** it helps a little when she can do it (the posts are in §10, Past victories).
-- **What she hates:** “...I get tired so easily even though I exercise regularly...” (P2C-0040, Facebook group, suspects) [S268] VERBATIM
-- **Horror story:** “...14 yrs later still fatigued because those same Dr's had told me to do endurance exercise....” (P2C-0170, YouTube comment, stated) [S269] VERBATIM
+- **What she likes:** it helps a little when she can do it. “...But exercise helps me the most...” (P2C-0526, Reddit, search snippet, venue-only) [S268] SNIPPET “I started exercising, it helped a little but then back to wanting to snooze...” (P2C-0073, Facebook group, venue-only) [S62] VERBATIM
+- **What she hates:** “...I get tired so easily even though I exercise regularly...” (P2C-0040, Facebook group, suspects) [S269] VERBATIM
+- **Horror story:** “...14 yrs later still fatigued because those same Dr's had told me to do endurance exercise....” (P2C-0170, YouTube comment, stated) [S270] VERBATIM
 - **Does she believe it works?** She believes she should. Most who tried say it did not move the tiredness.
 - **The gap (INFERENCE):** advice to "just exercise" reads as not listening. A product must never lean on it.
 
@@ -1007,8 +1007,8 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 
 - **Outcome:** found something and it helped 4 · no difference (came back normal) 21 · unsure 2.
 - **What she likes:** a number that explains it. “...I recently found out my estrogen is very low and ferritin is not optimal....” (P2C-0078, Facebook group, venue-only) [S97] VERBATIM
-- **What she hates:** “...there is nothing wrong with me based on labs...” (P2C-0102, Facebook group, venue-only) [S253] VERBATIM “All my blood tests are normal however...” (P2C-0239, YouTube comment, suspects) [S270] VERBATIM
-- **Horror story:** “Very well explained. I did twice a blood work, last year and this year but my levels show I am not in my premenopausal. I have all signs you mentioned. It’s so exhausting.” (P2C-0274, YouTube comment, suspects) [S271] VERBATIM
+- **What she hates:** “...there is nothing wrong with me based on labs...” (P2C-0102, Facebook group, venue-only) [S253] VERBATIM “All my blood tests are normal however...” (P2C-0239, YouTube comment, suspects) [S271] VERBATIM
+- **Horror story:** “Very well explained. I did twice a blood work, last year and this year but my levels show I am not in my premenopausal. I have all signs you mentioned. It’s so exhausting.” (P2C-0274, YouTube comment, suspects) [S272] VERBATIM
 - **Does she believe it works?** She believes a test should give the answer, and is let down when it does not. One woman's insurer would not cover the iron test (§10, Objections).
 - **The gap (INFERENCE):** nobody explains what "normal" leaves out. The price-ladder lane found 0 of 26 product offers that put a test and a product at one price [S263].
 
@@ -1016,7 +1016,7 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 
 - **Outcome:** worked 3 · partly 3 · no difference 14 · unsure 4. Cutting sugar or carbs is named in 4 more rows.
 - **What she likes:** “...plus weirdly changing my diet (no sugar, minimal gluten) as food seemed to fatigue me.” (P2C-0094, Facebook group, venue-only) [S81] VERBATIM
-- **What she hates / horror:** “...I sleep 7-8 hours a night. I exercise 6-7 times a day. I eat relatively healthy but when that tiredness kicks in, I tend to grab whatever I can to fight not falling asleep....” (P2C-0209, YouTube comment, implied) [S272] VERBATIM
+- **What she hates / horror:** “...I sleep 7-8 hours a night. I exercise 6-7 times a day. I eat relatively healthy but when that tiredness kicks in, I tend to grab whatever I can to fight not falling asleep....” (P2C-0209, YouTube comment, implied) [S273] VERBATIM
 - **Does she believe it works?** A little. "It's what I eat" is a belief in 5 rows.
 - **The gap (INFERENCE):** she already eats well and is still tired. Diet advice is not news to her.
 
@@ -1024,27 +1024,27 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 
 - **Outcome:** worked 8 · no difference 2 · **worse 10** · unsure 3. This is the only solution where "worse" is the most common outcome. Side effects are tagged in 10 of these rows.
 - **What she likes:** sleep. “...the progesterone makes me sleep all night, with no disturbances as I was waking about 3-4 times each night and that alone was exhausting me during the day” (P2C-0077, Facebook group, venue-only) [S97] VERBATIM
-- **What she hates:** “...The progesterone makes my brain fog horrible...” (P2C-0257, YouTube comment, stated) [S273] VERBATIM
-- **Horror story:** “Ever since I started HRT (.025mg estradiol patch and 100mg progesterone pill that I take in the late evening), I am just exhausted all the time....” (P2C-0402, forum, venue-only) [S274] VERBATIM “...I am no longer fatigued, nor do I feel completely out of it the way progesterone made me feel.” (P2C-0414, forum, venue-only) [S275] VERBATIM A forum thread titled "Has progesterone caused extreme fatigue?" drew 26 replies and 2,624 views [S276].
+- **What she hates:** “...The progesterone makes my brain fog horrible...” (P2C-0257, YouTube comment, stated) [S274] VERBATIM
+- **Horror story:** “Ever since I started HRT (.025mg estradiol patch and 100mg progesterone pill that I take in the late evening), I am just exhausted all the time....” (P2C-0402, forum, venue-only) [S275] VERBATIM “...I am no longer fatigued, nor do I feel completely out of it the way progesterone made me feel.” (P2C-0414, forum, venue-only) [S276] VERBATIM A forum thread titled "Has progesterone caused extreme fatigue?" drew 26 replies and 2,624 views [S277].
 - **Does she believe it works?** For sleep, yes. For daytime energy, many say it made things worse.
 - **The gap (INFERENCE):** a woman made more tired by a treatment for being tired. This is a real scene, but copy must not tell her to stop a prescription; say "ask your prescriber".
 
 ### 7. Iron — 18 discussion rows · 1 review row
 
 - **Outcome:** worked 6 · partly 3 · no difference 6 · stopped 1 · unsure 2. "It's my iron" is the #2 cause belief (18 rows).
-- **What she likes:** “...it felt like walking up from a stupor...” (P2C-0553, substack comments: The Vajenda | post: Menopause, Iron, and Cognition, implied) [S277] VERBATIM “...It helps me get my energy back...” (P2C-0135, Facebook group, venue-only) [S230] VERBATIM
-- **What she hates:** “...the intense fatigue and brain fog persists...” (P2C-0495, Reddit, search snippet, venue-only) [S278] SNIPPET
-- **Horror story:** “...I started on an expensive, heavy-dose iron (150mg) every second day, which went right through me and dropped my iron lower....” (P2C-0562, substack comments: The Vajenda | post: Running on Empty: The Hidden Impact of Iron Deficiency in Perimenopausal Women, general) [S279] VERBATIM “...my doctor didn’t bat an eye...” (P2C-0555, substack comments: The Vajenda | post: Menopause, Iron, and Cognition, implied) [S280] VERBATIM
+- **What she likes:** “...it felt like walking up from a stupor...” (P2C-0553, substack comments: The Vajenda | post: Menopause, Iron, and Cognition, implied) [S278] VERBATIM “...It helps me get my energy back...” (P2C-0135, Facebook group, venue-only) [S230] VERBATIM
+- **What she hates:** “...the intense fatigue and brain fog persists...” (P2C-0495, Reddit, search snippet, venue-only) [S279] SNIPPET
+- **Horror story:** “...I started on an expensive, heavy-dose iron (150mg) every second day, which went right through me and dropped my iron lower....” (P2C-0562, substack comments: The Vajenda | post: Running on Empty: The Hidden Impact of Iron Deficiency in Perimenopausal Women, general) [S280] VERBATIM “...my doctor didn’t bat an eye...” (P2C-0555, substack comments: The Vajenda | post: Menopause, Iron, and Cognition, implied) [S281] VERBATIM
 - **Does she believe it works?** Yes, where a low number was found. The let-downs are tablets that upset her stomach and doctors who were not worried by a low number.
-- **Price seen:** a 180-tablet iron bottle at $7.78, "50K+ bought in past month" on Amazon [S281].
+- **Price seen:** a 180-tablet iron bottle at $7.78, "50K+ bought in past month" on Amazon [S282].
 - **The gap (INFERENCE):** she is rarely told her ferritin number or what to do about it. Iron is cheap and everywhere, so a product cannot win on "contains iron".
 
 ### 8. Birth control — 16 discussion rows (IUD: 4 more)
 
 - **Outcome:** worked 2 · partly 3 · no difference 2 · worse 3 · stopped 1 · unsure 5.
-- **What she likes:** “...I have noticed an improvement in my mood and energy...” (P2C-0381, forum, venue-only) [S282] VERBATIM “...Finally went on birth control and the hormonal acne has settled a bit....” (P2C-0305, YouTube comment, stated) [S283] VERBATIM
-- **What she hates:** “...I am 45 now and the pill is no longer controlling my bleeding....” (P2C-0558, substack comments: The Vajenda | post: Hormone Therapy and Perimenopause: Do I need Progesterone if I'm Still Having a Period?, stated) [S284] VERBATIM
-- **Horror story:** “...My doctor says im too young to go through perimenopause. I decided to stop birth control so idk what else to do besides supplements” (P2C-0258, YouTube comment, suspects) [S285] VERBATIM
+- **What she likes:** “...I have noticed an improvement in my mood and energy...” (P2C-0381, forum, venue-only) [S283] VERBATIM “...Finally went on birth control and the hormonal acne has settled a bit....” (P2C-0305, YouTube comment, stated) [S284] VERBATIM
+- **What she hates:** “...I am 45 now and the pill is no longer controlling my bleeding....” (P2C-0558, substack comments: The Vajenda | post: Hormone Therapy and Perimenopause: Do I need Progesterone if I'm Still Having a Period?, stated) [S285] VERBATIM
+- **Horror story:** “...My doctor says im too young to go through perimenopause. I decided to stop birth control so idk what else to do besides supplements” (P2C-0258, YouTube comment, suspects) [S286] VERBATIM
 - **Does she believe it works?** Mixed and unsure (5 of 16 can't tell).
 - **The gap (INFERENCE):** it is offered to women told they are "too young" for anything else, and it does not address the tiredness.
 
@@ -1052,7 +1052,7 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 
 - **Outcome:** worked 0 · no difference 11 · unsure 1.
 - **What she likes:** nothing in the bank (0 rows).
-- **What she hates:** “...No matter how much I sleep it never feels like enough...” (P2C-0125, Facebook group, venue-only) [S98] VERBATIM “...I can easily sleep 12 hours at night...” (P2C-0024, Facebook group, suspects) [S286] VERBATIM
+- **What she hates:** “...No matter how much I sleep it never feels like enough...” (P2C-0125, Facebook group, venue-only) [S98] VERBATIM “...I can easily sleep 12 hours at night...” (P2C-0024, Facebook group, suspects) [S287] VERBATIM
 - **Horror story:** sleeping 15 hours and still not able to stay awake (the post is §10, Pains, "Sleeps a lot and is still tired").
 - **Does she believe it works?** No. This is the clearest "gave up" in the bank: she sleeps and it does not help.
 - **The gap (INFERENCE):** anything that says "get more rest" is already disproved for her.
@@ -1060,27 +1060,27 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 ### 9. Vitamin D — 12 discussion rows
 
 - **Outcome:** worked 5 · no difference 5 · stopped 1 · unsure 1.
-- **What she likes:** “...My years of exhaustion were relieved when I started taking vitamin D...” (P2C-0497, Reddit, search snippet, venue-only) [S287] SNIPPET “I found out I needed to up my vitamin d3 k2 and started taking 10,000 (2 full droppers) of extract & it was a game changer within days seriously....” (P2C-0129, Facebook group, venue-only) [S288] VERBATIM
-- **What she hates:** “...Still exhausted all day every day...” (P2C-0521, Reddit, search snippet, venue-only) [S289] SNIPPET “...I already take vitamin d and thyroid meds...” (P2C-0423, forum, venue-only) [S290] VERBATIM
+- **What she likes:** “...My years of exhaustion were relieved when I started taking vitamin D...” (P2C-0497, Reddit, search snippet, venue-only) [S288] SNIPPET “I found out I needed to up my vitamin d3 k2 and started taking 10,000 (2 full droppers) of extract & it was a game changer within days seriously....” (P2C-0129, Facebook group, venue-only) [S289] VERBATIM
+- **What she hates:** “...Still exhausted all day every day...” (P2C-0521, Reddit, search snippet, venue-only) [S290] SNIPPET “...I already take vitamin d and thyroid meds...” (P2C-0423, forum, venue-only) [S291] VERBATIM
 - **Horror story:** none in the bank (0 "worse" rows).
 - **Does she believe it works?** Half and half. It works when a test showed she was low.
 
 ### 11. Caffeine (coffee, energy drinks) — 11 discussion rows
 
 - **Outcome:** worked 1 · partly 1 · no difference 6 · worse 1 · unsure 2. Not priced by the lanes.
-- **What she likes:** “...often have a Celsius energy drink which helps me a lot” (P2C-0145, Facebook group, venue-only) [S291] VERBATIM
-- **What she hates / horror:** “The fatigue I’m experiencing is insane. I can’t drink coffee because I get post migraines. Anyone have any advice? My days are wasting away with 2-3 hour naps.” (P2C-0082, Facebook group, venue-only) [S292] VERBATIM
+- **What she likes:** “...often have a Celsius energy drink which helps me a lot” (P2C-0145, Facebook group, venue-only) [S292] VERBATIM
+- **What she hates / horror:** “The fatigue I’m experiencing is insane. I can’t drink coffee because I get post migraines. Anyone have any advice? My days are wasting away with 2-3 hour naps.” (P2C-0082, Facebook group, venue-only) [S293] VERBATIM
 - **Does she believe it works?** No. It is a habit, not a fix (§10, Pains, "Leaning on caffeine").
 - **The gap (INFERENCE):** she wants energy that is not a jolt. A product must not feel like another stimulant.
 
 ### 11. Magnesium — 11 discussion rows
 
 - **Outcome:** worked 5 · partly 2 · no difference 2 · unsure 2.
-- **What she likes:** “...Olly’s relaxing magnesium has gotten rid of the brain fog...” (P2C-0069, Facebook group, venue-only) [S82] VERBATIM “...this combo helps me with energy...” (P2C-0411, forum, venue-only) [S293] VERBATIM
-- **What she hates:** “...I sometimes take magnesium but it’s a bandaid when you need stitches....” (P2C-0422, forum, stated) [S294] VERBATIM
+- **What she likes:** “...Olly’s relaxing magnesium has gotten rid of the brain fog...” (P2C-0069, Facebook group, venue-only) [S82] VERBATIM “...this combo helps me with energy...” (P2C-0411, forum, venue-only) [S294] VERBATIM
+- **What she hates:** “...I sometimes take magnesium but it’s a bandaid when you need stitches....” (P2C-0422, forum, stated) [S295] VERBATIM
 - **Horror story:** “...I am taking magnesium glycinate and melatonin gummies which are supposed to help but aren't....” (P2C-0369, forum, stated) [S123] VERBATIM
 - **Does she believe it works?** Mostly yes, for sleep and calm; as a small help, not the answer.
-- **Price seen:** $15.97, "80K+ bought in past month" on Amazon [S295].
+- **Price seen:** $15.97, "80K+ bought in past month" on Amazon [S296].
 
 ### 13. Greens powders — 7 review rows tried one before; 119 review rows are about one
 
@@ -1088,21 +1088,21 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 - **What she likes:** “...sick of feeling exhausted and overwhelmed as a busy perimenopausal mum of 2 young boys and working full time in my own business...” (B2-0121, 5★ brand-site review, stated) [S46] VERBATIM
 - **What she hates:** “...I can’t tell a big difference. I’m perimenopausal and I was expecting more from it but I don’t sleep better and my skin looks the same. I’m still anxious and I’ve no more energy than...” (B2-0183, 1★ brand-site review, stated) [S46] VERBATIM
 - **Horror story (one buyer's account; cause not established):** “...after taking it for 5 days, last Sunday I left so sick from the muscular tension, horrific headaches, feelings of dizziness and nausea that I passed out....” (B2-0212, 1★ brand-site review, stated) [S46] VERBATIM
-- **Does she believe it works?** Buyers who review say yes; the low-star rows say "just another greens product" (§10, Objections).
+- **Does she believe it works?** Buyers who review say yes. The 2-star view, that it is one more greens product that changed nothing, is quoted in §10, Objections, "It did nothing" (B2-0197).
 - **Price seen:** a perimenopause pack listed at $101.15 / $119 [S263].
 
 ### 13. Testosterone — 7 discussion rows
 
 - **Outcome:** worked 5 · partly 1 · unsure 1. No "no difference" or "worse" rows.
-- **What she likes:** “...it helped me tremendously” (P2C-0159, Facebook group, venue-only) [S296] VERBATIM “...finally starting to feel a bit more like myself again...” (P2C-0509, Reddit, search snippet, venue-only) [S297] SNIPPET
-- **What she hates:** getting it. “Have done alllll the bloodwork. Nothing wrong. Expect my T is 0.2 but my doctor doesn't believe in T for women. Just did a sleep test last ...” (P2C-0466, Reddit, search snippet, venue-only) [S298] SNIPPET
+- **What she likes:** “...it helped me tremendously” (P2C-0159, Facebook group, venue-only) [S297] VERBATIM “...finally starting to feel a bit more like myself again...” (P2C-0509, Reddit, search snippet, venue-only) [S298] SNIPPET
+- **What she hates:** getting it. “Have done alllll the bloodwork. Nothing wrong. Expect my T is 0.2 but my doctor doesn't believe in T for women. Just did a sleep test last ...” (P2C-0466, Reddit, search snippet, venue-only) [S299] SNIPPET
 - **Horror story:** none in the bank (0 rows). Small sample.
 - **Does she believe it works?** Those who got it say yes. Seven rows cannot carry a claim.
 
 ### 15. B12 and B vitamins — B12 5 discussion rows; B vitamins 9
 
 - **Outcome:** B12 worked 2 · no difference 2 · unsure 1. B vitamins worked 3 · partly 1 · no difference 3 · stopped 1 · unsure 1.
-- **What she likes:** “...My b-12 levels are finally normal and I have never slept so well in my life...” (P2C-0501, Reddit, search snippet, venue-only) [S299] SNIPPET “...I still get tired but it definitely helps...” (P2C-0119, Facebook group, venue-only) [S64] VERBATIM
+- **What she likes:** “...My b-12 levels are finally normal and I have never slept so well in my life...” (P2C-0501, Reddit, search snippet, venue-only) [S300] SNIPPET “...I still get tired but it definitely helps...” (P2C-0119, Facebook group, venue-only) [S64] VERBATIM
 - **What she hates:** “Nothing helps for me. I'm on hormones. B vitamins do nothing....” (P2C-0512, Reddit, search snippet, venue-only) [S255] SNIPPET
 - **Horror story:** none tagged "worse". The nearest is a woman whose level read "normal": “...My B12 was ‘normal’ ranges in my labs...” (P2C-0160, Facebook group, venue-only) [S99] VERBATIM
 - **Does she believe it works?** When a test shows she is low, yes. Otherwise it is one more pill.
@@ -1111,26 +1111,26 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 
 - **Outcome:** sleep aids worked 1 · partly 1 · no difference 2 · unsure 1. Melatonin worked 1 · partly 1 · no difference 1.
 - **What she likes:** one that still works after years. “...so take half a sleepy antihistamine every night to sleep, and that still works great even after 9 years)...” (P2C-0356, YouTube comment, stated) [S212] VERBATIM
-- **What she hates:** “...nothing helps, i'm still awake about every hour...” (P2C-0516, Reddit, search snippet, venue-only) [S300] SNIPPET
-- **Horror story:** “...still have insomnia and severe fatigue” (P2C-0150, Facebook group, venue-only) [S301] VERBATIM
+- **What she hates:** “...nothing helps, i'm still awake about every hour...” (P2C-0516, Reddit, search snippet, venue-only) [S301] SNIPPET
+- **Horror story:** “...still have insomnia and severe fatigue” (P2C-0150, Facebook group, venue-only) [S302] VERBATIM
 - **Does she believe it works?** Barely. She also fears getting hooked (§10, Objections).
 
 ### 17. Organ capsules — 1 discussion row · 2 review rows tried one before; 203 review rows are about one
 
 - **Outcome, review rows about an organ product (203; 186 on the brand's own site):** worked 198 · no difference 1 · worse 1 · stopped 2 · unsure 3; 1 row is 1–3 stars [S2] DATA. The largest brand feed showed zero 1–3 star reviews out of 23,964 [S4], so this is the most filtered group in the bank.
-- **What she likes:** “...For me it is a complete game changer...” (P2C-0149, Facebook group, venue-only) [S224] VERBATIM “...I decided to give primal queen a try as I had nothing to lose since theres a money back guarantee....” (B2-0414, 5★ brand-site review, stated) [S302] VERBATIM
-- **What she hates:** “I'm at Month 4 and I have not noticed any difference in my energy level....” (B2-0709, 3★ Trustpilot, suspects) [S303] VERBATIM
-- **Horror story:** “...I’ve had low energy, sore breast, food cravings and anxiety issues. I was barely functioning. I decided to not take my PQ for two days and I feel better....” (B2-0535, 5★ brand-site review, stated) [S304] VERBATIM “...I did feel the energy boost right away but I stopped taking it two month in due to the way it made me feel....” (B2-0435, 5★ brand-site review, suspects) [S305] VERBATIM
+- **What she likes:** “...For me it is a complete game changer...” (P2C-0149, Facebook group, venue-only) [S224] VERBATIM “...I decided to give primal queen a try as I had nothing to lose since theres a money back guarantee....” (B2-0414, 5★ brand-site review, stated) [S303] VERBATIM
+- **What she hates:** “I'm at Month 4 and I have not noticed any difference in my energy level....” (B2-0709, 3★ Trustpilot, suspects) [S304] VERBATIM
+- **Horror story:** “...I’ve had low energy, sore breast, food cravings and anxiety issues. I was barely functioning. I decided to not take my PQ for two days and I feel better....” (B2-0535, 5★ brand-site review, stated) [S305] VERBATIM “...I did feel the energy boost right away but I stopped taking it two month in due to the way it made me feel....” (B2-0435, 5★ brand-site review, suspects) [S306] VERBATIM
 - **Does she believe it works?** Buyers on the brand's site say yes. Outside that site the bank has 1 discussion row. NOT PROVEN either way.
 - **Price seen:** $39 a month for the best-known brand ($78 for the first three months); organ capsules on Amazon $9.95–58.95 [S263].
 
 ### 18. Doing nothing — pushing through, napping, waiting
 
-Not a tag. Counted by text (discussion · reviews) [S2] DATA: "push through" or "power through" 5 · 2; "suffer in silence", "deal with it", "new normal", "part of life" 6 · 1; no insurance, can't afford it, or waiting for an appointment 4 · 4.
+Not a tag. Counted by a word search of the quotes (discussion · reviews) [S2] DATA: "push through" or "power through" 3 · 2; "suffer in silence", "deal with it", "new normal", "part of life", "live with it" or "just accept" 4 · 1; "no insurance", "can't afford" or waiting for an appointment 3 · 1. Small numbers: people who have given up do not post much.
 
 - **What she likes:** it costs nothing and risks nothing ($0 on the price ladder [S263]).
-- **What she hates:** “...I finally just decided to suffer in silence...” (P2C-0196, YouTube comment, suspects) [S306] VERBATIM “...I have been so exhausted for so long I just assumed this was my new normal...” (P2C-0560, substack comments: The Vajenda | post: New Research on Fatigue and Heavy Bleeding in Perimenopause, general) [S307] VERBATIM
-- **Horror story:** “...I can't afford to get officially diagnosed at the moment....” (P2C-0030, Facebook group, stated) [S308] VERBATIM “...it's part of life we have to deal with it...” (P2C-0276, YouTube comment, stated) [S309] VERBATIM
+- **What she hates:** “...I finally just decided to suffer in silence...” (P2C-0196, YouTube comment, suspects) [S307] VERBATIM “...I have been so exhausted for so long I just assumed this was my new normal...” (P2C-0560, substack comments: The Vajenda | post: New Research on Fatigue and Heavy Bleeding in Perimenopause, general) [S308] VERBATIM
+- **Horror story:** “...I can't afford to get officially diagnosed at the moment....” (P2C-0030, Facebook group, stated) [S309] VERBATIM “...it's part of life we have to deal with it...” (P2C-0276, YouTube comment, stated) [S310] VERBATIM
 - **Does she believe it works?** No. It is what is left when everything else failed or was out of reach.
 - **The gap (INFERENCE):** this is the real competitor for a new product: not another brand, but giving up.
 
@@ -1150,7 +1150,7 @@ Not a tag. Counted by text (discussion · reviews) [S2] DATA: "push through" or 
 
 Named in 2–4 rows each, too few to split by outcome: multivitamin 4 · sleep study or CPAP 4 · ADHD medicine 4 · IV drips or shots 4 · hysterectomy or ablation 3 · meditation or yoga 2 · telehealth clinic 2 · ashwagandha 2 · Estroven by name 2 · rest or pacing 2 · therapy 2 [S2] DATA.
 
-Two lines worth a quote: the antidepressant she did not ask for, “...sorry, sounds like your antidepressants stopped working...” (P2C-0260, YouTube comment, stated) [S310] VERBATIM and the buyer who tried the shelf, “...after trying all the supplements under the sun I started HRT at 44.5...” (P2C-0490, Reddit, search snippet, venue-only) [S311] SNIPPET
+Two lines worth a quote: the antidepressant she did not ask for, “...sorry, sounds like your antidepressants stopped working...” (P2C-0260, YouTube comment, stated) [S311] VERBATIM and the buyer who tried the shelf, “...after trying all the supplements under the sun I started HRT at 44.5...” (P2C-0490, Reddit, search snippet, venue-only) [S312] SNIPPET
 
 ### Do they believe these solutions work?
 
@@ -1171,11 +1171,13 @@ How she talks, in her words. Reading level for anything written in her voice: 5t
 
 The four stages are the playbook's. Placing emotion tags into stages is INFERENCE; the row counts are DATA (discussion rows, from the lane's tally [S7]).
 
-1. **Awareness — "something is wrong with me" (fear, confusion): 61 rows.** “...It’s like a body aching fatigue...” (P2C-0027, Facebook group, stated) [S312] VERBATIM “...i thought that something is severely wrong with me...” (P2C-0167, YouTube comment, stated) [S313] VERBATIM
-2. **Frustration — "nobody is helping" (frustration, anger): 47 rows.** “...I'm over peri already!...” (P2C-0335, YouTube comment, stated) [S314] VERBATIM “...I’m exhausted all the time even though I seem to sleep fine...” (P2C-0368, forum, venue-only) [S315] VERBATIM
-3. **Desperation / seeking a fix (desperation, despair): 58 rows.** “...having the worst time of their lives...” (P2C-0484, Reddit, search snippet, stated) [S316] SNIPPET “...I'm also at my wit's end...” (P2C-0420, forum, venue-only) [S317] VERBATIM
-4. **Relief / commitment (relief, hope, validation): 44 rows.** “...I sleep well, and have daytime energy...” (P2C-0409, forum, venue-only) [S318] VERBATIM “...I'm not so tired and foggy during the day...” (P2C-0447, Reddit, search snippet, general) [S319] SNIPPET
-5. **No relief — the other ending (grief, guilt, resignation): 36 rows.** “...an exhaustion where breathing is just work...” (P2C-0168, YouTube comment, stated) [S320] VERBATIM “I'm 52 and in bed all the time...” (P2C-0515, Reddit, search snippet, venue-only) [S287] SNIPPET
+1. **Awareness — "something is wrong with me" (fear, confusion, shame, self-doubt): 61 rows.** “...It’s like a body aching fatigue...” (P2C-0027, Facebook group, stated) [S313] VERBATIM “...i thought that something is severely wrong with me...” (P2C-0167, YouTube comment, stated) [S314] VERBATIM
+2. **Frustration — "nobody is helping" (frustration, anger, resentment, loneliness, hurt by a partner): 47 rows.** “...I'm over peri already!...” (P2C-0335, YouTube comment, stated) [S315] VERBATIM “...I’m exhausted all the time even though I seem to sleep fine...” (P2C-0368, forum, venue-only) [S316] VERBATIM
+3. **Desperation / seeking a fix (desperation, despair, hopelessness, defeated, overwhelm): 58 rows.** “...having the worst time of their lives...” (P2C-0484, Reddit, search snippet, stated) [S317] SNIPPET “...I'm also at my wit's end...” (P2C-0420, forum, venue-only) [S318] VERBATIM
+4. **Relief / commitment (relief, hope, validation): 44 rows.** “...Estrogen has truly given me my life back...” (P2C-0341, YouTube comment, stated) [S319] VERBATIM “...slowly all the energy is coming back...” (P2C-0035, Facebook group, stated) [S144] VERBATIM “I have found my people...” (P2C-0419, forum, venue-only) [S320] VERBATIM
+5. **No relief — the other ending (grief, guilt, resignation, regret, acceptance, apathy): 36 rows.** “...I've given up hope of ever feeling well rested again...” (P2C-0518, Reddit, search snippet, venue-only) [S321] SNIPPET “...I feel like I don't know who I am any more” (P2C-0152, Facebook group, venue-only) [S155] VERBATIM “...the magic I used to give my family as just another burden...” (P2C-0545, Reddit, search snippet, venue-only) [S322] SNIPPET
+
+Stage 5 is not in the playbook's four. The lane added it because 36 rows end without relief, and leaving it out would hide them.
 
 **Where the traffic enters.** In discussion, 290 rows are problem-aware, 253 solution-aware and 24 product-aware. Among stated or implied perimenopause rows: 56% problem-aware, 41% solution-aware, 3% product-aware [S2] DATA. So a cold reader arrives between stage 2 and stage 3: she knows the problem well, has tried things, and does not have a product in mind. Review rows are almost all product-aware (672 of 786) because they are buyers; they show stage 4 language only.
 
@@ -1183,7 +1185,7 @@ The four stages are the playbook's. Placing emotion tags into stages is INFERENC
 
 ### Swipe file — 77 short phrases
 
-★ = the same phrase or image appears in 3 or more snippets (lane count in [S7], re-checked by word search where possible: "by 2pm/3pm" 7 · 4 · "bone" tired 9 · 6 · nap 17 · 13 · zombie 4 · 1 · "hit a wall / brick wall" 3 · 0 · dying, losing my mind, crazy 32 · 16 · dementia 9 · too young 7 · 1 · lazy 3 · 0 · "no matter how much sleep" 5 · 2 · "get out of bed" 3 · 5 · couch 5 · 4 · dragging 2 · 2). Some of these rows also appear as longer quotes in §10; here only the short phrase is used.
+★ = the same phrase or image appears in 3 or more snippets (the lane's marks, from [S7]). My own word search of the bank for the main images, discussion · reviews [S2] DATA: "by 2pm / by 3pm / by noon" 7 · 3 · "bone-deep / to my bones" 4 · 1 · nap 18 · 15 · zombie 4 · 1 · "brick wall / hit a wall" 3 · 0 · dying, losing my mind, crazy 32 · 16 · dementia or Alzheimer's 9 · 1 · too young 7 · 1 · lazy 3 · 0 · "no matter how much" 5 · 2 · "out of bed" 3 · 5 · couch 5 · 4 · dragging 2 · 2. A ★ on any other phrase rests on the lane's reading, not on my count. Some of these rows also appear as longer quotes in §10; here only the short phrase is used.
 
 1. “...I am literally so exhausted I look forward to sleeping for eternity” (P2C-0029, Facebook group, stated) [S17] VERBATIM
 2. “...I’m always running on empty...” (P2C-0034, Facebook group, suspects) [S230] VERBATIM
@@ -1193,137 +1195,138 @@ The four stages are the playbook's. Placing emotion tags into stages is INFERENC
 6. ★ “...I thought I had become super lazy...” (P2C-0089, Facebook group, venue-only) [S200] VERBATIM
 7. ★ “...barely make it through the work week...” (P2C-0096, Facebook group, venue-only) [S21] VERBATIM
 8. “...So tired that it hurts...” (P2C-0105, Facebook group, venue-only) [S31] VERBATIM
-9. ★ “...I feel like I’m 80 years old...” (P2C-0110, Facebook group, venue-only) [S321] VERBATIM
+9. ★ “...I feel like I’m 80 years old...” (P2C-0110, Facebook group, venue-only) [S323] VERBATIM
 10. ★ “...by 3 PM I’m ready to clock out of life...” (P2C-0134, Facebook group, general) [S211] VERBATIM
-11. “...what else can I do to feel alive again?!” (P2C-0136, Facebook group, venue-only) [S322] VERBATIM
+11. “...what else can I do to feel alive again?!” (P2C-0136, Facebook group, venue-only) [S324] VERBATIM
 12. “...deep, no-energy-for-life tired...” (P2C-0140, Facebook group, venue-only) [S144] VERBATIM
-13. “...I’m 48 but feel like I’m 90...” (P2C-0144, Facebook group, venue-only) [S291] VERBATIM
+13. “...I’m 48 but feel like I’m 90...” (P2C-0144, Facebook group, venue-only) [S292] VERBATIM
 14. ★ “...I'm too tired to lift my feet to walk...” (P2C-0155, Facebook group, venue-only) [S113] VERBATIM
 15. ★ “...Down to bone.  It feels like you’re sick kind of but not...” (P2C-0164, Facebook group, venue-only) [S104] VERBATIM
-16. “...an exhaustion where breathing is just work...” (P2C-0168, YouTube comment, stated) [S320] VERBATIM
-17. ★ “...So debilitating I thought I was dying...” (P2C-0177, YouTube comment, stated) [S323] VERBATIM
+16. “...an exhaustion where breathing is just work...” (P2C-0168, YouTube comment, stated) [S325] VERBATIM
+17. ★ “...So debilitating I thought I was dying...” (P2C-0177, YouTube comment, stated) [S326] VERBATIM
 18. ★ “...I feel like I got hit by a train...” (P2C-0201, YouTube comment, post-meno) [S40] VERBATIM
-19. ★ “...I am too tired to buy food...” (P2C-0210, YouTube comment, stated) [S324] VERBATIM
-20. “...It’s like an elephant is sitting on my brain!...” (P2C-0215, YouTube comment, stated) [S325] VERBATIM
+19. ★ “...I am too tired to buy food...” (P2C-0210, YouTube comment, stated) [S327] VERBATIM
+20. “...It’s like an elephant is sitting on my brain!...” (P2C-0215, YouTube comment, stated) [S328] VERBATIM
 21. “...almost like I'm about to go under anesthesia...” (P2C-0232, YouTube comment, stated) [S95] VERBATIM
-22. “...I am so tired I feel like I'm in my first trimester” (P2C-0235, YouTube comment, suspects) [S326] VERBATIM
-23. ★ “...My teenagers thought I had dementia...” (P2C-0271, YouTube comment, stated) [S327] VERBATIM
-24. ★ “...peri hit me like a brick wall with no warning...” (P2C-0275, YouTube comment, stated) [S328] VERBATIM
+22. “...I am so tired I feel like I'm in my first trimester” (P2C-0235, YouTube comment, suspects) [S329] VERBATIM
+23. ★ “...My teenagers thought I had dementia...” (P2C-0271, YouTube comment, stated) [S330] VERBATIM
+24. ★ “...peri hit me like a brick wall with no warning...” (P2C-0275, YouTube comment, stated) [S331] VERBATIM
 25. “...It felt like my brain fell out...” (P2C-0297, YouTube comment, stated) [S161] VERBATIM
 26. ★ “...everyone around you is functioning and you’re barely surviving...” (P2C-0304, YouTube comment, stated) [S196] VERBATIM
-27. “...I’ve been white knuckling it trying all the lifestyle stuff...” (P2C-0313, YouTube comment, stated) [S329] VERBATIM
+27. “...I’ve been white knuckling it trying all the lifestyle stuff...” (P2C-0313, YouTube comment, stated) [S332] VERBATIM
 28. ★ “...I was in bed by noon after starting work at 9!...” (P2C-0349, YouTube comment, stated) [S231] VERBATIM
 29. ★ “...Horrible PMS and just bone-deep exhaustion...” (P2C-0353, YouTube comment, suspects) [S53] VERBATIM
 30. “...it's not ordinary tired but sheer exhaustion...” (P2C-0382, forum, venue-only) [S20] VERBATIM
 31. “...the same schedule is eating me alive now...” (P2C-0396, forum, venue-only) [S39] VERBATIM
-32. “...By 3pm, I was dragging a$$...” (P2C-0408, forum, venue-only) [S330] VERBATIM
-33. “...it’s a bandaid when you need stitches...” (P2C-0422, forum, stated) [S294] VERBATIM
+32. “...By 3pm, I was dragging a$$...” (P2C-0408, forum, venue-only) [S333] VERBATIM
+33. “...it’s a bandaid when you need stitches...” (P2C-0422, forum, stated) [S295] VERBATIM
 34. “...carrying shopping bags suddenly feels like an Olympic sport...” (P2C-0425, X, implied) [S103] SNIPPET
-35. “It feels like I'm underwater. All damn day long....” (P2C-0436, Reddit, search snippet, venue-only) [S331] SNIPPET
+35. “It feels like I'm underwater. All damn day long....” (P2C-0436, Reddit, search snippet, venue-only) [S334] SNIPPET
 36. ★ “...In tears today because I'm SCARED over how exhausted I am...” (P2C-0448, Reddit, search snippet, venue-only) [S188] SNIPPET
-37. “I'm just existentially tired...” (P2C-0450, Reddit, search snippet, venue-only) [S332] SNIPPET
-38. ★ “I am so tired - to my bones - all day, every day...” (P2C-0453, Reddit, search snippet, venue-only) [S333] SNIPPET
-39. “...I have the energy to do nothing...” (P2C-0454, Reddit, search snippet, venue-only) [S334] SNIPPET
-40. “...Like fall asleep at work tired...” (P2C-0455, Reddit, search snippet, venue-only) [S335] SNIPPET
-41. ★ “I am a zombie at work every day even with a full night sleep...” (P2C-0456, Reddit, search snippet, venue-only) [S336] SNIPPET
-42. “I'm just completely used up well before the end of the day...” (P2C-0458, Reddit, search snippet, venue-only) [S337] SNIPPET
-43. “...I'm just so tired of being tired all the time...” (P2C-0460, Reddit, search snippet, venue-only) [S338] SNIPPET
+37. “I'm just existentially tired...” (P2C-0450, Reddit, search snippet, venue-only) [S335] SNIPPET
+38. ★ “I am so tired - to my bones - all day, every day...” (P2C-0453, Reddit, search snippet, venue-only) [S336] SNIPPET
+39. “...I have the energy to do nothing...” (P2C-0454, Reddit, search snippet, venue-only) [S337] SNIPPET
+40. “...Like fall asleep at work tired...” (P2C-0455, Reddit, search snippet, venue-only) [S338] SNIPPET
+41. ★ “I am a zombie at work every day even with a full night sleep...” (P2C-0456, Reddit, search snippet, venue-only) [S339] SNIPPET
+42. “I'm just completely used up well before the end of the day...” (P2C-0458, Reddit, search snippet, venue-only) [S340] SNIPPET
+43. “...I'm just so tired of being tired all the time...” (P2C-0460, Reddit, search snippet, venue-only) [S341] SNIPPET
 44. ★ “...am I just lazy and blaming perimenopause?...” (P2C-0461, Reddit, search snippet, suspects) [S186] SNIPPET
-45. “...Feel like I was in a coma for 10 years...” (P2C-0476, Reddit, search snippet, post-meno) [S339] SNIPPET
-46. ★ “...too tired to check the mail...” (P2C-0528, Reddit, search snippet, venue-only) [S340] SNIPPET
+45. “...Feel like I was in a coma for 10 years...” (P2C-0476, Reddit, search snippet, post-meno) [S342] SNIPPET
+46. ★ “...too tired to check the mail...” (P2C-0528, Reddit, search snippet, venue-only) [S343] SNIPPET
 47. “...honestly I feel robbed...” (P2C-0535, Reddit, search snippet, implied) [S198] SNIPPET
-48. “...come home exhausted and ready to die...” (P2C-0538, Reddit, search snippet, venue-only) [S336] SNIPPET
+48. “...come home exhausted and ready to die...” (P2C-0538, Reddit, search snippet, venue-only) [S339] SNIPPET
 49. “...it’s really terrible from 5pm onwards. Like, I can’t move....” (P2C-0542, Reddit, search snippet, venue-only) [S246] SNIPPET
 50. “...I have described it as sleep walking through my life...” (P2C-0554, substack comments: The Vajenda | post: Menopause, Iron, and Cognition, venue-only) [S37] VERBATIM
-51. “...I was falling asleep at my desk at work...” (P2C-0567, goodreads: The Menopause Brain: New Science Empowers Women to Navigate the Pivotal Transition with Knowledge and Confidence, stated) [S341] VERBATIM
+51. “...I was falling asleep at my desk at work...” (P2C-0567, goodreads: The Menopause Brain: New Science Empowers Women to Navigate the Pivotal Transition with Knowledge and Confidence, stated) [S344] VERBATIM
 52. “...I feel like I’m completely failing as a mom, Friend, and definitely failing at my job” (P2C-0122, Facebook group, venue-only) [S127] VERBATIM
 53. “...having to pretend I’m fine all day at work...” (P2C-0014, Facebook group, stated) [S18] VERBATIM
 54. ★ “...its not in our heads!” (P2C-0022, Facebook group, venue-only) [S58] VERBATIM
 55. ★ “My doc said my extreme fatigue is all in my head...” (P2C-0079, Facebook group, venue-only) [S58] VERBATIM
 56. ★ “...this fatigue is crushing...” (P2C-0070, Facebook group, venue-only) [S19] VERBATIM
-57. “...My days are wasting away with 2-3 hour naps...” (P2C-0082, Facebook group, venue-only) [S292] VERBATIM
+57. “...My days are wasting away with 2-3 hour naps...” (P2C-0082, Facebook group, venue-only) [S293] VERBATIM
 58. ★ “...Im sleeping 15+ hours and still cant keep my eyes open...” (P2C-0093, Facebook group, venue-only) [S81] VERBATIM
-59. ★ “...fatigue has taken over my life...” (P2C-0043, Facebook group, stated) [S342] VERBATIM
+59. ★ “...fatigue has taken over my life...” (P2C-0043, Facebook group, stated) [S345] VERBATIM
 60. “...I am so tired of being the medical hot potato...” (P2C-0293, YouTube comment, suspects) [S164] VERBATIM
 61. ★ “...I was tired all the time. Like, bone tired by the end of the day....” (B2-0317, 5★ brand-site review, stated) [S66] VERBATIM
-62. ★ “...dragging through the day like I was before...” (B2-0638, 5★ brand-site review, incentivised, stated) [S343] VERBATIM
+62. ★ “...dragging through the day like I was before...” (B2-0638, 5★ brand-site review, incentivised, stated) [S346] VERBATIM
 63. “...I felt like a stranger in my own body....” (B2-0465, 5★ brand-site review, stated) [S134] VERBATIM
 64. “...a stranger in my own skin...” (B2-0165, 5★ brand-site review, stated) [S59] VERBATIM
-65. “...kind of a hail mary...” (B2-0393, 5★ brand-site review, stated) [S344] VERBATIM
+65. “...kind of a hail mary...” (B2-0393, 5★ brand-site review, stated) [S347] VERBATIM
 66. “...I was a train wreck!!...” (B2-0302, 5★ brand-site review, peri-product buyer) [S66] VERBATIM
-67. “...I wake up in the mornings and don’t have to snooze 10 times...” (B2-0525, 5★ brand-site review, implied) [S345] VERBATIM
+67. “...I wake up in the mornings and don’t have to snooze 10 times...” (B2-0525, 5★ brand-site review, implied) [S348] VERBATIM
 68. “...waking up at 4 am feeling dead tired...” (B2-0135, 5★ brand-site review, stated) [S46] VERBATIM
 69. ★ “...extreme tiredness (can’t get out of bed), foggy headed, unmotivated...” (B2-0130, 5★ brand-site review, stated) [S46] VERBATIM
 70. ★ “...I was a total fatigued zombie...” (B2-0057, 5★ brand-site review, incentivised, stated) [S169] VERBATIM
 71. ★ “...before I was done by 6pm....” (B2-0147, 4★ brand-site review, stated) [S47] VERBATIM
 72. “...feeling exhausted even when the day was easy...” (B2-0327, 5★ brand-site review, peri-product buyer) [S66] VERBATIM
-73. ★ “...I don't come home from work feeling like i just want to plop on the couch feeling exhausted....” (B2-0491, 5★ brand-site review, stated) [S346] VERBATIM
-74. ★ “...a lack of energy to even get out of bed....” (B2-0524, 5★ brand-site review, stated) [S347] VERBATIM
+73. ★ “...I don't come home from work feeling like i just want to plop on the couch feeling exhausted....” (B2-0491, 5★ brand-site review, stated) [S349] VERBATIM
+74. ★ “...a lack of energy to even get out of bed....” (B2-0524, 5★ brand-site review, stated) [S350] VERBATIM
 75. ★ “...always malaise and without any energy no matter how much I sleep...” (B2-0032, 5★ brand-site review, incentivised, stated) [S169] VERBATIM
-76. “...I had absolutely no motivation whatsoever to do anything other than turn up for work, no energy, brain fog...” (B2-0757, 5★ Trustpilot, stated) [S348] VERBATIM
-77. “...I was tired, irritable, and just thought there was no reason to get out of bed....” (B2-0447, 5★ brand-site review, stated) [S349] VERBATIM
+76. “...I had absolutely no motivation whatsoever to do anything other than turn up for work, no energy, brain fog...” (B2-0757, 5★ Trustpilot, stated) [S351] VERBATIM
+77. “...I was tired, irritable, and just thought there was no reason to get out of bed....” (B2-0447, 5★ brand-site review, stated) [S352] VERBATIM
 
 ### Quote buckets
 
 Sorted from the bank. None of these rows is quoted in §10.
 
 **Pain / frustration**
-- “I stay tired all the time…I wake up tired…zero energy...” (P2C-0112, Facebook group, venue-only) [S350] VERBATIM
-- “...I'm absolutely drained...” (P2C-0141, Facebook group, venue-only) [S351] VERBATIM
+- “I stay tired all the time…I wake up tired…zero energy...” (P2C-0112, Facebook group, venue-only) [S353] VERBATIM
+- “...I'm absolutely drained...” (P2C-0141, Facebook group, venue-only) [S354] VERBATIM
 - “...all I want to do is sleep. I hate it!!!!” (P2C-0087, Facebook group, venue-only) [S200] VERBATIM
-- “...I always feel tired even when I have slept well...” (P2C-0143, Facebook group, venue-only) [S256] VERBATIM
+- “I’m so tired I cannot function!...” (P2C-0076, Facebook group, venue-only) [S355] VERBATIM
 
 **Mindset**
-- “...this whole experience is a bit of trial and error...” (P2C-0373, forum, stated) [S352] VERBATIM
-- “...So whats helping i dont know but its good” (P2C-0065, Facebook group, venue-only) [S353] VERBATIM
-- “...I really didn't consider HRT until I started having debilitating fatigue...” (P2C-0220, YouTube comment, stated) [S354] VERBATIM
-- “...I can't get off the couch much however notice this much more now in peri...” (P2C-0416, forum, stated) [S355] VERBATIM
+- “...this whole experience is a bit of trial and error...” (P2C-0373, forum, stated) [S356] VERBATIM
+- “...So whats helping i dont know but its good” (P2C-0065, Facebook group, venue-only) [S357] VERBATIM
+- “...I'm tired of trying to find solutions...” (P2C-0524, Reddit, search snippet, venue-only) [S358] SNIPPET
+- “I just take it as it comes...” (P2C-0086, Facebook group, venue-only) [S91] VERBATIM
+- “...not beat myself up about it...” (P2C-0394, forum, venue-only) [S359] VERBATIM
 
 **Deep fears**
 - “...no more feeling like I have dementia” (P2C-0059, Facebook group, venue-only) [S147] VERBATIM
-- “...So debilitating I thought I was dying...” (P2C-0177, YouTube comment, stated) [S323] VERBATIM
+- “...Severe and all at once. I legit thought I was dying.” (P2C-0481, Reddit, search snippet, venue-only) [S360] SNIPPET
+- “...I just feel like I'm dying slowly...” (P2C-0249, YouTube comment, stated) [S361] VERBATIM
 - “...What is wrong with me?” (P2C-0062, Facebook group, venue-only) [S243] VERBATIM
-- “...the exhaustion I feel right now has made me lose almost everything...” (P2C-0265, YouTube comment, suspects) [S35] VERBATIM
 
 **Motivation and urgency**
-- “...with a busy family and work life, I can't afford to be this fatigued and disorientated...” (B2-0698, 3★ Trustpilot, stated) [S356] VERBATIM
-- “...I crash after work and don’t want to do anything...” (P2C-0531, Reddit, search snippet, stated) [S357] SNIPPET
-- “...I have changed my job and lifestyle to try and...” (P2C-0513, Reddit, search snippet, stated) [S358] SNIPPET
-- “Ordering these was kind of a hail mary for me....” (B2-0393, 5★ brand-site review, stated) [S344] VERBATIM
+- “...with a busy family and work life, I can't afford to be this fatigued and disorientated...” (B2-0698, 3★ Trustpilot, stated) [S362] VERBATIM
+- “...I really didn't consider HRT until I started having debilitating fatigue...” (P2C-0220, YouTube comment, stated) [S363] VERBATIM
+- “...My fatigue is so debilitating I can barely go to work...” (P2C-0189, YouTube comment, post-meno) [S364] VERBATIM
+- “...I have changed my job and lifestyle to try and...” (P2C-0513, Reddit, search snippet, stated) [S365] SNIPPET
 
 **Emotional response to the struggle**
-- “...I didn't know if I was depressed, exhausted, angry, irritated, sad???...” (P2C-0278, YouTube comment, stated) [S359] VERBATIM
-- “I'm furious—and exhausted. Rant/Rage. I can't stand my family right now. What hurts most is this creeping sense that I'm the one who trained ...” (P2C-0533, Reddit, search snippet, venue-only) [S360] SNIPPET
-- “...It has been awful...” (P2C-0259, YouTube comment, stated) [S361] VERBATIM
-- “Story of my life...” (P2C-0021, Facebook group, stated) [S362] VERBATIM
+- “...I didn't know if I was depressed, exhausted, angry, irritated, sad???...” (P2C-0278, YouTube comment, stated) [S366] VERBATIM
+- “I'm furious—and exhausted. Rant/Rage. I can't stand my family right now. What hurts most is this creeping sense that I'm the one who trained ...” (P2C-0533, Reddit, search snippet, venue-only) [S367] SNIPPET
+- “...I feel like I am the worst mum ever...” (P2C-0127, Facebook group, venue-only) [S368] VERBATIM
+- “...I feel like im at my breaking point...” (P2C-0250, YouTube comment, stated) [S369] VERBATIM
 
 ### Words to USE
 
 Her exact words, with how many rows use them (discussion · reviews) [S2] DATA. These go in hooks, headlines and body copy.
 
 - **tired** 138 · 72 · **fatigue** 145 · 74 · **exhausted / exhaustion** 111 · 26. All three are hers. "Fatigue" is not a clinical word to her.
-- **brain fog / foggy** 135 · 152
-- **no energy / zero energy / low energy** 28 · 44
-- **nap** 17 · 13 · **crash** 9 · 8 · **drained** 7 · 5 · **sluggish** 4 · 16 · **zombie** 4 · 1
-- **bone tired / to my bones** 9 · 6
-- **by 2pm / by 3pm** 7 · 4
+- **brain fog / foggy** 135 · 147
+- **no energy / zero energy / low energy** 26 · 32
+- **nap** 18 · 15 · **crash** 9 · 8 · **drained** 7 · 5 · **sluggish** 4 · 16 · **zombie** 4 · 1
+- **bone-deep / to my bones** 4 · 1
+- **by 2pm / by 3pm / by noon** 7 · 3
 - **peri** 82 · 114 · **perimenopause** 181 · 475. Both are fine.
-- **HRT** 85 · 11 (not "MHT") · **iron / ferritin** 40 discussion rows · **hormones** 33 · 130
+- **HRT** 85 · 11 (not "MHT") · **iron / ferritin** 40 discussion rows · **hormone(s)** 33 · 130
 - **normal** labs or bloods 23 · 7 · **"in my head"** 4 · 3 · **too young** 7 · 1
 - **ladies** 10 · 3 (how she greets the group)
-- **feel like myself / my old self** 8 · 52 · **finally** 29 · 30
-- **game changer** 4 · 18 and **life changing** 4 · 13 are hers too, but they are mostly review words. Use them in testimonials, not as our own claim.
+- **feel like myself / my old self / myself again** 7 · 59 · **finally** 29 · 30
+- **game changer** 4 · 18 and **life changing** 1 · 8 are hers too, but they are mostly review words. Use them in testimonials, not as our own claim.
 
 ### Words to AVOID, and what she says instead
 
-"Her use" = rows where she uses the word (discussion · reviews) [S2]. "Ads" = how many of 650 logged ads carry it, counted in two fields of the ad log: the hook line and the lane's label of the claim [S363] DATA. "—" = not counted.
+"Her use" = rows where she uses the word (discussion · reviews) [S2]. "Ads" = how many of 650 logged ads carry it, counted in two fields of the ad log: the hook line and the lane's label of the claim [S370] DATA. "—" = not counted.
 
 | Avoid | Her use | Ads | She says instead |
 |---|---|---|---|
 | cortisol | 0 · 0 | claim in 89 ads (21 advertisers); in 20 hooks | stress; burnout |
 | mitochondria | 0 · 0 | claim in 58 ads (15 advertisers) | energy |
 | cellular energy, NAD | 2 · 0 | claim in 58 ads; 20 hooks (1 advertiser) | energy; "running on empty" |
-| inflammation | 2 · 3 | claim in 71 ads (16 advertisers) | aches; "my whole body hurts" |
+| inflammation | 2 · 3 ("inflam…" 4 · 3) | claim in 71 ads (16 advertisers) | aches; "my whole body hurts" |
 | nutrient depletion | "nutrient" 0 · 10 | claim in 193 ads (37 advertisers) | low iron; low B12; low vitamin D |
 | adrenal fatigue | 1 · 0 | 0 | burnout; worn out |
 | hormone balance, hormonal imbalance | 1 · 16 | — | "my hormones" (33 · 130) |
@@ -1332,15 +1335,15 @@ Her exact words, with how many rows use them (discussion · reviews) [S2] DATA. 
 | menopausal transition | 0 · 0 | — | perimenopause; peri |
 | bioavailable | 0 · 0 | — | "my body can absorb it" |
 | clinically proven, science-backed | 0 · 0 | "clinical" in 10 ads (1 advertiser) | say plainly what the study found |
-| optimize, thrive | 0 · 2, 0 · 1 | — | "feel like myself" |
+| optimize, thrive | 0 · 0, 0 · 1 | — | "feel like myself" |
 | vitality, wellness | 1 · 8, 1 · 6 | — | energy; "feel good" |
 | longevity, anti-aging | 0 · 0 | 5 ads (1 advertiser) | (she does not talk about this) |
 | miracle | 1 · 5 | 0 | nothing. Her one discussion use is an insult: "miracle cure bandwagon" |
-| boost | 1 · 27 | — | "get my energy back" (3 · 13) |
+| boost | 1 · 27 | — | "get my energy back" (3 · 12) |
 
 **The rule.** An avoid-word may appear only on the product page or in the FAQ, and only when it is needed for accuracy or teaching (for example, naming ferritin when explaining an iron test). Never in ads, hooks or headlines.
 
-**Evidence the other way:** review rows do use "balance" (71 review rows), "boost" (27) and "support" (61). Buyers pick these up from the brands. They are safe in a testimonial quote and weak in a cold hook, where she has not yet learned the brand's words.
+**Evidence the other way:** review rows do use "balance" (71 review rows), "boost" (27) and "support" (64). Buyers pick these up from the brands. They are safe in a testimonial quote and weak in a cold hook, where she has not yet learned the brand's words.
 
 **So What → do this:** Write hooks from the swipe file, word for word. The category's ads talk about cortisol, cells and nutrients; she talks about being a zombie by 3pm. That gap is the easiest way to sound different on day one.
 
@@ -1352,54 +1355,54 @@ Counts are as shown on each page on 27 Dec 2026 [S7] DATA. These are only thread
 
 | Thread title (as shown) | Comments | Reactions | Source |
 |---|---|---|---|
-| Any tips for falling asleep at night? It takes me forever | 475 | 149 | [S364] |
-| This fatigue on perimenopause is so hard. Does anyone else struggle | 441 | 703 | [S365] |
-| What is the worst symptom for us peri menopause women for me it is bei | 319 | 131 | [S366] |
-| Does anyone have a supplement they take for energy? I am so fatigued. | 302 | 81 | [S367] |
-| Why am I always so tired? All I want to do is sleep! What can I take t | 285 | 275 | [S368] |
-| What people use for energy feel tired all the time | 276 | 122 | [S369] |
-| Does anyone else feel like they barely make it through the work week, | 214 | 706 | [S370] |
-| What does everyone use to increase energy? | 206 | 44 | [S371] |
-| What can I do or take for fatigue despite getting enough sleep? | 178 | 149 | [S372] |
-| Is anyone else feel completely exhausted lately? I can barely wake up | 173 | 312 | [S373] |
-| I’m SO tired! What are you doing to address fatigue?? | 173 | 65 | [S374] |
-| How do we defeat this brain fog? | 156 | 85 | [S375] |
-| Why do I feel tired all the time after waking up? | 144 | 291 | [S376] |
-| Does anyone else feel tired all the time lately, even after getting en | 143 | 148 | [S377] |
-| What are women using for perimenopause fatigue? | 139 | 29 | [S378] |
+| Any tips for falling asleep at night? It takes me forever | 475 | 149 | [S371] |
+| This fatigue on perimenopause is so hard. Does anyone else struggle | 441 | 703 | [S372] |
+| What is the worst symptom for us peri menopause women for me it is bei | 319 | 131 | [S373] |
+| Does anyone have a supplement they take for energy? I am so fatigued. | 302 | 81 | [S374] |
+| Why am I always so tired? All I want to do is sleep! What can I take t | 285 | 275 | [S375] |
+| What people use for energy feel tired all the time | 276 | 122 | [S376] |
+| Does anyone else feel like they barely make it through the work week, | 214 | 706 | [S377] |
+| What does everyone use to increase energy? | 206 | 44 | [S378] |
+| What can I do or take for fatigue despite getting enough sleep? | 178 | 149 | [S379] |
+| Is anyone else feel completely exhausted lately? I can barely wake up | 173 | 312 | [S380] |
+| I’m SO tired! What are you doing to address fatigue?? | 173 | 65 | [S381] |
+| How do we defeat this brain fog? | 156 | 85 | [S382] |
+| Why do I feel tired all the time after waking up? | 144 | 291 | [S383] |
+| Does anyone else feel tired all the time lately, even after getting en | 143 | 148 | [S384] |
+| What are women using for perimenopause fatigue? | 139 | 29 | [S385] |
 
 **DC Urban Moms forum — top 12 by replies**
 
 | Thread title (as shown) | Replies | Views | Source |
 |---|---|---|---|
-| I wake up every two hours. What do you take to sleep? | 82 | 8,638 | [S379] |
-| A number of my friends and acquaintances seem to be developing semi severe mental health issues as we age. Is it peri | 59 | 8,296 | [S380] |
-| What lifestyle changes can I make to halt this peri weight gain before it spirals? | 57 | 4,982 | [S381] |
-| Has peri/menopause been debilitating in any way for you ? | 54 | 4,752 | [S382] |
-| 41 and want to get myself ready for peri | 46 | 2,946 | [S383] |
-| Insomnia: what has helped? | 43 | 2,405 | [S384] |
-| Why are doctors so useless? Went to my Endo and also to my PCP complaining of long term symptoms like fatigue, getting | 41 | 2,280 | [S385] |
-| I feel tired all the time | 31 | 4,187 | [S386] |
-| Tests are good, am I in perimenopause? | 31 | 3,664 | [S387] |
-| Has progesterone caused extreme fatigue? | 26 | 2,624 | [S276] |
-| In peri and my immune system is so weak. Anyone else experience this? I catch everything | 25 | 1,289 | [S388] |
-| Brain fog, ADHD or just being alive in 2026 | 22 | 1,868 | [S389] |
+| I wake up every two hours. What do you take to sleep? | 82 | 8,638 | [S386] |
+| A number of my friends and acquaintances seem to be developing semi severe mental health issues as we age. Is it peri | 59 | 8,296 | [S387] |
+| What lifestyle changes can I make to halt this peri weight gain before it spirals? | 57 | 4,982 | [S388] |
+| Has peri/menopause been debilitating in any way for you ? | 54 | 4,752 | [S389] |
+| 41 and want to get myself ready for peri | 46 | 2,946 | [S390] |
+| Insomnia: what has helped? | 43 | 2,405 | [S391] |
+| Why are doctors so useless? Went to my Endo and also to my PCP complaining of long term symptoms like fatigue, getting | 41 | 2,280 | [S392] |
+| I feel tired all the time | 31 | 4,187 | [S393] |
+| Tests are good, am I in perimenopause? | 31 | 3,664 | [S394] |
+| Has progesterone caused extreme fatigue? | 26 | 2,624 | [S277] |
+| In peri and my immune system is so weak. Anyone else experience this? I catch everything | 25 | 1,289 | [S395] |
+| Brain fog, ADHD or just being alive in 2026 | 22 | 1,868 | [S396] |
 
 **YouTube — top 11 videos by comment count**
 
 | Video title | Channel | Comments | Source |
 |---|---|---|---|
-| The #1 Menopause Doctor: How to Lose Belly Fat, Sleep Better, & Stop Suffering Now | Mel Robbins | 5,355 | [S390] |
-| 10 Signs of PERIMENOPAUSE In Women Over 40 – Doctor Explains | Barron MD | 3,088 | [S391] |
-| Nobody Warns Women About THIS. My Story: 45 Menopause Symptoms #mentalhealth #LifeAfter45 | Sister's Keeper | 3,005 | [S392] |
-| 11 Signs of Perimenopause In Women Over 40 | Jenn Pike | 2,753 | [S393] |
-| 7 Perimenopause Symptoms No One Warns You About | Jennifer Roelands, MD | 2,396 | [S394] |
-| Perimenopausal and feel like you're dying? You're not alone! The true impact of menopause. | Kari Anne Wright | 1,159 | [S395] |
-| 11 Signs of Early & Late Perimenopause You Need To Know! | Dr. Carrie Jones | 1,144 | [S396] |
-| 99% of Women Don’t Know What Stage of Perimenopause They’re In | Jennifer Roelands, MD | 1,010 | [S397] |
-| HRT & Perimenopause in Your 40s: When to Start, What to Take & What Matters / Dr. Idriss | Dr. Shereene Idriss | 948 | [S398] |
-| How Perimenopause Impacts Anxiety, Depression, and Panic Attacks - Menopause | Therapy in a Nutshell | 928 | [S399] |
-| I wasn't dying- It was perimenopause (WATCH THIS) | Marlena Stell | 715 | [S400] |
+| The #1 Menopause Doctor: How to Lose Belly Fat, Sleep Better, & Stop Suffering Now | Mel Robbins | 5,355 | [S397] |
+| 10 Signs of PERIMENOPAUSE In Women Over 40 – Doctor Explains | Barron MD | 3,088 | [S398] |
+| Nobody Warns Women About THIS. My Story: 45 Menopause Symptoms #mentalhealth #LifeAfter45 | Sister's Keeper | 3,005 | [S399] |
+| 11 Signs of Perimenopause In Women Over 40 | Jenn Pike | 2,753 | [S400] |
+| 7 Perimenopause Symptoms No One Warns You About | Jennifer Roelands, MD | 2,396 | [S401] |
+| Perimenopausal and feel like you're dying? You're not alone! The true impact of menopause. | Kari Anne Wright | 1,159 | [S402] |
+| 11 Signs of Early & Late Perimenopause You Need To Know! | Dr. Carrie Jones | 1,144 | [S403] |
+| 99% of Women Don’t Know What Stage of Perimenopause They’re In | Jennifer Roelands, MD | 1,010 | [S404] |
+| HRT & Perimenopause in Your 40s: When to Start, What to Take & What Matters / Dr. Idriss | Dr. Shereene Idriss | 948 | [S405] |
+| How Perimenopause Impacts Anxiety, Depression, and Panic Attacks - Menopause | Therapy in a Nutshell | 928 | [S406] |
+| I wasn't dying- It was perimenopause (WATCH THIS) | Marlena Stell | 715 | [S407] |
 
 **Tiredness-titled videos (smaller)** [S7]: "Crashing fatigue in menopause…" 285 comments · "Body & brain drain in menopause & crashing fatigue." 210 · "How do you stop fatigue during perimenopause?" 127 · "Overwhelming fatigue in midlife…" 109 · "Menopause fatigue: It's not just sleep!…" 84 · "Perimenopause Brain Fog & Fatigue? What Doctors Aren’t Telling You" 67.
 
@@ -1423,55 +1426,55 @@ What makes her start looking for a fix. The bank has 108 discussion rows with a 
 
 Split: stated or implied perimenopause 13 · suspects it 12 · other 11.
 
-- **The moment:** she is in her doctor's office, describes it, and is told she is too young. “...when I told my Dr she dismissed it because I was "too young for perimenopause." It's very frustrating.” (P2C-0218, YouTube comment, stated) [S401] VERBATIM — https://www.youtube.com/watch?v=YdZWbSYBBMQ&lc=UgyTJFJI49F9M_to7Ex4AaABAg&pp=0gcJCUsANpG00pGi
+- **The moment:** she is in her doctor's office, describes it, and is told she is too young. “...when I told my Dr she dismissed it because I was "too young for perimenopause." It's very frustrating.” (P2C-0218, YouTube comment, stated) [S408] VERBATIM — https://www.youtube.com/watch?v=YdZWbSYBBMQ&lc=UgyTJFJI49F9M_to7Ex4AaABAg&pp=0gcJCUsANpG00pGi
 - **The moment:** she gets the call or the portal message: all the bloodwork is "normal". “...I've had all the blood work done and of course they say its all good and vitamin levels are all "normal"....” (P2C-0080, Facebook group, venue-only) [S140] VERBATIM — https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1240280967980454/
-- **The moment:** her doctor, a man, looks at her as if she is making it up. “...My doctor looks at me as if I'm nuts (male)...” (P2C-0357, YouTube comment, suspects) [S402] VERBATIM — https://www.youtube.com/watch?v=EJFFZxG2OEM&lc=Ugxc6z1MglpXKIVsrqx4AaABAg&pp=0gcJCUsANpG00pGi
+- **The moment:** her doctor, a man, looks at her as if she is making it up. “...My doctor looks at me as if I'm nuts (male)...” (P2C-0357, YouTube comment, suspects) [S409] VERBATIM — https://www.youtube.com/watch?v=EJFFZxG2OEM&lc=Ugxc6z1MglpXKIVsrqx4AaABAg&pp=0gcJCUsANpG00pGi
 
 ### 2. Her job — 23 rows
 
 Split: stated or implied 12 · suspects 1 · other 10.
 
 - **The moment:** she starts work at 9 and is in bed by noon. “...I was in bed by noon after starting work at 9!...” (P2C-0349, YouTube comment, stated) [S231] VERBATIM — https://www.youtube.com/watch?v=nC1CUs7Hc5A&lc=Ugz_6SNOJ1MbZiH5uqR4AaABAg
-- **The moment:** she falls asleep at her desk, takes five weeks off sick, and comes back to a younger manager who disapproves. “...I was falling asleep at my desk at work, impacted by brain fog. I took a 5 week sick leave and when I returned, my (younger) manager tsk tsked me and repeatedly expressed her disapproval (ie, "Five weeks is a REALLY LONG TIME)....” (P2C-0567, goodreads: The Menopause Brain: New Science Empowers Women to Navigate the Pivotal Transition with Knowledge and Confidence, stated) [S341] VERBATIM — https://www.goodreads.com/book/show/177192239-the-menopause-brain
+- **The moment:** she falls asleep at her desk, takes five weeks off sick, and comes back to a younger manager who disapproves. “...I was falling asleep at my desk at work, impacted by brain fog. I took a 5 week sick leave and when I returned, my (younger) manager tsk tsked me and repeatedly expressed her disapproval (ie, "Five weeks is a REALLY LONG TIME)....” (P2C-0567, goodreads: The Menopause Brain: New Science Empowers Women to Navigate the Pivotal Transition with Knowledge and Confidence, stated) [S344] VERBATIM — https://www.goodreads.com/book/show/177192239-the-menopause-brain
 - **The moment:** she is napping on her lunch break. “Always napping a bit to much, but I can't keep my eyes open, 49 perimenapause, on HRT, even napping on my lunch breaks at work” (P2C-0006, Facebook group, stated) [S77] VERBATIM — https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1112445444097341/
-- **The moment:** she catches herself making small mistakes at work. “...I've been making small stupid mistakes at work lately...” (P2C-0478, Reddit, search snippet, implied) [S403] SNIPPET — https://www.reddit.com/r/Menopause/comments/1gsqwjg/for_those_that_their_work_performance_has_sunk/
+- **The moment:** she catches herself making small mistakes at work. “...I've been making small stupid mistakes at work lately...” (P2C-0478, Reddit, search snippet, implied) [S410] SNIPPET — https://www.reddit.com/r/Menopause/comments/1gsqwjg/for_those_that_their_work_performance_has_sunk/
 
 ### 3. A test finally finds something — 9 rows
 
-- **The moment:** she collapses, and it turns out to be a B12 deficiency. “...I collapsed due to my deficiency...” (P2C-0296, YouTube comment, stated) [S404] VERBATIM — https://www.youtube.com/watch?v=IjH4ab3GOyE&lc=Ugx8vZzIBtXuFOdvAPx4AaABAg
-- **The moment:** she pushes two walk-in doctors for an iron test and it comes back low. “...I pushed for an Iron test too and that's slightly low...” (P2C-0308, YouTube comment, stated) [S405] VERBATIM — https://www.youtube.com/watch?v=ReH0Ep21HQU&lc=UgxBxjD3ntp6cZZ1QPN4AaABAg
+- **The moment:** she collapses, and it turns out to be a B12 deficiency. “...I collapsed due to my deficiency...” (P2C-0296, YouTube comment, stated) [S411] VERBATIM — https://www.youtube.com/watch?v=IjH4ab3GOyE&lc=Ugx8vZzIBtXuFOdvAPx4AaABAg
+- **The moment:** she pushes two walk-in doctors for an iron test and it comes back low. “...I pushed for an Iron test too and that's slightly low...” (P2C-0308, YouTube comment, stated) [S412] VERBATIM — https://www.youtube.com/watch?v=ReH0Ep21HQU&lc=UgxBxjD3ntp6cZZ1QPN4AaABAg
 
 ### 3. An ordinary task she suddenly can't do — 9 rows
 
-- **The moment:** she does some yard work at home and is wiped out for the rest of the day. “...For the past 2 days i am feeling such fatigue that i never experienced in my entire life. Today I did some yard work and now i am paying for it big time....” (P2C-0167, YouTube comment, stated) [S313] VERBATIM — https://www.youtube.com/watch?v=8NxDQx1-uYE&lc=UgyMgBGBKQGi0flKbvZ4AaABAg
-- **The moment:** the Covid shutdown arrives and she is thankful for it, because she is too exhausted to keep going as normal. “I had this type of exhaustion during the very beginning of Covid! I was never so thankful for a complete shut down. I wondered how women who work made it through this perimenopause phase!” (P2C-0228, YouTube comment, stated) [S406] VERBATIM — https://www.youtube.com/watch?v=iuGCRxJ1jgc&lc=UgwGSVHFWnbH-5LqVB14AaABAg
+- **The moment:** she does some yard work at home and is wiped out for the rest of the day. “...For the past 2 days i am feeling such fatigue that i never experienced in my entire life. Today I did some yard work and now i am paying for it big time....” (P2C-0167, YouTube comment, stated) [S314] VERBATIM — https://www.youtube.com/watch?v=8NxDQx1-uYE&lc=UgyMgBGBKQGi0flKbvZ4AaABAg
+- **The moment:** the Covid shutdown arrives and she is thankful for it, because she is too exhausted to keep going as normal. “I had this type of exhaustion during the very beginning of Covid! I was never so thankful for a complete shut down. I wondered how women who work made it through this perimenopause phase!” (P2C-0228, YouTube comment, stated) [S413] VERBATIM — https://www.youtube.com/watch?v=iuGCRxJ1jgc&lc=UgwGSVHFWnbH-5LqVB14AaABAg
 
 ### 3. Her kids or her husband see it — 9 rows
 
-- **The moment:** her teenagers think she has dementia. “...My teenagers thought I had dementia...” (P2C-0271, YouTube comment, stated) [S327] VERBATIM — https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgwU28uqMIeS0cDkNs94AaABAg
+- **The moment:** her teenagers think she has dementia. “...My teenagers thought I had dementia...” (P2C-0271, YouTube comment, stated) [S330] VERBATIM — https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgwU28uqMIeS0cDkNs94AaABAg
 - **The moment:** she misses her 11-year-old's games because she cannot move after work. “...I work full-time and have a very active 11-year-old that I have been missing most of his games because I literally cannot move my body when I get home...” (P2C-0122, Facebook group, venue-only) [S127] VERBATIM — https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1523954142946467/
 - **The moment:** her mind goes blank and her husband asks if she is OK. (see trigger 9)
 
 ### 6. A health scare — 7 rows
 
-- **The moment:** she ends up at a clinic with chest pain and light-headedness, and her period is a week late. “This was me today. In peri. Ended up at the clinic with chest pain, light headed, fatigue and period now a week late…..sucks” (P2C-0226, YouTube comment, stated) [S407] VERBATIM — https://www.youtube.com/watch?v=c-VrGb3b4rI&lc=UgxJdJ8eZBRyd8e0ymp4AaABAg
-- **The moment:** over a weekend her muscles feel so weak she thinks she will collapse. “I had an episode this weekend where my body and muscles were so tired and weak that I felt like I would just collapse...” (P2C-0430, forum, implied) [S408] SNIPPET — https://connect.mayoclinic.org/discussion/perimenopause-extreme-fatigue/
-- **The moment:** she thinks her first hot flash is a heart attack. “...an irrational fear of impending doom...” (P2C-0179, YouTube comment, implied) [S409] VERBATIM — https://www.youtube.com/watch?v=Ifd6_BzLTh8&lc=UgxKowoAo1OjRS_4kjZ4AaABAg
+- **The moment:** she ends up at a clinic with chest pain and light-headedness, and her period is a week late. “This was me today. In peri. Ended up at the clinic with chest pain, light headed, fatigue and period now a week late…..sucks” (P2C-0226, YouTube comment, stated) [S414] VERBATIM — https://www.youtube.com/watch?v=c-VrGb3b4rI&lc=UgxJdJ8eZBRyd8e0ymp4AaABAg
+- **The moment:** over a weekend her muscles feel so weak she thinks she will collapse. “I had an episode this weekend where my body and muscles were so tired and weak that I felt like I would just collapse...” (P2C-0430, forum, implied) [S415] SNIPPET — https://connect.mayoclinic.org/discussion/perimenopause-extreme-fatigue/
+- **The moment:** she thinks her first hot flash is a heart attack. “...an irrational fear of impending doom...” (P2C-0179, YouTube comment, implied) [S416] VERBATIM — https://www.youtube.com/watch?v=Ifd6_BzLTh8&lc=UgxKowoAo1OjRS_4kjZ4AaABAg
 
 ### 7. She learns the word "perimenopause" — 6 rows
 
-- **The moment:** at her GP's office yesterday she hears the word for the first time. “I’ve never even heard of perimenopause until I went to my GP yesterday...” (P2C-0327, YouTube comment, suspects) [S410] VERBATIM — https://www.youtube.com/watch?v=sC18OREUGPg&lc=UgxGfxcuNkmJJwb045d4AaABAg
+- **The moment:** at her GP's office yesterday she hears the word for the first time. “I’ve never even heard of perimenopause until I went to my GP yesterday...” (P2C-0327, YouTube comment, suspects) [S417] VERBATIM — https://www.youtube.com/watch?v=sC18OREUGPg&lc=UgxGfxcuNkmJJwb045d4AaABAg
 - **The moment:** she is a registered nurse and still had no idea. “...Why is it so hard to find information and help about this issue? I’m a registered nurse and I had no clue....” (P2C-0348, YouTube comment, stated) [S213] VERBATIM — https://www.youtube.com/watch?v=nC1CUs7Hc5A&lc=UgzfckGfnToC-HjNQLl4AaABAg
 
 ### 8. A cycle or a sleep marker — 4 rows
 
-- **The moment:** during her period, around 1pm, she hits a wall and has to fight not to lie down. “...Then around 1pm it was like I hit a brick wall. Taking everything to not lay down and nap....” (P2C-0050, Facebook group, venue-only) [S85] VERBATIM — https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1364413178900565/
+- **The moment:** day three of her period, around 1pm, she hits a wall (her line is in §10, Pains, "The afternoon crash"). What she does next: “...I called my Gyno and left a message to ask about this. I'm wondering if I should get my ferritin and iron checked....” (P2C-0050, Facebook group, venue-only) [S85] VERBATIM — https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1364413178900565/
 - **The moment:** no period for three months and she is exhausted all the time. (the post is §10, Pains, item 1: P2C-0002)
 
 ### 9. Her mind goes blank mid-sentence — 3 rows
 
 - **The moment:** she tries to say a simple sentence and only sounds come out. “Pretty sure my brain glitched yesterday.  I was trying to get a simple sentence out yesterday and all it sounded like was just sounds.....” (P2C-0019, Facebook group, venue-only) [S105] VERBATIM — https://www.facebook.com/groups/2079000062644112/posts/2316249898919126/
-- **The moment:** in front of her husband, her mind empties. “I experienced the brain fog thing... My mind went blank and my husband was looking at me like ummm, you good babe?...” (P2C-0010, Facebook group, venue-only) [S411] VERBATIM — https://www.facebook.com/groups/2079000062644112/posts/2246638562546927/
+- **The moment:** in front of her husband, her mind empties. “I experienced the brain fog thing... My mind went blank and my husband was looking at me like ummm, you good babe?...” (P2C-0010, Facebook group, venue-only) [S418] VERBATIM — https://www.facebook.com/groups/2079000062644112/posts/2246638562546927/
 
 ### 10. Smaller (1 row each)
 
@@ -1483,9 +1486,9 @@ Split: stated or implied 12 · suspects 1 · other 10.
 These are what buyers say tipped them into buying a product, not what started the search [S2] DATA.
 
 - **She ran out and noticed the difference — 19.** “I definitely have noticed a difference in energy & mood stability. I forgot to take them a couple of days, and I noticed some of the odd ball symptoms returned. Highly recommend.” (B2-0282, 5★ brand-site review, peri-product buyer) [S66] VERBATIM — https://perelelhealth.com/products/peri-support-pack
-- **A friend told her — 17.** “Two nurse friends were talking about the supplement they both were on; one for fertility and one for perimenopause symptoms. After listening to their testimony, I figured I would give it a try....” (B2-0402, 5★ brand-site review, stated) [S412] VERBATIM — https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1NDY0NDE1Mg2
-- **She saw an ad or a post — 16.** “I am very happy I found this product when another person posted about it on Instagram....” (B2-0319, 5★ brand-site review, peri-product buyer) [S66] VERBATIM — https://perelelhealth.com/products/peri-support-pack “I kept seeing all the ads for these supplements and was intrigued....” (B2-0525, 5★ brand-site review, implied) [S345] VERBATIM — https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0MjU2NDM4Nw2
-- **After a hysterectomy — 13.** “...Ended up having a full hysterectomy and it still helps with all the symptoms of menopause....” (B2-0689, 5★ Trustpilot, stated) [S413] VERBATIM — https://www.trustpilot.com/reviews/69053260a9fd03ed7dffa656
+- **A friend told her — 17.** “Two nurse friends were talking about the supplement they both were on; one for fertility and one for perimenopause symptoms. After listening to their testimony, I figured I would give it a try....” (B2-0402, 5★ brand-site review, stated) [S419] VERBATIM — https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1NDY0NDE1Mg2
+- **She saw an ad or a post — 16.** “I am very happy I found this product when another person posted about it on Instagram....” (B2-0319, 5★ brand-site review, peri-product buyer) [S66] VERBATIM — https://perelelhealth.com/products/peri-support-pack “I kept seeing all the ads for these supplements and was intrigued....” (B2-0525, 5★ brand-site review, implied) [S348] VERBATIM — https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0MjU2NDM4Nw2
+- **After a hysterectomy — 13.** “...Ended up having a full hysterectomy and it still helps with all the symptoms of menopause....” (B2-0689, 5★ Trustpilot, stated) [S420] VERBATIM — https://www.trustpilot.com/reviews/69053260a9fd03ed7dffa656
 - **She turned 40, 45 or 50 — 9.** “...Having just turned 40 and trying to work out how to help my perimenopause ******** 😭 I’m thankful to have this in my life!” (B2-0052, 5★ brand-site review, incentivised, stated) [S169] VERBATIM — https://happymammoth.com/products/hormone-harmony
 - **Her doctor suggested it — 4.** (a post is §10, Pains, "Memory fog": B2-0668)
 - **She was told she can't have hormone therapy — 2.** “...My doctor did not recommend HRT, as I was notmenopausal, but I needed something....” (B2-0119, 5★ brand-site review, stated) [S46] VERBATIM — https://www.welleco.com/products/welleco-super-elixir-greens
@@ -1497,7 +1500,7 @@ These are what buyers say tipped them into buying a product, not what started th
 - "A test finally finds something" (9) is the hopeful mirror of trigger 1.
 - Evidence against over-reading: these are 108 rows that happen to describe a moment, out of 567. Reddit rows are snippets. US share is not proven.
 
-**So What → do this:** Open ads on trigger 1 or trigger 2 as a scene: the "your labs are normal" message, the desk at 2pm, in bed by noon. Use her exact line. Do not use "tired of being tired" as the trigger; she needs a moment, not a mood. The spine notes the "dismissed patient" scene is already in 113 ads from 30 advertisers, so the scene must be told more plainly than they tell it, and tied to tiredness first.
+**So What → do this:** Open ads on trigger 1 or trigger 2 as a scene: the "your labs are normal" message, the desk at 2pm, in bed by noon. Use her exact line. Do not use "tired of being tired" as the trigger; she needs a moment, not a mood. The scene is not new to her feed: 44 of 650 logged ad hook lines (20 advertisers) use a doctor, labs, bloodwork or "normal" word (my word search of the ad log [S370] DATA). So it must be told more plainly than they tell it, and tied to tiredness first.
 
 
 ## Sources
@@ -1565,7 +1568,7 @@ Each entry: URL · platform · date read. Bank rows share a number when they sha
 - [S59] https://www.welleco.com/products/the-goddess-elixir · welleco.com (Okendo on-site reviews) · read 27 Dec 2026 · rows B2-0166, B2-0165, B2-0168, B2-0177, B2-0231
 - [S60] https://www.youtube.com/watch?v=ReH0Ep21HQU&lc=Ugyi8xaVnJ1z7K7W9SJ4AaABAg · youtube: Dr. Shereene Idriss | video: HRT & Perimenopause in Your 40s: When to Start, What to Take & What Matters | Dr. Idriss · read 27 Dec 2026 · rows P2C-0311
 - [S61] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0NjMzNjgyMQ2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0496
-- [S62] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1474900254518523/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0072
+- [S62] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1474900254518523/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0072, P2C-0073
 - [S63] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1MDU5MTQzOA2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0438
 - [S64] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1100153231993229/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0117, P2C-0119
 - [S65] https://www.reddit.com/r/AskWomenOver40/comments/1hfral0/so_tired_all_the_time_is_this_perimenopause_or/ · reddit: r/AskWomenOver40 | thread: So tired all the time. Is this perimenopause or just life? · read 27 Dec 2026 · rows P2C-0530
@@ -1594,7 +1597,7 @@ Each entry: URL · platform · date read. Bank rows share a number when they sha
 - [S88] https://www.youtube.com/watch?v=nC1CUs7Hc5A&lc=Ugz8gwKJZX2mssb8hwZ4AaABAg · youtube: Marlena Stell | video: I wasn't dying- It was perimenopause (WATCH THIS) · read 27 Dec 2026 · rows P2C-0350
 - [S89] https://www.youtube.com/watch?v=iuGCRxJ1jgc&lc=Ugye1bhFINEsyo2mxR94AaABAg&pp=0gcJCUsANpG00pGi · youtube: Kari Anne Wright | video: Crashing fatigue in menopause. Perimenopause/menopause fatigue. · read 27 Dec 2026 · rows P2C-0234
 - [S90] https://www.welleco.com/products/welle-membership · welleco.com (Okendo on-site reviews) · read 27 Dec 2026 · rows B2-0106
-- [S91] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1485848970090318/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0085
+- [S91] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1485848970090318/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0085, P2C-0086
 - [S92] https://www.facebook.com/groups/2079000062644112/posts/2348672399010209/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0163
 - [S93] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE2Nzc2NTQ2OA2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0375
 - [S94] https://www.youtube.com/watch?v=EJFFZxG2OEM&lc=UgzoRFhxIvZ_CcVvlG54AaABAg · youtube: Jennifer Roelands, MD Perimenopause, Longevity | video: 99% of Women Don’t Know What Stage of Perimenopause They’re In · read 27 Dec 2026 · rows P2C-0289
@@ -1647,7 +1650,7 @@ Each entry: URL · platform · date read. Bank rows share a number when they sha
 - [S141] https://www.youtube.com/watch?v=ReH0Ep21HQU&lc=Ugx5Yg5P5aTZaxyJ2rF4AaABAg · youtube: Dr. Shereene Idriss | video: HRT & Perimenopause in Your 40s: When to Start, What to Take & What Matters | Dr. Idriss · read 27 Dec 2026 · rows P2C-0302
 - [S142] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1366354612039755/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0054
 - [S143] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE2MDM0MDQ3OQ2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0387
-- [S144] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1324144899594060/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0140
+- [S144] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1324144899594060/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0140, P2C-0035
 - [S145] https://www.target.com/p/-/A-94921534 · Target.com · read 27 Dec 2026 · rows B2-0764
 - [S146] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1330577068950843/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0121
 - [S147] https://www.facebook.com/groups/2079000062644112/posts/2268535710357212/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0058, P2C-0059
@@ -1658,7 +1661,7 @@ Each entry: URL · platform · date read. Bank rows share a number when they sha
 - [S152] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1173242298017655/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0162
 - [S153] https://www.welleco.com/products/the-super-elixir-three-month-pack · welleco.com (Okendo on-site reviews) · read 27 Dec 2026 · rows B2-0188
 - [S154] https://www.youtube.com/watch?v=zefi3N2Wy6Y&lc=UgyZw6B0IuvEoaR8jU94AaABAg · youtube: Kari Anne Wright | video: Overwhelming fatigue in midlife. Perimenopause fatigue. Perimenopause symptoms. · read 27 Dec 2026 · rows P2C-0244
-- [S155] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/997249168950303/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0038, P2C-0039
+- [S155] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/997249168950303/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0038, P2C-0039, P2C-0152
 - [S156] https://www.youtube.com/watch?v=IjH4ab3GOyE&lc=UgxiaUjwbqzndi6gG7Z4AaABAg · youtube: Barron MD | video: 8 Lesser-Known PERIMENOPAUSE Signs You Need to Know – Doctor Explains · read 27 Dec 2026 · rows P2C-0295
 - [S157] https://www.youtube.com/watch?v=X7uueOGWoOg&lc=UgwvPcu2f5HkYojUBOt4AaABAg&pp=0gcJCUsANpG00pGi · youtube: BeautifulBrwnBabyDol | video: 7 Things No One Told Me About Perimenopause · read 27 Dec 2026 · rows P2C-0213
 - [S158] https://www.youtube.com/watch?v=ordvR1cQwnU&lc=UgyFEq6_ZMcdBmZeI5B4AaABAg · youtube: MenopauseSociety | video: Perimenopause: Signs, Symptoms, and Solutions · read 27 Dec 2026 · rows P2C-0323
@@ -1759,7 +1762,7 @@ Each entry: URL · platform · date read. Bank rows share a number when they sha
 - [S253] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1280738190601398/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0101, P2C-0102
 - [S254] https://www.reddit.com/r/Perimenopause/comments/1p3fkcr/will_i_ever_have_energy_again/ · reddit: r/Perimenopause | thread: Will I ever have energy again? : r/Perimenopause · read 27 Dec 2026 · rows P2C-0498
 - [S255] https://www.reddit.com/r/Menopause/comments/1ey7jia/im_so_so_so_so_tired_all_the_time_has_anyone_find/ · reddit: r/Menopause | thread: I'm so so so so tired. All. The. Time. Has anyone find ... · read 27 Dec 2026 · rows P2C-0433, P2C-0512
-- [S256] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1313172767357940/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0142, P2C-0143
+- [S256] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1313172767357940/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0142
 - [S257] https://www.reddit.com/r/Perimenopause/comments/1sogg81/early_perimenopause_and_ability_to_do_my_job_has/ · reddit: r/Perimenopause | thread: Early Perimenopause and ability to do my job has ... · read 27 Dec 2026 · rows P2C-0485
 - [S258] https://www.youtube.com/watch?v=DUHRe1EnApQ&lc=Ugzn0ONFZNfrkHLcGTJ4AaABAg · youtube: We Talk Menopause | video: What are the signs that perimenopause is ending? · read 27 Dec 2026 · rows P2C-0284
 - [S259] https://www.contemporaryobgyn.net/view/menopausehormonetherapy-dispensing-rose-141-percent-2023-2026 · Contemporary OB/GYN on Sarnak et al., JAMA 2026 · read 27 Dec 2026
@@ -1771,149 +1774,156 @@ Each entry: URL · platform · date read. Bank rows share a number when they sha
 - [S265] https://www.trustpilot.com/reviews/6589a8728954baa4ad4f3200 · Trustpilot · read 27 Dec 2026 · rows B2-0695
 - [S266] https://www.target.com/p/-/A-94919465 · Target.com · read 27 Dec 2026 · rows B2-0765
 - [S267] https://estroven.com/products/menopause-stress-relief-energy-boost · Estroven site (via P2A2-priceladder.md) · read 27 Dec 2026
-- [S268] https://www.facebook.com/groups/319238710027243/posts/1525935522690883/ · facebook group: Black Women-Menopause and Treatments · read 27 Dec 2026 · rows P2C-0040
-- [S269] https://www.youtube.com/watch?v=8NxDQx1-uYE&lc=Ugw8rHp9OsrrRH4AVaR4AaABAg&pp=0gcJCUsANpG00pGi · youtube: Amanda Thebe | video: Menopause and Chronic Fatigue · read 27 Dec 2026 · rows P2C-0170
-- [S270] https://www.youtube.com/watch?v=qItbqVq5SAc&lc=UgwSh87sGfVW_hKCN6B4AaABAg · youtube: Heather Hirsch MD, MS, MSCP | video: Brain Fog in Perimenopause and What You Can Do To Improve It. · read 27 Dec 2026 · rows P2C-0239
-- [S271] https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgycOY8QyGvivYK9yD54AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · read 27 Dec 2026 · rows P2C-0274
-- [S272] https://www.youtube.com/watch?v=VWWHM9R66Jo&lc=UgxRGQapeueLOlgSREl4AaABAg · youtube: We Talk Menopause | video: How do you stop fatigue during perimenopause? · read 27 Dec 2026 · rows P2C-0209
-- [S273] https://www.youtube.com/watch?v=24V352fnFog&lc=UgxH4AK9gNdyqCGwG4J4AaABAg · youtube: Dr. Susan Hardwick-Smith | video: All About Perimenopause: Signs, Symptoms & Treatment | Empowering Midlife Wellness · read 27 Dec 2026 · rows P2C-0257
-- [S274] https://www.dcurbanmom.com/jforum/posts/list/1333683.page#32453385 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Has progesterone caused extreme fatigue? · read 27 Dec 2026 · rows P2C-0402
-- [S275] https://www.dcurbanmom.com/jforum/posts/list/1342072.page#32790602 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Nausea and fatigue despite HRT · read 27 Dec 2026 · rows P2C-0414
-- [S276] https://www.dcurbanmom.com/jforum/posts/list/1333683.page · DC Urban Moms forum thread · read 27 Dec 2026
-- [S277] https://vajenda.substack.com/p/menopause-iron-and-cognition/comment/187302035 · substack comments: The Vajenda | post: Menopause, Iron, and Cognition · read 27 Dec 2026 · rows P2C-0553
-- [S278] https://www.reddit.com/r/Perimenopause/comments/1y9k0g6/next_level_fatigue/ · reddit: r/Perimenopause | thread: Next level fatigue : r/Perimenopause · read 27 Dec 2026 · rows P2C-0495
-- [S279] https://vajenda.substack.com/p/running-on-empty-the-hidden-impact/comment/116850075 · substack comments: The Vajenda | post: Running on Empty: The Hidden Impact of Iron Deficiency in Perimenopausal Women · read 27 Dec 2026 · rows P2C-0562
-- [S280] https://vajenda.substack.com/p/menopause-iron-and-cognition/comment/187576629 · substack comments: The Vajenda | post: Menopause, Iron, and Cognition · read 27 Dec 2026 · rows P2C-0555
-- [S281] https://www.amazon.com/s?k=iron+supplement+for+women · Amazon search page (via P2A2-priceladder.md) · read 27 Dec 2026
-- [S282] https://www.dcurbanmom.com/jforum/posts/list/1310310.page#31500824 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Tests are good, am I in perimenopause? · read 27 Dec 2026 · rows P2C-0381
-- [S283] https://www.youtube.com/watch?v=ReH0Ep21HQU&lc=Ugz8NH1J46dQyluKSJ54AaABAg · youtube: Dr. Shereene Idriss | video: HRT & Perimenopause in Your 40s: When to Start, What to Take & What Matters | Dr. Idriss · read 27 Dec 2026 · rows P2C-0305
-- [S284] https://vajenda.substack.com/p/hormone-therapy-and-perimenopause/comment/17267747 · substack comments: The Vajenda | post: Hormone Therapy and Perimenopause: Do I need Progesterone if I'm Still Having a Period? · read 27 Dec 2026 · rows P2C-0558
-- [S285] https://www.youtube.com/watch?v=24V352fnFog&lc=Ugx9Wz5Vmfj3-dsTpF54AaABAg · youtube: Dr. Susan Hardwick-Smith | video: All About Perimenopause: Signs, Symptoms & Treatment | Empowering Midlife Wellness · read 27 Dec 2026 · rows P2C-0258
-- [S286] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1109910627684156/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0024
-- [S287] https://www.reddit.com/r/Perimenopause/comments/1v3y632/hrt_and_still_so_exhausted/ · reddit: r/Perimenopause | thread: HRT and still so exhausted : r/Perimenopause · read 27 Dec 2026 · rows P2C-0497, P2C-0515
-- [S288] https://www.facebook.com/groups/1405682240649555/posts/1635138894370554/ · facebook group: Wonder Women Worldwide Only PUBLIC Group (inspired by WDNC Movement) · read 27 Dec 2026 · rows P2C-0129
-- [S289] https://www.reddit.com/r/Perimenopause/comments/1hdixvn/fatigue_what_works_for_you/ · reddit: r/Perimenopause | thread: Fatigue. What works for you? : r/Perimenopause · read 27 Dec 2026 · rows P2C-0521
-- [S290] https://www.dcurbanmom.com/jforum/posts/list/1224868.page#28244974 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: I feel tired all the time · read 27 Dec 2026 · rows P2C-0423
-- [S291] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1462946292380586/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0145, P2C-0144
-- [S292] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1160098395998712/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0082
-- [S293] https://www.dcurbanmom.com/jforum/posts/list/1333683.page#32574499 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Has progesterone caused extreme fatigue? · read 27 Dec 2026 · rows P2C-0411
-- [S294] https://www.dcurbanmom.com/jforum/posts/list/1202034.page#30572640 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Perimenopause and lack of sleep · read 27 Dec 2026 · rows P2C-0422
-- [S295] https://www.amazon.com/s?k=magnesium+glycinate · Amazon search page (via P2A2-priceladder.md) · read 27 Dec 2026
-- [S296] https://www.facebook.com/groups/2079000062644112/posts/2184668365410614/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0159
-- [S297] https://www.reddit.com/r/Perimenopause/comments/1t4uzgj/testosterone/ · reddit: r/Perimenopause | thread: Testosterone : r/Perimenopause · read 27 Dec 2026 · rows P2C-0509
-- [S298] https://www.reddit.com/r/Perimenopause/comments/1s5l87s/constant_fatigue/ · reddit: r/Perimenopause | thread: Constant fatigue : r/Perimenopause · read 27 Dec 2026 · rows P2C-0466
-- [S299] https://www.reddit.com/r/Menopause/comments/1rylww0/beef_b12_i_am_exhausted/ · reddit: r/Menopause | thread: Beef? B12? I am exhausted! : r/Menopause · read 27 Dec 2026 · rows P2C-0501
-- [S300] https://www.reddit.com/r/Menopause/comments/17vzwqk/exhausted_all_the_time/ · reddit: r/Menopause | thread: Exhausted all the time : r/Menopause · read 27 Dec 2026 · rows P2C-0516
-- [S301] https://www.facebook.com/groups/2079000062644112/posts/2385998621944253/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0150
-- [S302] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1MzE0Mjg3MA2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0414
-- [S303] https://www.trustpilot.com/reviews/692f2ed0bcf378efbda8fa39 · Trustpilot · read 27 Dec 2026 · rows B2-0709
-- [S304] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0MDI3Njk2NQ2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0535
-- [S305] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1MTY5NjAwNg2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0435
-- [S306] https://www.youtube.com/watch?v=KQxiYU1y2AI&lc=Ugwv1fPCVcXJzxFw89l4AaABAg · youtube: Kari Anne Wright | video: Perimenopausal and feel like you're dying? You're not alone! The true impact of menopause. · read 27 Dec 2026 · rows P2C-0196
-- [S307] https://vajenda.substack.com/p/new-research-on-fatigue-and-heavy/comment/100861734 · substack comments: The Vajenda | post: New Research on Fatigue and Heavy Bleeding in Perimenopause · read 27 Dec 2026 · rows P2C-0560
-- [S308] https://www.facebook.com/groups/1042448020420687/posts/1483202286345256/ · facebook group: Unmasking AuDHD Her · read 27 Dec 2026 · rows P2C-0030
-- [S309] https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgzZNR70w-qpZxC8Ggd4AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · read 27 Dec 2026 · rows P2C-0276
-- [S310] https://www.youtube.com/watch?v=4BkyYiCvei4&lc=UgxDICLFSe0YR3l2SZp4AaABAg · youtube: Dr. Carrie Jones | video: 11 Signs of Early & Late Perimenopause You Need To Know! · read 27 Dec 2026 · rows P2C-0260
-- [S311] https://www.reddit.com/r/Perimenopause/comments/1tdisi8/how_much_has_hrt_helped_your_exhaustionlack_of/ · reddit: r/Perimenopause | thread: How much has HRT helped your exhaustion/lack of ... · read 27 Dec 2026 · rows P2C-0490
-- [S312] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1441150341226848/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0027
-- [S313] https://www.youtube.com/watch?v=8NxDQx1-uYE&lc=UgyMgBGBKQGi0flKbvZ4AaABAg · youtube: Amanda Thebe | video: Menopause and Chronic Fatigue · read 27 Dec 2026 · rows P2C-0167
-- [S314] https://www.youtube.com/watch?v=y0JbbC8Rb7I&lc=Ugz0FyvE5rJZfS79tm14AaABAg · youtube: BeautifulBrwnBabyDol | video: 9 Silent Perimenopause Symptoms EVERYONE Ignores | My Experience + Midi Health · read 27 Dec 2026 · rows P2C-0335
-- [S315] https://www.dcurbanmom.com/jforum/posts/list/1224868.page#28444086 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: I feel tired all the time · read 27 Dec 2026 · rows P2C-0368
-- [S316] https://www.reddit.com/r/adhdwomen/comments/1shrsxt/anyone_else_going_through_perimenopause_and/ · reddit: r/adhdwomen | thread: Anyone else going through perimenopause and having ... · read 27 Dec 2026 · rows P2C-0484
-- [S317] https://www.dcurbanmom.com/jforum/posts/list/1263269.page#29700650 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Insomnia: what has helped? · read 27 Dec 2026 · rows P2C-0420
-- [S318] https://www.dcurbanmom.com/jforum/posts/list/1333683.page#32539021 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Has progesterone caused extreme fatigue? · read 27 Dec 2026 · rows P2C-0409
-- [S319] https://www.reddit.com/r/AskWomenOver30/comments/1ebeolw/how_do_you_feel_less_tired_all_the_time_is_this/ · reddit: r/AskWomenOver30 | thread: How do you feel less tired ALL the time? Is this ... · read 27 Dec 2026 · rows P2C-0447
-- [S320] https://www.youtube.com/watch?v=8NxDQx1-uYE&lc=UgxMVhS1gvOP_Ii6c8F4AaABAg · youtube: Amanda Thebe | video: Menopause and Chronic Fatigue · read 27 Dec 2026 · rows P2C-0168
-- [S321] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1339539151387968/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0110
-- [S322] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1246918280650056/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0136
-- [S323] https://www.youtube.com/watch?v=Ifd6_BzLTh8&lc=UgwQhkgYZV5JjrX0quh4AaABAg · youtube: Sister's Keeper | video: Nobody Warns Women About THIS. My Story: 45 Menopause Symptoms #mentalhealth #LifeAfter45 · read 27 Dec 2026 · rows P2C-0177
-- [S324] https://www.youtube.com/watch?v=VWWHM9R66Jo&lc=UgymlgSCtanYjjWMkLx4AaABAg · youtube: We Talk Menopause | video: How do you stop fatigue during perimenopause? · read 27 Dec 2026 · rows P2C-0210
-- [S325] https://www.youtube.com/watch?v=XXGlGbe4T8s&lc=UgwLeGXgLyHIW8VbVGZ4AaABAg · youtube: Heather Hirsch MD, MS, MSCP | video: Perimenopause and Brain Fog: What’s Actually Happening to Your Brain · read 27 Dec 2026 · rows P2C-0215
-- [S326] https://www.youtube.com/watch?v=iuGCRxJ1jgc&lc=UgzqU5nvs4FFp9WIAJh4AaABAg · youtube: Kari Anne Wright | video: Crashing fatigue in menopause. Perimenopause/menopause fatigue. · read 27 Dec 2026 · rows P2C-0235
-- [S327] https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgwU28uqMIeS0cDkNs94AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · read 27 Dec 2026 · rows P2C-0271
-- [S328] https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgyO6IhTxvgjTFRxS914AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · read 27 Dec 2026 · rows P2C-0275
-- [S329] https://www.youtube.com/watch?v=ReH0Ep21HQU&lc=UgwDiNkcImArlWq9CNd4AaABAg · youtube: Dr. Shereene Idriss | video: HRT & Perimenopause in Your 40s: When to Start, What to Take & What Matters | Dr. Idriss · read 27 Dec 2026 · rows P2C-0313
-- [S330] https://www.dcurbanmom.com/jforum/posts/list/1333683.page#32537298 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Has progesterone caused extreme fatigue? · read 27 Dec 2026 · rows P2C-0408
-- [S331] https://www.reddit.com/r/Perimenopause/comments/1lo9vfq/what_does_your_fatigue_feel_like/ · reddit: r/Perimenopause | thread: What does your fatigue feel like? : r/Perimenopause · read 27 Dec 2026 · rows P2C-0436
-- [S332] https://www.reddit.com/r/Perimenopause/comments/1smhlck/working_fulltime_when_exhaustedfeeling_bad/ · reddit: r/Perimenopause | thread: working full-time when exhausted/feeling bad · read 27 Dec 2026 · rows P2C-0450
-- [S333] https://www.reddit.com/r/Perimenopause/comments/1sylul6/tired_of_being_tired/ · reddit: r/Perimenopause | thread: Tired of being tired : r/Perimenopause · read 27 Dec 2026 · rows P2C-0453
-- [S334] https://www.reddit.com/r/Perimenopause/comments/1ti7e63/tired_of_no_energy/ · reddit: r/Perimenopause | thread: Tired of NO Energy : r/Perimenopause · read 27 Dec 2026 · rows P2C-0454
-- [S335] https://www.reddit.com/r/Perimenopause/comments/1nb3fx1/tired/ · reddit: r/Perimenopause | thread: Tired : r/Perimenopause · read 27 Dec 2026 · rows P2C-0455
-- [S336] https://www.reddit.com/r/Perimenopause/comments/1xcie7f/has_perimenopause_seriously_affected_your_ability/ · reddit: r/Perimenopause | thread: Has perimenopause seriously affected your ability to ... · read 27 Dec 2026 · rows P2C-0456, P2C-0538
-- [S337] https://www.reddit.com/r/Perimenopause/comments/1oeitzs/low_motivationexhaustion/ · reddit: r/Perimenopause | thread: Low motivation/exhaustion : r/Perimenopause · read 27 Dec 2026 · rows P2C-0458
-- [S338] https://www.reddit.com/r/Perimenopause/comments/1meqcym/tired/ · reddit: r/Perimenopause | thread: Tired : r/Perimenopause · read 27 Dec 2026 · rows P2C-0460
-- [S339] https://www.reddit.com/r/Menopause/comments/18hkyhg/do_you_find_that_brain_fog_and_fatigue_vary_from/ · reddit: r/Menopause | thread: Do you find that brain fog and fatigue vary from day to day? · read 27 Dec 2026 · rows P2C-0476
-- [S340] https://www.reddit.com/r/Perimenopause/comments/1vmzvhh/exhausted_all_of_the_time_not_sure_if_i_should_be/ · reddit: r/Perimenopause | thread: Exhausted all of the time, not sure if I should be a mom. ... · read 27 Dec 2026 · rows P2C-0528
-- [S341] https://www.goodreads.com/book/show/177192239-the-menopause-brain · goodreads: The Menopause Brain: New Science Empowers Women to Navigate the Pivotal Transition with Knowledge and Confidence · read 27 Dec 2026 · rows P2C-0567
-- [S342] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1226200656055152/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0043
-- [S343] https://www.olly.com/products/balanced-perimeno · olly.com (Bazaarvoice on-site reviews) · read 27 Dec 2026 · rows B2-0638
-- [S344] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1NjQ3OTAyOQ2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0393
-- [S345] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0MjU2NDM4Nw2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0525
-- [S346] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0NzA1NTUyMg2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0491
-- [S347] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0MjU4MzA2MA2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0524
-- [S348] https://www.trustpilot.com/reviews/67a49f37bf7e7c6fc61beff6 · Trustpilot · read 27 Dec 2026 · rows B2-0757
-- [S349] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1MDMyMjQzMA2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0447
-- [S350] https://www.facebook.com/groups/2079000062644112/posts/2178038299406954/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0112
-- [S351] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1523250723016809/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0141
-- [S352] https://www.dcurbanmom.com/jforum/posts/list/1265175.page#32552247 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: 41 and want to get myself ready for peri · read 27 Dec 2026 · rows P2C-0373
-- [S353] https://www.facebook.com/groups/2079000062644112/posts/2237374050140045/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0065
-- [S354] https://www.youtube.com/watch?v=YdZWbSYBBMQ&lc=UgxGM8tO0oKMCm15IFR4AaABAg · youtube: Jennifer Roelands, MD Perimenopause, Longevity | video: 7 Perimenopause Symptoms No One Warns You About · read 27 Dec 2026 · rows P2C-0220
-- [S355] https://www.dcurbanmom.com/jforum/posts/list/1224868.page#28244462 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: I feel tired all the time · read 27 Dec 2026 · rows P2C-0416
-- [S356] https://www.trustpilot.com/reviews/6a631f721d7cbf74d6aa3a51 · Trustpilot · read 27 Dec 2026 · rows B2-0698
-- [S357] https://www.reddit.com/r/Perimenopause/comments/1gegtut/what_is_your_after_work_life_like_what_do_you/ · reddit: r/Perimenopause | thread: What is your after work life like? What do you accomplish ... · read 27 Dec 2026 · rows P2C-0531
-- [S358] https://www.reddit.com/r/Perimenopause/comments/1f6ce9s/fatigue_supplements/ · reddit: r/Perimenopause | thread: Fatigue & supplements : r/Perimenopause · read 27 Dec 2026 · rows P2C-0513
-- [S359] https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgwAaf7TBS1pQzFvQFJ4AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · read 27 Dec 2026 · rows P2C-0278
-- [S360] https://www.reddit.com/r/Perimenopause/comments/1ma5kfk/i_exploded_today_im_furiousand_exhausted/ · reddit: r/Perimenopause | thread: I exploded today. I'm furious—and exhausted. · read 27 Dec 2026 · rows P2C-0533
-- [S361] https://www.youtube.com/watch?v=4BkyYiCvei4&lc=UgzhmOS96_Aerks6-Od4AaABAg · youtube: Dr. Carrie Jones | video: 11 Signs of Early & Late Perimenopause You Need To Know! · read 27 Dec 2026 · rows P2C-0259
-- [S362] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1241217547886796/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0021
-- [S363] research/p2/P2A-ad-log.csv (project file: 650 logged ads from 124 advertisers; columns used here: hook_first_line and mechanism_claimed, the lane's label of what each ad claims) · ad lane log · tallied 27 Dec 2026
-- [S364] https://www.facebook.com/groups/1405682240649555/permalink/1935797814304659/ · Facebook public group post · read 27 Dec 2026
-- [S365] https://www.facebook.com/groups/2079000062644112/posts/2385998621944253/ · Facebook public group post · read 27 Dec 2026
-- [S366] https://www.facebook.com/groups/2079000062644112/posts/2273593803184736/ · Facebook public group post · read 27 Dec 2026
-- [S367] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1417911393550743/ · Facebook public group post · read 27 Dec 2026
-- [S368] https://www.facebook.com/groups/2079000062644112/posts/2209747162902734/ · Facebook public group post · read 27 Dec 2026
-- [S369] https://www.facebook.com/groups/2079000062644112/posts/2353979591812823/ · Facebook public group post · read 27 Dec 2026
-- [S370] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1316510807024136/ · Facebook public group post · read 27 Dec 2026
-- [S371] https://www.facebook.com/groups/2079000062644112/posts/2279705742573542/ · Facebook public group post · read 27 Dec 2026
-- [S372] https://www.facebook.com/groups/2079000062644112/posts/2255183581692425/ · Facebook public group post · read 27 Dec 2026
-- [S373] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1412368164105066/ · Facebook public group post · read 27 Dec 2026
-- [S374] https://www.facebook.com/groups/2079000062644112/posts/2184668365410614/ · Facebook public group post · read 27 Dec 2026
-- [S375] https://www.facebook.com/groups/2079000062644112/posts/2343526392858143/ · Facebook public group post · read 27 Dec 2026
-- [S376] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1280738190601398/ · Facebook public group post · read 27 Dec 2026
-- [S377] https://www.facebook.com/groups/2079000062644112/posts/2294931287717654/ · Facebook public group post · read 27 Dec 2026
-- [S378] https://www.facebook.com/groups/2079000062644112/posts/2168378460372938/ · Facebook public group post · read 27 Dec 2026
-- [S379] https://www.dcurbanmom.com/jforum/posts/list/1283620.page · DC Urban Moms forum thread · read 27 Dec 2026
-- [S380] https://www.dcurbanmom.com/jforum/posts/list/1325041.page · DC Urban Moms forum thread · read 27 Dec 2026
-- [S381] https://www.dcurbanmom.com/jforum/posts/list/1269736.page · DC Urban Moms forum thread · read 27 Dec 2026
-- [S382] https://www.dcurbanmom.com/jforum/posts/list/1331534.page · DC Urban Moms forum thread · read 27 Dec 2026
-- [S383] https://www.dcurbanmom.com/jforum/posts/list/1265175.page · DC Urban Moms forum thread · read 27 Dec 2026
-- [S384] https://www.dcurbanmom.com/jforum/posts/list/1263269.page · DC Urban Moms forum thread · read 27 Dec 2026
-- [S385] https://www.dcurbanmom.com/jforum/posts/list/1297878.page · DC Urban Moms forum thread · read 27 Dec 2026
-- [S386] https://www.dcurbanmom.com/jforum/posts/list/1224868.page · DC Urban Moms forum thread · read 27 Dec 2026
-- [S387] https://www.dcurbanmom.com/jforum/posts/list/1310310.page · DC Urban Moms forum thread · read 27 Dec 2026
-- [S388] https://www.dcurbanmom.com/jforum/posts/list/1295776.page · DC Urban Moms forum thread · read 27 Dec 2026
-- [S389] https://www.dcurbanmom.com/jforum/posts/list/1331704.page · DC Urban Moms forum thread · read 27 Dec 2026
-- [S390] https://www.youtube.com/watch?v=ReFZ__ZeSEQ · YouTube video (Mel Robbins) · read 27 Dec 2026
-- [S391] https://www.youtube.com/watch?v=_GARgwujfUM · YouTube video (Barron MD) · read 27 Dec 2026
-- [S392] https://www.youtube.com/watch?v=Ifd6_BzLTh8 · YouTube video (Sister's Keeper) · read 27 Dec 2026
-- [S393] https://www.youtube.com/watch?v=5BtE73erUnk · YouTube video (Jenn Pike) · read 27 Dec 2026
-- [S394] https://www.youtube.com/watch?v=YdZWbSYBBMQ · YouTube video (Jennifer Roelands, MD) · read 27 Dec 2026
-- [S395] https://www.youtube.com/watch?v=KQxiYU1y2AI · YouTube video (Kari Anne Wright) · read 27 Dec 2026
-- [S396] https://www.youtube.com/watch?v=4BkyYiCvei4 · YouTube video (Dr. Carrie Jones) · read 27 Dec 2026
-- [S397] https://www.youtube.com/watch?v=EJFFZxG2OEM · YouTube video (Jennifer Roelands, MD) · read 27 Dec 2026
-- [S398] https://www.youtube.com/watch?v=ReH0Ep21HQU · YouTube video (Dr. Shereene Idriss) · read 27 Dec 2026
-- [S399] https://www.youtube.com/watch?v=TTIlai-6kD8 · YouTube video (Therapy in a Nutshell) · read 27 Dec 2026
-- [S400] https://www.youtube.com/watch?v=nC1CUs7Hc5A · YouTube video (Marlena Stell) · read 27 Dec 2026
-- [S401] https://www.youtube.com/watch?v=YdZWbSYBBMQ&lc=UgyTJFJI49F9M_to7Ex4AaABAg&pp=0gcJCUsANpG00pGi · youtube: Jennifer Roelands, MD Perimenopause, Longevity | video: 7 Perimenopause Symptoms No One Warns You About · read 27 Dec 2026 · rows P2C-0218
-- [S402] https://www.youtube.com/watch?v=EJFFZxG2OEM&lc=Ugxc6z1MglpXKIVsrqx4AaABAg&pp=0gcJCUsANpG00pGi · youtube: Jennifer Roelands, MD Perimenopause, Longevity | video: 99% of Women Don’t Know What Stage of Perimenopause They’re In · read 27 Dec 2026 · rows P2C-0357
-- [S403] https://www.reddit.com/r/Menopause/comments/1gsqwjg/for_those_that_their_work_performance_has_sunk/ · reddit: r/Menopause | thread: For those that their work performance has sunk due to Peri/ ... · read 27 Dec 2026 · rows P2C-0478
-- [S404] https://www.youtube.com/watch?v=IjH4ab3GOyE&lc=Ugx8vZzIBtXuFOdvAPx4AaABAg · youtube: Barron MD | video: 8 Lesser-Known PERIMENOPAUSE Signs You Need to Know – Doctor Explains · read 27 Dec 2026 · rows P2C-0296
-- [S405] https://www.youtube.com/watch?v=ReH0Ep21HQU&lc=UgxBxjD3ntp6cZZ1QPN4AaABAg · youtube: Dr. Shereene Idriss | video: HRT & Perimenopause in Your 40s: When to Start, What to Take & What Matters | Dr. Idriss · read 27 Dec 2026 · rows P2C-0308
-- [S406] https://www.youtube.com/watch?v=iuGCRxJ1jgc&lc=UgwGSVHFWnbH-5LqVB14AaABAg · youtube: Kari Anne Wright | video: Crashing fatigue in menopause. Perimenopause/menopause fatigue. · read 27 Dec 2026 · rows P2C-0228
-- [S407] https://www.youtube.com/watch?v=c-VrGb3b4rI&lc=UgxJdJ8eZBRyd8e0ymp4AaABAg · youtube: Kari Anne Wright | video: Body & brain drain in menopause & crashing fatigue. · read 27 Dec 2026 · rows P2C-0226
-- [S408] https://connect.mayoclinic.org/discussion/perimenopause-extreme-fatigue/ · connect.mayoclinic.org | thread: Perimenopause - extreme fatigue · read 27 Dec 2026 · rows P2C-0430
-- [S409] https://www.youtube.com/watch?v=Ifd6_BzLTh8&lc=UgxKowoAo1OjRS_4kjZ4AaABAg · youtube: Sister's Keeper | video: Nobody Warns Women About THIS. My Story: 45 Menopause Symptoms #mentalhealth #LifeAfter45 · read 27 Dec 2026 · rows P2C-0179
-- [S410] https://www.youtube.com/watch?v=sC18OREUGPg&lc=UgxGfxcuNkmJJwb045d4AaABAg · youtube: Heather Hirsch MD, MS, MSCP | video: Early Vs. Late Perimenopause. Everything you need to know to determine your stage! · read 27 Dec 2026 · rows P2C-0327
-- [S411] https://www.facebook.com/groups/2079000062644112/posts/2246638562546927/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0010
-- [S412] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1NDY0NDE1Mg2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0402
-- [S413] https://www.trustpilot.com/reviews/69053260a9fd03ed7dffa656 · Trustpilot · read 27 Dec 2026 · rows B2-0689
+- [S268] https://www.reddit.com/r/Perimenopause/comments/1v000br/fatigue_how_to_eatdrinkmove_enough/ · reddit: r/Perimenopause | thread: Fatigue - how to eat/drink/move enough? : r/Perimenopause · read 27 Dec 2026 · rows P2C-0526
+- [S269] https://www.facebook.com/groups/319238710027243/posts/1525935522690883/ · facebook group: Black Women-Menopause and Treatments · read 27 Dec 2026 · rows P2C-0040
+- [S270] https://www.youtube.com/watch?v=8NxDQx1-uYE&lc=Ugw8rHp9OsrrRH4AVaR4AaABAg&pp=0gcJCUsANpG00pGi · youtube: Amanda Thebe | video: Menopause and Chronic Fatigue · read 27 Dec 2026 · rows P2C-0170
+- [S271] https://www.youtube.com/watch?v=qItbqVq5SAc&lc=UgwSh87sGfVW_hKCN6B4AaABAg · youtube: Heather Hirsch MD, MS, MSCP | video: Brain Fog in Perimenopause and What You Can Do To Improve It. · read 27 Dec 2026 · rows P2C-0239
+- [S272] https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgycOY8QyGvivYK9yD54AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · read 27 Dec 2026 · rows P2C-0274
+- [S273] https://www.youtube.com/watch?v=VWWHM9R66Jo&lc=UgxRGQapeueLOlgSREl4AaABAg · youtube: We Talk Menopause | video: How do you stop fatigue during perimenopause? · read 27 Dec 2026 · rows P2C-0209
+- [S274] https://www.youtube.com/watch?v=24V352fnFog&lc=UgxH4AK9gNdyqCGwG4J4AaABAg · youtube: Dr. Susan Hardwick-Smith | video: All About Perimenopause: Signs, Symptoms & Treatment | Empowering Midlife Wellness · read 27 Dec 2026 · rows P2C-0257
+- [S275] https://www.dcurbanmom.com/jforum/posts/list/1333683.page#32453385 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Has progesterone caused extreme fatigue? · read 27 Dec 2026 · rows P2C-0402
+- [S276] https://www.dcurbanmom.com/jforum/posts/list/1342072.page#32790602 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Nausea and fatigue despite HRT · read 27 Dec 2026 · rows P2C-0414
+- [S277] https://www.dcurbanmom.com/jforum/posts/list/1333683.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S278] https://vajenda.substack.com/p/menopause-iron-and-cognition/comment/187302035 · substack comments: The Vajenda | post: Menopause, Iron, and Cognition · read 27 Dec 2026 · rows P2C-0553
+- [S279] https://www.reddit.com/r/Perimenopause/comments/1y9k0g6/next_level_fatigue/ · reddit: r/Perimenopause | thread: Next level fatigue : r/Perimenopause · read 27 Dec 2026 · rows P2C-0495
+- [S280] https://vajenda.substack.com/p/running-on-empty-the-hidden-impact/comment/116850075 · substack comments: The Vajenda | post: Running on Empty: The Hidden Impact of Iron Deficiency in Perimenopausal Women · read 27 Dec 2026 · rows P2C-0562
+- [S281] https://vajenda.substack.com/p/menopause-iron-and-cognition/comment/187576629 · substack comments: The Vajenda | post: Menopause, Iron, and Cognition · read 27 Dec 2026 · rows P2C-0555
+- [S282] https://www.amazon.com/s?k=iron+supplement+for+women · Amazon search page (via P2A2-priceladder.md) · read 27 Dec 2026
+- [S283] https://www.dcurbanmom.com/jforum/posts/list/1310310.page#31500824 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Tests are good, am I in perimenopause? · read 27 Dec 2026 · rows P2C-0381
+- [S284] https://www.youtube.com/watch?v=ReH0Ep21HQU&lc=Ugz8NH1J46dQyluKSJ54AaABAg · youtube: Dr. Shereene Idriss | video: HRT & Perimenopause in Your 40s: When to Start, What to Take & What Matters | Dr. Idriss · read 27 Dec 2026 · rows P2C-0305
+- [S285] https://vajenda.substack.com/p/hormone-therapy-and-perimenopause/comment/17267747 · substack comments: The Vajenda | post: Hormone Therapy and Perimenopause: Do I need Progesterone if I'm Still Having a Period? · read 27 Dec 2026 · rows P2C-0558
+- [S286] https://www.youtube.com/watch?v=24V352fnFog&lc=Ugx9Wz5Vmfj3-dsTpF54AaABAg · youtube: Dr. Susan Hardwick-Smith | video: All About Perimenopause: Signs, Symptoms & Treatment | Empowering Midlife Wellness · read 27 Dec 2026 · rows P2C-0258
+- [S287] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1109910627684156/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0024
+- [S288] https://www.reddit.com/r/Perimenopause/comments/1v3y632/hrt_and_still_so_exhausted/ · reddit: r/Perimenopause | thread: HRT and still so exhausted : r/Perimenopause · read 27 Dec 2026 · rows P2C-0497
+- [S289] https://www.facebook.com/groups/1405682240649555/posts/1635138894370554/ · facebook group: Wonder Women Worldwide Only PUBLIC Group (inspired by WDNC Movement) · read 27 Dec 2026 · rows P2C-0129
+- [S290] https://www.reddit.com/r/Perimenopause/comments/1hdixvn/fatigue_what_works_for_you/ · reddit: r/Perimenopause | thread: Fatigue. What works for you? : r/Perimenopause · read 27 Dec 2026 · rows P2C-0521
+- [S291] https://www.dcurbanmom.com/jforum/posts/list/1224868.page#28244974 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: I feel tired all the time · read 27 Dec 2026 · rows P2C-0423
+- [S292] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1462946292380586/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0145, P2C-0144
+- [S293] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1160098395998712/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0082
+- [S294] https://www.dcurbanmom.com/jforum/posts/list/1333683.page#32574499 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Has progesterone caused extreme fatigue? · read 27 Dec 2026 · rows P2C-0411
+- [S295] https://www.dcurbanmom.com/jforum/posts/list/1202034.page#30572640 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Perimenopause and lack of sleep · read 27 Dec 2026 · rows P2C-0422
+- [S296] https://www.amazon.com/s?k=magnesium+glycinate · Amazon search page (via P2A2-priceladder.md) · read 27 Dec 2026
+- [S297] https://www.facebook.com/groups/2079000062644112/posts/2184668365410614/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0159
+- [S298] https://www.reddit.com/r/Perimenopause/comments/1t4uzgj/testosterone/ · reddit: r/Perimenopause | thread: Testosterone : r/Perimenopause · read 27 Dec 2026 · rows P2C-0509
+- [S299] https://www.reddit.com/r/Perimenopause/comments/1s5l87s/constant_fatigue/ · reddit: r/Perimenopause | thread: Constant fatigue : r/Perimenopause · read 27 Dec 2026 · rows P2C-0466
+- [S300] https://www.reddit.com/r/Menopause/comments/1rylww0/beef_b12_i_am_exhausted/ · reddit: r/Menopause | thread: Beef? B12? I am exhausted! : r/Menopause · read 27 Dec 2026 · rows P2C-0501
+- [S301] https://www.reddit.com/r/Menopause/comments/17vzwqk/exhausted_all_the_time/ · reddit: r/Menopause | thread: Exhausted all the time : r/Menopause · read 27 Dec 2026 · rows P2C-0516
+- [S302] https://www.facebook.com/groups/2079000062644112/posts/2385998621944253/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0150
+- [S303] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1MzE0Mjg3MA2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0414
+- [S304] https://www.trustpilot.com/reviews/692f2ed0bcf378efbda8fa39 · Trustpilot · read 27 Dec 2026 · rows B2-0709
+- [S305] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0MDI3Njk2NQ2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0535
+- [S306] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1MTY5NjAwNg2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0435
+- [S307] https://www.youtube.com/watch?v=KQxiYU1y2AI&lc=Ugwv1fPCVcXJzxFw89l4AaABAg · youtube: Kari Anne Wright | video: Perimenopausal and feel like you're dying? You're not alone! The true impact of menopause. · read 27 Dec 2026 · rows P2C-0196
+- [S308] https://vajenda.substack.com/p/new-research-on-fatigue-and-heavy/comment/100861734 · substack comments: The Vajenda | post: New Research on Fatigue and Heavy Bleeding in Perimenopause · read 27 Dec 2026 · rows P2C-0560
+- [S309] https://www.facebook.com/groups/1042448020420687/posts/1483202286345256/ · facebook group: Unmasking AuDHD Her · read 27 Dec 2026 · rows P2C-0030
+- [S310] https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgzZNR70w-qpZxC8Ggd4AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · read 27 Dec 2026 · rows P2C-0276
+- [S311] https://www.youtube.com/watch?v=4BkyYiCvei4&lc=UgxDICLFSe0YR3l2SZp4AaABAg · youtube: Dr. Carrie Jones | video: 11 Signs of Early & Late Perimenopause You Need To Know! · read 27 Dec 2026 · rows P2C-0260
+- [S312] https://www.reddit.com/r/Perimenopause/comments/1tdisi8/how_much_has_hrt_helped_your_exhaustionlack_of/ · reddit: r/Perimenopause | thread: How much has HRT helped your exhaustion/lack of ... · read 27 Dec 2026 · rows P2C-0490
+- [S313] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1441150341226848/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0027
+- [S314] https://www.youtube.com/watch?v=8NxDQx1-uYE&lc=UgyMgBGBKQGi0flKbvZ4AaABAg · youtube: Amanda Thebe | video: Menopause and Chronic Fatigue · read 27 Dec 2026 · rows P2C-0167
+- [S315] https://www.youtube.com/watch?v=y0JbbC8Rb7I&lc=Ugz0FyvE5rJZfS79tm14AaABAg · youtube: BeautifulBrwnBabyDol | video: 9 Silent Perimenopause Symptoms EVERYONE Ignores | My Experience + Midi Health · read 27 Dec 2026 · rows P2C-0335
+- [S316] https://www.dcurbanmom.com/jforum/posts/list/1224868.page#28444086 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: I feel tired all the time · read 27 Dec 2026 · rows P2C-0368
+- [S317] https://www.reddit.com/r/adhdwomen/comments/1shrsxt/anyone_else_going_through_perimenopause_and/ · reddit: r/adhdwomen | thread: Anyone else going through perimenopause and having ... · read 27 Dec 2026 · rows P2C-0484
+- [S318] https://www.dcurbanmom.com/jforum/posts/list/1263269.page#29700650 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Insomnia: what has helped? · read 27 Dec 2026 · rows P2C-0420
+- [S319] https://www.youtube.com/watch?v=9_YZhDSnK7I&lc=UgxDLpB2e80cZZITb_F4AaABAg · youtube: ADHD Love  | video: PERIMENOPAUSE DIARIES: My first symptoms, HRT journey, and what I wish I knew sooner · read 27 Dec 2026 · rows P2C-0341
+- [S320] https://www.dcurbanmom.com/jforum/posts/list/1224868.page#28420711 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: I feel tired all the time · read 27 Dec 2026 · rows P2C-0419
+- [S321] https://www.reddit.com/r/Menopause/comments/1chm3sk/exhaustion/ · reddit: r/Menopause | thread: Exhaustion : r/Menopause · read 27 Dec 2026 · rows P2C-0518
+- [S322] https://www.reddit.com/r/Perimenopause/comments/1yqg5y5/the_holidays_make_me_realize_how_far_ive_fallen/ · reddit: r/Perimenopause | thread: The holidays make me realize how far I've fallen · read 27 Dec 2026 · rows P2C-0545
+- [S323] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1339539151387968/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0110
+- [S324] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1246918280650056/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0136
+- [S325] https://www.youtube.com/watch?v=8NxDQx1-uYE&lc=UgxMVhS1gvOP_Ii6c8F4AaABAg · youtube: Amanda Thebe | video: Menopause and Chronic Fatigue · read 27 Dec 2026 · rows P2C-0168
+- [S326] https://www.youtube.com/watch?v=Ifd6_BzLTh8&lc=UgwQhkgYZV5JjrX0quh4AaABAg · youtube: Sister's Keeper | video: Nobody Warns Women About THIS. My Story: 45 Menopause Symptoms #mentalhealth #LifeAfter45 · read 27 Dec 2026 · rows P2C-0177
+- [S327] https://www.youtube.com/watch?v=VWWHM9R66Jo&lc=UgymlgSCtanYjjWMkLx4AaABAg · youtube: We Talk Menopause | video: How do you stop fatigue during perimenopause? · read 27 Dec 2026 · rows P2C-0210
+- [S328] https://www.youtube.com/watch?v=XXGlGbe4T8s&lc=UgwLeGXgLyHIW8VbVGZ4AaABAg · youtube: Heather Hirsch MD, MS, MSCP | video: Perimenopause and Brain Fog: What’s Actually Happening to Your Brain · read 27 Dec 2026 · rows P2C-0215
+- [S329] https://www.youtube.com/watch?v=iuGCRxJ1jgc&lc=UgzqU5nvs4FFp9WIAJh4AaABAg · youtube: Kari Anne Wright | video: Crashing fatigue in menopause. Perimenopause/menopause fatigue. · read 27 Dec 2026 · rows P2C-0235
+- [S330] https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgwU28uqMIeS0cDkNs94AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · read 27 Dec 2026 · rows P2C-0271
+- [S331] https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgyO6IhTxvgjTFRxS914AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · read 27 Dec 2026 · rows P2C-0275
+- [S332] https://www.youtube.com/watch?v=ReH0Ep21HQU&lc=UgwDiNkcImArlWq9CNd4AaABAg · youtube: Dr. Shereene Idriss | video: HRT & Perimenopause in Your 40s: When to Start, What to Take & What Matters | Dr. Idriss · read 27 Dec 2026 · rows P2C-0313
+- [S333] https://www.dcurbanmom.com/jforum/posts/list/1333683.page#32537298 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Has progesterone caused extreme fatigue? · read 27 Dec 2026 · rows P2C-0408
+- [S334] https://www.reddit.com/r/Perimenopause/comments/1lo9vfq/what_does_your_fatigue_feel_like/ · reddit: r/Perimenopause | thread: What does your fatigue feel like? : r/Perimenopause · read 27 Dec 2026 · rows P2C-0436
+- [S335] https://www.reddit.com/r/Perimenopause/comments/1smhlck/working_fulltime_when_exhaustedfeeling_bad/ · reddit: r/Perimenopause | thread: working full-time when exhausted/feeling bad · read 27 Dec 2026 · rows P2C-0450
+- [S336] https://www.reddit.com/r/Perimenopause/comments/1sylul6/tired_of_being_tired/ · reddit: r/Perimenopause | thread: Tired of being tired : r/Perimenopause · read 27 Dec 2026 · rows P2C-0453
+- [S337] https://www.reddit.com/r/Perimenopause/comments/1ti7e63/tired_of_no_energy/ · reddit: r/Perimenopause | thread: Tired of NO Energy : r/Perimenopause · read 27 Dec 2026 · rows P2C-0454
+- [S338] https://www.reddit.com/r/Perimenopause/comments/1nb3fx1/tired/ · reddit: r/Perimenopause | thread: Tired : r/Perimenopause · read 27 Dec 2026 · rows P2C-0455
+- [S339] https://www.reddit.com/r/Perimenopause/comments/1xcie7f/has_perimenopause_seriously_affected_your_ability/ · reddit: r/Perimenopause | thread: Has perimenopause seriously affected your ability to ... · read 27 Dec 2026 · rows P2C-0456, P2C-0538
+- [S340] https://www.reddit.com/r/Perimenopause/comments/1oeitzs/low_motivationexhaustion/ · reddit: r/Perimenopause | thread: Low motivation/exhaustion : r/Perimenopause · read 27 Dec 2026 · rows P2C-0458
+- [S341] https://www.reddit.com/r/Perimenopause/comments/1meqcym/tired/ · reddit: r/Perimenopause | thread: Tired : r/Perimenopause · read 27 Dec 2026 · rows P2C-0460
+- [S342] https://www.reddit.com/r/Menopause/comments/18hkyhg/do_you_find_that_brain_fog_and_fatigue_vary_from/ · reddit: r/Menopause | thread: Do you find that brain fog and fatigue vary from day to day? · read 27 Dec 2026 · rows P2C-0476
+- [S343] https://www.reddit.com/r/Perimenopause/comments/1vmzvhh/exhausted_all_of_the_time_not_sure_if_i_should_be/ · reddit: r/Perimenopause | thread: Exhausted all of the time, not sure if I should be a mom. ... · read 27 Dec 2026 · rows P2C-0528
+- [S344] https://www.goodreads.com/book/show/177192239-the-menopause-brain · goodreads: The Menopause Brain: New Science Empowers Women to Navigate the Pivotal Transition with Knowledge and Confidence · read 27 Dec 2026 · rows P2C-0567
+- [S345] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1226200656055152/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0043
+- [S346] https://www.olly.com/products/balanced-perimeno · olly.com (Bazaarvoice on-site reviews) · read 27 Dec 2026 · rows B2-0638
+- [S347] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1NjQ3OTAyOQ2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0393
+- [S348] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0MjU2NDM4Nw2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0525
+- [S349] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0NzA1NTUyMg2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0491
+- [S350] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0MjU4MzA2MA2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0524
+- [S351] https://www.trustpilot.com/reviews/67a49f37bf7e7c6fc61beff6 · Trustpilot · read 27 Dec 2026 · rows B2-0757
+- [S352] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1MDMyMjQzMA2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0447
+- [S353] https://www.facebook.com/groups/2079000062644112/posts/2178038299406954/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0112
+- [S354] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1523250723016809/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0141
+- [S355] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1241217547886796/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0076
+- [S356] https://www.dcurbanmom.com/jforum/posts/list/1265175.page#32552247 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: 41 and want to get myself ready for peri · read 27 Dec 2026 · rows P2C-0373
+- [S357] https://www.facebook.com/groups/2079000062644112/posts/2237374050140045/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0065
+- [S358] https://www.reddit.com/r/Menopause/comments/1dyb8td/learning_to_accept_my_tremendous_fatigue/ · reddit: r/Menopause | thread: Learning to accept my tremendous fatigue : r/Menopause · read 27 Dec 2026 · rows P2C-0524
+- [S359] https://www.dcurbanmom.com/jforum/posts/list/1331534.page#32366349 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Has peri/menopause been debilitating in any way for you ? · read 27 Dec 2026 · rows P2C-0394
+- [S360] https://www.reddit.com/r/Perimenopause/comments/1x479mo/did_it_happen_over_night/ · reddit: r/Perimenopause | thread: Did it happen over night? : r/Perimenopause · read 27 Dec 2026 · rows P2C-0481
+- [S361] https://www.youtube.com/watch?v=SVLNiL9SexU&lc=UgwewWDgIvHotj9X_Lh4AaABAg · youtube: Herstasis Health Foundation | video: My Perimenopause Story: How Anxiety and Depression Turned My Life Upside Down. · read 27 Dec 2026 · rows P2C-0249
+- [S362] https://www.trustpilot.com/reviews/6a631f721d7cbf74d6aa3a51 · Trustpilot · read 27 Dec 2026 · rows B2-0698
+- [S363] https://www.youtube.com/watch?v=YdZWbSYBBMQ&lc=UgxGM8tO0oKMCm15IFR4AaABAg · youtube: Jennifer Roelands, MD Perimenopause, Longevity | video: 7 Perimenopause Symptoms No One Warns You About · read 27 Dec 2026 · rows P2C-0220
+- [S364] https://www.youtube.com/watch?v=KHFp-CwfV2s&lc=UgyYbuSU6sR5TrDZmdp4AaABAg · youtube: We Talk Menopause | video: Types of fatigue in perimenopause and menopause & tips to boost your energy · read 27 Dec 2026 · rows P2C-0189
+- [S365] https://www.reddit.com/r/Perimenopause/comments/1f6ce9s/fatigue_supplements/ · reddit: r/Perimenopause | thread: Fatigue & supplements : r/Perimenopause · read 27 Dec 2026 · rows P2C-0513
+- [S366] https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgwAaf7TBS1pQzFvQFJ4AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · read 27 Dec 2026 · rows P2C-0278
+- [S367] https://www.reddit.com/r/Perimenopause/comments/1ma5kfk/i_exploded_today_im_furiousand_exhausted/ · reddit: r/Perimenopause | thread: I exploded today. I'm furious—and exhausted. · read 27 Dec 2026 · rows P2C-0533
+- [S368] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1144229484252270/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0127
+- [S369] https://www.youtube.com/watch?v=SVLNiL9SexU&lc=Ugzw2V0bxOVLhukXm5p4AaABAg · youtube: Herstasis Health Foundation | video: My Perimenopause Story: How Anxiety and Depression Turned My Life Upside Down. · read 27 Dec 2026 · rows P2C-0250
+- [S370] research/p2/P2A-ad-log.csv (project file: 650 logged ads from 124 advertisers; columns used here: hook_first_line and mechanism_claimed, the lane's label of what each ad claims) · ad lane log · tallied 27 Dec 2026
+- [S371] https://www.facebook.com/groups/1405682240649555/permalink/1935797814304659/ · Facebook public group post · read 27 Dec 2026
+- [S372] https://www.facebook.com/groups/2079000062644112/posts/2385998621944253/ · Facebook public group post · read 27 Dec 2026
+- [S373] https://www.facebook.com/groups/2079000062644112/posts/2273593803184736/ · Facebook public group post · read 27 Dec 2026
+- [S374] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1417911393550743/ · Facebook public group post · read 27 Dec 2026
+- [S375] https://www.facebook.com/groups/2079000062644112/posts/2209747162902734/ · Facebook public group post · read 27 Dec 2026
+- [S376] https://www.facebook.com/groups/2079000062644112/posts/2353979591812823/ · Facebook public group post · read 27 Dec 2026
+- [S377] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1316510807024136/ · Facebook public group post · read 27 Dec 2026
+- [S378] https://www.facebook.com/groups/2079000062644112/posts/2279705742573542/ · Facebook public group post · read 27 Dec 2026
+- [S379] https://www.facebook.com/groups/2079000062644112/posts/2255183581692425/ · Facebook public group post · read 27 Dec 2026
+- [S380] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1412368164105066/ · Facebook public group post · read 27 Dec 2026
+- [S381] https://www.facebook.com/groups/2079000062644112/posts/2184668365410614/ · Facebook public group post · read 27 Dec 2026
+- [S382] https://www.facebook.com/groups/2079000062644112/posts/2343526392858143/ · Facebook public group post · read 27 Dec 2026
+- [S383] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1280738190601398/ · Facebook public group post · read 27 Dec 2026
+- [S384] https://www.facebook.com/groups/2079000062644112/posts/2294931287717654/ · Facebook public group post · read 27 Dec 2026
+- [S385] https://www.facebook.com/groups/2079000062644112/posts/2168378460372938/ · Facebook public group post · read 27 Dec 2026
+- [S386] https://www.dcurbanmom.com/jforum/posts/list/1283620.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S387] https://www.dcurbanmom.com/jforum/posts/list/1325041.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S388] https://www.dcurbanmom.com/jforum/posts/list/1269736.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S389] https://www.dcurbanmom.com/jforum/posts/list/1331534.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S390] https://www.dcurbanmom.com/jforum/posts/list/1265175.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S391] https://www.dcurbanmom.com/jforum/posts/list/1263269.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S392] https://www.dcurbanmom.com/jforum/posts/list/1297878.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S393] https://www.dcurbanmom.com/jforum/posts/list/1224868.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S394] https://www.dcurbanmom.com/jforum/posts/list/1310310.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S395] https://www.dcurbanmom.com/jforum/posts/list/1295776.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S396] https://www.dcurbanmom.com/jforum/posts/list/1331704.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S397] https://www.youtube.com/watch?v=ReFZ__ZeSEQ · YouTube video (Mel Robbins) · read 27 Dec 2026
+- [S398] https://www.youtube.com/watch?v=_GARgwujfUM · YouTube video (Barron MD) · read 27 Dec 2026
+- [S399] https://www.youtube.com/watch?v=Ifd6_BzLTh8 · YouTube video (Sister's Keeper) · read 27 Dec 2026
+- [S400] https://www.youtube.com/watch?v=5BtE73erUnk · YouTube video (Jenn Pike) · read 27 Dec 2026
+- [S401] https://www.youtube.com/watch?v=YdZWbSYBBMQ · YouTube video (Jennifer Roelands, MD) · read 27 Dec 2026
+- [S402] https://www.youtube.com/watch?v=KQxiYU1y2AI · YouTube video (Kari Anne Wright) · read 27 Dec 2026
+- [S403] https://www.youtube.com/watch?v=4BkyYiCvei4 · YouTube video (Dr. Carrie Jones) · read 27 Dec 2026
+- [S404] https://www.youtube.com/watch?v=EJFFZxG2OEM · YouTube video (Jennifer Roelands, MD) · read 27 Dec 2026
+- [S405] https://www.youtube.com/watch?v=ReH0Ep21HQU · YouTube video (Dr. Shereene Idriss) · read 27 Dec 2026
+- [S406] https://www.youtube.com/watch?v=TTIlai-6kD8 · YouTube video (Therapy in a Nutshell) · read 27 Dec 2026
+- [S407] https://www.youtube.com/watch?v=nC1CUs7Hc5A · YouTube video (Marlena Stell) · read 27 Dec 2026
+- [S408] https://www.youtube.com/watch?v=YdZWbSYBBMQ&lc=UgyTJFJI49F9M_to7Ex4AaABAg&pp=0gcJCUsANpG00pGi · youtube: Jennifer Roelands, MD Perimenopause, Longevity | video: 7 Perimenopause Symptoms No One Warns You About · read 27 Dec 2026 · rows P2C-0218
+- [S409] https://www.youtube.com/watch?v=EJFFZxG2OEM&lc=Ugxc6z1MglpXKIVsrqx4AaABAg&pp=0gcJCUsANpG00pGi · youtube: Jennifer Roelands, MD Perimenopause, Longevity | video: 99% of Women Don’t Know What Stage of Perimenopause They’re In · read 27 Dec 2026 · rows P2C-0357
+- [S410] https://www.reddit.com/r/Menopause/comments/1gsqwjg/for_those_that_their_work_performance_has_sunk/ · reddit: r/Menopause | thread: For those that their work performance has sunk due to Peri/ ... · read 27 Dec 2026 · rows P2C-0478
+- [S411] https://www.youtube.com/watch?v=IjH4ab3GOyE&lc=Ugx8vZzIBtXuFOdvAPx4AaABAg · youtube: Barron MD | video: 8 Lesser-Known PERIMENOPAUSE Signs You Need to Know – Doctor Explains · read 27 Dec 2026 · rows P2C-0296
+- [S412] https://www.youtube.com/watch?v=ReH0Ep21HQU&lc=UgxBxjD3ntp6cZZ1QPN4AaABAg · youtube: Dr. Shereene Idriss | video: HRT & Perimenopause in Your 40s: When to Start, What to Take & What Matters | Dr. Idriss · read 27 Dec 2026 · rows P2C-0308
+- [S413] https://www.youtube.com/watch?v=iuGCRxJ1jgc&lc=UgwGSVHFWnbH-5LqVB14AaABAg · youtube: Kari Anne Wright | video: Crashing fatigue in menopause. Perimenopause/menopause fatigue. · read 27 Dec 2026 · rows P2C-0228
+- [S414] https://www.youtube.com/watch?v=c-VrGb3b4rI&lc=UgxJdJ8eZBRyd8e0ymp4AaABAg · youtube: Kari Anne Wright | video: Body & brain drain in menopause & crashing fatigue. · read 27 Dec 2026 · rows P2C-0226
+- [S415] https://connect.mayoclinic.org/discussion/perimenopause-extreme-fatigue/ · connect.mayoclinic.org | thread: Perimenopause - extreme fatigue · read 27 Dec 2026 · rows P2C-0430
+- [S416] https://www.youtube.com/watch?v=Ifd6_BzLTh8&lc=UgxKowoAo1OjRS_4kjZ4AaABAg · youtube: Sister's Keeper | video: Nobody Warns Women About THIS. My Story: 45 Menopause Symptoms #mentalhealth #LifeAfter45 · read 27 Dec 2026 · rows P2C-0179
+- [S417] https://www.youtube.com/watch?v=sC18OREUGPg&lc=UgxGfxcuNkmJJwb045d4AaABAg · youtube: Heather Hirsch MD, MS, MSCP | video: Early Vs. Late Perimenopause. Everything you need to know to determine your stage! · read 27 Dec 2026 · rows P2C-0327
+- [S418] https://www.facebook.com/groups/2079000062644112/posts/2246638562546927/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0010
+- [S419] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1NDY0NDE1Mg2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0402
+- [S420] https://www.trustpilot.com/reviews/69053260a9fd03ed7dffa656 · Trustpilot · read 27 Dec 2026 · rows B2-0689
