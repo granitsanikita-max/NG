@@ -812,7 +812,7 @@ One line per incumbent: the angle it owns, the region, and whether it is still r
 
 Small file difference: Mira's US share is 70% in this table and 60.77% in the SimilarWeb read (lower confidence (method)) [S7].
 
-**Abandoned or fading:** none of the 18 has stopped. Two have shifted: Ferritin Fish's newest ads dropped the word perimenopause, and Primal Queen's traffic fell about 78% in 2026 while it started a perimenopause push in November. Sellers on the brief's list that are gone or not selling: Mixhers (closed), Wile (domain dead), Perry (a directory, no product) [S18] DATA.
+**Abandoned or fading:** none of the 18 has stopped. Two have shifted: Ferritin Fish's newest ads dropped the word perimenopause, and Primal Queen's traffic fell about 78% in 2026 while it started a perimenopause push in November. **Abandoned:** Mixhers. Its ad page still showed 15 ads and one was seen in the last 30 days [S4], but its site now redirects to a page that says "With heavy hearts, Mixhers is discontinuing operations. We are no longer accepting orders or processing subscriptions." [S83] VERBATIM. Also gone or not selling, from the brief's list: Wile (its domain did not resolve) and Perry (a provider directory with no product) [S18] DATA.
 
 **Every other seller on the long-list** [S5][S4]. "Cause blamed" is the long-list's own column: words found in the ad text (INFERENCE) or a quoted line (VERBATIM), as marked in each line. Every ad was last seen between 27 Nov and 27 Dec 2026.
 
@@ -912,7 +912,7 @@ Small file difference: Mira's US share is 70% in this table and 60.77% in the Si
 - **Everyday Holly** (amzn.markable.ai) — affiliate list (Amazon links); cause blamed: none named in sampled ads; tiredness opens 0 of 3 sampled ads · US; US-only 3 of 3 · active: 24 ads on its biggest page; oldest sampled ad 2026-09-16 (76 d)
 - **Hugh & Grace** (hughandgrace.com) — supplement (capsule / gummy / softgel); cause blamed: none named in sampled ads; tiredness opens 0 of 1 sampled ads · US; US-only 1 of 1 · ad seen in the last 30 days; the tool showed 0 active ads for its page (no count, or winding down: NOT PROVEN which); oldest sampled ad 2026-09-21 (68 d)
 - **INIA** (theinia.com) — device / wearable / object; cause blamed: none named in sampled ads; tiredness opens 0 of 2 sampled ads · US; US-only 0 of 2 · active: 729 ads on its biggest page; oldest sampled ad 2026-10-13 (59 d)
-- **Mixhers** (mixhers.com) — drink / food / powder; cause blamed: none named in sampled ads; tiredness opens 0 of 3 sampled ads · US; US-only 3 of 3 · active: 15 ads on its biggest page; oldest sampled ad 2026-10-04 (56 d)
+- **Mixhers** (mixhers.com) — drink / food / powder; cause blamed: none named in sampled ads; tiredness opens 0 of 3 sampled ads · US; US-only 3 of 3 · **abandoned: the store is closed** (its page still showed 15 ads; oldest sampled ad 2026-10-04, 56 d)
 - **Titan Nutrition Labs** (titannutritionlabs.com) — supplement (capsule / gummy / softgel); cause blamed: none named in sampled ads; tiredness opens 0 of 1 sampled ads · US; US-only 1 of 1 · active: 12 ads on its biggest page; oldest sampled ad 2026-11-16 (40 d)
 - **Lyndi Cohen - The Nude Nutritionist** (lyndicohen.com) — book / guide; cause blamed: none named in sampled ads; tiredness opens 0 of 1 sampled ads · US; US-only 0 of 1 · active: 101 ads on its biggest page; oldest sampled ad 2026-11-19 (37 d)
 - **Philsmypharmacist** (avanterahealth.com) — supplement (capsule / gummy / softgel); cause blamed: none named in sampled ads; tiredness opens 0 of 7 sampled ads · US; US-only 0 of 7 · active: 469 ads on its biggest page; oldest sampled ad 2026-12-02 (23 d)
@@ -1054,7 +1054,7 @@ Each discussion row was sorted by what it shows: describes the tiredness and nam
 - **Other cuts:** women who only suspect perimenopause (66 rows): problem 53 · solution 12 · product 1. Venue is a perimenopause or menopause group but her stage is not stated (262 rows): problem 104 · solution 144 · product 14 [S13] DATA.
 - **What the product-aware rows name:** HRT 5 · telehealth HRT 4 · iron or B12 3 · magnesium 2 · and 1 each for a menopause supplement, caffeine, an organ supplement, NAD, NMN and a test kit [S13] DATA.
 - **Bias to know about:** two of the Reddit searches asked for "what helped / tried everything", which pulls rows toward solution-aware [S13]. Review rows are left out of this split on purpose: a review is written by someone who already bought, so it would count every reviewer as product-aware.
-- **The unaware slice (INFERENCE):** it cannot be counted, because women who have not tied their tiredness to anything do not post about it. Two facts suggest it is large. "34% (95% CI: 33%-35%) of participants reported being unsure of their reproductive stage… peaking at 42%… among those aged 40-44" (7,640 US women 35+; a Flo Health survey with Mayo Clinic co-authors, not shown to be a population sample) [S83] VERBATIM. And general tiredness searches are large while age-tagged ones are zero [S54] DATA. No percentage is given for this slice.
+- **The unaware slice (INFERENCE):** it cannot be counted, because women who have not tied their tiredness to anything do not post about it. Two facts suggest it is large. "34% (95% CI: 33%-35%) of participants reported being unsure of their reproductive stage… peaking at 42%… among those aged 40-44" (7,640 US women 35+; a Flo Health survey with Mayo Clinic co-authors, not shown to be a population sample) [S84] VERBATIM. And general tiredness searches are large while age-tagged ones are zero [S54] DATA. No percentage is given for this slice.
 
 **Where the majority sits:** problem-aware (51%, and 56% among women who state perimenopause), with solution-aware close behind (45% / 41%). Almost nobody is product-aware about tiredness (4%). **She is problem-aware to solution-aware.**
 
@@ -1068,10 +1068,10 @@ exhausted all day 378 / 231 · brain fog 143 / 155 · insomnia or 3 AM waking 11
 
 **What medical pages say** (the "signs of" check):
 
-- ACOG: "Hot flashes that happen at night (night sweats) may wake you up and cause you to feel tired and sluggish during the day." [S84] VERBATIM
-- NIH National Institute on Aging: "during the menopausal transition, the body begins to use energy differently" [S85] VERBATIM
-- The Menopause Society's perimenopause page uses the words fatigue, tired or exhaust 0 times [S86] DATA (count by the authority lane).
-- The US Office on Women's Health lists "Not feeling like yourself (NFLM)" [S87] VERBATIM.
+- ACOG: "Hot flashes that happen at night (night sweats) may wake you up and cause you to feel tired and sluggish during the day." [S85] VERBATIM
+- NIH National Institute on Aging: "during the menopausal transition, the body begins to use energy differently" [S86] VERBATIM
+- The Menopause Society's perimenopause page uses the words fatigue, tired or exhaust 0 times [S87] DATA (count by the authority lane).
+- The US Office on Women's Health lists "Not feeling like yourself (NFLM)" [S88] VERBATIM.
 - **Gap:** the Mayo Clinic, Cleveland Clinic and NHS "signs of" pages the playbook names were not read by any research lane, and no AI-overview was captured. The four pages above were read in their place. "Each symptom + Reddit" was covered by the Reddit snippet searches (117 rows) [S13].
 
 **The bridge, in three steps:**
@@ -1084,7 +1084,7 @@ The symptom that "turns scary once tied to a cause" is not used. The bank's fear
 
 ### The funnel type her stage needs
 
-From the Funnel Selection Board [S88]: an Advertorial is for traffic that is "fully unaware / skeptical" and "works best problem-unaware to aware"; the board's default is "Discovery Stack: Advertorial -> Offer Page". A Quiz Pre-sell into a Quiz Funnel ("Personalization Stack") is for "personalisation-heavy" products such as supplements. The board's rule: "never send cold paid traffic to a Home Page."
+From the Funnel Selection Board [S89]: an Advertorial is for traffic that is "fully unaware / skeptical" and "works best problem-unaware to aware"; the board's default is "Discovery Stack: Advertorial -> Offer Page". A Quiz Pre-sell into a Quiz Funnel ("Personalization Stack") is for "personalisation-heavy" products such as supplements. The board's rule: "never send cold paid traffic to a Home Page."
 
 - **Named here:** a **pre-sell first** funnel. For a problem-aware to solution-aware reader who has heard "it's your hormones" many times, the Advertorial → Offer Page stack fits. The Quiz Pre-sell → Quiz → Offer stack is the one to test against it, because the self-check is the open format in §2.
 - **Against:** the market mostly does the opposite. 164 of 274 ads click straight to a product page; 87 go to a store lander [S2] DATA. Haima, the fastest-growing direct seller, sends 35 of 40 sampled ads to its product page [S4] DATA. That a pre-sell beats a product page for this buyer is NOT PROVEN.
@@ -1160,19 +1160,19 @@ How tired the market is. Skepticism rises with every level.
 
 **In her words (discussion):**
 
-- "I'm peri and permanently exhausted have tried all sorts but nothing seems to help, I sleep but my sleep quality is absolutely rubbish and I don't get enough deep sleep x" — P2C-0039 [S89] VERBATIM
-- "Yes, even with HRT. I prioritize sleep, eat healthy, workout daily, take supplements and I’m tired all the time." — P2C-0101 [S90] VERBATIM
-- "I am on hrt and limit caffeine and am on sleepy meds and still have insomnia and severe fatigue" — P2C-0150 [S91] VERBATIM
+- "I'm peri and permanently exhausted have tried all sorts but nothing seems to help, I sleep but my sleep quality is absolutely rubbish and I don't get enough deep sleep x" — P2C-0039 [S90] VERBATIM
+- "Yes, even with HRT. I prioritize sleep, eat healthy, workout daily, take supplements and I’m tired all the time." — P2C-0101 [S91] VERBATIM
+- "I am on hrt and limit caffeine and am on sleepy meds and still have insomnia and severe fatigue" — P2C-0150 [S92] VERBATIM
 - "Im 42 been going through perimenopause since 39. Im very exhausted, crying all the time, depressed, anxiety, fat, i feel like i could die. Im on anti depressants and hrt. It doesn't help. My body hurts. Men don't find me attractive anymore. I am alone. I dont want to grow old by myself. I feel like im at my breaking point." — P2C-0250 [S53] VERBATIM
-- "I'm already HRT, exerciser, caffeine free. I wake up around 3 and sometimes never get back to sleep because my head is buzzing. I'm trying the read books only before bed (no screens). Hasn't helped so far. I'm also at my wit's end." — P2C-0420 [S92] VERBATIM
-- "It's really insane the HRT miracle cure bandwagon. It's expensive, exhausting, experimental, and marketing is really deceptive. I was in the mix of that for quiet a long time until I pulled myself out. Feeling much better at 61 and looking forward to the years ahead." — P2C-0551 [S93] VERBATIM
-- "Nothing helps for me. I'm on hormones. B vitamins do nothing. My ... tried everything. ..." — P2C-0512 [S94] SNIPPET (Reddit search text; confirm before use)
+- "I'm already HRT, exerciser, caffeine free. I wake up around 3 and sometimes never get back to sleep because my head is buzzing. I'm trying the read books only before bed (no screens). Hasn't helped so far. I'm also at my wit's end." — P2C-0420 [S93] VERBATIM
+- "It's really insane the HRT miracle cure bandwagon. It's expensive, exhausting, experimental, and marketing is really deceptive. I was in the mix of that for quiet a long time until I pulled myself out. Feeling much better at 61 and looking forward to the years ahead." — P2C-0551 [S94] VERBATIM
+- "Nothing helps for me. I'm on hormones. B vitamins do nothing. My ... tried everything. ..." — P2C-0512 [S95] SNIPPET (Reddit search text; confirm before use)
 
 **In her words (reviews; brand-hosted unless marked):**
 
-- "Honestly I still take them because I know i need vitamins & would prefer this instead of big farma ONE a Day pills. Ive been using everyday for 3 months now & haven't noticed any difference in my Brain Fog, Fatigue, Sleepiness, Hair Loss, Weight... nothing! 2 pills EVERY DAY! Maybe its just me... nothing ever works. Good Luck to you, I wish you the best of luck!" — B2-0012, 3 stars [S95] VERBATIM
-- "I am in perimenopause. I've literally tried everything on the shelves. I felt like a stranger in my own body. Primal Queen is helping me get back to my normal self, but better! I couldn't be happier! I also have so much more energy and the brain fog is lifting daily. I am truly grateful 🙏" — B2-0465, 5 stars [S96] VERBATIM
-- "I'm in perimenopause and honestly didn't expect much, since I've tried a few supplements that did nothing." — B2-0782, 5 stars, Target.com (first sentence of the review) [S97] VERBATIM
+- "Honestly I still take them because I know i need vitamins & would prefer this instead of big farma ONE a Day pills. Ive been using everyday for 3 months now & haven't noticed any difference in my Brain Fog, Fatigue, Sleepiness, Hair Loss, Weight... nothing! 2 pills EVERY DAY! Maybe its just me... nothing ever works. Good Luck to you, I wish you the best of luck!" — B2-0012, 3 stars [S96] VERBATIM
+- "I am in perimenopause. I've literally tried everything on the shelves. I felt like a stranger in my own body. Primal Queen is helping me get back to my normal self, but better! I couldn't be happier! I also have so much more energy and the brain fog is lifting daily. I am truly grateful 🙏" — B2-0465, 5 stars [S97] VERBATIM
+- "I'm in perimenopause and honestly didn't expect much, since I've tried a few supplements that did nothing." — B2-0782, 5 stars, Target.com (first sentence of the review) [S98] VERBATIM
 
 ### The level
 
@@ -1309,18 +1309,19 @@ Every URL used in this doc. Format: URL · platform · date read. Repo files are
 - [S80] https://spnutrition-us.com/pages/adv1 · SPNutrition store · 27 Dec 2026
 - [S81] https://thepauselife.com/products/meno-multi · The 'Pause Life store · 27 Dec 2026
 - [S82] https://thepauselife.com/blogs/the-pause-blog/perimenopause-fatigue-exhaustion · The 'Pause Life blog (brand-hosted) · 27 Dec 2026
-- [S83] https://pubmed.ncbi.nlm.nih.gov/42445976/ · PubMed (Xu Y et al., Menopause 2026; Flo Health survey) · 27 Dec 2026
-- [S84] https://www.acog.org/womens-health/faqs/the-menopause-years · ACOG patient FAQ (read by the authority lane, P2D-authority.md) · 27 Dec 2026
-- [S85] https://www.nia.nih.gov/health/menopause/what-menopause · NIH National Institute on Aging · 27 Dec 2026
-- [S86] https://menopause.org/patient-education/menopause-topics/perimenopause · The Menopause Society patient page · 27 Dec 2026
-- [S87] https://www.womenshealth.gov/menopause/menopause-symptoms-and-relief · US Office on Women's Health (read by the authority lane, P2D-authority.md) · 27 Dec 2026
-- [S88] https://app.notion.com/p/3e0d53123cd681bda4d6fbc54fd7b296 (as copied in research/p2/notion-refs.md) · Notion, Funnel Selection Board · 27 Dec 2026
-- [S89] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/997249168950303/ · facebook group: HerSpace Perimenopause & Menopause Support Group · bank row P2C-0039 · 27 Dec 2026
-- [S90] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1280738190601398/ · facebook group: HerSpace Perimenopause & Menopause Support Group · bank row P2C-0101 · 27 Dec 2026
-- [S91] https://www.facebook.com/groups/2079000062644112/posts/2385998621944253/ · facebook group: Perimenopause & Menopause Support for Women 40+ · bank row P2C-0150 · 27 Dec 2026
-- [S92] https://www.dcurbanmom.com/jforum/posts/list/1263269.page#29700650 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Insomnia: what has helped? · bank row P2C-0420 · 27 Dec 2026
-- [S93] https://vajenda.substack.com/p/is-it-perimenopause-or-is-it-aging/comment/109009004 · substack comments: The Vajenda | post: Is it Perimenopause or Is It Aging? · bank row P2C-0551 · 27 Dec 2026
-- [S94] https://www.reddit.com/r/Menopause/comments/1ey7jia/im_so_so_so_so_tired_all_the_time_has_anyone_find/ · reddit: r/Menopause | thread: I'm so so so so tired. All. The. Time. Has anyone find ... · bank row P2C-0512 · 27 Dec 2026
-- [S95] https://thisisneeded.com/products/perimenopause-multivitamin · brand-hosted store review (thisisneeded.com (Okendo on-site reviews)) · bank row B2-0012 · 27 Dec 2026
-- [S96] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0ODQ2NjA3MQ2 · brand-hosted store review (primalqueen.com (Stamped on-site reviews)) · bank row B2-0465 · 27 Dec 2026
-- [S97] https://www.target.com/p/-/A-1010847952 · brand-hosted store review (Target.com) · bank row B2-0782 · 27 Dec 2026
+- [S83] https://mixhers.com/ · Mixhers site (closure notice; read by lane A2) · 27 Dec 2026
+- [S84] https://pubmed.ncbi.nlm.nih.gov/42445976/ · PubMed (Xu Y et al., Menopause 2026; Flo Health survey) · 27 Dec 2026
+- [S85] https://www.acog.org/womens-health/faqs/the-menopause-years · ACOG patient FAQ (read by the authority lane, P2D-authority.md) · 27 Dec 2026
+- [S86] https://www.nia.nih.gov/health/menopause/what-menopause · NIH National Institute on Aging · 27 Dec 2026
+- [S87] https://menopause.org/patient-education/menopause-topics/perimenopause · The Menopause Society patient page · 27 Dec 2026
+- [S88] https://www.womenshealth.gov/menopause/menopause-symptoms-and-relief · US Office on Women's Health (read by the authority lane, P2D-authority.md) · 27 Dec 2026
+- [S89] https://app.notion.com/p/3e0d53123cd681bda4d6fbc54fd7b296 (as copied in research/p2/notion-refs.md) · Notion, Funnel Selection Board · 27 Dec 2026
+- [S90] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/997249168950303/ · facebook group: HerSpace Perimenopause & Menopause Support Group · bank row P2C-0039 · 27 Dec 2026
+- [S91] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1280738190601398/ · facebook group: HerSpace Perimenopause & Menopause Support Group · bank row P2C-0101 · 27 Dec 2026
+- [S92] https://www.facebook.com/groups/2079000062644112/posts/2385998621944253/ · facebook group: Perimenopause & Menopause Support for Women 40+ · bank row P2C-0150 · 27 Dec 2026
+- [S93] https://www.dcurbanmom.com/jforum/posts/list/1263269.page#29700650 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Insomnia: what has helped? · bank row P2C-0420 · 27 Dec 2026
+- [S94] https://vajenda.substack.com/p/is-it-perimenopause-or-is-it-aging/comment/109009004 · substack comments: The Vajenda | post: Is it Perimenopause or Is It Aging? · bank row P2C-0551 · 27 Dec 2026
+- [S95] https://www.reddit.com/r/Menopause/comments/1ey7jia/im_so_so_so_so_tired_all_the_time_has_anyone_find/ · reddit: r/Menopause | thread: I'm so so so so tired. All. The. Time. Has anyone find ... · bank row P2C-0512 · 27 Dec 2026
+- [S96] https://thisisneeded.com/products/perimenopause-multivitamin · brand-hosted store review (thisisneeded.com (Okendo on-site reviews)) · bank row B2-0012 · 27 Dec 2026
+- [S97] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0ODQ2NjA3MQ2 · brand-hosted store review (primalqueen.com (Stamped on-site reviews)) · bank row B2-0465 · 27 Dec 2026
+- [S98] https://www.target.com/p/-/A-1010847952 · brand-hosted store review (Target.com) · bank row B2-0782 · 27 Dec 2026
