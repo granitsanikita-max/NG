@@ -33,3 +33,17 @@ Top 20 US ads by longest-running with NMN as product name (1,487 total): all sel
 
 ## UltimaPeak link (ultimapeak.com daily gummies)
 Shilajit gummies for men 40+, bedroom drive/stamina. 1 for $29.99, 3 for $59.99, 5 for $89.99. Store est. $1.8-3.1M Nov ($2.0-3.2M Sept), 52% US, 4,003 ads in 30 days. Top complaint: unwanted subscriptions. Supliful lists shilajit-adaptogen-complex and adaptogen-vitality-gummies (formula, price not checked).
+
+## Which buyers NMN/NAD energy sellers already name (27 Dec, US, last 30 days)
+Read: 60 unique NMN/NAD ads pooled from first pages of 13 WinningHunter searches + 5 Meta Ad Library title lists. Not a full count.
+TAKEN
+- Afternoon crash / "2pm wall", adults 40+: Cata-Kor (est. $440-740K Nov), Velrova via "Wellneth Path Shop" page (66 active ads, NMN powder $34.99, "You're not lazy. You're low on NAD+"), Primeage, Simply Nootropics.
+- Over 60 / grandkids: AgeMate, The Purest, Velrova.
+- GLP-1 shot exhaustion: Arctic Bio Labs via "Amy's Health Blog" page (119 active ads on page, NMN ads started 19-23 Dec 2026). Store not in tool, unsized.
+- Gym / biohackers: Rho Nutrition (1,251 active ads on page).
+- Skin: AgeAura, Youth Labs. Hair: Terra Lotus collagen + NMN gummies. Bones: Volera attacks NMN.
+NEARLY EMPTY
+- Perimenopause exhaustion, women ~38-50. Only NAD seller found naming it: Happy Aging via "Biohack Her Energy" page (8 active ads on page, $99 "Women's Advanced Protocol", 28 actives, store est. $130-190K Nov). Meta library "NMN perimenopause": 27 active ads, none titled for perimenopause.
+  Demand proof (other products): 397 US health-niche ads name perimenopause; sold on night sweats, hair, bloat, 3pm crash by Black Girl Vitamins (1,419 active ads on page), Glov Beauty (6,442).
+- Night-shift workers / nurses: no NMN seller found naming them. 575 US health-niche ads mention "night shift" (shoes, blackout blinds, MELO energy gummies).
+NOT PROVEN: no seller has made $300K/month selling NMN to either open group. Cata-Kor proves NMN-for-energy only.
