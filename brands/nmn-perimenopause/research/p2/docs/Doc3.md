@@ -6,7 +6,13 @@ Drive folder link: *(added by the lead at delivery)*
 
 ## Top 5 takeaways
 
-(written by the lead after the fact-check)
+Written after the fact-check and its corrections. Each line is a finding, its number, and the decision it forces.
+
+1. **Her tiredness comes with perimenopause through a few things that can be named.** A large US study found menopause stage was unrelated to energy only AFTER adjusting for hot flashes, poor sleep, low mood and stress; without adjustment, late perimenopause had higher odds of low energy. Heavy periods add to it for a minority (the link held only for three or more heavy episodes, about 5% of women). → Say "more than one drain, and here they are". Never say "it isn't your hormones", and never say perimenopause does not cause it.
+2. **No non-prescription ingredient has a clean, repeated tiredness result in perimenopausal women.** The one trial in this exact group is a 38-woman pilot in which an estradiol gel lowered a fatigue score against placebo (P = 0.026). → Any product claim has to be narrow. The brand is never anti-hormone. Choose the product by asking: which drain does it act on, at what dose, with what human study?
+3. **Do not fight her belief that it is her hormones; keep it and add to it.** The belief chain is six beliefs, and the last two cannot be finished without a product. → Every ad and page walks beliefs 1 to 4 before the offer appears.
+4. **Her two biggest worries are "will it make me feel worse?" and "will it do anything at all?"** Seven worries stay open until a product is chosen. Her main feelings are fear and anger, not shame. → Lead every page with the limit of what this does. Build the label, the guarantee, the "ask your doctor first" list and the self-check before launch. The emotional promise is "believed, and given something to check", not "fixed".
+5. **She does not name a famous doctor, and the feed is full of borrowed faces.** A page named after a person or a "Dr." carries 108 ads from 31 advertisers. The line saying fatigue should not automatically be put down to perimenopause is from a supplement brand's staff blog, not from a doctor. → Borrow trust from named studies and from women like her. No "Dr." persona, and no doctor quote we cannot attribute.
 
 ## Corrections made during verification
 

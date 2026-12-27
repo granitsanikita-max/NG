@@ -8,7 +8,13 @@ Drive folder link: *(added by the lead at delivery)*
 
 ## Top 5 takeaways
 
-(written by the lead after the fact-check)
+Written after the fact-check and its corrections. Each line is a finding, its number, and the decision it forces.
+
+1. **The market is real but mid-sized: about 1.9–4.3 million US women, an estimate.** That is 8–16 million in perimenopause (our arithmetic) times the 24–27% who told a large US study they feel tired or worn out a good bit of the time. The tiredness slice has no published size. → Plan for a mid-sized niche, not tens of millions.
+2. **No large seller opens on her tiredness.** In the 20 longest-running ads of each of 10 large sellers, a tiredness word opens 20 of 200 (13 of those are one brand). Three hormone clinics run 941 active US ads between them, and 0 of 150 titles read name tired, fatigue or energy. → "Tiredness first, perimenopause named" is the page to test. Whether it pays is NOT PROVEN, so the first test needs one cell that opens on another pain.
+3. **It is not an empty market.** 274 ads from 80 advertisers in our sample pair tiredness with her. A tiredness quiz already exists (Bloomin). About 4 advertisers already say "it isn't just hormones". "More than one cause" was not found as an OPENING in a 616-ad sample of roughly 19,000 ads, but 150 ads list three or more causes lower down. → §2 is locked as a testable angle, not a passed gate.
+4. **The market is at Level 3–4, most likely 4; not 5.** An upgraded explanation leads 72 of 209 strictly classified ads; identity leads 13. On a first-two-lines reading it is close: 50 plain claims against 47 upgraded. She is split about evenly: 49.0% solution-aware, 46.7% problem-aware. → Lead with a better explanation plus proof, open on the tiredness in her words, say why what she tried fell short, and keep one plain claim-plus-proof ad in the first test as a check.
+5. **She types "fatigue", not "exhaustion", and interest is cooling.** "Perimenopause fatigue" is about 7 times its 2022 level from a near-zero base, but down 18% in November year on year; "perimenopause supplements" is down 36%. Searches step up every January and peak March to July. → Write to "perimenopause fatigue" and its question forms, aim the launch at the January-to-July window, and re-check the trend first.
 
 ## Conflicts with the spine
 

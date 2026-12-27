@@ -6,7 +6,13 @@ Problem being researched: US women in perimenopause who are tired all day, every
 
 ## Top 5 takeaways
 
-(written by the lead after the fact-check)
+Written after the fact-check and its corrections. Each line is a finding, its number, and the decision it forces.
+
+1. **Her own voice is a small sample; the reviews are filtered.** 105 discussion rows are a woman who states perimenopause and describes tiredness (126 counting clearly implied; the target was 250). Of the 319 core rows, 214 are reviews and 186 of those sit on the brand's own site. → Rank everything from her own posts. Use reviews for wording only, never for how often something works.
+2. **Who she is, on 15 or more of her own rows:** about 47, says she is in perimenopause, tired all day, foggy, sleeping badly, brushed off by a doctor, and has already tried something. "Mother", "my tests are normal", "can't do my job" and "tired no matter how I sleep" each rest on 6–8 rows. → Write to the first list. Test the second list as scenes in ads, not as facts about her.
+3. **"Tired all day" is the pain, and she does not talk like the ads.** Tired all day: 378 of her own rows. Brain fog 143, broken sleep or 3am waking 111. The ads in the sample talk about cortisol, cells and nutrients; she says tired, foggy and done by the afternoon. → Lead with "tired all day" in her exact words, with fog and sleep right behind it.
+4. **The usual advice has already failed her.** More sleep worked for 0 of 12. Exercise worked for 3 of 27. Of the hormone rows, 49 of 127 say no difference, worse, or stopped (her self-reports). → Never tell her to sleep more, drink water or exercise. Whatever is sold must not make her groggier, must not be "another blend", and must sit alongside hormone therapy, never against it.
+5. **The top trigger is being sent away by a doctor: 36 of 108 trigger moments.** Her job is second with 23. "Your tests are normal" specifically is about 10. One woman wrote: "My doc said my extreme fatigue is all in my head". → Open ads on the sent-away moment in her own line, and test it before "your labs are normal". Neither scene is new to her feed, so the opening line has to be hers, not ours.
 
 ## Corrections made during verification
 
