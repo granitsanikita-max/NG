@@ -18,3 +18,10 @@
 - Page targets the whole market; first ad test = angles (control: tired after a full night's sleep; open: dragging through work; open: bloodwork 'normal').
 - Step 1 docs NOT written. Reddit rows from the paid provider held out pending Nikita's OK.
 - Next action: close the exact-buyer gaps in 00-STATUS.md, pick the product, then write the four docs to Notion.
+
+## Update 2026-12-27 (deep-research) — PROBLEM-FIRST RESTART
+- Nikita: restart the whole Step 1 run on the problem only, no product attached; product is chosen afterwards from the findings; everything goes to Notion.
+- Notion Step 1 page re-fetched (338 lines, unchanged); 350-row ledger reset. Brief: research/p2/BRIEF.md.
+- Running: 5 problem-only lanes (ads/competitors, offers/audit, her own words, problem science/history/authority, demand/audience) + 3 gap lanes (reviews B2, ingredient evidence D2, sophistication A3). Outputs land in research/ and research/p2/.
+- Reddit rows from the paid data provider stay OUT (not approved). New lanes use search snippets only.
+- Next action (this station): when lanes report, check each against the page text, write the four docs + data bank in page order, run §20 fact-check, create a NEW Notion folder with sub-pages, then recommend the product. Slug rename (drop "nmn") after lanes finish.
