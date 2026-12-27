@@ -2,7 +2,9 @@
 
 Format: `L### | done | section header where it is satisfied` or `L### | blocked | reason`. "blocked | partly" means the row is answered at problem level in the named section and the rest needs what the reason says.
 
-L030 | blocked | Draft → lock: §4 and §4B are written as drafts (see "Lock status (§4 and §4B)"); the lock needs Doc 3's §11 note "What the objections change", and docs/Doc3.md did not exist when Doc 4 was finished. §2 lock and the §9 One Belief rewrite belong to Doc 1 and Doc 3.
+Updated at the lock (27 Dec 2026, after docs/Doc3.md existed): rows L030, L166, L167, L168, L170, L174 and L337.
+
+L030 | done | §4B · Lock status (§4 and §4B) — Doc 4's part: §4 and §4B are LOCKED after §11, with "What changed at the lock". Not Doc 4's: the §2 lock (Doc 1; its §2 heading still read DRAFT at the lock) and the §9 One Belief rewrite (done in Doc 3 §13, quoted in §4B · The promise and the proof)
 L145 | done | §2B · SAY / DON'T SAY (the page section was removed; the table is still required) — removal noted verbatim; table built from the rules evidence; category rows for device, test and digital programme marked NOT PROVEN
 L160 | done | §4 · Contrast — the opposite of the market
 L161 | blocked | partly: all five items have counts and an exact opposite in §4 (1. Visual style … 5. Page format); the LOOK of the ads is NOT PROVEN (no creative was viewed), and the offer-shape opposite needs the product, our price and our cost
@@ -10,15 +12,15 @@ L162 | done | §4B · Brand Positioning System
 L163 | done | §4B · Brand Positioning System (frame and "How far the evidence lets that frame go")
 L164 | done | §4B · Brand Positioning System ("How far the evidence lets that frame go": identity sits under the mechanism at Level 4)
 L165 | done | §4B · Brand Positioning System (Liquid Death model tested in "The Attitude": loud / funny tone not supported by the emotion counts)
-L166 | blocked | researched and drafted in §4B; LOCK pending §11 (Doc 3 absent) and "for the product" needs the product (not chosen)
-L167 | done | §4B · The Enemy
-L168 | done | §4B · What we stand FOR
+L166 | blocked | partly: researched and LOCKED after §11 in §4B (see Lock status); "for the product" still needs the product (not chosen), so every product line stays BLOCKED
+L167 | done | §4B · The Enemy (LOCKED: "the one-answer sale"; found in the low-star reviews and objections; doctor half removed at the lock)
+L168 | done | §4B · What we stand FOR (LOCKED; limit-first added at the lock) and §4B · The promise and the proof
 L169 | done | §4B · The Attitude
-L170 | done | §4B · The Uncopyable Test (result: partial moat; fails against one clinic pattern; stated)
+L170 | done | §4B · The Uncopyable Test (re-run at the lock; result: partial moat; fails against one clinic pattern; stated)
 L171 | blocked | partly: §4B · Whole-store thread covers every surface at problem level; the name and the product-page proof need a brand name and a product (not chosen)
 L172 | done | §4B · Weakness-as-weapon
 L173 | done | §4B · Guardrails
-L174 | blocked | partly: one line drafted in §4B · Output — the one line (DRAFT); the [category] slot needs the product; lock pending §11
+L174 | blocked | partly: one line LOCKED in §4B · Output — the one line (LOCKED); the [category] slot needs the product (not chosen)
 L293 | blocked | partly: §15 has 39 blocks (A, B, C); 63 long-list ad sellers, 32 general sellers and the names from the earlier pass were not walked by lane A2 and are listed in "D. On the long-list, offer not captured" with offers NOT PROVEN
 L294 | done | §15 · Competitor Offers + Price Ladder ("What was done": scripted Playwright walk of 47 pages; product feeds read directly instead of firecrawl_scrape — substitution stated in the lane file)
 L295 | done | §15 blocks 6, 9, 13, 14, 15, 17, 21, 23, 27, 28, 29, 31, 33 ("cart not walked — why" written in each)
@@ -54,7 +56,7 @@ L333 | blocked | product not chosen: the §2B table cannot be matched to a categ
 L334 | blocked | no price of ours exists (product not chosen); competitor prices in §15 are real page prices, with first-order and renewal prices both shown
 L335 | blocked | lead's gate; product and mechanism gaps are flagged as BLOCKED or NOT PROVEN throughout Doc 4
 L336 | blocked | partly: Funnel Map filled for every stage at problem level; the product cells are BLOCKED (product not chosen)
-L337 | blocked | §4 and §4B are "DRAFT — lock pending §11": docs/Doc3.md did not exist when Doc 4 was finished; §2 and §9 belong to Docs 1 and 3
+L337 | blocked | partly: §4 and §4B are LOCKED after §11 and "What changed at the lock" is written in §4B · Lock status; the §9 One Belief rewrite is in Doc 3 §13; §2 is Doc 1's and its heading still read DRAFT when Doc 4 was locked
 L338 | blocked | lead's: region is the owner's instruction (United States) per SPINE.md; "Audit first" is lane A2's file P2A2-audit.md and belongs to Doc 1
 L339 | blocked | partly: Doc 4 has the Top 5 heading (text by the lead), a folder-link line (link by the lead) and its own Sources list; the CSV and upload are the lead's
 L340 | blocked | lead's: corrections from verification; the spine's earlier corrections are reported under "Conflicts with the spine"

@@ -167,7 +167,7 @@ Review counts are low-star-poor: only 27 of 786 review rows are 1–3★, and 69
 - "I have to stop taking these because I'm more sleepy than before, and I'm less attentive at work." — B2-0765, Target review, 1★, US · https://www.target.com/p/-/A-94919465
 - "HRT made me feel like a zombie." — P2C-0406, forum (DC Urban Moms), US, stage not stated · https://www.dcurbanmom.com/jforum/posts/list/1333683.page#32499269
 
-**The enemy (LOCKED): the one-answer sale.** A big claim, one cause, one bottle, sold to every tired woman. Then it does nothing for her ("did absolutely nothing", B2-0694), or it leaves her more tired than before ("more sleepy than before", B2-0765). It is a pattern, not a named company.
+**The enemy (LOCKED): the one-answer sale.** A big claim, one cause, one bottle, sold to every tired woman. Then it does nothing for her ("did absolutely nothing", B2-0694, a Trustpilot reviewer in Australia), or it leaves her more tired than before ("more sleepy than before", B2-0765, a US reviewer). It is a pattern, not a named company.
 
 **What changed from the draft:** the draft called it "the one-answer brush-off" and put her doctor's "your tests are normal" inside it. At the lock the doctor half came out, and the second ending (it made her feel worse) went in. Source: Doc 3's §11 note [S80].
 
@@ -247,7 +247,7 @@ Where the position must show, surface by surface. Locked at problem level; every
 ### Guardrails
 
 1. **Be what we claim.** The position fails harder than none if: the product turns out to be one ingredient sold as the answer; the checkout pre-ticks a subscription; the guarantee has conditions; any page uses a made-up expert; or the self-check always ends at "buy". Each of these is the exact habit the brand says it is against. Added at the lock (Doc 3 §11 [S80]): a brand that sells one product and attacks one-answer selling is a hypocrite unless the product, the page and the self-check all admit the limit. And if the product is a supplement, the brand sits inside the same supplement rush it criticises (66.1% of 1,000 top Instagram menopause posts promoted a branded supplement [S39]); it earns the position only by behaving differently.
-2. **Attack the pattern, never a named company.** This doc names sellers as evidence for internal use. Public copy names habits only ("one cause for everyone", "tests normal, go home"). Nothing here says any named seller broke a rule.
+2. **Attack the pattern, never a named company.** This doc names sellers as evidence for internal use. Public copy names habits only ("one cause for everyone", "one bottle for every tired woman"). (One example was swapped at the lock: the doctor's "tests normal" line is the scene, no longer part of the enemy.) Nothing here says any named seller broke a rule.
 
 ### The promise and the proof (LOCKED at problem level)
 
@@ -294,7 +294,7 @@ Everything downstream (§13B story, §14 voice, the offer, the store) executes t
 - **How it was locked:** the playbook locks §2, §4 and §4B at the end of §11, once the 1★ reviews and objections are mined. `docs/Doc3.md` now exists. Its §11 ends with the note "What the objections change for §2, §4 and §4B". That note, the One Belief rewritten at the end of its §13, and its "Conflicts with the spine" list were applied here [S80].
 - **How strong the lock is:** thin. It rests on 114 objection rows and 27 low-star reviews, and most discussion objections are about hormone therapy [S80].
 - **Scope:** problem level only. Every product line is still BLOCKED. Doc 3 keeps the mechanism itself unlocked until the first ad test, and says to re-run the mechanism steps if the chosen product acts on a single drain [S80]. If that happens, re-open this section too.
-- **§2 and §9:** the §2 lock is Doc 1's and the One Belief rewrite is Doc 3's. Doc 3 found no reason to change the market or the buyer [S80].
+- **§2 and §9:** the §2 lock is Doc 1's and the One Belief rewrite is Doc 3's. Doc 3 found no reason to change the market or the buyer [S80]. When this lock was written, Doc 1's §2 heading still read "DRAFT"; that lock is not done here.
 
 **What changed at the lock**
 
@@ -307,7 +307,7 @@ Everything downstream (§13B story, §14 voice, the offer, the store) executes t
 7. **Uncopyable test:** re-run on the new wording, one pattern added. Still a partial moat; still fails against the insurance-clinic pattern.
 8. **Proof:** a claim-by-claim table was added, with the one gap that must never be claimed.
 9. **Outside §4 and §4B:** §2B rows R4, R7 and R11; one line in §15 (natural bundles); Funnel Map stages 2 to 5.
-10. **Unchanged:** the attitude, weakness-as-weapon, guardrail 2, the funnel pick, the market and the buyer.
+10. **Unchanged:** the attitude (apart from "the limit first"), weakness-as-weapon, guardrail 2 (one example swapped), the funnel pick, the market and the buyer.
 
 **So What → do this:** Use the enemy and the locked truth in the first test ads now; they need no product. Open every page with the limit. Build four things before launch, none of which needs a price: the self-check, the full label, the "who should ask a doctor or pharmacist first" list and the guarantee wording. Do not print the one-line position on a store until two things exist: a product whose page can say which drain it acts on and who it is not for, with a known, mild side-effect record and a human study behind its main claim; and an offer with nothing pre-ticked and no conditions. If the product chosen cannot do that, re-open this section before building, because the position would then accuse us.
 ---
