@@ -2,19 +2,23 @@
 
 Problem being researched: US women in perimenopause who are tired all day, every day. No product has been chosen (owner's instruction), so nothing here names or prices a product of ours.
 
+**Folder link:** (added by the lead at delivery)
+
 ## Top 5 takeaways
 
 (written by the lead after the fact-check)
+
+@@CORRECTIONS@@
 
 ## Conflicts with the spine
 
 None of these overturns the spine. Five places where the evidence is thinner than, or different from, the spine's wording:
 
-1. **"Employed" (spine §3).** The 75% figure is a population number from BLS [S1]. In the bank, a job is stated in 70 of 567 discussion rows, and 23 of those are stated or implied perimenopause [S2]. One large US study found no clear work impairment in perimenopausal women with symptoms versus without [S3]. Treat "has a job" as likely, not proven for this buyer.
-2. **"Results within two weeks" (spine §12).** The 60% figure is when happy buyers on brand-run review pages say they first noticed a change [S4]. It is not what she says she expects. In discussion, women describe months for hormone therapy (§10B).
-3. **"Told labs are normal" (spine §3).** `bloodwork_normal` has 47 discussion rows, but only 8 are stated and 4 implied perimenopause; 13 are women who only suspect it and 17 are venue-only [S2]. The scene is real; its size among stated-perimenopause women is small in this sample.
+1. **"Employed" (spine §3).** The 75% figure is a population number from BLS [S1]. It is **unverified**: bls.gov refused the page on re-check (HTTP 403), so it rests on an earlier read. In the bank, a job is stated in 70 of 567 discussion rows; 18 of those are stated perimenopause and 23 stated or implied [S2]. One US survey study (27,621 women aged 40–65, perimenopausal AND postmenopausal together; funded by Bayer) reported that worse work-impairment scores "were not clearly observed in perimenopausal women with symptoms vs. those with no symptoms". Its "symptoms" were sleep trouble and hot flashes, not tiredness [S3]. Treat "has a job" as likely, not proven for this buyer.
+2. **"Results within two weeks" (spine §12).** 120 of 201 review rows that name a time say within two weeks (60%). This is review-only, brand-filtered, a reported time, not a promise [S4]. It is also **unverified**: the 201 were pulled by the review lane with a phrase pattern and cannot be re-counted from the bank file. The count that can be re-run is slower: of the 451 review rows that carry a time tag, days 93 · weeks 252 · months 106 (24%) [S2]. It is not what she says she expects. In discussion, women describe months for hormone therapy (§10B).
+3. **"Told labs are normal" (spine §3).** `bloodwork_normal` has 47 discussion rows, but only 8 are stated and 4 implied perimenopause (12 together); 13 are women who only suspect it and 17 are venue-only [S2]. Of the 108 trigger moments (§18), 36 are "sent away by a doctor"; "normal tests" specifically is about 10 of the 108, and 9 trigger rows say a test FOUND something [S2]. The scene is real; its size among stated-perimenopause women is small in this sample (thin: under 15 rows).
 4. **Desire counts.** The big review-side desire numbers (energy 597, clear head 206, sleep 180) are outcomes that buyers reported, tagged by pattern. In discussion, a desire is stated outright in only 40 rows [S2]. §10A shows both roll-ups side by side.
-5. **Is perimenopause the cause?** The spine's wedge ("it isn't one thing") fits the evidence, but the reader should know that SWAN found menopause status unrelated to vitality [S5], and in a Women Living Better survey, fatigue that was new or worse since the mid-30s was reported by 50% of women in the late reproductive stage and 55% of women in the menopausal transition [S6] (self-selected sample). The bank shows what women say, not what causes it.
+5. **Is perimenopause the cause?** The spine's wedge ("it isn't one thing") fits the evidence. What SWAN found: menopause status was unrelated to vitality AFTER adjustment for things that include hot flashes and sleep; before that adjustment, women in late perimenopause had higher odds of low vitality (odds ratio 1.59) [S5]. In plain words: her tiredness travels with perimenopause mostly through hot flashes, broken sleep, low mood and stress. In a Women Living Better survey, fatigue that was new or worse since the mid-30s was reported by 50% of women in the late reproductive stage and 55% of women in the menopausal transition (1,436 women analysed; self-selected) [S6]. The bank shows what women say, not what causes it.
 
 ## §2C · Customer data bank — summary
 
@@ -25,12 +29,16 @@ None of these overturns the spine. Five places where the evidence is thinner tha
 - "Who she is" uses the bank's buyer-group tag: *stated* = she says she is in perimenopause · *implied* = she describes it without the word · *suspects* = she thinks she might be · *venue-only* = she posted in a perimenopause group or under a perimenopause video but did not state her stage · *post-meno* = past menopause · *peri-product buyer* = bought a perimenopause-named product, stage not stated · *general* = tired adult, stage not stated.
 - Counts are shown as **discussion · reviews**. Discussion = 567 rows from groups, comments and forums. Reviews = 786 rows from product reviews. Review rows are filtered by the brands that host them (see §2C), so **no ranking in this doc rests on review rows alone**.
 - All bank rows were read on 27 Dec 2026.
+- **Word counts** ("the word X is in N rows") are a case-insensitive search of the bank's quote column. Where a count rests on a pattern rather than one word, the pattern is printed beside it.
+- **"Thin"** = fewer than 15 discussion rows from women who say they are in perimenopause. A thin item is real but is not proven as a trait of the core buyer.
+- **Method notes** (what was searched, what was blocked) are the collecting lanes' own record of 27 Dec 2026. They describe how the bank was built, so they carry no source number.
+- **Fact-check sample.** 40 quotes from this doc were drawn at random and compared with the bank: 40 of 40 matched. 21 of the 40 source pages could be re-opened and the text was found; 19 could not (YouTube bot check 10, Trustpilot block 2, Reddit off-limits by rule 6, X 1). For those 19 the wording is **unverified at the source** and rests on the lane's capture. Confirm any quote on its live page before it goes into a creative.
 
 ### What the bank is
 
 - **1,353 rows.** 786 product-review rows (ids B2-…) and 567 discussion rows (ids P2C-…) [S2] DATA.
 - **Target check.** The playbook asks for at least 100 snippets from at least 4 source types. The bank has 1,353 from 9 source types [S2] DATA.
-- **Read date.** All rows 27 Dec 2026. The bank's `date` column is the post date (YouTube dates are relative, e.g. "2 years ago"; 11 rows have no post date) [S7] [S2]. Every row has a URL and a platform; no two rows share the same URL and quote [S2].
+- **Read date.** All rows 27 Dec 2026. The bank's `date` column is the post date (YouTube dates are relative, e.g. "2 years ago"; 11 rows have no post date) [S2]. Every row has a URL and a platform; no two rows share the same URL and quote [S2].
 
 ### Rows per source type
 
@@ -56,16 +64,22 @@ None of these overturns the spine. Five places where the evidence is thinner tha
 - **Venue-only (in a perimenopause group or thread, stage not stated):** 262, all discussion.
 - **Bought a perimenopause-named product, stage not stated:** 119, all reviews.
 - **Past menopause:** 39 (discussion 24 · reviews 15). **General tired adult:** 18, all discussion.
-- **A woman who says she is in perimenopause AND describes tiredness:** **319 rows** (discussion 105 · reviews 214) [S2] DATA. Counted as: buyer group `perimenopause_stated` plus at least one of eight tiredness pain tags (tired all day, wakes unrefreshed, afternoon crash, needs naps, sleeps all the time, heavy body, sudden crash, nothing left for kids or partner).
+- **The target buyer, four row counts, each always named** [S2] DATA:
+  - **Stated perimenopause + tiredness, discussion = 105.**
+  - **Stated-or-implied perimenopause + tiredness, discussion = 126** (105 + 21).
+  - **Stated-or-implied perimenopause, any topic, discussion = 196** (166 + 30).
+  - **Stated perimenopause + tiredness, including reviews = 319** (105 discussion + 214 reviews).
+- How these are counted: "stated" = buyer group `perimenopause_stated`; "implied" = `perimenopause_implied` or `peri_implied`; "tiredness" = at least one of eight pain tags (tired all day, wakes unrefreshed, afternoon crash, needs naps, sleeps all the time, heavy body, sudden crash, nothing left for kids or partner).
+- **What the 319 are.** 214 are product reviews: 186 on the brand's own site, 55 incentivised, 181 five-star. 105 are discussion rows: YouTube comments 70 · Facebook 22 · Reddit snippets 6 · forum 4 · other 3. Country tag: US 89 · another country 27 · none 203 [S2] DATA. So the 319 is mostly filtered praise. Decisions in this doc rest on the 105, 126 and 196.
 
 ### Four limits to keep in view
 
-1. **The 250-row discussion target was missed.** Only **126** discussion rows are a stated or implied perimenopausal woman describing tiredness (105 stated + 21 implied) [S2] [S7] DATA. Why: most women describe the tiredness without writing "I am in perimenopause". 262 rows are venue-only, and 188 of those carry a tiredness tag. They are probably the same woman, but the bank cannot prove it.
-2. **The review filter problem.** The review lane read 154,103 reviews. 2,663 used a perimenopause word. Only 136 of those were 1–3 stars, and only 27 of those were also about tiredness [S4] DATA. In the bank, 694 of 786 review rows sit on the brand's own site, 148 were incentivised, and the stars are 5★ 681 · 4★ 67 · 3★ 14 · 2★ 5 · 1★ 8 · none 11 [S2] DATA. One brand feed (Primal Queen, 23,964 reviews) showed zero reviews of 1–3 stars [S4]. So review rows show what happy buyers say. They cannot show how often products fail.
-3. **US share is NOT PROVEN.** 348 rows are tagged US (discussion 65, all from one US forum; reviews 283). 936 rows have no country [S2] DATA. Searched: country field, site, spelling. Facebook, YouTube and Reddit rows do not show where the writer lives.
-4. **Gender.** 970 rows carry a signal that the writer is a woman (872 "woman" + 98 "woman in a women's community"). 241 are only "posted in a women's community", 141 are unknown, 1 is a man [S2] DATA. For 259 discussion rows gender is NOT PROVEN [S7].
+1. **The 250-row discussion target was missed.** Stated-or-implied perimenopause + tiredness, discussion = **126** rows (105 stated + 21 implied) [S2] DATA. NOT MET. Searched (the discussion lane's log): 4 Facebook searches (135 public posts opened), 20 YouTube searches (954 tiredness comments pooled; all 265 that mention perimenopause read), 26 DC Urban Moms threads (581 posts), 6 Reddit snippet searches, the comments on 4 Substack posts, 150 Goodreads reviews. Why it fell short: most women describe the tiredness without writing "I am in perimenopause". 262 rows are venue-only, and 188 of those carry a tiredness tag. They are probably the same woman, but the bank cannot prove it.
+2. **The review filter problem.** The review lane read 154,103 reviews on 16 public review feeds. 2,663 used a perimenopause word. Only 136 of those were 1–3 stars, and only 27 of those were also about tiredness [S4] DATA (the lane's count of the live feeds; the feeds are not stored in the bank, so this cannot be re-run from the file). In the bank, 694 of 786 review rows are flagged brand-hosted, **at least 148** were incentivised, and 27 are 1–3★ (5★ 681 · 4★ 67 · 3★ 14 · 2★ 5 · 1★ 8 · none 11) [S2] DATA. "At least": the fact-check found a row the bank does not flag. B2-0591 (Estroven) is marked a free-sample review, dated 2018, in the store's live feed; in that product's feed 42 of 105 reviews are free-sample reviews and 88 of 105 date from 2017–2018 [S267]. **Low-star rows: 27; a further attempt is in progress.** One brand feed (Primal Queen) holds 23,964 reviews (total confirmed on re-check [S430]); the lane recorded zero at 1–3 stars, and that split was not re-read [S4]. So review rows show what happy buyers say. They cannot show how often products fail.
+3. **US share is NOT PROVEN.** 348 rows are tagged US (discussion 65 · reviews 283). All 65 US discussion rows are DC Urban Moms posts, tagged by the site. **US-tagged discussion rows from her own words: 0.** 69 rows are tagged another country: discussion 11 (GB 3, ZA 2, JM 2, CA 2, KE 1, IN 1) · reviews 58 (GB 22, CA 11, AU 7, IE 7, eight other countries 11). 936 rows have no country [S2] DATA. Two more signs the bank is not all-American: 141 review rows come from welleco.com, an Australian brand (139 of them carry no country tag) [S69], and 2 discussion rows are from Mumsnet (UK). Searched: country field, site, spelling. Facebook, YouTube and Reddit rows do not show where the writer lives.
+4. **Gender.** 970 rows carry a signal that the writer is a woman (872 "woman" + 98 "woman in a women's community"). 241 are only "posted in a women's community", 141 are unknown, 1 is a man [S2] DATA. For 259 discussion rows (241 + 18 unknown) gender is NOT PROVEN [S2].
 
-Other limits [S7]: Reddit pages could not be opened from here, so all 117 Reddit rows are search-result snippets. TikTok, Instagram, full Amazon reviews, App Store and Quora were not obtained. Two Facebook groups supply 156 of the 166 Facebook rows, and a logged-out reader sees only the post and 2–3 comments. These are self-reports, not prevalence. Wording check: 1,217 rows are VERBATIM and 136 are SNIPPET [S2].
+Other limits (the discussion lane's collection record): Reddit pages could not be opened from here, so all 117 Reddit rows are search-result snippets. TikTok, Instagram, full Amazon reviews, App Store and Quora were not obtained. Two Facebook groups supply 156 of the 166 Facebook rows, and a logged-out reader sees only the post and 2–3 comments. These are self-reports, not prevalence. Wording check: 1,217 rows are VERBATIM and 136 are SNIPPET [S2].
 
 ### Top 10 of each tag (all 1,353 rows; no quotes here)
 
@@ -74,46 +88,69 @@ Other limits [S7]: Reddit pages could not be opened from here, so all 117 Reddit
 - **Need** (4 tags): non_hormonal_option (52) · time_to_judge (22) · energy_to_function (19) · protect_brain_heart_and_bones (1)
 - **Objection** (26 tags): side_effects (37) · no_effect (31) · price (19) · takes_too_long (8) · too_many_pills (6) · afraid_of_hormones (5) · taste_smell_texture (4) · hype_or_influencer_scam (4) · pill_size_or_hard_to_swallow (3) · refuses_hrt (3)
 - **Tried / failed solution** (72 tags; the column logs everything she says she tried, not only what failed): hrt (90) · menopause_blend (46) · exercise (27) · blood_tests (27) · diet_change (24) · progesterone (23) · iron (19) · birth_control (16) · estrogen (14) · more_sleep (12)
-- **Trigger, discussion** (108 rows, each a free-text moment; grouped by me, INFERENCE): doctor visit or test sends her away with nothing (36) · her job (23) · a test finally finds something (9) · an ordinary task she can't do (9) · kids or husband see it (9) · a health scare (7) · she learns the word "perimenopause" (6) · a cycle or sleep marker (4) · mind goes blank mid-sentence (3) · other (2)
+- **Trigger, discussion** (108 rows, each a free-text moment; grouped by me, INFERENCE): sent away by a doctor, with nothing (36; "normal tests" specifically is about 10 of these) · her job (23) · a test finally finds something (9) · an ordinary task she can't do (9) · kids or husband see it (9) · a health scare (7) · she learns the word "perimenopause" (6) · a cycle or sleep marker (4) · mind goes blank mid-sentence (3) · other (2). Of the 108, 37 are stated-perimenopause rows.
 - **Trigger, reviews** (tagged): ran_out_and_noticed (19) · friend_recommended (17) · saw_ad (16) · after_hysterectomy (13) · turned_40_45_50 (9) · doctor_recommended (4) · cannot_take_hrt (2)
 - **Misconception** (43 discussion rows, 37 different tags, most used once): misattributed_to_peri (6) · thought_it_was_chronic_fatigue (2) · doctors_put_post_viral_fatigue_down_to_perimenopause (1) · thought_it_was_just_getting_older (1) — grouped in §10
 - **Belief about the cause** (26 tags): hormones_cause_it (38) · doctors_dont_get_it (28) · its_iron (18) · its_stress_or_burnout (10) · its_kids_work_life_load (10) · hrt_fixes_it (10) · its_vitamin_deficiency (9) · its_thyroid (8) · its_just_age (6) · perimenopause_is_the_cause (6)
 - **Outcome she reports** (same column): outcome_worked (830) · outcome_no_difference (99) · outcome_unsure (79) · outcome_partly_worked (42) · outcome_worse (25) · outcome_stopped (18)
 - **Emotional state**: delighted (309) · grateful (126) · hopeful (90) · relieved (75) · skeptical (58) · fear (31) · relief (28) · desperation (26) · frustration (24) · confusion (21)
-- **Awareness stage**: product (696) · problem (290) · solution (253) · most (114)
-- **Burned / skeptical**: 42 rows (discussion 17 · reviews 25)
+- **Awareness stage**, all 1,353 rows: product (696) · problem (290) · solution (253) · most (114). **Discussion rows only (567): problem 290 · solution 253 · product 24**, split about evenly between problem-aware and solution-aware. Review rows are buyers, so they are product-aware by design (672 of 786). No row can be "unaware": every row is a woman already posting about the problem.
+- **Burned / skeptical**: 42 rows. Discussion 17 of 567 (3.0%) · reviews 25 of 786 (3.2%).
 - **Authority she names**: distrusts_doctors (19) · social_media_ad (16) · friend (11) · elle_macpherson (11) · reviews (10) · her_doctor (8) · obgyn (6) · distrusts_gyno (4) · pharmacist_or_nurse (3) · doctor (3)
 - **Buyer group**: perimenopause_stated (763) · peri_meno_community_unstated (262) · peri_product_buyer (119) · suspects_peri (99) · works_kids_not_stated (59) · athlete_or_gym (40) · menopause_or_post (39) · peri_implied (37) · anemia_low_ferritin (36) · perimenopause_implied (30)
 - **Product type reviewed or named**: menopause_supplement (452) · organ_supplement (204) · greens_or_multi (119) · iron_b12 (17) · hrt (13) · sleep_aid (4) · adaptogen (4) · telehealth_hrt (4) · magnesium (3) · creatine (3)
 
 **Save it.** The full bank is the file DATABANK.csv (one row per snippet, one column per tag). Uploading it as the Google Sheet is the lead's delivery step after §20; it is not done in this doc.
 
-**So What → do this:** Write for the woman in the 319 rows first. Use discussion rows to decide what matters and review rows only for wording and for "what a happy buyer says". Any claim about how often something fails must come from discussion, never from brand-hosted reviews.
+**So What → do this:** Decide what matters from her own discussion rows: the 105 (stated perimenopause + tiredness, discussion), widened to the 126 and the 196 when a count is thin. The 319 is mostly reviews (214, of which 186 are on the brand's own site), so use it for wording and for "what a happy buyer says", never for ranking. Any claim about how often something fails must come from discussion, never from brand-hosted reviews. Do not call the bank American: no discussion row says US in her own words.
 
 ## §3 · Ideal customer (ICP)
 
 ### One real person
 
-A woman in her 40s who still has periods, says she is in perimenopause, and is tired all day no matter how she sleeps. She has already tried things. This matches the spine's draft ICP. What follows is field by field, with the count behind each.
+**The rule for this portrait.** It claims only what at least 15 discussion rows support, counting only women who say in their own words that they are in perimenopause. There are 166 such discussion rows; 105 of them also describe tiredness. Reviews are not used. The number in brackets after each trait is that row count [S2] DATA.
+
+**Her.** She is a woman who says she is in perimenopause (166) and is tired all day, every day (101). Where she gives her age, the middle of the group is 47 (83 rows give an age; 45–49 is the biggest band with 33 rows, then 40–44 with 25). The tiredness does not come alone. She has brain fog (64). She can't sleep, or she is awake at 2–4am (50). She has night sweats or hot flashes (34), rage or mood swings (31), heavy or irregular periods (28), anxiety (26), aches (24), a low, flat mood (21) and weight gain (18). A doctor has brushed her off (21). She has already tried something (65; 37 of the 105 who describe tiredness), most often a hormone (38; hormone therapy itself 27). She says she has a job (18). When she posts she is still naming the problem (91) or already weighing fixes (71). Almost nobody has a product in mind (4).
+
+**Seen, but thin.** Each of these is in real posts, and several make strong scenes (§18). None reaches 15 stated-perimenopause discussion rows, so none is a proven trait of this buyer. First number = stated-perimenopause discussion rows; second = all 567 discussion rows [S2] DATA.
+
+- Can't do her job the way she used to: 14 · 47
+- Believes doctors don't get it: 10 · 25
+- No motivation: 9 · 27
+- Told her tests are "normal": 8 · 47
+- Wakes up tired even after a full night ("no matter how she sleeps"): 7 · 41
+- "Not myself": 7 · 22
+- Says she is a mother: 6 · 28
+- Needs naps: 5 · 19
+- Nothing left for kids or partner: 3 · 14
+- Burned by a product that did not work: 3 · 17
+- Afternoon crash: 2 · 15
+- Tried more sleep and it made no difference: 1 · 11
+- Leaning on caffeine: 0 · 3
+- Says in her own words that she is in the US: 0 · 0 (the 65 US tags are all set by the site)
+
+"Still has periods" is what the word perimenopause means; she names heavy or irregular periods in 28 stated rows. The spine's draft ICP ("tired all day no matter how she sleeps", "has already tried things", "tests normal", "usually a mother") is narrowed here: the first clause and the last two are thin, and "has tried things" holds for 37 of 105 (35%), not for all. What follows is field by field, with the count behind each.
 
 ### Required fields
 
-| Field | What the data shows | Behind it | Label |
+| Field | What the data shows | Behind it (discussion-row counts first) | Label |
 |---|---|---|---|
-| Age range | 40–49 core; 38–54 full range | 294 rows give an age: under 38: 17 · 38–39: 13 · 40–44: 110 · 45–49: 92 · 50–54: 51 · 55+: 11. Median 45 among stated/implied rows [S2] | DATA |
-| Age, outside check | Sites she visits skew 35–54 | joinmidi.com largest band 45–54 (24.16%), then 35–44 (20.07%) [S8]; primalqueen.com largest band 35–44 (23.10%) [S9] | DATA, lower confidence (method) |
-| Gender | Woman | 970 of 1,353 rows carry a woman signal [S2]; 15 of 16 competitor sites are 68–83% female [S10] (lower confidence (method)) | DATA |
-| Life stage | Still has periods, often changed; symptoms for years | Stated perimenopause 763 rows; heavy or irregular periods 82 rows (66 · 16); a "for N years" phrase in 44 discussion and 31 review rows [S2] | DATA |
-| Household | Usually a mother; often a partner; some care for a parent | Bank: kid words in 30 discussion and 34 review rows; husband or partner in 11 and 22; single or divorced 0 and 2; caring for a parent 0 [S2]. Population: about 85% of US women 45–50 have had a child [S11]; 54% of adults in their 40s have a parent 65+ and a child they support [S12] | Bank DATA is thin; population DATA; her own household = INFERENCE |
-| Income band | Middle income, watches health spending | No row states income (0 of 1,353). Money words in 12 discussion and 19 review rows [S2]. Median household income, householder 45–54: $116,800 in 2024 [S13] (search-result text). In a GoodRx survey of 1,500 women, 23% of supplement users spend $50–100 a month and 5% over $100 (so about 72% under $50, INFERENCE), and 42% found over-the-counter treatments and supplements at least somewhat hard to afford [S14] | INFERENCE |
-| Job type | Has a job; type NOT PROVEN | A work word in 99 discussion and 104 review rows; job stated in 70 discussion rows. By text: nurse 4 · 4, office/desk/computer 7 · 1, shift 5 · 14, full time 7 · 6, works from home 1 · 3, homemaker 1 · 0, teacher 0 · 0 [S2]. 75.3% of US women 40–54 are employed [S1] | "Has a job" DATA; job type NOT PROVEN |
-| Country | US is the target; US share of the bank NOT PROVEN | 348 rows tagged US; 936 no country [S2]. joinmidi.com visits 87.08% US [S8] (lower confidence (method)) | DATA + NOT PROVEN |
-| Urban / rural | NOT PROVEN | 0 rows mention it. Searched the bank for rural, small town, city, suburb. Google Trends gives interest by state only [S15] | NOT PROVEN |
-| Education, race | NOT PROVEN | Not stated in the bank. One Facebook group for Black women supplies 1 row [S7] | NOT PROVEN |
+| Age range | 40s core, median 47; ages given run 30–58 | Stated-perimenopause discussion rows that give an age: **83**, median 47 (under 38: 1 · 38–39: 2 · 40–44: 25 · 45–49: 33 · 50–54: 19 · 55+: 3). Stated-or-implied discussion rows: 90, median 47. All discussion rows with an age: 171, median 45. All 1,353 rows: 295 carry an age, median 45 (under 38: 17 · 38–39: 13 · 40–44: 109 · 45–49: 92 · 50–54: 51 · 55+: 11); the review rows pull it younger. Only 73 of the 295 are US-tagged [S2] | DATA |
+| Age, outside check | Sites she visits skew 35–54 | 0 bank rows (tool estimate). joinmidi.com largest band 45–54 (24.16%), then 35–44 (20.07%) [S8]; primalqueen.com largest band 35–44 (23.10%) [S9] | DATA, lower confidence (method) |
+| Gender | Woman | All 166 stated-perimenopause discussion rows carry a woman signal; 307 of 567 discussion rows do; 970 of 1,353 rows in all [S2]. 15 of 16 competitor sites are 68–83% female [S10] (lower confidence (method)) | DATA |
+| Life stage | Says she is in perimenopause; periods often changed; symptoms for years | Stated perimenopause: 166 discussion rows (763 with reviews). Heavy or irregular periods: 66 discussion rows, 28 of them stated (16 reviews). A "for N years" phrase: 35 discussion rows, 15 of them stated (31 reviews); pattern: "for", an optional "about / over / almost / roughly / nearly / at least / the last / the past", a number or number word, then "years" or "yrs" [S2] | DATA |
+| Household | Mother: **thin** in the bank; partner: **thin**; caring for a parent: 0 rows | Says she is a mother (buyer-group tag): 28 discussion rows, **6 of them stated (thin)**; reviews 22, of which 21 are on the brand's own site. Kid words (kid, child, son, daughter, teen, toddler): 25 discussion rows, 3 stated (thin); reviews 20. Husband or partner words: 11 discussion rows, 2 stated (thin); reviews 21. Single or divorced: 0 discussion · 2 reviews. Caring for a parent: 0 · 0 [S2]. Population: about 85% of US women 45–50 have had a child [S11]; 54% of adults in their 40s have a parent 65+ and a child they support [S12]. So "usually a mother" stands on Census, not on the bank | Population DATA; bank thin; her own household = INFERENCE |
+| Income band | NOT PROVEN from the bank. Population figure: middle income | No row states income (0 of 567 discussion; 0 of 1,353). Money words ($ amount, expensive, afford, cost, money, price, insurance): 11 discussion rows, 4 stated (thin); reviews 32 [S2]. Median household income, householder 45–54: $116,800 in 2024 [S13] (confirmed in the Census PDF, 27 Dec 2026). In a GoodRx survey (YouGov, 22–28 Feb 2025, 1,500 women who were in perimenopause or menopause, or aged 45–54; 196 had been told by a doctor they were in perimenopause), 23% of supplement users spend $50–100 a month and 5% over $100 (so about 72% under $50, INFERENCE), and 42% found over-the-counter treatments and supplements at least somewhat hard to afford [S14] | INFERENCE |
+| Job type | Says she has a job: 70 discussion rows, 18 stated. Type NOT PROVEN | Job stated (buyer-group tag): 70 discussion rows, 18 of them stated, 23 stated or implied; reviews 8. A work word (work…, job, career, office, boss, colleague, coworker, employ…): 109 discussion rows, 31 stated; reviews 129. By text, discussion · reviews, all thin: nurse 3 · 4, office / desk / computer 7 · 1, shift 5 · 14, full time 4 · 4, works from home 1 · 3, homemaker 0 · 0, teacher 0 · 0 [S2]. 75.3% of US women 40–54 are employed [S1]: **unverified** (bls.gov returned HTTP 403 on re-check) | "Has a job" DATA; job type NOT PROVEN |
+| Country | US is the target. US share of the bank NOT PROVEN | Discussion rows: 65 tagged US (all one US forum, tagged by site; 9 of them stated perimenopause), **0 say US in her own words**, 11 tagged another country, 491 none. All rows: 348 US · 69 another country · 936 none [S2]. joinmidi.com visits 87.08% US [S8] (lower confidence (method)) | DATA + NOT PROVEN |
+| Urban / rural | NOT PROVEN | 0 discussion rows, 0 review rows. Searched the bank for rural, small town, city, suburb [S2]. Google Trends gives interest by state only [S15] | NOT PROVEN |
+| Education, race | NOT PROVEN | 0 discussion rows state either. One Facebook group for Black women supplies 1 row [S2] | NOT PROVEN |
 
 ### A typical day when the problem hits
 
-Built from the times of day she names (discussion · reviews): morning 53 · 81; "by 2pm"/midday/afternoon 18 · 32; after work, evening, dinner, couch 21 · 18; 1–4am 13 · 8; weekend 6 · 4 [S2] DATA. The order below is INFERENCE; each step is a real post.
+Times of day she names, discussion · reviews, with stated-perimenopause discussion rows in brackets [S2] DATA: morning, "wake up", "woke" 51 · 80 [16]; "by 2pm", "by 3pm", "by noon", midday, afternoon 10 · 25 [4, thin]; "after work", evening, dinner, couch 18 · 17 [8, thin]; 1am–4am 11 · 8 [5, thin]; weekend 6 · 4 [1, thin]. Only the morning has 15 stated rows behind it.
+
+The order below is INFERENCE. Each step is one real post, not a count. Five of the six posts are venue-only rows (she posted in a perimenopause group or thread but did not state her stage); only the 9am post (P2C-0014) is from a woman who says she is in perimenopause. Read it as a sketch of the day, not as a proven routine.
 
 - **2–4am.** She is awake. “The lack of sleep is killing me. I’ve been up since 2....” (P2C-0360, forum, venue-only) [S16] VERBATIM
 - **7am.** She wakes up tired anyway. “...I woke at 7am to get the kids off to school and by 845am was ready to go back to bed and sleep....” (P2C-0120, Facebook group, venue-only) [S17] VERBATIM
@@ -124,69 +161,69 @@ Built from the times of day she names (discussion · reviews): morning 53 · 81;
 
 ### Worldview (written as one of them)
 
-Each line is followed by the post it comes from, or is marked INFERENCE.
+Each line is followed by the post it comes from, or is marked INFERENCE. Of the 11 posts quoted, 4 are from women who say they are in perimenopause; the others are venue-only, suspects, implied or post-menopause rows, as labelled on each. Apart from being brushed off by a doctor (21 stated rows), every line here is thin. Treat the worldview as a sketch to test, not a finding.
 
 - **Work.** "I don't get to stop. The job still has to get done." “...I'm forced to push through because I can't not work...” (P2C-0547, Reddit, search snippet, venue-only) [S22] SNIPPET
 - **Family.** "It all lands on me." “...It’s me me me constantly!!...” (P2C-0051, Facebook group, venue-only) [S23] VERBATIM
 - **Who I was.** "I used to be the one with energy. I did everything right." “I am 46 years old and used to have 150% energy. Now I’ll try and get through the day with 50 to 60% energy at the highest peak....” (P2C-0237, YouTube comment, suspects) [S24] VERBATIM
-- **Doctors.** "I roll my eyes at 'your labs are normal' and 'you're too young'. I pay, and I leave with nothing." “...expecting a co-pay for their lack of knowledge in the field of perimenopause...” (P2C-0176, YouTube comment, implied) [S25] VERBATIM `doctors_dont_get_it` is the top belief tag: 25 discussion rows [S2]. Outside check: in a US probability poll of 3,845 women, about one in four said they had to push to be taken seriously or to receive treatment (24%) [S26].
+- **Doctors.** "I roll my eyes at 'your labs are normal' and 'you're too young'. I pay, and I leave with nothing." “...expecting a co-pay for their lack of knowledge in the field of perimenopause...” (P2C-0176, YouTube comment, implied) [S25] VERBATIM `doctors_dont_get_it` is the top belief tag: 25 discussion rows, 10 of them stated (thin) [S2]. Outside check: in a US probability poll (3,845 women, 14–22 July 2026), 30% of women 35 and over had sought or received treatment for menopause symptoms. Of that 30%, 24% said they had to push to be taken seriously or to receive treatment, and 78% said their provider raised their symptoms without being asked [S26]. So "one in four" is one in four of those who sought care, not of all women.
 - **Who "gets it".** "Other women going through it. Not people who haven't." “...We need support groups ladies!” (P2C-0181, YouTube comment, stated) [S27] VERBATIM “...the only help I have found with all of this is on YouTube...” (P2C-0206, YouTube comment, stated) [S28] VERBATIM
-- **Hype.** "I'm tired of miracle cures and ads." “It's really insane the HRT miracle cure bandwagon. It's expensive, exhausting, experimental, and marketing is really deceptive....” (P2C-0551, substack comments: The Vajenda | post: Is it Perimenopause or Is It Aging?, post-meno) [S29] VERBATIM Outside check: in one survey of 226 women, influencers were the least trusted source (47.1% "extremely untrustworthy") and healthcare providers the most trusted (75.3%) [S30] (self-selected; country not stated).
+- **Hype.** "I'm tired of miracle cures and ads." “It's really insane the HRT miracle cure bandwagon. It's expensive, exhausting, experimental, and marketing is really deceptive....” (P2C-0551, substack comments: The Vajenda | post: Is it Perimenopause or Is It Aging?, post-meno) [S29] VERBATIM Outside check: in one online survey of 226 women aged 45–65 with menopause symptoms, 47.1% of the 206 who rated social media and influencers called them "extremely untrustworthy", and 75.3% of the 223 who rated healthcare providers called them trustworthy or extremely trustworthy [S30]. Limits: self-selected, recruited through forums, social media and support groups; perimenopausal and postmenopausal women were not separated; country not stated; the author says the figures should not be generalised. Both figures were confirmed in the paper's full text on 27 Dec 2026.
 - **Lazy.** "I am not lazy. Don't call me that." “...My husband says I’m lazy or he’ll say I’m wasting the day...” (P2C-0105, Facebook group, venue-only) [S31] VERBATIM
-- **Money (economic).** "Prices are up and I can't keep paying for things that don't work." “...I didnt have the money or time for my kids because I was utterly exhausted...” (P2C-0540, Reddit, search snippet, venue-only) [S32] SNIPPET Money words: 12 discussion rows [S2].
+- **Money (economic).** "Prices are up and I can't keep paying for things that don't work." “...I didnt have the money or time for my kids because I was utterly exhausted...” (P2C-0540, Reddit, search snippet, venue-only) [S32] SNIPPET Money words: 11 discussion rows, 4 stated (thin) [S2].
 - **Women's health (social / political).** "If men had this, it would be fixed by now." “...If this was a mans issue there would be much more attention and options...” (P2C-0203, YouTube comment, stated) [S33] VERBATIM This is 1 row. Party politics: NOT PROVEN (searched all 1,353 rows for party names, "liberal", "conservative", "politic", "vote", "election": 0 rows).
-- **Faith (religious).** Present but small: God, pray or bless in 7 discussion and 10 review rows [S2]. “God bless you for talking about this!!...” (P2C-0312, YouTube comment, stated) [S34] VERBATIM Do not assume she is religious; do not write as if she is not.
-- **"Natural".** Wanted more by buyers than by posters: the word "natural" is in 4 discussion rows and 44 review rows [S2]. It is a buyer preference, not a proven belief of the whole group.
+- **Faith (religious).** Present but small: the words God, pray… or bless… are in 9 discussion rows (6 stated, thin) and 13 review rows [S2]. “God bless you for talking about this!!...” (P2C-0312, YouTube comment, stated) [S34] VERBATIM Do not assume she is religious; do not write as if she is not.
+- **"Natural".** Wanted more by buyers than by posters: the whole word "natural" or "naturally" is in 2 discussion rows (0 stated) and 38 review rows [S2]. It is a buyer preference seen on brand-hosted review pages, not a proven belief of the group.
 
-**Her view of life, love and family (INFERENCE from the lines above):** She is the one everyone leans on, at work and at home, and she is proud of that. She is scared that the tiredness is turning her into someone who lets them down. She trusts women who have been through it more than anyone selling her something.
+**Her view of life, love and family (INFERENCE from the lines above, which are thin):** She is the one everyone leans on, at work and at home, and she is proud of that. She is scared that the tiredness is turning her into someone who lets them down. She trusts women who have been through it more than anyone selling her something.
 
-**So What → do this:** Write to a woman of about 45 who still shows up to work and still runs the house, and who is done being told she is fine. Sound like a woman in the group, not a clinic and not an influencer. Do not state her income, job, faith, race or politics in copy; the data does not support any of them.
+**So What → do this:** Write to a woman of about 47 who says she is in perimenopause, is tired all day, foggy and sleeping badly, has been brushed off by a doctor and has already tried something. Those are the traits with 15 or more of her own rows behind them. Treat "mother", "tests are normal", "can't do her job" and "tired no matter how she sleeps" as scenes to test in ads, not as facts about her: each is thin. Sound like a woman in the group, not a clinic and not an influencer. Do not state her income, job type, faith, race or politics in copy; the data does not support any of them.
 
 ## §3A · Sub-avatars (the scale targets)
 
-§3 is who to launch to. These are the OTHER real groups in the bank, ranked by discussion rows (review counts beside them). Groups overlap; one woman can sit in two. No personas were invented: each group is a buyer-group tag in the bank [S2].
+§3 is who to launch to. These are the OTHER real groups in the bank, ranked by discussion rows (review counts beside them). Groups overlap; one woman can sit in two. No personas were invented: each group is a buyer-group tag in the bank [S2]. Beside each group is how many of its discussion rows are from women who say they are in perimenopause; under 15 is marked thin.
 
 ### 1. She suspects perimenopause but nobody has confirmed it — 66 discussion · 33 reviews
 
-- **Who:** younger on average (ages given run 31–48, most 37–46). Often told "too young". 50 of the 66 carry a tiredness tag. Top pains: tired all day 44 · heavy or irregular periods 22 · brain fog 20 · night sweats 17.
+- **Who:** by definition none of the 66 says she is in perimenopause. Younger on average (ages given run 31–52, most 37–46). Often told "too young". 50 of the 66 carry a tiredness tag. Top pains: tired all day 44 · heavy or irregular periods 22 · brain fog 20 · night sweats 17.
 - **#1 pain in her words:** “...But the exhaustion I feel right now has made me lose almost everything.  I can’t get up for work each day anymore....” (P2C-0265, YouTube comment, suspects) [S35] VERBATIM
-- **Where she gathers:** YouTube comments under "signs of perimenopause" videos (47 of 66 rows), then Facebook groups (9). Outside check: 34% of 7,640 US women 35+ were unsure of their stage, 42% at ages 40–44 [S36].
+- **Where she gathers:** YouTube comments under "signs of perimenopause" videos (47 of 66 rows), then Facebook groups (9). Outside check: 34% of 7,640 US women 35+ were unsure of their stage, 42% at ages 40–44 [S36]. Note: the authors work at Flo Health; this is the period-app company's own survey.
 - **Opening angle:** "Is it perimenopause, or is it just me?" A self-check, not a diagnosis. INFERENCE.
 
 ### 2. Low iron, low ferritin or anemia — 31 discussion · 6 reviews
 
-- **Who:** 13 of the 31 also state or imply perimenopause. Heavy or irregular periods in 14 of 31. Top pains: tired all day 25 · brain fog 9 · brushed off by a doctor 7.
+- **Who:** 13 of the 31 also state or imply perimenopause (9 stated: thin). Heavy or irregular periods in 14 of 31. Top pains: tired all day 25 · brain fog 9 · brushed off by a doctor 7.
 - **#1 pain in her words:** “...I have described it as sleep walking through my life...” (P2C-0554, substack comments: The Vajenda | post: Menopause, Iron, and Cognition, venue-only) [S37] VERBATIM
 - **Where she gathers:** comment threads on The Vajenda (Substack), 12 of 31 rows; then YouTube and Facebook groups.
-- **Opening angle:** "Heavier periods and wiped out? Ask what your ferritin number is." In SWAN, women with any heavy bleeding had higher odds of feeling tired (odds ratio 1.33; 1.62 with three or more heavy episodes) [S38]. That is a link found in a study, not proof of cause. INFERENCE for the angle.
+- **Opening angle:** "Heavier periods and wiped out? Ask what your ferritin number is." In SWAN, women with any heavy bleeding had higher odds of feeling tired before adjustment (unadjusted odds ratio 1.33). After adjustment that link was not significant (adjusted odds ratio 1.16). Only three or more heavy episodes stayed significant (adjusted odds ratio 1.62), and that is about 5% of women [S38]. That is a link found in a study, not proof of cause, and iron was not measured. INFERENCE for the angle.
 
 ### 3. Mothers with kids at home — 28 discussion · 22 reviews
 
-- **Who:** ages given are mostly 39–49. 25 of 28 carry a tiredness tag. Top pains: tired all day 23 · nothing left for kids or partner 9 · brain fog 7 · afternoon crash 5.
+- **Who:** only 6 of the 28 say they are in perimenopause (thin), and 21 of the 22 review rows are on the brand's own site. Ages given are mostly 39–49. 25 of 28 carry a tiredness tag. Top pains: tired all day 23 · nothing left for kids or partner 9 · brain fog 7 · afternoon crash 5.
 - **#1 pain in her words:** “...the same schedule is eating me alive now...” (P2C-0396, forum, venue-only) [S39] VERBATIM
 - **Where she gathers:** HerSpace Facebook group, DC Urban Moms forum, r/Perimenopause (snippets).
 - **Opening angle:** "Nothing left by dinner." INFERENCE.
 
 ### 4. Past menopause and still tired — 24 discussion · 15 reviews
 
-- **Who:** ages given 54–66. 20 of 24 carry a tiredness tag. Top pains: tired all day 20 · brain fog 6.
+- **Who:** none of the 24 is a perimenopause row, by definition. Ages given 54–66. 20 of 24 carry a tiredness tag. Top pains: tired all day 20 · brain fog 6.
 - **#1 pain in her words:** “...I feel like I got hit by a train...” (P2C-0201, YouTube comment, post-meno) [S40] VERBATIM
 - **Where she gathers:** r/Menopause (snippets), The Vajenda comments, DC Urban Moms, YouTube comments.
-- **Size outside the bank:** 21,303,968 US women are 55–64 [S41]; 55.1% of post-menopausal women 40–59 said they wake unrested 4+ days a week [S42].
+- **Size outside the bank:** 21,303,968 US women are 55–64 [S41]; 55.1% of post-menopausal women 40–59 said they wake unrested 4+ days a week, against 47.0% of pre-menopausal women (2015 survey data) [S42] (lower confidence (method): cdc.gov refused the page on re-check; confirmed through the brief's PubMed abstract).
 - **Opening angle:** "It didn't stop when my periods did." INFERENCE. Note: this group is outside the spine's problem statement (still has periods).
 
 ### 5. ADHD or AuDHD plus perimenopause — 20 discussion · 1 review
 
-- **Who:** 13 of 20 also state or imply perimenopause. Top pains: tired all day 14 · brain fog 13 · can't sleep 7 · rage or mood 6.
+- **Who:** 13 of 20 also state or imply perimenopause (11 stated: thin). Top pains: tired all day 14 · brain fog 13 · can't sleep 7 · rage or mood 6.
 - **#1 pain in her words:** “Im 45, almost 46 and the catastrophic brain fog of perimenopause and adhd has only just started.” (P2C-0480, Reddit, search snippet, stated) [S43] SNIPPET
-- **Where she gathers:** comments on the ADHD Love YouTube channel (8 of 20 rows); "Unmasking AuDHD" Facebook group.
+- **Where she gathers:** comments on the ADHD Love YouTube channel (8 of 20 rows; the bank does not record which country the channel or its commenters are in); "Unmasking AuDHD" Facebook group.
 - **Opening angle:** "My ADHD meds stopped working — then I learned about perimenopause." “...thinking about ADHD medication was suddenly not working...” (P2C-0283, YouTube comment, stated) [S44] VERBATIM INFERENCE for the angle.
 
 ### Smaller groups seen (discussion · reviews)
 
-Has a job stated 70 · 8 (treated as part of the main customer in §3; the spine treats "working woman" as an angle, already used in 94 ads by 28 advertisers) · athlete or gym-goer 19 · 21 · under 38 or 38–40: 18 · 0 · thyroid condition 15 · 6 · long COVID, chronic fatigue, fibromyalgia or MS 10 · 0 · surgical or medical menopause 8 · 0 · on a GLP-1 drug 4 · 2 · cannot take hormone therapy 3 · 0 · over 60: 3 · 0 [S2] DATA. **Gift-buyers, partners, daughters: NOT PROVEN** — 1 row from a man in 1,353; searched the gender and buyer-group columns.
+Has a job stated 70 · 8 (18 of the 70 are stated-perimenopause rows; treated as part of the main customer in §3. The spine treats "working woman" as an angle. It is not new to her feed: in a sample of 650 logged ads, out of roughly 19,000 matching ads, the work scene appears in 94 ads from 28 advertisers, or about 40 ads from 21 advertisers once one very heavy advertiser, Haima, is left out; 14 ads from 5 advertisers open on it [S370]) · athlete or gym-goer 19 · 21 (5 stated: thin) · under 38 or 38–40: 18 · 0 · thyroid condition 15 · 6 (5 stated: thin) · long COVID, chronic fatigue, fibromyalgia or MS 10 · 0 · surgical or medical menopause 8 · 0 · on a GLP-1 drug 4 · 2 · cannot take hormone therapy 3 · 0 · over 60: 3 · 0 [S2] DATA. **Gift-buyers, partners, daughters: NOT PROVEN** — 1 row from a man in 1,353; searched the gender and buyer-group columns.
 
-**So What → do this:** Launch to §3. First scale target is the woman who suspects perimenopause (largest, youngest, and the one a self-check speaks to). Second is heavy periods plus tiredness. Keep the post-menopause group for later; she is outside the problem as written.
+**So What → do this:** Launch to §3. First scale target is the woman who suspects perimenopause (largest, youngest, and the one a self-check speaks to). Second is heavy periods plus tiredness; in the one study cited, the link held only for repeated heavy bleeding, so do not promise that iron is her answer. Keep the post-menopause group for later; she is outside the problem as written. Every group here is thin among women who state perimenopause, so treat each as a test, not a known segment.
 
 
 ## §10 · Everything about the ICP
@@ -194,6 +231,8 @@ Has a job stated 70 · 8 (treated as part of the main customer in §3; the spine
 How this section is counted: every tag in the bank is listed, not a top handful. Lists are ranked by **discussion** count, because review rows are brand-filtered (§2C). Review counts sit beside them. Each item has at least one quote with its row id [S2] DATA. Product failures are in §10B. Objections are handled in depth in §11 (Doc 3); the full list is here so the count is on record.
 
 ### Pains — all 40, ranked
+
+How much of each count is her own stated perimenopause? Stated-perimenopause discussion rows, of all discussion rows with the tag [S2] DATA: tired all day 101 of 378 · brain fog 64 of 143 · can't sleep or awake at 2–4am 50 of 111 · night sweats or hot flashes 34 of 68 · rage or mood 31 of 49 · heavy or irregular periods 28 of 66 · anxiety 26 of 56 · aches 24 of 52 · brushed off by a doctor 21 of 51 · low, flat mood 21 of 41 · weight gain 18 of 28 · can't do her job 14 of 47 (thin) · no motivation 9 of 27 (thin) · tests "normal" 8 of 47 (thin) · wakes unrefreshed 7 of 41 (thin) · "not myself" 7 of 22 (thin). The ranking below uses all discussion rows.
 
 **1. Tired all day, every day** (`exhausted_all_day`) — discussion 378 · reviews 231 · all 609
 - “I am perimenopausal.  Haven’t had a period in 3 months.  During this time, is it normal to feel such fatigue? I’m exhausted all the time. I’m 47 years old” (P2C-0002, Facebook group, stated) [S45] VERBATIM
@@ -281,7 +320,7 @@ How this section is counted: every tag in the bank is listed, not a top handful.
 - “...Im sleeping 15+ hours and still cant keep my eyes open...” (P2C-0093, Facebook group, venue-only) [S81] VERBATIM
 
 **23. Gut trouble or nausea** (`gut_or_nausea`) — discussion 17 · reviews 0 · all 17
-- “I am 46 and the last 2 years it has been rough. From digestive charges, sleep issues, health anxiety and a number of other things...” (P2C-0068, Facebook group, venue-only) [S82] VERBATIM
+- “I am 46 and the last 2 years it has been rough. From digestive charges, sleep issues, health anxiety and a number of other things...  Does anything help with the lack of concentration and brain fog?” (P2C-0068, Facebook group, venue-only) [S82] VERBATIM
 
 **24. Sudden, crashing tiredness** (`sudden_crashing_fatigue`) — discussion 17 · reviews 0 · all 17
 - “This is what lead me to search “crashing fatigue” as would just come up on me and I would have no strength/alertness and extreme need to sleep....” (P2C-0364, forum, venue-only) [S83] VERBATIM
@@ -351,7 +390,7 @@ How this section is counted: every tag in the bank is listed, not a top handful.
 
 **Tired AND can't sleep:** 73 discussion rows carry a tiredness tag and the sleep tag together. **Sleeps enough and is still tired:** 27 discussion rows [S2] DATA. Both kinds of tired are in the bank; copy that says "it's just your sleep" would miss the second group.
 
-**Evidence against "this is the #1 pain of perimenopause":** the lanes went looking for tiredness, so tiredness is the most-tagged pain by design. In review rows, night sweats and hot flashes (211) are close to tiredness (231). In a US survey of 2,329 midlife women (SWAN), 26.63% reported feeling tired and 24.16% worn out [S38]; national survey data show "very tired most days" is more common in women 18–44 (20.3%) than 45–64 (15.3%) [S110].
+**Evidence against "this is the #1 pain of perimenopause":** the lanes went looking for tiredness, so tiredness is the most-tagged pain by design. In review rows, night sweats and hot flashes (211) are close to tiredness (231). In SWAN, 26.63% of 2,329 women reported feeling tired and 24.16% worn out in the past two weeks [S38]. Limits: those women were pre- or early perimenopausal and still menstruating (mean age 47.3), the cohort was enrolled around 1996–97, it is not a national sample, and there is no comparison group outside perimenopause. National survey data (one year, 2022) show "very tired most days" is more common in women 18–44 (20.3%) than 45–64 (15.3%) [S110].
 
 **So What → do this:** Lead with "tired all day". Put brain fog and broken sleep right behind it; they travel together. Use the work, kids and "tests are normal" pains as scenes, not as the headline pain.
 
@@ -436,7 +475,7 @@ How this section is counted: every tag in the bank is listed, not a top handful.
 - “...The only thing is they do have a strong smell that took me back at first...” (B2-0308, 4★ brand-site review, stated) [S66] VERBATIM
 
 **25. Pill size (review-lane tag; these rows praise an easy pill)** (`pill_size_or_hard_to_swallow`) — discussion 0 · reviews 3 · all 3
-- “...It's a smooth capsule, not too big, and easy to swallow....” (B2-0591, 5★ brand-site review, stated) [S131] VERBATIM
+- “...It's a smooth capsule, not too big, and easy to swallow....” (B2-0591, 5★ brand-site review, stated; the store's live feed marks this a free-sample review from 2018, which the bank does not flag) [S131] VERBATIM
 
 **26. Bad customer service** (`bad_customer_service`) — discussion 0 · reviews 1 · all 1
 - “I have fatigue from the first day of using. the product what I used is premenopausal estroven. I tried to text support if I can return it but nobody replied. Very disappointing!” (B2-0588, 1★ brand-site review, stated) [S131] VERBATIM
@@ -449,7 +488,7 @@ How this section is counted: every tag in the bank is listed, not a top handful.
 - “...I've literally tried everything on the shelves....” (B2-0465, 5★ brand-site review, stated) [S134] VERBATIM
 - “...Ive been using everyday for 3 months now & haven't noticed any difference in my Brain Fog, Fatigue, Sleepiness, Hair Loss, Weight... nothing!...” (B2-0012, 3★ brand-site review, peri-product buyer) [S135] VERBATIM
 
-**Evidence the other way:** she is not uniformly burned. In one survey, 47.0% of supplement users rated theirs effective and 25.2% ineffective [S30] (self-selected; country not stated).
+**Evidence the other way:** she is not uniformly burned. In one survey of women 45–65 with menopause symptoms, of the 115 supplement users who answered, 47.0% rated theirs somewhat or very effective, 27.8% were neutral and 25.2% rated them ineffective [S30] (self-selected online sample of 226; perimenopausal and postmenopausal women not separated; country not stated; self-rated, not a test of whether anything works).
 
 **So What → do this:** The top two objections are "will it make me feel worse?" and "will it do anything at all?". Price comes third and is mostly a review-side complaint. BLOCKED: product not chosen (owner's instruction), so no answer to these can be written yet. What the evidence says a product must do: not leave her more tired or groggy (see §10B), say honestly how long it takes, and not ask for a handful of pills.
 
@@ -474,11 +513,19 @@ The review-lane need tags above are pattern-set. In discussion she states a need
 - **Energy to function — 8.** “...I need something for energy....” (P2C-0080, Facebook group, venue-only) [S140] VERBATIM
 - **An answer or help sooner — 6.** “...I wish I started 4 years ago!...” (P2C-0302, YouTube comment, stated) [S141] VERBATIM
 - **To feel like herself — 2.** (see Desires, item 2)
-- **Other — 7.**
+- **Other — 7.** The lane's notes count these but do not list them. My own search of the discussion quotes for "I need", "I want", "I wish" and "I miss" finds 7 sentences that fit none of the four themes:
+  - To have it over: “...I want this over....” (P2C-0344, YouTube comment, stated) [S236] VERBATIM
+  - For him to be well if she is not: “I told my husband the other day that I want him to get healthy cause I feel like I'm dying of something but I don't know what....” (P2C-0197, YouTube comment, stated) [S101] VERBATIM
+  - To know what life without the treatment would be: “...I wish I could have that comparison to see how good I really have it vs the alternative....” (P2C-0393, forum, venue-only) [S427] VERBATIM
+  - A wish for other women: “...I wish everyone going through it the best....” (P2C-0348, YouTube comment, stated) [S213] VERBATIM
+  - A wish to fall asleep: “...I toss and turn all night to only wake up feeling like I haven't slept..I want so bad to go...” (P2C-0163, Facebook group, suspects) [S92] VERBATIM
+  - Two posts the page cut mid-sentence, so the need is not readable: “...I want my...” (P2C-0132, Facebook group, venue-only) [S309] VERBATIM and “...I want to increase...” (P2C-0207, YouTube comment, implied) [S428] VERBATIM
+  - Not counted as needs (the same words used in another sense), 4 sentences: “I need a nap” used as a comparison (P2C-0140), "words I want to say" (P2C-0270), "need to wear a diaper" (P2C-0345), "if I want" (P2C-0410) [S2].
+  - Whether these are the same 7 the lane counted is NOT PROVEN: its notes give the number only.
 
-**Unmet needs shown by pain tags (discussion):** to be taken seriously (brushed off by a doctor 51) · an explanation when tests are normal (47) · to keep doing her job (47) · energy for kids or partner (14) · to exercise (13) · to keep up with the house (12) [S2] DATA.
+**Unmet needs shown by pain tags (discussion rows; stated-perimenopause rows in brackets):** to be taken seriously (brushed off by a doctor 51 [21]) · an explanation when tests are normal (47 [8, thin]) · to keep doing her job (47 [14, thin]) · energy for kids or partner (14 [3, thin]) · to exercise (13 [6, thin]) · to keep up with the house (12 [4, thin]) [S2] DATA.
 
-**So What → do this:** Her stated need is plain: sleep, energy to get through the day, and someone to tell her what is going on. BLOCKED: product not chosen. What a product must do: give her an explanation along with whatever it sells; the explanation is the unmet need no pill in §10B supplies.
+**So What → do this:** Her stated need is plain: sleep, energy to get through the day, and someone to tell her what is going on. BLOCKED: product not chosen (owner's instruction). What a product must do: give her an explanation along with whatever it sells; the explanation is the unmet need no pill in §10B supplies.
 
 ### Desires / dream outcome — all 15, ranked
 
@@ -544,7 +591,7 @@ Read the counts with care. Review counts are **outcomes that buyers reported**, 
 
 ### Misconceptions — all 43 rows, grouped and ranked
 
-The lane tagged 43 discussion rows with 37 different one-off tags (0 review rows). I grouped them into five (grouping is INFERENCE; counts are rows) [S2] [S7].
+The lane tagged 43 discussion rows with 37 different one-off tags (0 review rows). I grouped them into five (grouping is INFERENCE; counts are rows) [S2].
 
 **1. She blamed perimenopause and it was something else, or both at once — 11**
 - “...I thought I just had perimenopause but it turned out my fatigue and brain fog were mostly low iron...” (P2C-0557, substack comments: The Vajenda | post: Menopause, Iron, and Cognition, suspects) [S124] VERBATIM
@@ -774,9 +821,9 @@ Word counts behind these (discussion quotes): "dementia" or "Alzheimer's" 9 · "
 - “I had my hopes high for this product being pre-menopausal, so tired a lot and prone to weight gain....” (B2-0212, 1★ brand-site review, stated) [S46] VERBATIM
 
 
-**Where her head is (awareness, discussion rows):** problem-aware 290 · solution-aware 253 · product-aware 24. Among the 196 stated or implied rows: problem 110 (56%) · solution 80 (41%) · product 6 (3%) [S2] DATA.
+**Where her head is (awareness).** Base: the 567 discussion rows. Problem-aware 290 · solution-aware 253 · product-aware 24: split about evenly between problem-aware and solution-aware. Base: the 196 stated-or-implied discussion rows: problem 110 · solution 80 · product 6. Base: the 166 stated rows: problem 91 · solution 71 · product 4 [S2] DATA. No row can be "unaware", because every row is a woman already posting about the problem. So this describes women who post, not the cold audience an ad reaches.
 
-**Who she trusts (discussion):** 35 rows voice distrust (mostly doctors), 27 voice trust (a named doctor of her own, a friend, a pharmacist) [S7] DATA. Named menopause doctors (Haver, Gunter, Newson, Mosconi): 0 mentions. Telehealth brands by name: Midi 1, Winona 1 [S7].
+**Who she trusts (discussion):** 55 rows name an authority. 35 voice distrust (a tag that starts "distrusts", or a husband who dismisses or misreads her; mostly doctors) and 27 voice trust (her own doctor, a pharmacist, a friend, a creator); some rows do both [S2] DATA. Named menopause doctors (Haver, Gunter, Newson, Mosconi) as a trusted authority: 0 rows. Telehealth brands by name: Midi 2 (1 considering it), Winona 1 [S2].
 
 **So What → do this:** She thinks in causes: doctors, iron, hormones. Almost nobody blames cortisol or adrenals (1 row). She arrives scared or fed up, not curious. Open by showing you know what was tried and what was said to her; do not open with a mechanism lecture.
 
@@ -784,9 +831,9 @@ Word counts behind these (discussion quotes): "dementia" or "Alzheimer's" 9 · "
 
 Counts are discussion rows [S2] DATA. The moments themselves, with quotes and links, are in §18.
 
-1. **Sent away with "normal" results or "too young"** — 36 trigger rows; brushed-off tag 51; normal-tests tag 47. “...I practically lived in my doctor's office...” (P2C-0299, YouTube comment, stated) [S219] VERBATIM
-2. **Work starts to slip** — 23 trigger rows; can't-do-her-job tag 47. “The biggest struggle for me on a professional level is the brain fog...” (P2C-0475, Reddit, search snippet, implied) [S220] SNIPPET
-3. **Years of it before a name** — a "for N years" phrase in 44 discussion rows. “...for roughly 7 years I felt like crap much of the time....” (P2C-0413, forum, post-meno) [S221] VERBATIM
+1. **Sent away by a doctor** ("too young", "it's in your head", "everything is normal") — 36 of the 108 trigger rows. "Normal tests" specifically is about 10 of the 108; in 9 trigger rows a test FOUND something. Brushed-off tag 51 (21 stated); normal-tests tag 47 (8 stated and 4 implied: thin). “...I practically lived in my doctor's office...” (P2C-0299, YouTube comment, stated) [S219] VERBATIM
+2. **Work starts to slip** — 23 trigger rows; can't-do-her-job tag 47 (14 stated: thin). “The biggest struggle for me on a professional level is the brain fog...” (P2C-0475, Reddit, search snippet, implied) [S220] SNIPPET
+3. **Years of it before a name** — a "for N years" phrase in 35 discussion rows, 15 of them stated (pattern in §3, Life stage). “...for roughly 7 years I felt like crap much of the time....” (P2C-0413, forum, post-meno) [S221] VERBATIM
 4. **A test finally finds something** — 9 trigger rows. (quotes in §18)
 5. **Her family notices** — 9 trigger rows. (quotes in §18)
 6. **The day she learns the word "perimenopause"** — 6 trigger rows. “...This video made me realise that I am in perimenopause even though I am still having cycles....” (P2C-0334, YouTube comment, stated) [S222] VERBATIM
@@ -823,7 +870,7 @@ What this shows: she already believes hormones, iron and "finding the thing on a
 - Get through the workday without a nap — discussion 2 · reviews 13.
 - Something she can take or do now — 56 "what can I take?" asks.
 - “I can't function like this!...” (P2C-0451, Reddit, search snippet, venue-only) [S177] SNIPPET
-- How fast happy buyers say they first felt a change (201 review rows that name a time; brand-filtered): under a week 46 (23%) · 1–2 weeks 74 (37%) · 3–5 weeks 55 (27%) · 6 weeks–3 months 17 (8%) · 4+ months 9 (4%) [S4] DATA. This is reported, not expected (see Conflicts).
+- How fast happy buyers say they first felt a change: 120 of 201 review rows that name a time say within two weeks (under a week 46 · 1–2 weeks 74 · 3–5 weeks 55 · 6 weeks–3 months 17 · 4+ months 9) [S4]. Review-only, brand-filtered, a reported time, not a promise. **Unverified:** the 201 came from the review lane's phrase pattern and cannot be re-counted from the bank file. The tags that can be re-counted give a slower picture: of 451 review rows with a time tag, days 93 · weeks 252 · months 106 [S2] DATA. This is reported, not expected (see Conflicts).
 
 **Far (the dream)**
 - Be herself again — discussion 8 · reviews 71. “...like my pre-perimenopause self...” (P2C-0508, Reddit, search snippet, implied) [S235] SNIPPET
@@ -838,7 +885,7 @@ Counts are discussion · reviews [S2] DATA.
 
 - **Push (away from today):** tired all day 378 · 231; can't do her job 47 · 7; brushed off 51 · 4; fear 31 discussion rows. “...having no energy is killing me...” (P2C-0534, Reddit, search snippet, stated) [S237] SNIPPET
 - **Pull (toward something new):** energy back 8 · 597; feel like herself 8 · 71; relief 28 discussion rows. “...I have my energy and vitality back...” (P2C-0336, YouTube comment, stated) [S238] VERBATIM
-- **Anxiety (about the new thing):** side effects 19 · 18; did nothing 8 · 23; afraid of hormones 5 · 0; price 3 · 16; hype or scam 2 · 2; burned 17 · 25. Answered in §11 (Doc 3).
+- **Anxiety (about the new thing):** side effects 19 · 18; did nothing 8 · 23; afraid of hormones 5 · 0; price 3 · 16; hype or scam 2 · 2; burned 17 of 567 (3.0%) · 25 of 786 (3.2%). Answered in §11 (Doc 3).
 - **Habit (what she does now instead):** pushes through (3 · 2 by text); naps 19 · 16; coffee and energy drinks (11 rows tried); decides to live with it (4 · 1 by text); can't afford it, has no insurance or is waiting for an appointment (3 · 1 by text). The search words are listed in §10B, "Doing nothing". “I have enough energy for a small workout and I am done...” (P2C-0108, Facebook group, venue-only) [S239] VERBATIM Answered in §11 (Doc 3).
 
 **So What → do this:** Push is strong and already felt; do not spend the ad proving she is tired. The sale is lost on Anxiety ("another thing that won't work or will make me worse") and Habit ("I'll just push through"). BLOCKED: product not chosen (owner's instruction), so the answers to Anxiety cannot be written. What the evidence says a product must do: be low-risk to try, not add to the pill pile, and show her why this is different from the blends she already tried.
@@ -846,81 +893,120 @@ Counts are discussion · reviews [S2] DATA.
 
 ## §10A · Desire ladder (surface → core)
 
-**How to read it.** Each of the 15 desires from §10 is asked "why does she want that?" until it reaches a core human driver. Every rung shows a count and a post, or is marked INFERENCE. Counts are discussion · reviews [S2] DATA. The surface quotes are in §10 and are not repeated here. Choosing which core a ladder ends on is my reading (INFERENCE); the rungs under it are data.
+**How to read it.** Each of the 15 desires from §10 is asked "why does she want that?" again and again. A rung is kept only when a post in the bank says it; every rung shows the post. Each ladder ends in one of two printed ways: "ladder stops here: no row goes further" (her words run out before a fifth why), or "the next why repeats" (the root is reached; this is the playbook's stop rule). Nothing was invented to make a ladder longer. Counts are discussion · reviews [S2] DATA. The surface quotes are in §10 and are not repeated here. Each quote keeps its label: many rungs come from venue-only rows, where the woman did not state her stage. Choosing which core a ladder ends on is my reading (INFERENCE); the rungs under it are data.
 
 ### 1. The full map
 
 **1. Get her energy back (8 · 597)**
-→ so she can get through the day: can't do her job 47 · 7; needs enough energy to function 0 · 19. “...I literally don’t know how I could function as a level that I need to without my patch...” (P2C-0395, forum, venue-only) [S240] VERBATIM
-→ so she does not lose her job and what she has built (see ladder 7 for the post).
-→ **CORE: SECURITY**
+→ Why 1: so she can get through the day. Can't do her job 47 · 7 (14 stated: thin); needs enough energy to function 0 · 19. “...I literally don’t know how I could function as a level that I need to without my patch...” (P2C-0395, forum, venue-only) [S240] VERBATIM
+→ Why 2: because on bad days she cannot do even the basics, and it spreads. “...Some days I don’t even have the energy to do the bare minimum, and it’s starting to affect everything....” (P2C-0140, Facebook group, venue-only) [S144] VERBATIM
+→ Why 3: because she feels she is failing the people and the job that depend on her. “...I feel like I’m completely failing as a mom, Friend, and definitely failing at my job” (P2C-0122, Facebook group, venue-only) [S127] VERBATIM
+→ Why 4: because at the end of that road she loses the work, or the life, she built. “...I’ve been in banking and finance all my career. I had to resign, I was no longer capable of the complicated...” (P2C-0215, YouTube comment, stated) [S328] VERBATIM “...I feel like I’m going crazy and I want my life back....” (P2C-0255, YouTube comment, stated) [S120] VERBATIM
+→ **Ladder stops here: no row goes further.** Nobody says what losing it would mean beyond this.
+→ **CORE: SECURITY** (the "I want my life back" post also points at IDENTITY, ladder 4)
 
 **2. Think clearly again (0 · 206)**
-→ so she stops slipping at work: loses words 7 · 1; can't concentrate 10 · 0. “...I had a foggy brain, couldn't ******** properly at work and everything just felt really hard....” (B2-0056, 5★ brand-site review, incentivised, stated) [S169] VERBATIM
-→ so she can stop fearing something is wrong with her brain: "dementia" or "Alzheimer's" in 9 discussion quotes; fear 31 rows. “...My brain fog was so bad that I thought I had Alzheimer’s...” (P2C-0061, Facebook group, venue-only) [S241] VERBATIM
+→ Why 1: so she stops slipping at work. Loses words 7 · 1; can't concentrate 10 · 0. “...I had a foggy brain, couldn't ******** properly at work and everything just felt really hard....” (B2-0056, 5★ brand-site review, incentivised, stated) [S169] VERBATIM “...My focus and concentration has improved greatly which I really need for my job, foggy head is no more...” (B2-0716, 5★ Trustpilot, stated) [S421] VERBATIM
+→ Why 2: because the slips have consequences. “...I was put on a "performance improvement plan."...” (P2C-0567, goodreads: The Menopause Brain: New Science Empowers Women to Navigate the Pivotal Transition with Knowledge and Confidence, stated) [S344] VERBATIM (the banker who resigned is in ladder 1)
+→ Why 3: because she fears something is wrong with her brain. "Dementia" or "Alzheimer's" in 9 discussion quotes; fear 31 rows. “...My brain fog was so bad that I thought I had Alzheimer’s...” (P2C-0061, Facebook group, venue-only) [S241] VERBATIM “...I thought I had dementia. Nobody told me about the brain fog....” (P2C-0184, YouTube comment, stated) [S70] VERBATIM
+→ Why 4: because she can no longer trust her own mind. “...The brain fog that made me think I was losing my mind....” (P2C-0535, Reddit, search snippet, implied) [S198] SNIPPET “...I really felt like I was losing my mind...” (P2C-0567, goodreads: The Menopause Brain: New Science Empowers Women to Navigate the Pivotal Transition with Knowledge and Confidence, stated) [S344] VERBATIM
+→ **Ladder stops here: the next "why" repeats this answer.**
 → **CORE: CONTROL / CERTAINTY** (trusting her own mind)
 
 **3. Sleep through the night (1 · 180)**
-→ so she has energy the next day: 73 discussion rows carry both a tiredness tag and the sleep tag. “I have been tired for 4-5 months, I cannot get a full nights sleep, and it's really taking a toll....” (P2C-0109, Facebook group, venue-only) [S239] VERBATIM
-→ so she can function at work and at home. This repeats ladder 1, so the ladder stops.
+→ Why 1: so she has energy the next day. 73 discussion rows carry both a tiredness tag and the sleep tag. “I have been tired for 4-5 months, I cannot get a full nights sleep, and it's really taking a toll....” (P2C-0109, Facebook group, venue-only) [S239] VERBATIM
+→ Why 2: because she has to act fine at work on almost no sleep. “...I’m literally getting 3-4 hours of sleep a night and then having to pretend I’m fine all day at work when I just want to go back to bed....” (P2C-0014, Facebook group, stated) [S18] VERBATIM
+→ Why 3: because everyone around her is coping and she is not. “...Waking up 2–3 times a night and sometimes lying awake for hours is absolutely demoralizing when everyone around you is functioning and you’re barely surviving....” (P2C-0304, YouTube comment, stated) [S196] VERBATIM
+→ **Ladder stops here: the next "why" repeats ladder 1** (to function at work and at home).
 → **CORE: SECURITY**
 
 **4. Feel like herself again (8 · 71)**
-→ because she remembers who she was: "not myself" 22 · 12. “...I used to be energetic, bubbly and just normal. I could remember things well, work 2 jobs, psy bills on time....” (P2C-0176, YouTube comment, implied) [S25] VERBATIM
-→ because losing that feels like a loss: grief 14 discussion rows. “Have literally tried everything. I broke down in my drs appt talking about how I'd gone from being a competitive strength athlete to needing ...” (P2C-0520, Reddit, search snippet, venue-only) [S178] SNIPPET
+→ Why 1: because she remembers who she was. "Not myself" 22 · 12 (7 stated: thin). “...I used to be energetic, bubbly and just normal. I could remember things well, work 2 jobs, psy bills on time....” (P2C-0176, YouTube comment, implied) [S25] VERBATIM
+→ Why 2: because she no longer recognises the woman she has become. “...I feel like I don't know who I am any more” (P2C-0152, Facebook group, venue-only) [S155] VERBATIM “...I cannot recognize myself; i do not want to be around or  talk to anyone....” (P2C-0183, YouTube comment, stated) [S422] VERBATIM
+→ Why 3: because losing that feels like a loss. Grief 14 discussion rows. “Have literally tried everything. I broke down in my drs appt talking about how I'd gone from being a competitive strength athlete to needing ...” (P2C-0520, Reddit, search snippet, venue-only) [S178] SNIPPET “...I feel so bad that I treat the magic I used to give my family as just another burden...” (P2C-0545, Reddit, search snippet, venue-only) [S322] SNIPPET
+→ **Ladder stops here: no row goes further.**
 → **CORE: IDENTITY / SELF-IMAGE**
 
 **5. A natural route, not hormones (5 · 52)**
-→ because she is afraid of what hormones or medicines might do: afraid of hormones 5 · 0; side effects 19 · 18. “...i was scared and nervous and i hate taking meds...” (P2C-0358, YouTube comment, implied) [S182] VERBATIM Outside check: among women in one survey, fears about hormone therapy were breast cancer 47.8%, blood clotting 44.7%, stroke 40.7% [S30].
-→ because she wants to choose what goes into her body. INFERENCE (no row says this outright).
-→ **CORE: FREEDOM / AUTONOMY** (second root: SECURITY, as in safety)
+→ Why 1: because she is afraid of what hormones or medicines might do. Afraid of hormones 5 · 0; side effects 19 · 18. “...i was scared and nervous and i hate taking meds...” (P2C-0358, YouTube comment, implied) [S182] VERBATIM Outside check: in one self-selected online survey of 226 women aged 45–65, the worries about hormone therapy named most were breast cancer 47.8%, blood clots 44.7% and stroke 40.7% [S30].
+→ Why 2: because a hormone or a medicine has already made her feel worse, or she expects it to. “...I’m scared to do HRT. Hormonal birth control made me so depressed every time I tried it (used the copper iud for years because of that), would HRT do that?...” (P2C-0360, forum, venue-only) [S16] VERBATIM “...I don’t want to be on HRT and suffer from severe melasma  which will definitely make me feel worse. That’s why I would like to navigate other options other than HRT....” (P2C-0310, YouTube comment, implied) [S116] VERBATIM
+→ Why 3: because she wants to feel better without a risk she cannot judge. “...is there a way to know if I can safely take estrogen? I would love to feel better” (P2C-0253, YouTube comment, stated) [S129] VERBATIM “...i took it for few weeks and stopped bc i have anxiety about long term medication (this kind)....” (P2C-0208, YouTube comment, stated) [S122] VERBATIM
+→ **Ladder stops here: no row goes further.** The draft's next rung, "she wants to choose what goes into her body", is said in no row and has been removed as a rung.
+→ **CORE: SECURITY (safety)** is where her words end. FREEDOM / AUTONOMY, the draft's core for this ladder, is INFERENCE only.
 
 **6. One simple thing to take (5 · 12)**
-→ because there are too many options and too many pills: overwhelmed by options 2 · 0; too many pills 1 · 5; 56 "what can I take?" asks.
-→ because she has no energy left to research it. “...between UTTER exhaustion, and crippling brain fog, I could hardly research to find a solution...” (P2C-0338, YouTube comment, stated) [S242] VERBATIM
+→ Why 1: because there are too many options and too many pills. Overwhelmed by options 2 · 0; too many pills 1 · 5; 56 "what can I take?" asks. “...So getting my head around the 'system' of taking it was overwhelming!...” (P2C-0358, YouTube comment, implied) [S182] VERBATIM
+→ Why 2: because she has no energy left to research it. “...between UTTER exhaustion, and crippling brain fog, I could hardly research to find a solution...” (P2C-0338, YouTube comment, stated) [S242] VERBATIM
+→ Why 3: because she has already tried a pile of things and nothing helped. “I'm peri and permanently exhausted have tried all sorts but nothing seems to help...” (P2C-0039, Facebook group, stated) [S155] VERBATIM “...I’ll take anything at this point—vitamins, routines, foods, habits… real-life advice....” (P2C-0140, Facebook group, venue-only) [S144] VERBATIM
+→ **Ladder stops here: no row goes further.**
 → **CORE: TIME** (and effort)
 
 **7. Get through the workday (2 · 13)**
-→ so she keeps her job: 23 trigger moments are about work (§18).
-→ so she does not lose her income. “...Lost my job due to some kind of burnout and then lost another due to brain fog etc. I'm scared I'm going to lose everything my unemployment runs out soon....” (P2C-0062, Facebook group, venue-only) [S243] VERBATIM
+→ Why 1: because the tiredness has started to show at work. 23 trigger moments are about work (§18). “...It’s now starting to affect my job.” (P2C-0072, Facebook group, venue-only) [S62] VERBATIM “I let it go on too long thinking it was perimenopause until I couldn't ignore it anymore and it affected my work....” (P2C-0437, Reddit, search snippet, venue-only) [S65] SNIPPET
+→ Why 2: because she cannot stop working. “...And I'm forced to push through because I can't not work....” (P2C-0547, Reddit, search snippet, venue-only) [S22] SNIPPET “I can't physically work full-time anymore, so I can't win....” (P2C-0544, Reddit, search snippet, venue-only) [S423] SNIPPET
+→ Why 3: because losing the job means losing her income. “...Lost my job due to some kind of burnout and then lost another due to brain fog etc. I'm scared I'm going to lose everything my unemployment runs out soon....” (P2C-0062, Facebook group, venue-only) [S243] VERBATIM
+→ Why 4: because money is already tight. “...work the prices keep going up so I can't afford anything....” (P2C-0540, Reddit, search snippet, venue-only) [S32] SNIPPET
+→ **Ladder stops here: no row goes further.**
 → **CORE: SECURITY**
 
 **8. Exercise again (3 · 6)**
-→ because being strong and active is who she was: can't exercise or recover 13 · 4; athlete or gym-goer 19 · 21 rows. “...My number one issue in addition to sleep is that my strength and stamina have absolutely tanked. I can't lift like I used to, I'm sore so quickly, and I don't have the cardio energy to exercise like I used to....” (P2C-0389, forum, stated) [S244] VERBATIM
+→ Why 1: because her strength has gone. Can't exercise or recover 13 · 4 (6 stated: thin); athlete or gym-goer 19 · 21 rows. “...My number one issue in addition to sleep is that my strength and stamina have absolutely tanked. I can't lift like I used to, I'm sore so quickly, and I don't have the cardio energy to exercise like I used to....” (P2C-0389, forum, stated) [S244] VERBATIM
+→ Why 2: because she wants to stay strong, not just get by. “...I just want to be able to continue lifting/moving and staying/feeling strong....” (P2C-0389, forum, stated) [S244] VERBATIM “...I've got to get back in the gym and lift weights again..it's the only thing that sort of helps with low labido. But the fatigue is a major battle...” (P2C-0043, Facebook group, stated) [S345] VERBATIM
+→ Why 3: because she was the one with energy. “As someone who was a star athlete  with tons of energy and slept great..  . I hate perimenopause....” (P2C-0344, YouTube comment, stated) [S236] VERBATIM
+→ **Ladder stops here: the next "why" repeats ladder 4** (who she was; the strength athlete's post is there).
 → **CORE: IDENTITY / SELF-IMAGE**
 
-**9. Stop needing caffeine (0 · 5)** — review rows only
-→ because caffeine has become a crutch that no longer works: leaning on caffeine 3 · 6. “...I’m not scratching my eardrums, washing sheets every second day or living on litres of coffee!...” (B2-0068, 5★ brand-site review, incentivised, stated) [S245] VERBATIM
-→ because she wants her own energy, not borrowed energy. INFERENCE.
-→ **CORE: FREEDOM / AUTONOMY**
+**9. Stop needing caffeine (0 · 5)** — the desire tag is in review rows only
+→ Why 1: because caffeine has become a crutch that no longer works. Leaning on caffeine 3 · 6 (0 stated discussion rows: thin). “...I’m not scratching my eardrums, washing sheets every second day or living on litres of coffee!...” (B2-0068, 5★ brand-site review, incentivised, stated) [S245] VERBATIM “Anyone else just TIRED all the time? No matter how much sleep you get or how much caffeine you consume.” (P2C-0036, Facebook group, venue-only) [S107] VERBATIM “...I can sleep 8 hours and drink enough caffeine to keep a small village awake, and by 3 PM I’m ready to clock out of life....” (P2C-0134, Facebook group, general) [S211] VERBATIM
+→ Why 2: because caffeine costs her something. “...I can’t drink coffee because I get post migraines....” (P2C-0082, Facebook group, venue-only) [S293] VERBATIM “...Quit caffeine to stop the morning panic attacks. It worked....” (P2C-0191, YouTube comment, stated) [S191] VERBATIM “...I have enough energy to get through the day without buying extra caffeine....” (B2-0369, 5★ brand-site review, stated) [S106] VERBATIM
+→ **Ladder stops here: no row goes further.** The draft's next rung, "she wants her own energy, not borrowed energy", is said in no row and has been removed as a rung.
+→ **CORE: not proven.** FREEDOM / AUTONOMY is INFERENCE. What her words support is narrower: energy without what caffeine does to her and costs her.
 
 **10. Know that it ends (5 · 0)**
-→ because she fears this is permanent: resignation 5 rows. “...It’s hard to just think this is my new life now?...” (P2C-0070, Facebook group, venue-only) [S19] VERBATIM
-→ because she can't plan her life around it. “...Having to plan vacations around my cycle because I don’t know how it’s going to affect me....” (P2C-0007, Facebook group, stated) [S181] VERBATIM
+→ Why 1: because she fears this is permanent. Resignation 5 rows. “...It’s hard to just think this is my new life now?...” (P2C-0070, Facebook group, venue-only) [S19] VERBATIM “...Is this tiredness the new norm? Will it get better?...” (P2C-0124, Facebook group, general) [S233] VERBATIM “...Does it end once I am fully in menopause?” (P2C-0419, forum, venue-only) [S320] VERBATIM “...I just hope it’s temporary…” (P2C-0126, Facebook group, venue-only) [S98] VERBATIM
+→ Why 2: because she can't plan her life around it. “...Having to plan vacations around my cycle because I don’t know how it’s going to affect me....” (P2C-0007, Facebook group, stated) [S181] VERBATIM
+→ Why 3: because not knowing lets her mind go to the worst. “...And sometimes my mind goes to a bad place like I have cancer of some disease causing this. It’s making me feel crazy this period of my life.” (P2C-0070, Facebook group, venue-only) [S19] VERBATIM
+→ **Ladder stops here: the next "why" repeats ladder 12** (she needs to know what it is).
 → **CORE: CONTROL / CERTAINTY**
 
 **11. Be present for her family (1 · 3)**
-→ because the tiredness lands in family time: nothing left for kids or partner 14 · 5. “...it’s really terrible from 5pm onwards. Like, I can’t move....” (P2C-0542, Reddit, search snippet, venue-only) [S246] SNIPPET
-→ because she feels she is letting them down: guilt 7 rows. “My partner is doing the same and I feel guilty and sad that I can't do what I used to. ...” (P2C-0548, Reddit, search snippet, venue-only) [S247] SNIPPET
+→ Why 1: because the tiredness lands in family time. Nothing left for kids or partner 14 · 5 (3 stated: thin). “...it’s really terrible from 5pm onwards. Like, I can’t move....” (P2C-0542, Reddit, search snippet, venue-only) [S246] SNIPPET “...So it would be unfair to just check out and hide every day. I need to make dinner, spend time with my kids and husband etc.....” (P2C-0162, Facebook group, venue-only) [S152] VERBATIM
+→ Why 2: because her kids see it. “...I'm so irritable which the kids are seeing first hand....” (P2C-0127, Facebook group, venue-only) [S368] VERBATIM
+→ Why 3: because she feels she is letting them down. Guilt 7 rows. “My partner is doing the same and I feel guilty and sad that I can't do what I used to. ...” (P2C-0548, Reddit, search snippet, venue-only) [S247] SNIPPET “...I feel like I am the worst mum ever...” (P2C-0127, Facebook group, venue-only) [S368] VERBATIM
+→ Why 4: because the relationships themselves are at stake. “...It has affected my ability to work and my relationship with my child…really all my relationships....” (P2C-0554, substack comments: The Vajenda | post: Menopause, Iron, and Cognition, venue-only) [S37] VERBATIM
+→ **Ladder stops here: no row goes further.**
 → **CORE: LOVE / CONNECTION**
 
 **12. An answer or a diagnosis (2 · 0)**
-→ because tests say she is fine and she is not: normal tests 47 · 3; "I don't know why" 5 rows. “...It's like a guessing game of 'is something really wrong', every day...” (P2C-0025, Facebook group, stated) [S248] VERBATIM
+→ Why 1: because tests say she is fine and she is not. Normal tests 47 · 3 (8 stated: thin); "I don't know why" 5 rows. “...It's like a guessing game of 'is something really wrong', every day...” (P2C-0025, Facebook group, stated) [S248] VERBATIM
+→ Why 2: because nobody is listening, so she fears the worst. “...thinking every day I’m dying telling my daughter that this symptom is not normal something is happening to me nobody is listening to me blood work come normal every time I go the er” (P2C-0194, YouTube comment, suspects) [S424] VERBATIM “...for 2 years I was thinking I was having a serious illness...” (P2C-0190, YouTube comment, stated) [S163] VERBATIM
+→ Why 3: because a name brings relief. “...The relief I got when I came across Kari Anne's videos, I can't explain. I had never even heard of perimenopause!...” (P2C-0196, YouTube comment, suspects) [S307] VERBATIM “I’m crying.  You are validating my tachycardia and my belief it’s because of my perimenopause....” (P2C-0216, YouTube comment, stated) [S79] VERBATIM
+→ Why 4: because without a name she does not know what to do next. “...I just don’t know what to do....” (P2C-0130, Facebook group, venue-only) [S425] VERBATIM “I don't know how to get better....” (P2C-0433, Reddit, search snippet, post-meno) [S255] SNIPPET
+→ **Ladder stops here: the next "why" repeats this answer.**
 → **CORE: CONTROL / CERTAINTY**
 
 **13. Function normally (2 · 0)**
-→ because ordinary tasks have become hard: can't keep up with the house 12 · 0. “...I’m always tired and don’t feel like doing anything...” (P2C-0153, Facebook group, venue-only) [S249] VERBATIM
-→ because "normal" means her old self. INFERENCE.
+→ Why 1: because ordinary tasks have become hard. Can't keep up with the house 12 · 0 (4 stated: thin). “...I’m always tired and don’t feel like doing anything...” (P2C-0153, Facebook group, venue-only) [S249] VERBATIM “...I have no energy at all to do simple things at home....” (P2C-0249, YouTube comment, stated) [S361] VERBATIM “...no energy at all to do the simple chores....” (P2C-0126, Facebook group, venue-only) [S98] VERBATIM
+→ Why 2: because "normal" is how she used to be. “...I used to be able to wake up early for work and and still be up for socializing with friends and hours of driving kid around....” (P2C-0382, forum, venue-only) [S20] VERBATIM The woman in ladder 4 uses the word itself: "energetic, bubbly and just normal" (P2C-0176). The draft marked this rung INFERENCE; it is now a post.
+→ **Ladder stops here: the next "why" repeats ladder 4** (who she was).
 → **CORE: IDENTITY / SELF-IMAGE**
 
 **14. Not be alone in it (1 · 0)**
-→ because she thought it was only her: "not alone" or "just me" in 6 discussion and 4 review rows; feeling validated 8 rows; loneliness 5. “...I'm so glad it's not just me!...” (P2C-0089, Facebook group, venue-only) [S200] VERBATIM
+→ Why 1: because she thought it was only her. "Not alone" or "just me" in 6 discussion and 4 review rows; feeling validated 8 rows; loneliness 5. “...I'm so glad it's not just me!...” (P2C-0089, Facebook group, venue-only) [S200] VERBATIM “...Is it the Perimenopause thing or just me?” (P2C-0005, Facebook group, suspects) [S380] VERBATIM
+→ Why 2: because thinking it was only her made her blame herself. “...I thought I had become super lazy....” (P2C-0089, Facebook group, venue-only) [S200] VERBATIM
+→ Why 3: because nobody told her, and nobody around her talks about it. “Nobody told me!...” (P2C-0213, YouTube comment, stated) [S157] VERBATIM “...In Jamaica women don’t speak about this  issue....” (P2C-0173, YouTube comment, stated) [S426] VERBATIM “...And no one seems to understand the severity of what we as women go through during this time” (P2C-0249, YouTube comment, stated) [S361] VERBATIM
+→ Why 4: because hearing other women makes it bearable. “...So glad to know I'm not alone in these symptoms.” (P2C-0232, YouTube comment, stated) [S95] VERBATIM
+→ **Ladder stops here: the next "why" repeats this answer.**
 → **CORE: BELONGING / CONNECTION**
 
 **15. Be believed (1 · 0)**
-→ because she was sent away: brushed off by a doctor 51 · 4; "in my head" in 4 discussion and 3 review rows. “I went to get help and couldn't. The guy dr said maybe its a "one off"...” (P2C-0286, YouTube comment, implied) [S250] VERBATIM
-→ because being dismissed makes her feel small (the post is §10, Desires, "Be believed").
+→ Why 1: because she was sent away. Brushed off by a doctor 51 · 4 (21 stated); "in my head" in 3 discussion and 3 review rows. “I went to get help and couldn't. The guy dr said maybe its a "one off"...” (P2C-0286, YouTube comment, implied) [S250] VERBATIM “My doc said my extreme fatigue is all in my head and I could control it, not let it control me. / Is it really just psychological ??” (P2C-0079, Facebook group, venue-only) [S58] VERBATIM
+→ Why 2: because being sent away makes her doubt what she feels. “I appreciate the validation that this is real, that the exhaustion isn't all in my head....” (P2C-0244, YouTube comment, stated) [S154] VERBATIM
+→ Why 3: because years of it leave her feeling small. “...I've been continuously dismissed for years.” (P2C-0248, YouTube comment, stated) [S194] VERBATIM “I had years of prolonged periods, low iron and fatigue only to be dismissed as anxiety and mental health issues. I am still bitter” (P2C-0561, substack comments: The Vajenda | post: New Research on Fatigue and Heavy Bleeding in Perimenopause, general) [S197] VERBATIM (her "ashamed and helpless and powerless" post is in §10, Desires, "Be believed")
+→ **Ladder stops here: no row goes further.**
 → **CORE: SIGNIFICANCE / SELF-WORTH**
+
+**Depth reached.** Why 4: ladders 1, 2, 7, 11, 12, 14. Why 3: ladders 3, 4, 5, 6, 8, 10, 15. Why 2: ladders 9 and 13. No ladder was padded to five. Nine ladders stop because her words run out; six stop because the next answer repeats (the playbook's stop rule).
 
 ### 2. Ranked core drivers
 
@@ -928,27 +1014,27 @@ Rolled up from the desire tags. Ranked by discussion rows, with review rows besi
 
 | Core driver | Surface desires feeding it | Discussion rows | Review rows |
 |---|---|---|---|
-| 1. Identity / self-image | feel like herself · exercise again · function normally (3) | 13 | 77 |
-| 2. Security | energy back · sleep through · get through the workday (3) | 11 | 790 |
+| 1. Security | energy back · sleep through · get through the workday · a natural route, not hormones (4) | 16 | 842 |
+| 2. Identity / self-image | feel like herself · exercise again · function normally (3) | 13 | 77 |
 | 3. Control / certainty | think clearly · know it ends · an answer (3) | 7 | 206 |
-| 4. Freedom / autonomy | natural, not hormones · stop needing caffeine (2) | 5 | 57 |
 | 4. Time | one simple thing (1) | 5 | 12 |
-| 6. Love, belonging, connection | be present for family · not be alone (2) | 2 | 3 |
-| 7. Significance / self-worth | be believed (1) | 1 | 0 |
+| 5. Love, belonging, connection | be present for family · not be alone (2) | 2 | 3 |
+| 6. Significance / self-worth | be believed (1) | 1 | 0 |
+| Not proven: freedom / autonomy | stop needing caffeine (1); INFERENCE only | 0 | 5 |
 
-[S2] DATA for the counts; the grouping is INFERENCE.
+[S2] DATA for the counts (each is the sum of the desire-tag rows named); the grouping is INFERENCE. **Changed from the draft:** the draft put "a natural route, not hormones" (5 · 52) under Freedom / autonomy, on a rung no row supports. Her words on that ladder end on safety, so it now sits under Security. In the draft's placement the order was Identity 13, Security 11, Control 7, Freedom / autonomy 5, Time 5.
 
 **Cross-check the ranking does not show.** Desire tags are thin in discussion (40 rows). The pain and emotion tags that sit under each core tell a different story (discussion rows):
 
-- Significance / self-worth: brushed off by a doctor 51 + normal tests 47 + shame 9. One stated desire, but the largest pile of pain.
-- Security: can't do her job 47 + 23 work trigger moments.
+- Significance / self-worth: brushed off by a doctor 51 (21 stated) + normal tests 47 (8 stated: thin) + shame 9. One stated desire, but the largest pile of pain.
+- Security: can't do her job 47 (14 stated: thin) + 23 work trigger moments.
 - Control / certainty: fear 31 + confusion 21 + 43 misconception rows.
 - Identity: not myself 22 + grief 14.
 - Love, belonging: nothing left for kids or partner 14 + feeling validated 8 + guilt 7 + loneliness 5.
 
 So "to be believed" is rarely stated as a wish, yet it is the hurt she describes most. A desire count alone under-ranks it.
 
-**Evidence against a single #1.** Identity leads by 2 discussion rows (13 v 11). Security leads by a wide margin if filtered reviews are counted (790 v 77). Neither lead is strong enough to call one core the winner.
+**Evidence against a single #1.** Security leads Identity by 3 discussion rows (16 v 13), and only because ladder 5 is now placed where her words end; in the draft's placement Identity led by 2 (13 v 11). Security leads by a wide margin if filtered reviews are counted (842 v 77), but review "desires" are reported outcomes on brand-hosted pages. All of these are sums of 1 to 8 discussion rows per desire. Neither lead is strong enough to call one core the winner.
 
 ### 3. Wire it in
 
@@ -956,7 +1042,7 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 - **Top cores = why she buys.** Identity and Security together: being the capable woman she was, at work and at home. Behind them, being believed.
 - **Hand-off to §9 (Doc 3):** point the One Belief at "be yourself again, the one who could do it all", not at "more energy". The §9 text itself is not written in this doc.
 - **Hand-off to §4B identity and §13B story (Docs 3 and 4):** the story should open on being dismissed (Significance), move through not knowing what is wrong (Certainty), and land on getting herself back (Identity).
-- BLOCKED: product not chosen (owner's instruction), so no product claim is attached to any core. What the evidence says a product must do: let her feel in charge of the choice (ladder 5), be one simple step (ladder 6), and not promise a cure.
+- BLOCKED: product not chosen (owner's instruction), so no product claim is attached to any core. What the evidence says a product must do: feel safe to try (ladder 5; "in charge of the choice" is INFERENCE, safety is what she says), be one simple step (ladder 6), and not promise a cure.
 
 **Mirror of §13.** §13 ladders the problem to its root ("why is this happening to me?"). This section ladders the desire to its root ("why do I want it fixed?"). A launch needs both: §13 gives her the explanation, §10A gives her the reason to act.
 
@@ -967,21 +1053,21 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 ### How this section is counted
 
 - The bank's `failed_solution` column logs **everything she says she tried**, not only what failed. Outcomes are separate tags. Outcome counts below are **discussion rows** unless marked, in this order: worked · partly worked · no difference · worse · stopped · unsure [S2] DATA.
-- **Source note.** The playbook asks for Amazon 1★ and 5★ reviews, forums and Reddit. What was obtained: forums, Facebook groups, YouTube comments, Reddit search snippets, Trustpilot, and brand-site reviews. Full Amazon reviews were not obtained (11 Amazon snippet rows only) [S7] [S4].
+- **Source note.** The playbook asks for Amazon 1★ and 5★ reviews, forums and Reddit. What was obtained: forums, Facebook groups, YouTube comments, Reddit search snippets, Trustpilot, and brand-site reviews. Full Amazon reviews were not obtained (11 Amazon snippet rows only) [S2]. Amazon 1★ and 5★ review pages stay blocked as the audit recorded; nothing was done to get round that.
 - **Review-side warning.** Organ capsules, greens and menopause blends are known mostly from brand-hosted 5★ reviews. Their "worked" counts cannot be compared with the discussion counts for hormones or iron.
 - **All solutions, discussion outcome totals:** worked 80 · partly 42 · no difference 84 · worse 17 · stopped 11 · unsure 63 [S2] DATA.
 - Health wording: these are women's own reports. Nothing here says a solution treats or prevents anything, and nothing here is a reason to stop a prescribed medicine.
 
 ### 1. Hormone therapy (HRT) — tried in 89 discussion rows · 1 review row
 
-- **Outcome:** worked 20 · partly 19 · no difference 27 · worse 2 · stopped 6 · unsure 17. Across the hormone family (HRT, estrogen, progesterone, testosterone, birth control; 115 rows), 34 worked, 21 partly, 43 no difference, worse or stopped; **61 of the 115 still carry a tiredness tag** [S2] DATA.
+- **Outcome:** worked 20 · partly 19 · no difference 27 · worse 2 · stopped 6 · unsure 17. **The hormone family, her self-reports, two bases** [S2] DATA. Without birth control (HRT, estrogen, progesterone, testosterone): 115 discussion rows; 34 say it worked, 21 partly, **43 of the 115 say no difference, worse or stopped** (no difference 28 · worse 11 · stopped 6; one row can carry two), 23 unsure; 61 of the 115 also carry a tiredness tag. With birth control added: 127 rows; 36 worked, 24 partly, **49 of the 127 say no difference, worse or stopped**, 27 unsure; 66 carry a tiredness tag. Among stated-perimenopause rows only: 9 of 32 without birth control, 12 of 38 with. "Stopped" can be for reasons other than it not working.
 - **What she likes:** when it works, it is the biggest win in the bank. “...I could not believe the before and after difference...” (P2C-0375, forum, stated) [S251] VERBATIM “...hrt changed everything...” (P2C-0064, Facebook group, venue-only) [S252] VERBATIM
 - **What she hates:** it is slow, it needs a willing doctor, and it often leaves the tiredness. “Yes, even with HRT. I prioritize sleep, eat healthy, workout daily, take supplements and I’m tired all the time.” (P2C-0101, Facebook group, venue-only) [S253] VERBATIM “...slowly I'm getting back to myself after five months since I started HRT...” (P2C-0498, Reddit, search snippet, venue-only) [S254] SNIPPET
 - **Horror story:** “I don't know how to get better. I'm doing HRT, iron, B12, had to take a leave of absence from work. I am so frustrated. I'm trying to ...” (P2C-0433, Reddit, search snippet, post-meno) [S255] SNIPPET “...All my blood tests come back normal, I’m on HRT and levels are normal now, I eat healthy, take supplements, try to get at least 7 hours of sleep, strength train 5 times a week and cardio/ 10k steps every day. I never have energy, even after working out. I’m at a loss and struggling to get through each day.” (P2C-0142, Facebook group, venue-only) [S256] VERBATIM
 - **Estrogen alone (14 rows):** worked 9 · partly 1 · no difference 2. “...I noticed huge improvements with estrogen patch...” (P2C-0485, Reddit, search snippet, stated) [S257] SNIPPET “...I’m still suffering unfortunately...” (P2C-0284, YouTube comment, stated) [S258] VERBATIM
-- **Does she believe it works?** Yes, more than anything else: "hormone therapy fixes it" is a belief tag in 10 rows, and US dispensing of menopause hormone therapy rose 141% from 2023 to 2026 [S259]. That means more convincing is needed for anything that is not hormones.
-- **Price seen:** telehealth progesterone $39 a month and estrogen patch $149 a month (Winona) [S260]; pill from $39.99 plus a $49 doctor fee (Alloy) [S261]; clinic visits $250 first, $150 follow-up self-pay (Midi) [S262]; all via [S263].
-- **The gap (INFERENCE):** the woman who is on hormones and still exhausted. 43 rows say hormones did not fix it, and nobody in the bank tells her what to check next.
+- **Does she believe it works?** Yes, more than anything else: "hormone therapy fixes it" is a belief tag in 10 rows (thin). For context only: prescriptions of menopause hormone therapy dispensed to US women aged 40–74 rose 141% between July 2023 and June 2026, according to a trade-press report of a JAMA research letter (the letter itself was not read) [S259]. That is context, not proof of demand for a non-prescription fix. INFERENCE: more convincing is needed for anything that is not hormones.
+- **Price seen:** telehealth progesterone $39 a month and estrogen patch $149 a month (Winona) [S260]; pill from $39.99 plus a $49 doctor fee (Alloy) [S261]; clinic visits $250 first, $150 follow-up self-pay (Midi) [S262]. Prices as printed on each site on 27 Dec 2026.
+- **The gap (INFERENCE):** the woman who is on hormones and still exhausted. 43 of 115 hormone rows (49 of 127 with birth control) say no difference, worse or stopped, and nobody in the bank tells her what to check next.
 
 ### 2. Menopause and perimenopause blends — 1 discussion row · 45 review rows tried a blend before; 450 review rows are about one
 
@@ -990,9 +1076,9 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 - **What she likes:** “I’ve been in perimenopause for a bit, and these gummies give me relief. I don’t feel as overheated and tired, and I feel like I’m slowly gaining some momentum back!” (B2-0629, 5★ brand-site review, incentivised, stated) [S264] VERBATIM
 - **What she hates:** “I am 43 yo perimenopause. Complete 1 jar of Hormone harmony (3 capsules/day pause on the weekend) can't feel anything change at all. I always eating healthy and workout 3-4 times/week. Before I took this I have been a great sleeper but now I can´t sleep longer than 3 hour at night. I am so tired allday...” (B2-0695, 1★ Trustpilot, stated) [S265] VERBATIM
 - **Horror story:** “I have to stop taking these because I'm more sleepy than before, and I'm less attentive at work....” (B2-0765, 1★ brand-site review, peri-product buyer) [S266] VERBATIM
-- **Does she believe it works?** Split. Buyers who review say yes. In the wider check of 92 more 1–3★ perimenopause reviews, the complaints were no effect 34 · packaging 23 · billing, subscription or refund 22 · side effects 16 · price 13 · taste 12 [S4] DATA. In 7 unhappy review rows the product left her more tired, sleepy or groggy [S4].
-- **Price seen:** store-shelf blends $17.09–21.81 (Estroven, Amberen) [S267]; direct-to-consumer capsules $30–54 a month [S263].
-- **The gap (INFERENCE):** none of these leads with tiredness (the price-ladder lane found 0 perimenopause-named products at $17–54 that lead with exhaustion [S263]), and "another blend" is the phrase of the burned buyer.
+- **Does she believe it works?** Split. Buyers who review say yes. In the wider check of 92 more 1–3★ perimenopause reviews, the complaints were no effect 34 · packaging 23 · billing, subscription or refund 22 · side effects 16 · price 13 · taste 12 [S4] DATA (the review lane's word-pattern count of the live feeds, not hand-read; one review can count twice; not re-countable from the bank). In 7 unhappy review rows the product left her more tired, sleepy or groggy (B2-0177, 0535, 0588, 0695, 0698, 0738, 0765) [S2].
+- **Price seen:** store-shelf blends $17.09 on subscription (Estroven, own site) [S267] to $21.81 (Amberen, Amazon listing, read through Firecrawl's data provider) [S429]; direct-to-consumer capsules $30–54 a month on subscription across 12 brand pages [S263].
+- **The gap (INFERENCE):** none of these leads with tiredness (among the monthly products priced $17–54 that name perimenopause in the title, on the 26 offer pages read, 0 lead with exhaustion [S263]; 26 pages, not the whole shelf), and "another blend" is the phrase of the burned buyer.
 
 ### 3. Exercise — 27 discussion rows (strength training: 8 more)
 
@@ -1010,7 +1096,7 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 - **What she hates:** “...there is nothing wrong with me based on labs...” (P2C-0102, Facebook group, venue-only) [S253] VERBATIM “All my blood tests are normal however...” (P2C-0239, YouTube comment, suspects) [S271] VERBATIM
 - **Horror story:** “Very well explained. I did twice a blood work, last year and this year but my levels show I am not in my premenopausal. I have all signs you mentioned. It’s so exhausting.” (P2C-0274, YouTube comment, suspects) [S272] VERBATIM
 - **Does she believe it works?** She believes a test should give the answer, and is let down when it does not. One woman's insurer would not cover the iron test (§10, Objections).
-- **The gap (INFERENCE):** nobody explains what "normal" leaves out. The price-ladder lane found 0 of 26 product offers that put a test and a product at one price [S263].
+- **The gap (INFERENCE):** nobody explains what "normal" leaves out. On the 26 product offer pages read, 0 put a test and a product at one price [S263].
 
 ### 5. Changing what she eats — 24 discussion rows
 
@@ -1036,7 +1122,7 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 - **What she hates:** “...the intense fatigue and brain fog persists...” (P2C-0495, Reddit, search snippet, venue-only) [S279] SNIPPET
 - **Horror story:** “...I started on an expensive, heavy-dose iron (150mg) every second day, which went right through me and dropped my iron lower....” (P2C-0562, substack comments: The Vajenda | post: Running on Empty: The Hidden Impact of Iron Deficiency in Perimenopausal Women, general) [S280] VERBATIM “...my doctor didn’t bat an eye...” (P2C-0555, substack comments: The Vajenda | post: Menopause, Iron, and Cognition, implied) [S281] VERBATIM
 - **Does she believe it works?** Yes, where a low number was found. The let-downs are tablets that upset her stomach and doctors who were not worried by a low number.
-- **Price seen:** a 180-tablet iron bottle at $7.78, "50K+ bought in past month" on Amazon [S282].
+- **Price seen:** a 180-tablet iron bottle at $7.78, "50K+ bought in past month" on Amazon [S282] (read through Firecrawl's data provider).
 - **The gap (INFERENCE):** she is rarely told her ferritin number or what to do about it. Iron is cheap and everywhere, so a product cannot win on "contains iron".
 
 ### 8. Birth control — 16 discussion rows (IUD: 4 more)
@@ -1080,7 +1166,7 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 - **What she hates:** “...I sometimes take magnesium but it’s a bandaid when you need stitches....” (P2C-0422, forum, stated) [S295] VERBATIM
 - **Horror story:** “...I am taking magnesium glycinate and melatonin gummies which are supposed to help but aren't....” (P2C-0369, forum, stated) [S123] VERBATIM
 - **Does she believe it works?** Mostly yes, for sleep and calm; as a small help, not the answer.
-- **Price seen:** $15.97, "80K+ bought in past month" on Amazon [S296].
+- **Price seen:** $15.97, "80K+ bought in past month" on Amazon [S296] (read through Firecrawl's data provider).
 
 ### 13. Greens powders — 7 review rows tried one before; 119 review rows are about one
 
@@ -1089,7 +1175,7 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 - **What she hates:** “...I can’t tell a big difference. I’m perimenopausal and I was expecting more from it but I don’t sleep better and my skin looks the same. I’m still anxious and I’ve no more energy than...” (B2-0183, 1★ brand-site review, stated) [S46] VERBATIM
 - **Horror story (one buyer's account; cause not established):** “...after taking it for 5 days, last Sunday I left so sick from the muscular tension, horrific headaches, feelings of dizziness and nausea that I passed out....” (B2-0212, 1★ brand-site review, stated) [S46] VERBATIM
 - **Does she believe it works?** Buyers who review say yes. The 2-star view, that it is one more greens product that changed nothing, is quoted in §10, Objections, "It did nothing" (B2-0197).
-- **Price seen:** a perimenopause pack listed at $101.15 / $119 [S263].
+- **Price seen:** a perimenopause pack listed at $101.15 on subscription / $119 one time [S69].
 
 ### 13. Testosterone — 7 discussion rows
 
@@ -1117,24 +1203,26 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 
 ### 17. Organ capsules — 1 discussion row · 2 review rows tried one before; 203 review rows are about one
 
-- **Outcome, review rows about an organ product (203; 186 on the brand's own site):** worked 198 · no difference 1 · worse 1 · stopped 2 · unsure 3; 1 row is 1–3 stars [S2] DATA. The largest brand feed showed zero 1–3 star reviews out of 23,964 [S4], so this is the most filtered group in the bank.
+- **Outcome, review rows about an organ product (203; 186 on the brand's own site):** worked 198 · no difference 1 · worse 1 · stopped 2 · unsure 3; 1 row is 1–3 stars [S2] DATA. The largest brand feed holds 23,964 reviews (total confirmed on re-check [S430]); the review lane recorded zero at 1–3 stars, a split that was not re-read [S4]. So this is the most filtered group in the bank.
 - **What she likes:** “...For me it is a complete game changer...” (P2C-0149, Facebook group, venue-only) [S224] VERBATIM “...I decided to give primal queen a try as I had nothing to lose since theres a money back guarantee....” (B2-0414, 5★ brand-site review, stated) [S303] VERBATIM
 - **What she hates:** “I'm at Month 4 and I have not noticed any difference in my energy level....” (B2-0709, 3★ Trustpilot, suspects) [S304] VERBATIM
 - **Horror story:** “...I’ve had low energy, sore breast, food cravings and anxiety issues. I was barely functioning. I decided to not take my PQ for two days and I feel better....” (B2-0535, 5★ brand-site review, stated) [S305] VERBATIM “...I did feel the energy boost right away but I stopped taking it two month in due to the way it made me feel....” (B2-0435, 5★ brand-site review, suspects) [S306] VERBATIM
 - **Does she believe it works?** Buyers on the brand's site say yes. Outside that site the bank has 1 discussion row. NOT PROVEN either way.
-- **Price seen:** $39 a month for the best-known brand ($78 for the first three months); organ capsules on Amazon $9.95–58.95 [S263].
+- **Price seen:** $39 a month for the best-known brand ($78 for the first three months) [S430]; organ capsules on Amazon $9.95–58.95 [S431] (read through Firecrawl's data provider).
 
 ### 18. Doing nothing — pushing through, napping, waiting
 
 Not a tag. Counted by a word search of the quotes (discussion · reviews) [S2] DATA: "push through" or "power through" 3 · 2; "suffer in silence", "deal with it", "new normal", "part of life", "live with it" or "just accept" 4 · 1; "no insurance", "can't afford" or waiting for an appointment 3 · 1. Small numbers: people who have given up do not post much.
 
-- **What she likes:** it costs nothing and risks nothing ($0 on the price ladder [S263]).
+- **What she likes:** it costs nothing and risks nothing ($0; not a purchase).
 - **What she hates:** “...I finally just decided to suffer in silence...” (P2C-0196, YouTube comment, suspects) [S307] VERBATIM “...I have been so exhausted for so long I just assumed this was my new normal...” (P2C-0560, substack comments: The Vajenda | post: New Research on Fatigue and Heavy Bleeding in Perimenopause, general) [S308] VERBATIM
 - **Horror story:** “...I can't afford to get officially diagnosed at the moment....” (P2C-0030, Facebook group, stated) [S309] VERBATIM “...it's part of life we have to deal with it...” (P2C-0276, YouTube comment, stated) [S310] VERBATIM
 - **Does she believe it works?** No. It is what is left when everything else failed or was out of reach.
 - **The gap (INFERENCE):** this is the real competitor for a new product: not another brand, but giving up.
 
 ### Everything else she names (discussion rows unless marked)
+
+Numbering note: solutions above are ranked by discussion rows. Where two share a count they share a rank (two at 3, two at 9, two at 11, two at 13, two at 15), so the next number is skipped.
 
 | Solution | Rows | Worked · partly · no difference · worse |
 |---|---|---|
@@ -1148,15 +1236,19 @@ Not a tag. Counted by a word search of the quotes (discussion · reviews) [S2] D
 | GLP-1 drug | 5 | 3 · 0 · 0 · 0 (2 unsure) |
 | Quitting alcohol | 5 | 0 · 1 · 4 · 0 |
 
-Named in 2–4 rows each, too few to split by outcome: multivitamin 4 · sleep study or CPAP 4 · ADHD medicine 4 · IV drips or shots 4 · hysterectomy or ablation 3 · meditation or yoga 2 · telehealth clinic 2 · ashwagandha 2 · Estroven by name 2 · rest or pacing 2 · therapy 2 [S2] DATA.
+Named in 2–4 rows each, too few to split by outcome: multivitamin 4 · sleep study or CPAP 4 · ADHD medicine 4 · IV drips or shots 4 · hysterectomy or ablation 3 · meditation or yoga 2 · telehealth clinic 2 · ashwagandha 2 · Estroven by name 2 · rest or pacing 2 · therapy 2 [S2] DATA. (Three more in this band are counted inside the sections above: cutting sugar or carbs 4, IUD 4, melatonin 3.)
+
+**Named in 1 discussion row each (30 tags; all listed, none can carry a claim).** acupuncture (P2C-0044) · anxiety medicine (P2C-0259) · B-vitamin injection (P2C-0041) · beet chews (P2C-0137) · beta blocker (P2C-0266) · boron (P2C-0504) · chasteberry (P2C-0286) · collagen (P2C-0371) · DHEA (P2C-0493) · fasting (P2C-0324) · home hormone test kit (P2C-0190) · Inito hormone monitor (P2C-0380) · iron infusion (P2C-0035) · low-dose naltrexone (P2C-0312) · "mindset" (P2C-0200) · mouth guard (P2C-0510) · NMN (P2C-0166) · norethindrone (P2C-0414) · NR or NAD (P2C-0061) · over-the-counter medicines (P2C-0394) · placenta injections (P2C-0499) · Prevagen (P2C-0061) · Provitalize (P2C-0107) · quitting caffeine (P2C-0191) · a shower or cold water (P2C-0243) · turmeric (P2C-0094) · valerian (P2C-0286) · zinc (P2C-0316) [S2] DATA. Two more single-row tags are covered above: a menopause blend (P2C-0145, section 2) and Primal Queen by name (P2C-0149, section 17). Row ids are given so each post can be opened from the bank.
+
+**The full count.** 238 discussion rows name at least one thing tried; 70 different solutions are tagged: 26 named in 5 or more rows, 14 in 2–4 rows, 30 in one row [S2] DATA.
 
 Two lines worth a quote: the antidepressant she did not ask for, “...sorry, sounds like your antidepressants stopped working...” (P2C-0260, YouTube comment, stated) [S311] VERBATIM and the buyer who tried the shelf, “...after trying all the supplements under the sun I started HRT at 44.5...” (P2C-0490, Reddit, search snippet, venue-only) [S312] SNIPPET
 
 ### Do they believe these solutions work?
 
-- **Hormones: yes.** The strongest belief and the most wins, but 43 of 115 hormone rows did not get relief.
+- **Hormones: yes.** The strongest belief and the most wins, but 43 of 115 hormone rows say no difference, worse or stopped (49 of 127 when birth control is counted). These are her self-reports, not a trial.
 - **A test that finds something: yes.** 4 wins of 27, and the wins are told with great force.
-- **Supplements: half.** "Supplements" in general: 0 worked of 9 in discussion. Named single nutrients (iron, vitamin D, magnesium, B12) do better when a test showed a gap. In a survey, 47.0% of users rated supplements effective and 25.2% ineffective [S30].
+- **Supplements: half.** "Supplements" in general: 0 worked of 9 in discussion. Named single nutrients (iron, vitamin D, magnesium, B12) do better when a test showed a gap. In one self-selected survey, 47.0% of the 115 supplement users who answered rated theirs somewhat or very effective and 25.2% ineffective [S30].
 - **Lifestyle (sleep, exercise, food, water, no alcohol): no.** 49 "no difference" rows against 7 "worked" across the five (more sleep, exercise, food, water, no alcohol).
 - **Why they gave up, in her words:** it did nothing, it made her feel worse, or it was slow and costly (§10, Objections).
 
@@ -1169,23 +1261,23 @@ How she talks, in her words. Reading level for anything written in her voice: 5t
 
 ### Emotional journey
 
-The four stages are the playbook's. Placing emotion tags into stages is INFERENCE; the row counts are DATA (discussion rows, from the lane's tally [S7]).
+The four stages are the playbook's. Placing emotion tags into stages is INFERENCE; the row counts are DATA (discussion rows carrying at least one of the emotion tags named; our tally of the bank [S2]).
 
 1. **Awareness — "something is wrong with me" (fear, confusion, shame, self-doubt): 61 rows.** “...It’s like a body aching fatigue...” (P2C-0027, Facebook group, stated) [S313] VERBATIM “...i thought that something is severely wrong with me...” (P2C-0167, YouTube comment, stated) [S314] VERBATIM
 2. **Frustration — "nobody is helping" (frustration, anger, resentment, loneliness, hurt by a partner): 47 rows.** “...I'm over peri already!...” (P2C-0335, YouTube comment, stated) [S315] VERBATIM “...I’m exhausted all the time even though I seem to sleep fine...” (P2C-0368, forum, venue-only) [S316] VERBATIM
-3. **Desperation / seeking a fix (desperation, despair, hopelessness, defeated, overwhelm): 58 rows.** “...having the worst time of their lives...” (P2C-0484, Reddit, search snippet, stated) [S317] SNIPPET “...I'm also at my wit's end...” (P2C-0420, forum, venue-only) [S318] VERBATIM
+3. **Desperation / seeking a fix (desperation, despair, hopelessness, defeated, overwhelm, misery, sadness): 58 rows.** “...having the worst time of their lives...” (P2C-0484, Reddit, search snippet, stated) [S317] SNIPPET “...I'm also at my wit's end...” (P2C-0420, forum, venue-only) [S318] VERBATIM
 4. **Relief / commitment (relief, hope, validation): 44 rows.** “...Estrogen has truly given me my life back...” (P2C-0341, YouTube comment, stated) [S319] VERBATIM “...slowly all the energy is coming back...” (P2C-0035, Facebook group, stated) [S144] VERBATIM “I have found my people...” (P2C-0419, forum, venue-only) [S320] VERBATIM
 5. **No relief — the other ending (grief, guilt, resignation, regret, acceptance, apathy): 36 rows.** “...I've given up hope of ever feeling well rested again...” (P2C-0518, Reddit, search snippet, venue-only) [S321] SNIPPET “...I feel like I don't know who I am any more” (P2C-0152, Facebook group, venue-only) [S155] VERBATIM “...the magic I used to give my family as just another burden...” (P2C-0545, Reddit, search snippet, venue-only) [S322] SNIPPET
 
 Stage 5 is not in the playbook's four. The lane added it because 36 rows end without relief, and leaving it out would hide them.
 
-**Where the traffic enters.** In discussion, 290 rows are problem-aware, 253 solution-aware and 24 product-aware. Among stated or implied perimenopause rows: 56% problem-aware, 41% solution-aware, 3% product-aware [S2] DATA. So a cold reader arrives between stage 2 and stage 3: she knows the problem well, has tried things, and does not have a product in mind. Review rows are almost all product-aware (672 of 786) because they are buyers; they show stage 4 language only.
+**Where the traffic enters.** Base: the 567 discussion rows. 290 are problem-aware, 253 solution-aware and 24 product-aware: split about evenly between problem-aware and solution-aware. Base: the 196 stated-or-implied perimenopause discussion rows: problem 110 · solution 80 · product 6 [S2] DATA. Two limits. First, these are women who were already posting about the problem, so no row can be "unaware"; the split describes forum and comment writers. Second, matching it to a cold ad audience is INFERENCE: a cold reader probably arrives between stage 2 and stage 3, knowing the problem well, often having tried things, and without a product in mind. Review rows are almost all product-aware (672 of 786) because they are buyers; they show stage 4 language only.
 
 **So What → do this:** Meet her at frustration, not at discovery. Do not explain that tiredness exists. Do not write stage-4 "life-changing!" language in cold ads; that is how buyers talk after, and it is the language of the filtered reviews.
 
 ### Swipe file — 77 short phrases
 
-★ = the same phrase or image appears in 3 or more snippets (the lane's marks, from [S7]). My own word search of the bank for the main images, discussion · reviews [S2] DATA: "by 2pm / by 3pm / by noon" 7 · 3 · "bone-deep / to my bones" 4 · 1 · nap 18 · 15 · zombie 4 · 1 · "brick wall / hit a wall" 3 · 0 · dying, losing my mind, crazy 32 · 16 · dementia or Alzheimer's 9 · 1 · too young 7 · 1 · lazy 3 · 0 · "no matter how much" 5 · 2 · "out of bed" 3 · 5 · couch 5 · 4 · dragging 2 · 2. A ★ on any other phrase rests on the lane's reading, not on my count. Some of these rows also appear as longer quotes in §10; here only the short phrase is used.
+★ = the same phrase or image appears in 3 or more snippets. The marks are the discussion lane's own reading of the bank rows; they are not a count I could re-run, so treat a ★ as a pointer, not a number. My own word search of the bank for the main images, discussion · reviews [S2] DATA: "by 2pm / by 3pm / by noon" 4 · 1 · "bone-deep / to my bones" 2 · 0 (3 · 1 with "bone tired" and "in my bones") · nap, naps, napping 18 · 13 · zombie 4 · 1 · "brick wall / hit a wall" 3 · 0 · dying, losing my mind, crazy 32 · 16 · dementia or Alzheimer's 9 · 1 · too young 7 · 1 · lazy 3 · 0 · "no matter how much" 5 · 2 · "out of bed" 3 · 5 · couch 5 · 4 · dragging 2 · 2. A ★ on any other phrase rests on the lane's reading, not on my count. Some of these rows also appear as longer quotes in §10; here only the short phrase is used.
 
 1. “...I am literally so exhausted I look forward to sleeping for eternity” (P2C-0029, Facebook group, stated) [S17] VERBATIM
 2. “...I’m always running on empty...” (P2C-0034, Facebook group, suspects) [S230] VERBATIM
@@ -1304,22 +1396,24 @@ Sorted from the bank. None of these rows is quoted in §10.
 
 Her exact words, with how many rows use them (discussion · reviews) [S2] DATA. These go in hooks, headlines and body copy.
 
+How counted: a case-insensitive search of the quote column for the whole word or the word stem shown. The draft did not record its search patterns, so every count here and in the avoid table was re-run in the fix pass. Most matched exactly. Nine did not, and those now show the re-run number: nap, bone-deep, "by 2pm", perimenopause, normal labs, "in my head", "feel like myself", hormone balance and thrive.
+
 - **tired** 138 · 72 · **fatigue** 145 · 74 · **exhausted / exhaustion** 111 · 26. All three are hers. "Fatigue" is not a clinical word to her.
 - **brain fog / foggy** 135 · 147
 - **no energy / zero energy / low energy** 26 · 32
-- **nap** 18 · 15 · **crash** 9 · 8 · **drained** 7 · 5 · **sluggish** 4 · 16 · **zombie** 4 · 1
-- **bone-deep / to my bones** 4 · 1
-- **by 2pm / by 3pm / by noon** 7 · 3
-- **peri** 82 · 114 · **perimenopause** 181 · 475. Both are fine.
+- **nap / naps / napping** 18 · 13 · **crash** 9 · 8 · **drained** 7 · 5 · **sluggish** 4 · 16 · **zombie** 4 · 1
+- **bone-deep / to my bones** 2 · 0 (3 · 1 with "bone tired" and "in my bones"): rare, so use it as colour, not as a claim that she says it often
+- **by 2pm / by 3pm / by noon** 4 · 1 (afternoon, midday or one of these: 10 · 25)
+- **peri** (as a word on its own) 82 · 114 · **perimenopause** 174 · 392 (194 · 541 with the spellings "peri-menopause" and "peri menopause"). Both are fine.
 - **HRT** 85 · 11 (not "MHT") · **iron / ferritin** 40 discussion rows · **hormone(s)** 33 · 130
-- **normal** labs or bloods 23 · 7 · **"in my head"** 4 · 3 · **too young** 7 · 1
+- **normal** within a few words of labs, bloods or tests 17 · 2 · **"in my head"** 3 · 3 · **too young** 7 · 1
 - **ladies** 10 · 3 (how she greets the group)
-- **feel like myself / my old self / myself again** 7 · 59 · **finally** 29 · 30
+- **feel like myself / my old self / myself again** 7 · 51 · **finally** 29 · 30
 - **game changer** 4 · 18 and **life changing** 1 · 8 are hers too, but they are mostly review words. Use them in testimonials, not as our own claim.
 
 ### Words to AVOID, and what she says instead
 
-"Her use" = rows where she uses the word (discussion · reviews) [S2]. "Ads" = how many of 650 logged ads carry it, counted in two fields of the ad log: the hook line and the lane's label of the claim [S370] DATA. "—" = not counted.
+"Her use" = rows where she uses the word (discussion · reviews) [S2]. "Ads" = how many of 650 logged ads carry it [S370] DATA (our tally of the ad log: "claim" = the ad lane's label of what the ad claims; "hooks" = the word is in the ad's first line). The 650 are a sample of roughly 19,000 matching ads, so these show what is common in the sample, not the whole market. "—" = not counted.
 
 | Avoid | Her use | Ads | She says instead |
 |---|---|---|---|
@@ -1329,27 +1423,27 @@ Her exact words, with how many rows use them (discussion · reviews) [S2] DATA. 
 | inflammation | 2 · 3 ("inflam…" 4 · 3) | claim in 71 ads (16 advertisers) | aches; "my whole body hurts" |
 | nutrient depletion | "nutrient" 0 · 10 | claim in 193 ads (37 advertisers) | low iron; low B12; low vitamin D |
 | adrenal fatigue | 1 · 0 | 0 | burnout; worn out |
-| hormone balance, hormonal imbalance | 1 · 16 | — | "my hormones" (33 · 130) |
+| hormone balance, hormonal imbalance | 1 · 14 | — | "my hormones" (33 · 130) |
 | MHT, menopausal hormone therapy | 1 · 0 | 0 | HRT |
 | vasomotor symptoms | 0 · 0 | — | hot flashes; night sweats |
 | menopausal transition | 0 · 0 | — | perimenopause; peri |
 | bioavailable | 0 · 0 | — | "my body can absorb it" |
 | clinically proven, science-backed | 0 · 0 | "clinical" in 10 ads (1 advertiser) | say plainly what the study found |
-| optimize, thrive | 0 · 0, 0 · 1 | — | "feel like myself" |
+| optimize, thrive | 0 · 0, 0 · 0 | — | "feel like myself" |
 | vitality, wellness | 1 · 8, 1 · 6 | — | energy; "feel good" |
 | longevity, anti-aging | 0 · 0 | 5 ads (1 advertiser) | (she does not talk about this) |
 | miracle | 1 · 5 | 0 | nothing. Her one discussion use is an insult: "miracle cure bandwagon" |
-| boost | 1 · 27 | — | "get my energy back" (3 · 12) |
+| boost | 1 · 27 | — | "energy back" (3 · 9) |
 
 **The rule.** An avoid-word may appear only on the product page or in the FAQ, and only when it is needed for accuracy or teaching (for example, naming ferritin when explaining an iron test). Never in ads, hooks or headlines.
 
-**Evidence the other way:** review rows do use "balance" (71 review rows), "boost" (27) and "support" (64). Buyers pick these up from the brands. They are safe in a testimonial quote and weak in a cold hook, where she has not yet learned the brand's words.
+**Evidence the other way:** review rows do use "balance" (67 review rows), "boost" (27) and "support" (64). Buyers pick these up from the brands. They are safe in a testimonial quote and weak in a cold hook, where she has not yet learned the brand's words.
 
-**So What → do this:** Write hooks from the swipe file, word for word. The category's ads talk about cortisol, cells and nutrients; she talks about being a zombie by 3pm. That gap is the easiest way to sound different on day one.
+**So What → do this:** Write hooks from the swipe file, word for word. The ads in the sample talk about cortisol, cells and nutrients; she talks about being tired, foggy and done by the afternoon. That gap is the easiest way to sound different on day one.
 
 ### Thread-title hooks, with engagement
 
-Counts are as shown on each page on 27 Dec 2026 [S7] DATA. These are only threads the lane opened while searching for tiredness, so they show what earns replies, not how common the topic is. Titles are copied as shown (Facebook cuts long titles).
+Counts are as shown on each page on 27 Dec 2026, DATA; each row carries its own source number. These are only threads the lane opened while searching for tiredness, so they show what earns replies, not how common the topic is. Titles are copied as shown (Facebook cuts long titles).
 
 **Facebook groups — top 15 by comments**
 
@@ -1404,11 +1498,11 @@ Counts are as shown on each page on 27 Dec 2026 [S7] DATA. These are only thread
 | How Perimenopause Impacts Anxiety, Depression, and Panic Attacks - Menopause | Therapy in a Nutshell | 928 | [S406] |
 | I wasn't dying- It was perimenopause (WATCH THIS) | Marlena Stell | 715 | [S407] |
 
-**Tiredness-titled videos (smaller)** [S7]: "Crashing fatigue in menopause…" 285 comments · "Body & brain drain in menopause & crashing fatigue." 210 · "How do you stop fatigue during perimenopause?" 127 · "Overwhelming fatigue in midlife…" 109 · "Menopause fatigue: It's not just sleep!…" 84 · "Perimenopause Brain Fog & Fatigue? What Doctors Aren’t Telling You" 67.
+**Tiredness-titled videos (smaller), comments shown in the page header** [S7]: "Crashing fatigue in menopause. Perimenopause/menopause fatigue." 285 · "Body & brain drain in menopause & crashing fatigue." 210 · "How do you stop fatigue during perimenopause?" 127 · "Overwhelming fatigue in midlife. Perimenopause fatigue. Perimenopause symptoms." 109 · "Types of fatigue in perimenopause and menopause & tips to boost your energy" 105. Two more are in the discussion lane's log without a link, so they are **unverified**: "Menopause fatigue: It's not just sleep!…" 84 · "Perimenopause Brain Fog & Fatigue? What Doctors Aren’t Telling You" 67.
 
-**Substack (The Vajenda), by comments** [S7]: "Running on Empty: The Hidden Impact of Iron Deficiency in Perimenopausal Women" 54 · "Hormone Therapy and Perimenopause…" 46 · "Is it Perimenopause or Is It Aging?" 36 · "Menopause, Iron, and Cognition" 33 · "New Research on Fatigue and Heavy Bleeding in Perimenopause" 33.
+**Substack (The Vajenda), by comments** [S432]: "Running on Empty: The Hidden Impact of Iron Deficiency in Perimenopausal Women" 54 · "Hormone Therapy and Perimenopause…" 46 · "Is it Perimenopause or Is It Aging?" 36 · "Menopause, Iron, and Cognition" 33 · "New Research on Fatigue and Heavy Bleeding in Perimenopause" 33.
 
-**Reddit:** engagement counts NOT PROVEN (pages could not be opened; snippets only). Titles that returned the most snippets: "I'm so so so so tired. All. The. Time…" (4 rows) · "Has perimenopause seriously affected your ability to…" (3) · "So tired : r/Perimenopause" (3) [S7].
+**Reddit:** engagement counts NOT PROVEN (pages could not be opened; snippets only). Titles that returned the most snippets: "I'm so so so so tired. All. The. Time…" (4 rows) · "Has perimenopause seriously affected your ability to…" (3) · "So tired : r/Perimenopause" (3) · "Anyone pushed through fatigue successfully to retain…" (3) [S2] (our tally of bank rows by thread title).
 
 **Patterns in the 15 Facebook titles (my count):**
 - 9 ask "what do you take / use / do?" (rows 1, 4, 5, 6, 8, 9, 11, 12, 15).
@@ -1420,11 +1514,11 @@ Counts are as shown on each page on 27 Dec 2026 [S7] DATA. These are only thread
 
 ## §18 · Trigger events
 
-What makes her start looking for a fix. The bank has 108 discussion rows with a concrete trigger moment written in free text. The lane grouped them (grouping is INFERENCE; the rows and counts are DATA) [S2] [S7]. Ranked by count. Each quote is followed by its link. Vague states ("it got worse") were not counted.
+What makes her start looking for a fix. The bank has 108 discussion rows with a concrete trigger moment written in free text. The lane grouped them (grouping is INFERENCE; the rows and counts are DATA) [S2]. Of the 108, 37 are from women who say they are in perimenopause and 45 from women who state or imply it; the rest are suspects, venue-only, post-menopause or general rows, as labelled on each quote. Ranked by count. Each quote is followed by its link. Vague states ("it got worse") were not counted.
 
-### 1. A doctor or a test sends her away with nothing — 36 rows
+### 1. Sent away by a doctor, with nothing — 36 of 108 rows
 
-Split: stated or implied perimenopause 13 · suspects it 12 · other 11.
+Split: stated or implied perimenopause 13 · suspects it 12 · other 11. What she is told varies: "too young", "it's in your head", "everything is normal". **"Normal tests" specifically is about 10 of the 108** (P2C-0041, 0080, 0117, 0127, 0194, 0195, 0269, 0353, 0468, 0530; 2 of the 10 are stated-perimenopause rows). Against that, 9 trigger rows say a test FOUND something (trigger 3). The wider `bloodwork_normal` pain tag has 47 discussion rows, 12 of them stated or implied [S2] DATA.
 
 - **The moment:** she is in her doctor's office, describes it, and is told she is too young. “...when I told my Dr she dismissed it because I was "too young for perimenopause." It's very frustrating.” (P2C-0218, YouTube comment, stated) [S408] VERBATIM — https://www.youtube.com/watch?v=YdZWbSYBBMQ&lc=UgyTJFJI49F9M_to7Ex4AaABAg&pp=0gcJCUsANpG00pGi
 - **The moment:** she gets the call or the portal message: all the bloodwork is "normal". “...I've had all the blood work done and of course they say its all good and vitamin levels are all "normal"....” (P2C-0080, Facebook group, venue-only) [S140] VERBATIM — https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1240280967980454/
@@ -1495,33 +1589,33 @@ These are what buyers say tipped them into buying a product, not what started th
 
 ### What this shows
 
-- The top trigger is not a symptom. It is **being sent away**: 36 of 108 moments, and 12 of those are women who only suspect perimenopause.
+- The top trigger is not a symptom. It is **being sent away by a doctor**: 36 of 108 moments, and 12 of those are women who only suspect perimenopause. "Your tests are normal" is one version of it, about 10 of the 108, not the whole of it.
 - **Work** is second (23). It is a scene inside the main customer, not a separate market (see Conflicts with the spine, point 1).
 - "A test finally finds something" (9) is the hopeful mirror of trigger 1.
 - Evidence against over-reading: these are 108 rows that happen to describe a moment, out of 567. Reddit rows are snippets. US share is not proven.
 
-**So What → do this:** Open ads on trigger 1 or trigger 2 as a scene: the "your labs are normal" message, the desk at 2pm, in bed by noon. Use her exact line. Do not use "tired of being tired" as the trigger; she needs a moment, not a mood. The scene is not new to her feed: 44 of 650 logged ad hook lines (20 advertisers) use a doctor, labs, bloodwork or "normal" word (my word search of the ad log [S370] DATA). So it must be told more plainly than they tell it, and tied to tiredness first.
+**So What → do this:** Open ads on trigger 1 or trigger 2 as a scene: being told "you're too young" or "everything is normal", the desk at 2pm, in bed by noon. Use her exact line. Test "sent away" before "your labs are normal": the first rests on 36 trigger rows, the second on about 10. Do not use "tired of being tired" as the trigger; she needs a moment, not a mood. Neither scene is new to her feed. In the sample of 650 logged ads (out of roughly 19,000 matching ads), the dismissed-patient scene is in 113 ads from 30 advertisers, or 35 ads from 21 advertisers once Haima is left out, and only 2 ads use it as an opening together with tiredness. The work scene is in 94 ads from 28 advertisers, about 40 from 21 without Haima, and 14 ads from 5 advertisers open on it [S370] DATA. (A narrower search of first lines only, for doctor, labs, bloodwork or "normal", finds 44 ads from 20 advertisers.) So it must be told more plainly than they tell it, and tied to tiredness first.
 
 
 ## Sources
 
-Each entry: URL · platform · date read. Bank rows share a number when they share a URL; the row ids under each number are listed. All bank rows were collected by the review lane (B2) and the discussion lane (P2C) and read on 27 Dec 2026.
+Each entry: URL · platform · date read. Bank rows share a number when they share a URL; the row ids under each number are listed. All bank rows were collected by the review lane (B2) and the discussion lane (P2C) and read on 27 Dec 2026. Two entries are counts we made ourselves and say how: [S2] (the data bank) and [S370] (the ad log). No entry points at a notes file.
 
-- [S1] https://www.bls.gov/cps/cpsaat03.htm · BLS Current Population Survey, table 3, 2025 annual averages · read 27 Dec 2026 (earlier pass)
-- [S2] research/p2/DATABANK.csv (project file, 1,353 rows; every count marked with this tag is a python tally of that file; DATABANK-counts.md holds the full tally) · project data bank · tallied 27 Dec 2026
+- [S1] https://www.bls.gov/cps/cpsaat03.htm · BLS Current Population Survey, table 3, 2025 annual averages · read 27 Dec 2026 (earlier pass); on re-check the page returned HTTP 403, so the 75.3% figure is unverified
+- [S2] Our tally of DATABANK.csv (the project data bank: 1,353 rows, one per snippet, each with its own URL in the `url` column) · how counted: a python count of the tag columns, split on ";", with discussion = ids P2C-…, reviews = ids B2-…, "stated" = buyer group `perimenopause_stated`; word counts = a case-insensitive search of the `quote` column for the word or pattern printed beside the number · tallied 27 Dec 2026
 - [S3] https://pubmed.ncbi.nlm.nih.gov/41205459/ · Briggs et al., Maturitas 2025 (27,621 US women; funded by Bayer) · PubMed · read 27 Dec 2026
-- [S4] research/B2-notes.md (project file: review-lane notes — how many reviews were read, filters, brand table, limits) · lane notes · read 27 Dec 2026
-- [S5] https://pubmed.ncbi.nlm.nih.gov/19436224/ and https://pubmed.ncbi.nlm.nih.gov/14583689/ · Avis NE et al., Menopause 2009 and Med Care 2003 (SWAN) · PubMed · read 27 Dec 2026 (earlier pass)
+- [S4] https://www.welleco.com/ · https://happymammoth.com/ · https://primalqueen.com/ · https://thisisneeded.com/ · https://perelelhealth.com/ · https://blackgirlvitamins.co/ · https://hellobonafide.com/ · https://thepauselife.com/ · https://ritual.com/ · https://estroven.com/ · https://www.target.com/ · https://ourkindra.com/ · https://www.olly.com/ · https://www.trustpilot.com/ · https://www.amazon.com/ · https://menolabs.com/ · the public review feeds of 16 sources (brand-site review widgets, Target, Trustpilot search results, Amazon product-page excerpts) · read 27 Dec 2026 by the review lane · the counts "154,103 read / 2,663 / 136 / 27", "92 more 1–3★ reviews", "zero 1–3★ in the Primal Queen feed" and the 201 time rows are that lane's counts of these live feeds; the feeds are not stored in the bank, so they cannot be re-run from DATABANK.csv
+- [S5] https://pubmed.ncbi.nlm.nih.gov/19436224/ (full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC2743857/) and https://pubmed.ncbi.nlm.nih.gov/14583689/ · Avis NE et al., Menopause 2009 and Med Care 2003 (SWAN; 3,302 women, not a random sample of US women) · PubMed / PMC · read 27 Dec 2026
 - [S6] https://pmc.ncbi.nlm.nih.gov/articles/PMC8549458/ · Coslov N, Richardson MK, Woods NF, Menopause 2021 (Women Living Better survey; self-selected, 70% US) · PMC · read 27 Dec 2026
-- [S7] research/p2/P2C-notes.md (project file: discussion-lane notes — how the sample was built, groupings, engagement counts, limits) · lane notes · read 27 Dec 2026
+- [S7] https://www.youtube.com/watch?v=iuGCRxJ1jgc · https://www.youtube.com/watch?v=c-VrGb3b4rI · https://www.youtube.com/watch?v=VWWHM9R66Jo · https://www.youtube.com/watch?v=zefi3N2Wy6Y · https://www.youtube.com/watch?v=KHFp-CwfV2s · YouTube video pages (Kari Anne Wright; We Talk Menopause), comment totals as shown in each page header · read 27 Dec 2026
 - [S8] https://www.similarweb.com/website/joinmidi.com/ · SimilarWeb (tool estimate, Nov 2026) · read 27 Dec 2026 · lower confidence (method)
 - [S9] https://www.similarweb.com/website/primalqueen.com/ · SimilarWeb (tool estimate, Nov 2026) · read 27 Dec 2026 · lower confidence (method)
-- [S10] research/p2/P2A2-similarweb.md (project file: SimilarWeb estimates for 16 domains, Nov 2026; URL pattern https://www.similarweb.com/website/<domain>/) · SimilarWeb · read 27 Dec 2026 · lower confidence (method)
+- [S10] https://www.similarweb.com/website/forhers.com/ · https://www.similarweb.com/website/blackgirlvitamins.co/ · https://www.similarweb.com/website/joinmidi.com/ · https://www.similarweb.com/website/opositiv.com/ · https://www.similarweb.com/website/glovbeauty.com/ · https://www.similarweb.com/website/primalqueen.com/ · https://www.similarweb.com/website/ritual.com/ · https://www.similarweb.com/website/myalloy.com/ · https://www.similarweb.com/website/happymammoth.com/ · https://www.similarweb.com/website/miracare.com/ · https://www.similarweb.com/website/thisisneeded.com/ · https://www.similarweb.com/website/hellobonafide.com/ · https://www.similarweb.com/website/thepauselife.com/ · https://www.similarweb.com/website/perelelhealth.com/ · https://www.similarweb.com/website/shopbeam.com/ · https://www.similarweb.com/website/joiandblokes.com/ · SimilarWeb (tool estimates, Nov 2026; the 16 domains that show a gender split; the one exception to 68–83% female is joiandblokes.com, 63% male) · read 27 Dec 2026 · lower confidence (method)
 - [S11] https://www.census.gov/library/stories/2025/09/older-mothers.html and https://www.census.gov/library/stories/2024/11/family-households.html · US Census Bureau · read 27 Dec 2026
 - [S12] https://www.pewresearch.org/short-reads/2022/04/08/more-than-half-of-americans-in-their-40s-are-sandwiched-between-an-aging-parent-and-their-own-children/ · Pew Research Center (page updated with Sept 2025 survey) · read 27 Dec 2026
-- [S13] https://www2.census.gov/library/publications/2025/demo/p60-286.pdf · US Census Bureau, Income in the United States: 2024 (search-result text) · read 27 Dec 2026 (earlier pass)
+- [S13] https://www2.census.gov/library/publications/2025/demo/p60-286.pdf · US Census Bureau, Income in the United States: 2024 (householder 45 to 54 years: $116,800; confirmed in the PDF) · read 27 Dec 2026
 - [S14] https://stacker.com/stories/health/many-women-skip-menopause-treatment-due-high-cost-survey-shows · Stacker republication of GoodRx Research, Feb 2025 survey (goodrx.com returned 403) · read 27 Dec 2026
-- [S15] research/p2/P2E-demand.md §1g (project file: Google Trends "perimenopause", US, 5 years, by state) · Google Trends via lane notes · read 27 Dec 2026
+- [S15] https://trends.google.com/trends/explore?date=today%205-y&geo=US&q=perimenopause · Google Trends, "perimenopause", US, past 5 years, interest by state (an index, not a count) · read 27 Dec 2026
 - [S16] https://www.dcurbanmom.com/jforum/posts/list/1202034.page#30567345 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Perimenopause and lack of sleep · read 27 Dec 2026 · rows P2C-0360
 - [S17] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1482322790442936/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0120, P2C-0029
 - [S18] https://www.facebook.com/groups/2079000062644112/posts/2253984931812290/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0014
@@ -1536,19 +1630,19 @@ Each entry: URL · platform · date read. Bank rows share a number when they sha
 - [S27] https://www.youtube.com/watch?v=Ifd6_BzLTh8&lc=UgyPeVn3Fm3pmiHETnt4AaABAg · youtube: Sister's Keeper | video: Nobody Warns Women About THIS. My Story: 45 Menopause Symptoms #mentalhealth #LifeAfter45 · read 27 Dec 2026 · rows P2C-0181
 - [S28] https://www.youtube.com/watch?v=TTIlai-6kD8&lc=UgzaYEGTkFI9linSA4V4AaABAg · youtube: Therapy in a Nutshell | video: How Perimenopause Impacts Anxiety, Depression, and Panic Attacks - Menopause · read 27 Dec 2026 · rows P2C-0206
 - [S29] https://vajenda.substack.com/p/is-it-perimenopause-or-is-it-aging/comment/109009004 · substack comments: The Vajenda | post: Is it Perimenopause or Is It Aging? · read 27 Dec 2026 · rows P2C-0551
-- [S30] https://www.frontiersin.org/journals/global-womens-health/articles/10.3389/fgwh.2026.1924461/full (PubMed https://pubmed.ncbi.nlm.nih.gov/42953592/) · Mitschke et al., Frontiers in Global Women's Health 2026 (226 self-selected women 45–65; country not stated in the parts read) · read 27 Dec 2026
+- [S30] https://www.frontiersin.org/journals/global-womens-health/articles/10.3389/fgwh.2026.1924461/full (PubMed https://pubmed.ncbi.nlm.nih.gov/42953592/) · Mitschke et al., Frontiers in Global Women's Health 2026 (226 self-selected women 45–65; country not stated in the parts read) · read 27 Dec 2026 · full text opened 27 Dec 2026 to confirm the percentages and their bases (226 women aged 45–65, self-selected; perimenopausal and postmenopausal not separated)
 - [S31] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1095195189155700/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0105
 - [S32] https://www.reddit.com/r/Perimenopause/comments/1wx3tpf/it_all_just_feels_sopointless/ · reddit: r/Perimenopause | thread: It all just feels so...pointless : r/Perimenopause · read 27 Dec 2026 · rows P2C-0540
 - [S33] https://www.youtube.com/watch?v=TTIlai-6kD8&lc=UgzzoqkBoiznWmM1_cZ4AaABAg · youtube: Therapy in a Nutshell | video: How Perimenopause Impacts Anxiety, Depression, and Panic Attacks - Menopause · read 27 Dec 2026 · rows P2C-0203
 - [S34] https://www.youtube.com/watch?v=ReH0Ep21HQU&lc=UgzpwNkPvHhPvuqqYXt4AaABAg · youtube: Dr. Shereene Idriss | video: HRT & Perimenopause in Your 40s: When to Start, What to Take & What Matters | Dr. Idriss · read 27 Dec 2026 · rows P2C-0312
 - [S35] https://www.youtube.com/watch?v=4BkyYiCvei4&lc=UgwGe6FakWnVMpxLZft4AaABAg · youtube: Dr. Carrie Jones | video: 11 Signs of Early & Late Perimenopause You Need To Know! · read 27 Dec 2026 · rows P2C-0265
-- [S36] https://pubmed.ncbi.nlm.nih.gov/42445976/ · Xu Y et al., Menopause 2026 (Flo Health survey with Mayo Clinic co-authors, 7,640 US women 35+) · PubMed · read 27 Dec 2026
+- [S36] https://pubmed.ncbi.nlm.nih.gov/42445976/ · Xu Y et al., Menopause 2026 (Flo Health survey with Mayo Clinic co-authors, 7,640 US women 35+) · PubMed · read 27 Dec 2026 · the authors work at Flo Health: the app company's own survey
 - [S37] https://vajenda.substack.com/p/menopause-iron-and-cognition/comment/187336388 · substack comments: The Vajenda | post: Menopause, Iron, and Cognition · read 27 Dec 2026 · rows P2C-0554
 - [S38] https://menopause.org/wp-content/uploads/press-release/MENO-D-24-00371.pdf · Harlow SD et al., Menopause 2025 (SWAN; PubMed 40067756), full paper · read 27 Dec 2026
 - [S39] https://www.dcurbanmom.com/jforum/posts/list/1331534.page#32372107 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Has peri/menopause been debilitating in any way for you ? · read 27 Dec 2026 · rows P2C-0396
 - [S40] https://www.youtube.com/watch?v=ReFZ__ZeSEQ&lc=UgwxEHYAtTK9itMARZR4AaABAg · youtube: Mel Robbins | video: The #1 Menopause Doctor: How to Lose Belly Fat, Sleep Better, & Stop Suffering Now · read 27 Dec 2026 · rows P2C-0201
 - [S41] https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/national/asrh/nc-est2025-agesex-res.csv · US Census Bureau, Vintage 2025 · read 27 Dec 2026
-- [S42] https://www.cdc.gov/nchs/products/databriefs/db286.htm · CDC NCHS Data Brief 286 (NHIS 2015) · read 27 Dec 2026 (earlier pass)
+- [S42] https://www.cdc.gov/nchs/products/databriefs/db286.htm (abstract: https://pubmed.ncbi.nlm.nih.gov/28922102/) · CDC NCHS Data Brief 286 (NHIS 2015) · read 27 Dec 2026 (earlier pass; cdc.gov returned 403 on re-check, figures confirmed through the PubMed abstract) · lower confidence (method)
 - [S43] https://www.reddit.com/r/AuDHDWomen/comments/1yryvef/ticking_time_bomb_of_perimenopause/ · reddit: r/AuDHDWomen | thread: Ticking time bomb of perimenopause : r/AuDHDWomen · read 27 Dec 2026 · rows P2C-0480
 - [S44] https://www.youtube.com/watch?v=9_YZhDSnK7I&lc=Ugx2Gz5xp2R9f9i6jzx4AaABAg · youtube: ADHD Love  | video: PERIMENOPAUSE DIARIES: My first symptoms, HRT journey, and what I wish I knew sooner · read 27 Dec 2026 · rows P2C-0283
 - [S45] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1448968250445057/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0002
@@ -1571,7 +1665,7 @@ Each entry: URL · platform · date read. Bank rows share a number when they sha
 - [S62] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1474900254518523/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0072, P2C-0073
 - [S63] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1MDU5MTQzOA2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0438
 - [S64] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1100153231993229/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0117, P2C-0119
-- [S65] https://www.reddit.com/r/AskWomenOver40/comments/1hfral0/so_tired_all_the_time_is_this_perimenopause_or/ · reddit: r/AskWomenOver40 | thread: So tired all the time. Is this perimenopause or just life? · read 27 Dec 2026 · rows P2C-0530
+- [S65] https://www.reddit.com/r/AskWomenOver40/comments/1hfral0/so_tired_all_the_time_is_this_perimenopause_or/ · reddit: r/AskWomenOver40 | thread: So tired all the time. Is this perimenopause or just life? · read 27 Dec 2026 · rows P2C-0530, P2C-0437
 - [S66] https://perelelhealth.com/products/peri-support-pack · perelelhealth.com (Okendo on-site reviews) · read 27 Dec 2026 · rows B2-0329, B2-0349, B2-0290, B2-0259, B2-0317, B2-0308, B2-0307, B2-0302, B2-0253, B2-0296, B2-0264, B2-0260, B2-0276, B2-0327, B2-0282, B2-0319
 - [S67] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1399515688723647/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0075, P2C-0074
 - [S68] https://www.youtube.com/watch?v=iuGCRxJ1jgc&lc=Ugw87tZkVUBd-FXhHWl4AaABAg · youtube: Kari Anne Wright | video: Crashing fatigue in menopause. Perimenopause/menopause fatigue. · read 27 Dec 2026 · rows P2C-0229
@@ -1766,14 +1860,14 @@ Each entry: URL · platform · date read. Bank rows share a number when they sha
 - [S257] https://www.reddit.com/r/Perimenopause/comments/1sogg81/early_perimenopause_and_ability_to_do_my_job_has/ · reddit: r/Perimenopause | thread: Early Perimenopause and ability to do my job has ... · read 27 Dec 2026 · rows P2C-0485
 - [S258] https://www.youtube.com/watch?v=DUHRe1EnApQ&lc=Ugzn0ONFZNfrkHLcGTJ4AaABAg · youtube: We Talk Menopause | video: What are the signs that perimenopause is ending? · read 27 Dec 2026 · rows P2C-0284
 - [S259] https://www.contemporaryobgyn.net/view/menopausehormonetherapy-dispensing-rose-141-percent-2023-2026 · Contemporary OB/GYN on Sarnak et al., JAMA 2026 · read 27 Dec 2026
-- [S260] https://bywinona.com/ · Winona home page (via P2A2-priceladder.md) · read 27 Dec 2026
-- [S261] https://www.myalloy.com/hrt · Alloy (via P2A2-priceladder.md) · read 27 Dec 2026
-- [S262] https://www.joinmidi.com/pricing-insurance · Midi Health pricing page (via P2A2-priceladder.md) · read 27 Dec 2026
-- [S263] research/p2/P2A2-priceladder.md (project file: price ladder; each price there carries its own URL) · lane notes · read 27 Dec 2026
+- [S260] https://bywinona.com/ · Winona home page (prices as printed) · read 27 Dec 2026
+- [S261] https://www.myalloy.com/hrt · Alloy (prices as printed) · read 27 Dec 2026
+- [S262] https://www.joinmidi.com/pricing-insurance · Midi Health pricing page · read 27 Dec 2026
+- [S263] https://primalqueen.com/pages/beef-organs-for-perimenopause · https://thisisneeded.com/products/perimenopause-multivitamin · https://ritual.com/collections/perimenopause-support/products/perimenopause-health · https://thepauselife.com/products/meno-multi · https://store.happymammoth.com/products/hormone-harmony-new-capsules · https://opositiv.com/products/meno-menopause-vitamin-capsule · https://blackgirlvitamins.co/products/peri-meno-chill · https://hellobonafide.com/products/thermella · https://estroven.com/products/menopause-stress-relief-energy-boost · https://www.welleco.com/products/the-perimenopause-pack · https://www.ferritinfish.com/products/ferritin-fish-starter-kit · https://glovbeauty.com/products/nad-advanced-anti-aging-support-capsules · https://shopbeam.com/products/glow-hormone-balance · https://nnabilife.com/products/peri-essential-5-perimenopause-support · https://mypause.com/products/hormone-balance-plus · https://perelelhealth.com/products/peri-support-pack · https://www.thorne.com/products/dp/perimenopause-complete · https://shop.miracare.com/products/mira-hormone-monitor-menopause-transitions-kit · https://www.piquelife.com/pages/listicle-shlp-womens-health-perimenopause · https://www.elixhealing.com/products/menopause-trio · https://thebbco.com/products/provitalize · https://thebbco.com/products/inergyplus · https://menolabs.com/products/menofit-probiotic-menopause-relief-supplement-plus-metabolism-support · https://www.timeline.com/promotions-v2/muscle-meta · https://happyaging.com/products/nad-women-longevity-formula · https://avanterahealth.com/pages/elevate-shop · https://drinkloadedrush.com/products/loaded-water · brand product and offer pages: the 26 product offers the price lane read with prices and terms (Better Body's two pages count once; the Glov page is from an earlier read and returned a bot check on 27 Dec, which was not worked around; Amberen, Wile, Perry, Mixhers and Haima are not in the 26) · read 27 Dec 2026
 - [S264] https://estroven.com/products/estroven-complete-menopause-relief-gummies · estroven.com (Bazaarvoice on-site reviews) · read 27 Dec 2026 · rows B2-0629
 - [S265] https://www.trustpilot.com/reviews/6589a8728954baa4ad4f3200 · Trustpilot · read 27 Dec 2026 · rows B2-0695
 - [S266] https://www.target.com/p/-/A-94919465 · Target.com · read 27 Dec 2026 · rows B2-0765
-- [S267] https://estroven.com/products/menopause-stress-relief-energy-boost · Estroven site (via P2A2-priceladder.md) · read 27 Dec 2026
+- [S267] https://estroven.com/products/menopause-stress-relief-energy-boost · Estroven site (price as printed; also the live review feed the fact-check read for the free-sample finding) · read 27 Dec 2026
 - [S268] https://www.reddit.com/r/Perimenopause/comments/1v000br/fatigue_how_to_eatdrinkmove_enough/ · reddit: r/Perimenopause | thread: Fatigue - how to eat/drink/move enough? : r/Perimenopause · read 27 Dec 2026 · rows P2C-0526
 - [S269] https://www.facebook.com/groups/319238710027243/posts/1525935522690883/ · facebook group: Black Women-Menopause and Treatments · read 27 Dec 2026 · rows P2C-0040
 - [S270] https://www.youtube.com/watch?v=8NxDQx1-uYE&lc=Ugw8rHp9OsrrRH4AVaR4AaABAg&pp=0gcJCUsANpG00pGi · youtube: Amanda Thebe | video: Menopause and Chronic Fatigue · read 27 Dec 2026 · rows P2C-0170
@@ -1788,7 +1882,7 @@ Each entry: URL · platform · date read. Bank rows share a number when they sha
 - [S279] https://www.reddit.com/r/Perimenopause/comments/1y9k0g6/next_level_fatigue/ · reddit: r/Perimenopause | thread: Next level fatigue : r/Perimenopause · read 27 Dec 2026 · rows P2C-0495
 - [S280] https://vajenda.substack.com/p/running-on-empty-the-hidden-impact/comment/116850075 · substack comments: The Vajenda | post: Running on Empty: The Hidden Impact of Iron Deficiency in Perimenopausal Women · read 27 Dec 2026 · rows P2C-0562
 - [S281] https://vajenda.substack.com/p/menopause-iron-and-cognition/comment/187576629 · substack comments: The Vajenda | post: Menopause, Iron, and Cognition · read 27 Dec 2026 · rows P2C-0555
-- [S282] https://www.amazon.com/s?k=iron+supplement+for+women · Amazon search page (via P2A2-priceladder.md) · read 27 Dec 2026
+- [S282] https://www.amazon.com/s?k=iron+supplement+for+women · Amazon search page (read through Firecrawl's data provider) · read 27 Dec 2026
 - [S283] https://www.dcurbanmom.com/jforum/posts/list/1310310.page#31500824 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Tests are good, am I in perimenopause? · read 27 Dec 2026 · rows P2C-0381
 - [S284] https://www.youtube.com/watch?v=ReH0Ep21HQU&lc=Ugz8NH1J46dQyluKSJ54AaABAg · youtube: Dr. Shereene Idriss | video: HRT & Perimenopause in Your 40s: When to Start, What to Take & What Matters | Dr. Idriss · read 27 Dec 2026 · rows P2C-0305
 - [S285] https://vajenda.substack.com/p/hormone-therapy-and-perimenopause/comment/17267747 · substack comments: The Vajenda | post: Hormone Therapy and Perimenopause: Do I need Progesterone if I'm Still Having a Period? · read 27 Dec 2026 · rows P2C-0558
@@ -1802,7 +1896,7 @@ Each entry: URL · platform · date read. Bank rows share a number when they sha
 - [S293] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1160098395998712/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0082
 - [S294] https://www.dcurbanmom.com/jforum/posts/list/1333683.page#32574499 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Has progesterone caused extreme fatigue? · read 27 Dec 2026 · rows P2C-0411
 - [S295] https://www.dcurbanmom.com/jforum/posts/list/1202034.page#30572640 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Perimenopause and lack of sleep · read 27 Dec 2026 · rows P2C-0422
-- [S296] https://www.amazon.com/s?k=magnesium+glycinate · Amazon search page (via P2A2-priceladder.md) · read 27 Dec 2026
+- [S296] https://www.amazon.com/s?k=magnesium+glycinate · Amazon search page (read through Firecrawl's data provider) · read 27 Dec 2026
 - [S297] https://www.facebook.com/groups/2079000062644112/posts/2184668365410614/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0159
 - [S298] https://www.reddit.com/r/Perimenopause/comments/1t4uzgj/testosterone/ · reddit: r/Perimenopause | thread: Testosterone : r/Perimenopause · read 27 Dec 2026 · rows P2C-0509
 - [S299] https://www.reddit.com/r/Perimenopause/comments/1s5l87s/constant_fatigue/ · reddit: r/Perimenopause | thread: Constant fatigue : r/Perimenopause · read 27 Dec 2026 · rows P2C-0466
@@ -1815,7 +1909,7 @@ Each entry: URL · platform · date read. Bank rows share a number when they sha
 - [S306] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1MTY5NjAwNg2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0435
 - [S307] https://www.youtube.com/watch?v=KQxiYU1y2AI&lc=Ugwv1fPCVcXJzxFw89l4AaABAg · youtube: Kari Anne Wright | video: Perimenopausal and feel like you're dying? You're not alone! The true impact of menopause. · read 27 Dec 2026 · rows P2C-0196
 - [S308] https://vajenda.substack.com/p/new-research-on-fatigue-and-heavy/comment/100861734 · substack comments: The Vajenda | post: New Research on Fatigue and Heavy Bleeding in Perimenopause · read 27 Dec 2026 · rows P2C-0560
-- [S309] https://www.facebook.com/groups/1042448020420687/posts/1483202286345256/ · facebook group: Unmasking AuDHD Her · read 27 Dec 2026 · rows P2C-0030
+- [S309] https://www.facebook.com/groups/1042448020420687/posts/1483202286345256/ · facebook group: Unmasking AuDHD Her · read 27 Dec 2026 · rows P2C-0030, P2C-0132
 - [S310] https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgzZNR70w-qpZxC8Ggd4AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · read 27 Dec 2026 · rows P2C-0276
 - [S311] https://www.youtube.com/watch?v=4BkyYiCvei4&lc=UgxDICLFSe0YR3l2SZp4AaABAg · youtube: Dr. Carrie Jones | video: 11 Signs of Early & Late Perimenopause You Need To Know! · read 27 Dec 2026 · rows P2C-0260
 - [S312] https://www.reddit.com/r/Perimenopause/comments/1tdisi8/how_much_has_hrt_helped_your_exhaustionlack_of/ · reddit: r/Perimenopause | thread: How much has HRT helped your exhaustion/lack of ... · read 27 Dec 2026 · rows P2C-0490
@@ -1876,7 +1970,7 @@ Each entry: URL · platform · date read. Bank rows share a number when they sha
 - [S367] https://www.reddit.com/r/Perimenopause/comments/1ma5kfk/i_exploded_today_im_furiousand_exhausted/ · reddit: r/Perimenopause | thread: I exploded today. I'm furious—and exhausted. · read 27 Dec 2026 · rows P2C-0533
 - [S368] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1144229484252270/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0127
 - [S369] https://www.youtube.com/watch?v=SVLNiL9SexU&lc=Ugzw2V0bxOVLhukXm5p4AaABAg · youtube: Herstasis Health Foundation | video: My Perimenopause Story: How Anxiety and Depression Turned My Life Upside Down. · read 27 Dec 2026 · rows P2C-0250
-- [S370] research/p2/P2A-ad-log.csv (project file: 650 logged ads from 124 advertisers; columns used here: hook_first_line and mechanism_claimed, the lane's label of what each ad claims) · ad lane log · tallied 27 Dec 2026
+- [S370] Our tally of P2A-ad-log.csv (the project ad log: 650 logged ads, 616 unique ad texts, from 124 advertisers, a sample of roughly 19,000 matching ads found through WinningHunter search_facebook_ads; each row carries its ad URL) · how counted: "claim" = the label in the `mechanism_claimed` column; "hooks" = a case-insensitive word search of the `hook_first_line` column; the work-scene and dismissed-patient figures are the project's fixed counts of the same file, with and without the advertiser Haima · tallied 27 Dec 2026
 - [S371] https://www.facebook.com/groups/1405682240649555/permalink/1935797814304659/ · Facebook public group post · read 27 Dec 2026
 - [S372] https://www.facebook.com/groups/2079000062644112/posts/2385998621944253/ · Facebook public group post · read 27 Dec 2026
 - [S373] https://www.facebook.com/groups/2079000062644112/posts/2273593803184736/ · Facebook public group post · read 27 Dec 2026
@@ -1886,7 +1980,7 @@ Each entry: URL · platform · date read. Bank rows share a number when they sha
 - [S377] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1316510807024136/ · Facebook public group post · read 27 Dec 2026
 - [S378] https://www.facebook.com/groups/2079000062644112/posts/2279705742573542/ · Facebook public group post · read 27 Dec 2026
 - [S379] https://www.facebook.com/groups/2079000062644112/posts/2255183581692425/ · Facebook public group post · read 27 Dec 2026
-- [S380] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1412368164105066/ · Facebook public group post · read 27 Dec 2026
+- [S380] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1412368164105066/ · Facebook public group post · read 27 Dec 2026 · rows P2C-0005
 - [S381] https://www.facebook.com/groups/2079000062644112/posts/2184668365410614/ · Facebook public group post · read 27 Dec 2026
 - [S382] https://www.facebook.com/groups/2079000062644112/posts/2343526392858143/ · Facebook public group post · read 27 Dec 2026
 - [S383] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1280738190601398/ · Facebook public group post · read 27 Dec 2026
@@ -1927,3 +2021,15 @@ Each entry: URL · platform · date read. Bank rows share a number when they sha
 - [S418] https://www.facebook.com/groups/2079000062644112/posts/2246638562546927/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0010
 - [S419] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1NDY0NDE1Mg2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0402
 - [S420] https://www.trustpilot.com/reviews/69053260a9fd03ed7dffa656 · Trustpilot · read 27 Dec 2026 · rows B2-0689
+- [S421] https://www.trustpilot.com/reviews/69e32fd98667e6ffa48499ce · Trustpilot · read 27 Dec 2026 · rows B2-0716
+- [S422] https://www.youtube.com/watch?v=Ifd6_BzLTh8&lc=UgwCAc-snYY_Y4iOaFN4AaABAg&pp=0gcJCUsANpG00pGi · youtube: Sister's Keeper | video: Nobody Warns Women About THIS. My Story: 45 Menopause Symptoms #mentalhealth #LifeAfter45 · read 27 Dec 2026 · rows P2C-0183
+- [S423] https://www.reddit.com/r/Perimenopause/comments/1lj91lz/has_anyone_left_their_jobs_because_of/ · reddit: r/Perimenopause | thread: Has anyone left their jobs because of perimenopause? · read 27 Dec 2026 · rows P2C-0544
+- [S424] https://www.youtube.com/watch?v=KQxiYU1y2AI&lc=UgxRgAcVsQ67oIe0odV4AaABAg · youtube: Kari Anne Wright | video: Perimenopausal and feel like you're dying? You're not alone! The true impact of menopause. · read 27 Dec 2026 · rows P2C-0194
+- [S425] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1556638879677993/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0130
+- [S426] https://www.youtube.com/watch?v=Ifd6_BzLTh8&lc=UgyvWhSQhk9oADsOZH14AaABAg · youtube: Sister's Keeper | video: Nobody Warns Women About THIS. My Story: 45 Menopause Symptoms #mentalhealth #LifeAfter45 · read 27 Dec 2026 · rows P2C-0173
+- [S427] https://www.dcurbanmom.com/jforum/posts/list/1331534.page#32366339 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Has peri/menopause been debilitating in any way for you ? · read 27 Dec 2026 · rows P2C-0393
+- [S428] https://www.youtube.com/watch?v=TTIlai-6kD8&lc=UgyfHagrNRfI5WCF9154AaABAg · youtube: Therapy in a Nutshell | video: How Perimenopause Impacts Anxiety, Depression, and Panic Attacks - Menopause · read 27 Dec 2026 · rows P2C-0207
+- [S429] https://www.amazon.com/s?k=perimenopause+supplement · Amazon search page (read through Firecrawl's data provider) · read 27 Dec 2026
+- [S430] https://primalqueen.com/pages/beef-organs-for-perimenopause · Primal Queen ad landing page (price as printed; live review feed total 23,964) · read 27 Dec 2026
+- [S431] https://www.amazon.com/s?k=beef+organ+supplement+for+women · Amazon search page (read through Firecrawl's data provider) · read 27 Dec 2026
+- [S432] https://vajenda.substack.com/p/running-on-empty-the-hidden-impact · https://vajenda.substack.com/p/hormone-therapy-and-perimenopause · https://vajenda.substack.com/p/is-it-perimenopause-or-is-it-aging · https://vajenda.substack.com/p/menopause-iron-and-cognition · https://vajenda.substack.com/p/new-research-on-fatigue-and-heavy · Substack, The Vajenda (comment counts as shown on each post) · read 27 Dec 2026
