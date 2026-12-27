@@ -1,0 +1,18 @@
+- [S424] https://www.youtube.com/watch?v=KQxiYU1y2AI&lc=UgxRgAcVsQ67oIe0odV4AaABAg · youtube: Kari Anne Wright | video: Perimenopausal and feel like you're dying? You're not alone! The true impact of menopause. · read 27 Dec 2026 · rows P2C-0194
+- [S425] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1556638879677993/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0130
+- [S426] https://www.youtube.com/watch?v=Ifd6_BzLTh8&lc=UgyvWhSQhk9oADsOZH14AaABAg · youtube: Sister's Keeper | video: Nobody Warns Women About THIS. My Story: 45 Menopause Symptoms #mentalhealth #LifeAfter45 · read 27 Dec 2026 · rows P2C-0173
+- [S427] https://www.dcurbanmom.com/jforum/posts/list/1331534.page#32366339 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Has peri/menopause been debilitating in any way for you ? · read 27 Dec 2026 · rows P2C-0393
+- [S428] https://www.youtube.com/watch?v=TTIlai-6kD8&lc=UgyfHagrNRfI5WCF9154AaABAg · youtube: Therapy in a Nutshell | video: How Perimenopause Impacts Anxiety, Depression, and Panic Attacks - Menopause · read 27 Dec 2026 · rows P2C-0207
+- [S429] https://www.amazon.com/s?k=perimenopause+supplement · Amazon search page (read through Firecrawl's data provider) · read 27 Dec 2026
+- [S430] https://primalqueen.com/pages/beef-organs-for-perimenopause · Primal Queen ad landing page (price as printed; live review feed total 23,964) · read 27 Dec 2026
+- [S431] https://www.amazon.com/s?k=beef+organ+supplement+for+women · Amazon search page (read through Firecrawl's data provider) · read 27 Dec 2026
+- [S432] https://vajenda.substack.com/p/running-on-empty-the-hidden-impact · https://vajenda.substack.com/p/hormone-therapy-and-perimenopause · https://vajenda.substack.com/p/is-it-perimenopause-or-is-it-aging · https://vajenda.substack.com/p/menopause-iron-and-cognition · https://vajenda.substack.com/p/new-research-on-fatigue-and-heavy · Substack, The Vajenda (comment counts as shown on each post) · read 27 Dec 2026
+- [S433] https://www.trustpilot.com/reviews/5f7bdfe3798e6f0b341efbba · Trustpilot review · read 27 Dec 2026 · rows P2G-0009 (low-star pass)
+- [S434] https://www.trustpilot.com/reviews/6351ddc38056669a30a6ef05 · Trustpilot review · read 27 Dec 2026 · rows P2G-0044 (low-star pass)
+- [S435] https://www.trustpilot.com/reviews/69f23a40af4b34050cf8143c · Trustpilot review · read 27 Dec 2026 · rows P2G-0059 (low-star pass)
+- [S436] https://www.trustpilot.com/reviews/688ca763f03e2accf9f5ad1b · Trustpilot review · read 27 Dec 2026 · rows P2G-0035 (low-star pass)
+- [S437] https://www.trustpilot.com/reviews/61648d6cd12ab8ef5164125e · Trustpilot review · read 27 Dec 2026 · rows P2G-0021 (low-star pass)
+- [S438] https://www.trustpilot.com/reviews/5ff24107755dc107e0d61916 · Trustpilot review · read 27 Dec 2026 · rows P2G-0013 (low-star pass)
+- [S439] https://www.trustpilot.com/reviews/69d11c3abd1882ab98846f07 · Trustpilot review · read 27 Dec 2026 · rows P2G-0053 (low-star pass)
+- [S440] https://www.trustpilot.com/reviews/67ed7fc364c7522be71b98cd · Trustpilot review · read 27 Dec 2026 · rows P2G-0039 (low-star pass)
+- [S441] Our tally of P2G-lowstar.csv (the low-star pass: 67 review rows at 1–3★, ids P2G-0001 to P2G-0067, each with its own URL in the file; 65 Trustpilot review pages for Amberen, Winona, Happy Mammoth, Midi, Alloy, Primal Queen and WelleCo, 1 BBB customer review, 1 CVS.com review) · how counted: a python count of the stars, country, buyer_group, objection, belief and product_type columns, split on ";"; kept separate from DATABANK.csv (no URL appears in both) · tallied 27 Dec 2026

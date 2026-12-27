@@ -1,0 +1,68 @@
+{
+ "doc": "Doc3",
+ "title_line": "# Doc 3 — Persuasion\n\n**Problem:** women in perimenopause who are exhausted. **Country:** United States, English. **Product:** NOT CHOSEN (owner's instruction). Written 27 Dec 2026 from evidence already collected; corrected the same day after the fact-check.\n\nDrive folder link: *(added by the lead at delivery)*",
+ "takeaways": "## Top 5 takeaways\n\nWritten after the fact-check and its corrections. Each line is a finding, its number, and the decision it forces.\n\n1. **Her tiredness comes with perimenopause through a few things that can be named.** A large US study found menopause stage was unrelated to energy only AFTER adjusting for hot flashes, poor sleep, low mood and stress; without adjustment, late perimenopause had higher odds of low energy. Heavy periods add to it for a minority (the link held only for three or more heavy episodes, about 5% of women). → Say \"more than one drain, and here they are\". Never say \"it isn't your hormones\", and never say perimenopause does not cause it.\n2. **No non-prescription ingredient has a clean, repeated tiredness result in perimenopausal women.** The one trial in this exact group is a 38-woman pilot in which an estradiol gel lowered a fatigue score against placebo (P = 0.026). → Any product claim has to be narrow. The brand is never anti-hormone. Choose the product by asking: which drain does it act on, at what dose, with what human study?\n3. **Do not fight her belief that it is her hormones; keep it and add to it.** The belief chain is six beliefs, and the last two cannot be finished without a product. → Every ad and page walks beliefs 1 to 4 before the offer appears.\n4. **Her two biggest worries are \"will it make me feel worse?\" and \"will it do anything at all?\"** Seven worries stay open until a product is chosen. Her main feelings are fear and anger, not shame. → Lead every page with the limit of what this does. Build the label, the guarantee, the \"ask your doctor first\" list and the self-check before launch. The emotional promise is \"believed, and given something to check\", not \"fixed\".\n5. **She does not name a famous doctor, and the feed is full of borrowed faces.** A page named after a person or a \"Dr.\" carries 108 ads from 31 advertisers. The line saying fatigue should not automatically be put down to perimenopause is from a supplement brand's staff blog, not from a doctor. → Borrow trust from named studies and from women like her. No \"Dr.\" persona, and no doctor quote we cannot attribute.\n\n",
+ "pages": [
+  {
+   "n": 1,
+   "title": "3.1 · Corrections made during verification · Conflicts with the spine · How to read this doc · §6 · Conscio…",
+   "chunks": [
+    "notion/pub/Doc3/page01-chunk01.md",
+    "notion/pub/Doc3/page01-chunk02.md",
+    "notion/pub/Doc3/page01-chunk03.md",
+    "notion/pub/Doc3/page01-chunk04.md",
+    "notion/pub/Doc3/page01-chunk05.md",
+    "notion/pub/Doc3/page01-chunk06.md"
+   ],
+   "bytes": 61884,
+   "max_chunk": 12964
+  },
+  {
+   "n": 2,
+   "title": "3.2 · §12 · Authority figure",
+   "chunks": [
+    "notion/pub/Doc3/page02-chunk01.md"
+   ],
+   "bytes": 9433,
+   "max_chunk": 9433
+  },
+  {
+   "n": 3,
+   "title": "3.3 · §13 · Unique mechanism",
+   "chunks": [
+    "notion/pub/Doc3/page03-chunk01.md",
+    "notion/pub/Doc3/page03-chunk02.md",
+    "notion/pub/Doc3/page03-chunk03.md",
+    "notion/pub/Doc3/page03-chunk04.md",
+    "notion/pub/Doc3/page03-chunk05.md"
+   ],
+   "bytes": 61021,
+   "max_chunk": 12770
+  },
+  {
+   "n": 4,
+   "title": "3.4 · §13B · Discovery Story · §16 · Psychological solution · §17 · Features → benefits · §18B · Curiosity …",
+   "chunks": [
+    "notion/pub/Doc3/page04-chunk01.md",
+    "notion/pub/Doc3/page04-chunk02.md",
+    "notion/pub/Doc3/page04-chunk03.md",
+    "notion/pub/Doc3/page04-chunk04.md"
+   ],
+   "bytes": 39908,
+   "max_chunk": 12947
+  },
+  {
+   "n": 5,
+   "title": "3.5 · Sources",
+   "chunks": [
+    "notion/pub/Doc3/page05-chunk01.md",
+    "notion/pub/Doc3/page05-chunk02.md",
+    "notion/pub/Doc3/page05-chunk03.md",
+    "notion/pub/Doc3/page05-chunk04.md",
+    "notion/pub/Doc3/page05-chunk05.md"
+   ],
+   "bytes": 49768,
+   "max_chunk": 12797
+  }
+ ]
+}

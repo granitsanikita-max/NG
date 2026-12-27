@@ -1,0 +1,73 @@
+{
+ "doc": "Doc2",
+ "title_line": "# Doc 2 — The Customer\n\nProblem being researched: US women in perimenopause who are tired all day, every day. No product has been chosen (owner's instruction), so nothing here names or prices a product of ours.\n\n**Folder link:** (added by the lead at delivery)",
+ "takeaways": "## Top 5 takeaways\n\nWritten after the fact-check and its corrections. Each line is a finding, its number, and the decision it forces.\n\n1. **Her own voice is a small sample; the reviews are filtered.** 105 discussion rows are a woman who states perimenopause and describes tiredness (126 counting clearly implied; the target was 250). Of the 319 core rows, 214 are reviews and 186 of those sit on the brand's own site. → Rank everything from her own posts. Use reviews for wording only, never for how often something works.\n2. **Who she is, on 15 or more of her own rows:** about 47, says she is in perimenopause, tired all day, foggy, sleeping badly, brushed off by a doctor, and has already tried something. \"Mother\", \"my tests are normal\", \"can't do my job\" and \"tired no matter how I sleep\" each rest on 6–8 rows. → Write to the first list. Test the second list as scenes in ads, not as facts about her.\n3. **\"Tired all day\" is the pain, and she does not talk like the ads.** Tired all day: 378 of her own rows. Brain fog 143, broken sleep or 3am waking 111. The ads in the sample talk about cortisol, cells and nutrients; she says tired, foggy and done by the afternoon. → Lead with \"tired all day\" in her exact words, with fog and sleep right behind it.\n4. **The usual advice has already failed her.** More sleep worked for 0 of 12. Exercise worked for 3 of 27. Of the hormone rows, 49 of 127 say no difference, worse, or stopped (her self-reports). → Never tell her to sleep more, drink water or exercise. Whatever is sold must not make her groggier, must not be \"another blend\", and must sit alongside hormone therapy, never against it.\n5. **The top trigger is being sent away by a doctor: 36 of 108 trigger moments.** Her job is second with 23. \"Your tests are normal\" specifically is about 10. One woman wrote: \"My doc said my extreme fatigue is all in my head\". → Open ads on the sent-away moment in her own line, and test it before \"your labs are normal\". Neither scene is new to her feed, so the opening line has to be hers, not ours.\n\n",
+ "pages": [
+  {
+   "n": 1,
+   "title": "2.1 · Corrections made during verification · Conflicts with the spine · §2C · Customer data bank · §3 · Ide…",
+   "chunks": [
+    "notion/pub/Doc2/page01-chunk01.md",
+    "notion/pub/Doc2/page01-chunk02.md",
+    "notion/pub/Doc2/page01-chunk03.md",
+    "notion/pub/Doc2/page01-chunk04.md"
+   ],
+   "bytes": 47034,
+   "max_chunk": 12866
+  },
+  {
+   "n": 2,
+   "title": "2.2 · §10 · Everything about the ICP (part 1)",
+   "chunks": [
+    "notion/pub/Doc2/page02-chunk01.md",
+    "notion/pub/Doc2/page02-chunk02.md",
+    "notion/pub/Doc2/page02-chunk03.md",
+    "notion/pub/Doc2/page02-chunk04.md",
+    "notion/pub/Doc2/page02-chunk05.md",
+    "notion/pub/Doc2/page02-chunk06.md"
+   ],
+   "bytes": 69073,
+   "max_chunk": 12932
+  },
+  {
+   "n": 3,
+   "title": "2.3 · §10 · Everything about the ICP (part 2) · §10A · Desire ladder · §10B · Existing solutions teardown",
+   "chunks": [
+    "notion/pub/Doc2/page03-chunk01.md",
+    "notion/pub/Doc2/page03-chunk02.md",
+    "notion/pub/Doc2/page03-chunk03.md",
+    "notion/pub/Doc2/page03-chunk04.md",
+    "notion/pub/Doc2/page03-chunk05.md"
+   ],
+   "bytes": 55458,
+   "max_chunk": 12970
+  },
+  {
+   "n": 4,
+   "title": "2.4 · §14 · Voice · §18 · Trigger events",
+   "chunks": [
+    "notion/pub/Doc2/page04-chunk01.md",
+    "notion/pub/Doc2/page04-chunk02.md",
+    "notion/pub/Doc2/page04-chunk03.md"
+   ],
+   "bytes": 38900,
+   "max_chunk": 12987
+  },
+  {
+   "n": 5,
+   "title": "2.5 · Sources",
+   "chunks": [
+    "notion/pub/Doc2/page05-chunk01.md",
+    "notion/pub/Doc2/page05-chunk02.md",
+    "notion/pub/Doc2/page05-chunk03.md",
+    "notion/pub/Doc2/page05-chunk04.md",
+    "notion/pub/Doc2/page05-chunk05.md",
+    "notion/pub/Doc2/page05-chunk06.md",
+    "notion/pub/Doc2/page05-chunk07.md",
+    "notion/pub/Doc2/page05-chunk08.md"
+   ],
+   "bytes": 91158,
+   "max_chunk": 12867
+  }
+ ]
+}

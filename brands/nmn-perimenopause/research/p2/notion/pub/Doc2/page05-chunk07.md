@@ -1,0 +1,74 @@
+- [S350] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0MjU4MzA2MA2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0524
+- [S351] https://www.trustpilot.com/reviews/67a49f37bf7e7c6fc61beff6 · Trustpilot · read 27 Dec 2026 · rows B2-0757
+- [S352] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1MDMyMjQzMA2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0447
+- [S353] https://www.facebook.com/groups/2079000062644112/posts/2178038299406954/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0112
+- [S354] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1523250723016809/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0141
+- [S355] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1241217547886796/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0076
+- [S356] https://www.dcurbanmom.com/jforum/posts/list/1265175.page#32552247 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: 41 and want to get myself ready for peri · read 27 Dec 2026 · rows P2C-0373
+- [S357] https://www.facebook.com/groups/2079000062644112/posts/2237374050140045/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0065
+- [S358] https://www.reddit.com/r/Menopause/comments/1dyb8td/learning_to_accept_my_tremendous_fatigue/ · reddit: r/Menopause | thread: Learning to accept my tremendous fatigue : r/Menopause · read 27 Dec 2026 · rows P2C-0524
+- [S359] https://www.dcurbanmom.com/jforum/posts/list/1331534.page#32366349 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Has peri/menopause been debilitating in any way for you ? · read 27 Dec 2026 · rows P2C-0394
+- [S360] https://www.reddit.com/r/Perimenopause/comments/1x479mo/did_it_happen_over_night/ · reddit: r/Perimenopause | thread: Did it happen over night? : r/Perimenopause · read 27 Dec 2026 · rows P2C-0481
+- [S361] https://www.youtube.com/watch?v=SVLNiL9SexU&lc=UgwewWDgIvHotj9X_Lh4AaABAg · youtube: Herstasis Health Foundation | video: My Perimenopause Story: How Anxiety and Depression Turned My Life Upside Down. · read 27 Dec 2026 · rows P2C-0249
+- [S362] https://www.trustpilot.com/reviews/6a631f721d7cbf74d6aa3a51 · Trustpilot · read 27 Dec 2026 · rows B2-0698
+- [S363] https://www.youtube.com/watch?v=YdZWbSYBBMQ&lc=UgxGM8tO0oKMCm15IFR4AaABAg · youtube: Jennifer Roelands, MD Perimenopause, Longevity | video: 7 Perimenopause Symptoms No One Warns You About · read 27 Dec 2026 · rows P2C-0220
+- [S364] https://www.youtube.com/watch?v=KHFp-CwfV2s&lc=UgyYbuSU6sR5TrDZmdp4AaABAg · youtube: We Talk Menopause | video: Types of fatigue in perimenopause and menopause & tips to boost your energy · read 27 Dec 2026 · rows P2C-0189
+- [S365] https://www.reddit.com/r/Perimenopause/comments/1f6ce9s/fatigue_supplements/ · reddit: r/Perimenopause | thread: Fatigue & supplements : r/Perimenopause · read 27 Dec 2026 · rows P2C-0513
+- [S366] https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgwAaf7TBS1pQzFvQFJ4AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · read 27 Dec 2026 · rows P2C-0278
+- [S367] https://www.reddit.com/r/Perimenopause/comments/1ma5kfk/i_exploded_today_im_furiousand_exhausted/ · reddit: r/Perimenopause | thread: I exploded today. I'm furious—and exhausted. · read 27 Dec 2026 · rows P2C-0533
+- [S368] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1144229484252270/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0127
+- [S369] https://www.youtube.com/watch?v=SVLNiL9SexU&lc=Ugzw2V0bxOVLhukXm5p4AaABAg · youtube: Herstasis Health Foundation | video: My Perimenopause Story: How Anxiety and Depression Turned My Life Upside Down. · read 27 Dec 2026 · rows P2C-0250
+- [S370] Our tally of P2A-ad-log.csv (the project ad log: 650 logged ads, 616 unique ad texts, from 124 advertisers, a sample of roughly 19,000 matching ads found through WinningHunter search_facebook_ads; each row carries its ad URL) · how counted: "claim" = the label in the `mechanism_claimed` column; "hooks" = a case-insensitive word search of the `hook_first_line` column; the work-scene and dismissed-patient figures are the project's fixed counts of the same file, with and without the advertiser Haima · tallied 27 Dec 2026
+- [S371] https://www.facebook.com/groups/1405682240649555/permalink/1935797814304659/ · Facebook public group post · read 27 Dec 2026
+- [S372] https://www.facebook.com/groups/2079000062644112/posts/2385998621944253/ · Facebook public group post · read 27 Dec 2026
+- [S373] https://www.facebook.com/groups/2079000062644112/posts/2273593803184736/ · Facebook public group post · read 27 Dec 2026
+- [S374] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1417911393550743/ · Facebook public group post · read 27 Dec 2026
+- [S375] https://www.facebook.com/groups/2079000062644112/posts/2209747162902734/ · Facebook public group post · read 27 Dec 2026
+- [S376] https://www.facebook.com/groups/2079000062644112/posts/2353979591812823/ · Facebook public group post · read 27 Dec 2026
+- [S377] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1316510807024136/ · Facebook public group post · read 27 Dec 2026
+- [S378] https://www.facebook.com/groups/2079000062644112/posts/2279705742573542/ · Facebook public group post · read 27 Dec 2026
+- [S379] https://www.facebook.com/groups/2079000062644112/posts/2255183581692425/ · Facebook public group post · read 27 Dec 2026
+- [S380] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1412368164105066/ · Facebook public group post · read 27 Dec 2026 · rows P2C-0005
+- [S381] https://www.facebook.com/groups/2079000062644112/posts/2184668365410614/ · Facebook public group post · read 27 Dec 2026
+- [S382] https://www.facebook.com/groups/2079000062644112/posts/2343526392858143/ · Facebook public group post · read 27 Dec 2026
+- [S383] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1280738190601398/ · Facebook public group post · read 27 Dec 2026
+- [S384] https://www.facebook.com/groups/2079000062644112/posts/2294931287717654/ · Facebook public group post · read 27 Dec 2026
+- [S385] https://www.facebook.com/groups/2079000062644112/posts/2168378460372938/ · Facebook public group post · read 27 Dec 2026
+- [S386] https://www.dcurbanmom.com/jforum/posts/list/1283620.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S387] https://www.dcurbanmom.com/jforum/posts/list/1325041.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S388] https://www.dcurbanmom.com/jforum/posts/list/1269736.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S389] https://www.dcurbanmom.com/jforum/posts/list/1331534.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S390] https://www.dcurbanmom.com/jforum/posts/list/1265175.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S391] https://www.dcurbanmom.com/jforum/posts/list/1263269.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S392] https://www.dcurbanmom.com/jforum/posts/list/1297878.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S393] https://www.dcurbanmom.com/jforum/posts/list/1224868.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S394] https://www.dcurbanmom.com/jforum/posts/list/1310310.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S395] https://www.dcurbanmom.com/jforum/posts/list/1295776.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S396] https://www.dcurbanmom.com/jforum/posts/list/1331704.page · DC Urban Moms forum thread · read 27 Dec 2026
+- [S397] https://www.youtube.com/watch?v=ReFZ__ZeSEQ · YouTube video (Mel Robbins) · read 27 Dec 2026
+- [S398] https://www.youtube.com/watch?v=_GARgwujfUM · YouTube video (Barron MD) · read 27 Dec 2026
+- [S399] https://www.youtube.com/watch?v=Ifd6_BzLTh8 · YouTube video (Sister's Keeper) · read 27 Dec 2026
+- [S400] https://www.youtube.com/watch?v=5BtE73erUnk · YouTube video (Jenn Pike) · read 27 Dec 2026
+- [S401] https://www.youtube.com/watch?v=YdZWbSYBBMQ · YouTube video (Jennifer Roelands, MD) · read 27 Dec 2026
+- [S402] https://www.youtube.com/watch?v=KQxiYU1y2AI · YouTube video (Kari Anne Wright) · read 27 Dec 2026
+- [S403] https://www.youtube.com/watch?v=4BkyYiCvei4 · YouTube video (Dr. Carrie Jones) · read 27 Dec 2026
+- [S404] https://www.youtube.com/watch?v=EJFFZxG2OEM · YouTube video (Jennifer Roelands, MD) · read 27 Dec 2026
+- [S405] https://www.youtube.com/watch?v=ReH0Ep21HQU · YouTube video (Dr. Shereene Idriss) · read 27 Dec 2026
+- [S406] https://www.youtube.com/watch?v=TTIlai-6kD8 · YouTube video (Therapy in a Nutshell) · read 27 Dec 2026
+- [S407] https://www.youtube.com/watch?v=nC1CUs7Hc5A · YouTube video (Marlena Stell) · read 27 Dec 2026
+- [S408] https://www.youtube.com/watch?v=YdZWbSYBBMQ&lc=UgyTJFJI49F9M_to7Ex4AaABAg&pp=0gcJCUsANpG00pGi · youtube: Jennifer Roelands, MD Perimenopause, Longevity | video: 7 Perimenopause Symptoms No One Warns You About · read 27 Dec 2026 · rows P2C-0218
+- [S409] https://www.youtube.com/watch?v=EJFFZxG2OEM&lc=Ugxc6z1MglpXKIVsrqx4AaABAg&pp=0gcJCUsANpG00pGi · youtube: Jennifer Roelands, MD Perimenopause, Longevity | video: 99% of Women Don’t Know What Stage of Perimenopause They’re In · read 27 Dec 2026 · rows P2C-0357
+- [S410] https://www.reddit.com/r/Menopause/comments/1gsqwjg/for_those_that_their_work_performance_has_sunk/ · reddit: r/Menopause | thread: For those that their work performance has sunk due to Peri/ ... · read 27 Dec 2026 · rows P2C-0478
+- [S411] https://www.youtube.com/watch?v=IjH4ab3GOyE&lc=Ugx8vZzIBtXuFOdvAPx4AaABAg · youtube: Barron MD | video: 8 Lesser-Known PERIMENOPAUSE Signs You Need to Know – Doctor Explains · read 27 Dec 2026 · rows P2C-0296
+- [S412] https://www.youtube.com/watch?v=ReH0Ep21HQU&lc=UgxBxjD3ntp6cZZ1QPN4AaABAg · youtube: Dr. Shereene Idriss | video: HRT & Perimenopause in Your 40s: When to Start, What to Take & What Matters | Dr. Idriss · read 27 Dec 2026 · rows P2C-0308
+- [S413] https://www.youtube.com/watch?v=iuGCRxJ1jgc&lc=UgwGSVHFWnbH-5LqVB14AaABAg · youtube: Kari Anne Wright | video: Crashing fatigue in menopause. Perimenopause/menopause fatigue. · read 27 Dec 2026 · rows P2C-0228
+- [S414] https://www.youtube.com/watch?v=c-VrGb3b4rI&lc=UgxJdJ8eZBRyd8e0ymp4AaABAg · youtube: Kari Anne Wright | video: Body & brain drain in menopause & crashing fatigue. · read 27 Dec 2026 · rows P2C-0226
+- [S415] https://connect.mayoclinic.org/discussion/perimenopause-extreme-fatigue/ · connect.mayoclinic.org | thread: Perimenopause - extreme fatigue · read 27 Dec 2026 · rows P2C-0430
+- [S416] https://www.youtube.com/watch?v=Ifd6_BzLTh8&lc=UgxKowoAo1OjRS_4kjZ4AaABAg · youtube: Sister's Keeper | video: Nobody Warns Women About THIS. My Story: 45 Menopause Symptoms #mentalhealth #LifeAfter45 · read 27 Dec 2026 · rows P2C-0179
+- [S417] https://www.youtube.com/watch?v=sC18OREUGPg&lc=UgxGfxcuNkmJJwb045d4AaABAg · youtube: Heather Hirsch MD, MS, MSCP | video: Early Vs. Late Perimenopause. Everything you need to know to determine your stage! · read 27 Dec 2026 · rows P2C-0327
+- [S418] https://www.facebook.com/groups/2079000062644112/posts/2246638562546927/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0010
+- [S419] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1NDY0NDE1Mg2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0402
+- [S420] https://www.trustpilot.com/reviews/69053260a9fd03ed7dffa656 · Trustpilot · read 27 Dec 2026 · rows B2-0689
+- [S421] https://www.trustpilot.com/reviews/69e32fd98667e6ffa48499ce · Trustpilot · read 27 Dec 2026 · rows B2-0716
+- [S422] https://www.youtube.com/watch?v=Ifd6_BzLTh8&lc=UgwCAc-snYY_Y4iOaFN4AaABAg&pp=0gcJCUsANpG00pGi · youtube: Sister's Keeper | video: Nobody Warns Women About THIS. My Story: 45 Menopause Symptoms #mentalhealth #LifeAfter45 · read 27 Dec 2026 · rows P2C-0183
+- [S423] https://www.reddit.com/r/Perimenopause/comments/1lj91lz/has_anyone_left_their_jobs_because_of/ · reddit: r/Perimenopause | thread: Has anyone left their jobs because of perimenopause? · read 27 Dec 2026 · rows P2C-0544

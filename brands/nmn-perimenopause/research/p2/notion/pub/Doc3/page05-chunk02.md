@@ -1,0 +1,62 @@
+- [S50] https://podcasts.apple.com/se/podcast/the-chalene-show-diet-fitness-life-balance/id911042029 · Apple Podcasts, listing for The Chalene Show (episode description) · search-returned text, 27 Dec 2026; page not opened
+- [S51] https://vajenda.substack.com/p/new-research-on-fatigue-and-heavy · The Vajenda (Dr. Jen Gunter, Substack), 16 Mar 2025 · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S52] https://vajenda.substack.com/p/gunters-guide-to-supplements · The Vajenda (Substack) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S53] https://pubmed.ncbi.nlm.nih.gov/34108509/ · PubMed, Mosconi 2021, Sci Rep (brain imaging across the transition) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S54] https://www.youtube.com/shorts/dbqL7gG4lTw · YouTube Short, auto-transcript · read in an earlier pass; not re-opened on 27 Dec 2026: unverified
+- [S55] https://pubmed.ncbi.nlm.nih.gov/42808800/ · PubMed, Hariharan 2026 (834 TikTok menopause videos) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S56] https://www.endocrine.org/patient-engagement/endocrine-library/adrenal-fatigue · Endocrine Society patient page, dated 25 Jan 2022 · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S57] https://pubmed.ncbi.nlm.nih.gov/29626044/ · PubMed, Houston 2018 (pooled analysis of iron for fatigue in non-anaemic adults) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S58] https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/ · NIH Office of Dietary Supplements, iron fact sheet · read 27 Dec 2026 by our researcher; the page refused the fact-check's request (403): unverified
+- [S59] https://pubmed.ncbi.nlm.nih.gov/37740662/ · PubMed, Smith 2023 (ashwagandha, 120 overweight adults aged 40–75, Australia; maker-funded) · read 27 Dec 2026 by our researcher; not re-opened in the fact-check
+- [S60] https://pubmed.ncbi.nlm.nih.gov/42926218/ · PubMed, Baker 2026 (creatine, 51 US perimenopausal women) · read 27 Dec 2026 by our researcher; not re-opened in the fact-check
+- [S61] https://pubmed.ncbi.nlm.nih.gov/40918053/ · PubMed, Schuster 2025 (magnesium bisglycinate, 155 adults, Germany) · read 27 Dec 2026 by our researcher; not re-opened in the fact-check
+- [S62] https://pubmed.ncbi.nlm.nih.gov/42661485/ · PubMed, Lopresti 2026 (review of oral magnesium for insomnia) · read 27 Dec 2026 by our researcher; not re-opened in the fact-check
+- [S63] https://pubmed.ncbi.nlm.nih.gov/33809274/ · PubMed, Markun 2021 (vitamin B12 meta-analysis, 16 trials) · read 27 Dec 2026 by our researcher; not re-opened in the fact-check
+- [S64] https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/ · NIH Office of Dietary Supplements, vitamin B12 fact sheet · read 27 Dec 2026 by our researcher; ods.od.nih.gov refused the fact-check's requests: unverified
+- [S65] https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/structurefunction-claims · FDA, structure/function claims · read 27 Dec 2026 by our researcher; not re-opened in the fact-check
+- [S66] https://www.govinfo.gov/content/pkg/FR-2000-01-06/html/00-53.htm · US Government Publishing Office, FDA final rule on structure/function claims, 65 FR 1000 (6 Jan 2000) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S67] https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance · FTC Health Products Compliance Guidance, Dec 2022 · search-returned text in our researcher's pass on 27 Dec 2026; the page was not opened by the fact-check: unverified
+- [S68] https://pubmed.ncbi.nlm.nih.gov/18652093/ · PubMed, Kravitz 2008 (SWAN, sleep difficulty across the transition, 3,045 women) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S69] https://pubmed.ncbi.nlm.nih.gov/8887303/ · PubMed, Mitchell 1996, Maturitas (Seattle Midlife Women's Health Study) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S70] https://pubmed.ncbi.nlm.nih.gov/17308548/ · PubMed, NIH State-of-the-Science statement 2005 · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S71] https://pubmed.ncbi.nlm.nih.gov/24735184/ · PubMed, Paramsothy 2014, BJOG (SWAN menstrual calendars) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S72] https://www.pewresearch.org/short-reads/2026/08/27/more-than-half-of-americans-in-their-40s-are-sandwiched-between-an-aging-parent-and-their-own-children/ · Pew Research Center short read · opened by the fact-check 27 Dec 2026 (survey of 2–8 Sept 2025; men and women together)
+- [S73] https://medlineplus.gov/lab-tests/complete-blood-count-cbc/ and https://medlineplus.gov/lab-tests/ferritin-blood-test/ · MedlinePlus (US National Library of Medicine) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S74] https://pubmed.ncbi.nlm.nih.gov/18039067/ · PubMed, Burger 2007 (hormone measurements in perimenopause) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S75] https://pubmed.ncbi.nlm.nih.gov/34081126/ · PubMed, Matthews 2021 (SWAN sleep study) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S76] https://pubmed.ncbi.nlm.nih.gov/27515805/ · PubMed, Cintron 2017 (hormone therapy and sleep, meta-analysis) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S77] https://pmc.ncbi.nlm.nih.gov/articles/PMC10079240/ (full text) and https://pubmed.ncbi.nlm.nih.gov/36656145/ · PubMed, Richardson 2023 (Women Living Better survey, health-care experiences) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S78] https://pubmed.ncbi.nlm.nih.gov/29165623/ · PubMed, Guthrie 2018 (MsFLASH pooled trials) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S79] https://pubmed.ncbi.nlm.nih.gov/37252752/ · PubMed, The Menopause Society 2023 nonhormone therapy position statement · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S80] https://bbbprograms.org/media/newsroom/decisions/happy-mammoth · BBB National Programs, NAD decision, 20 Aug 2024 · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S81] https://pubmed.ncbi.nlm.nih.gov/25051286/ · PubMed, Faubion 2015, Menopause (caffeine and hot flashes survey) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S82] https://pubmed.ncbi.nlm.nih.gov/23899828/ · PubMed, Sternfeld 2014, Menopause (aerobic exercise, MsFLASH) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S83] https://pmc.ncbi.nlm.nih.gov/articles/PMC11465887/ (full text) and https://pubmed.ncbi.nlm.nih.gov/38669625/ · PubMed, Xu 2024, Menopause (mind-body exercise meta-analysis) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S84] https://pubmed.ncbi.nlm.nih.gov/22415568/ · PubMed, Thurston 2012 (measured hot flashes and sleep) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S85] https://pubmed.ncbi.nlm.nih.gov/14572118/ · PubMed, Young 2003, Sleep (Wisconsin Sleep Cohort) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S86] https://pubmed.ncbi.nlm.nih.gov/41926767/ · PubMed, Xiao 2026, Obstet Gynecol (NHANES, women 20–45) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S87] https://pubmed.ncbi.nlm.nih.gov/42662160/ · PubMed, Singh 2026 (NHANES, women 18–49) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S88] https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_FERTIN.xpt · CDC NHANES 2017–March 2020 public data file (ferritin); the 33.0% figure is our own calculation from it · downloaded 27 Dec 2026 by our researcher; not re-run by the fact-check: unverified
+- [S89] https://pubmed.ncbi.nlm.nih.gov/24912842/ · PubMed, Peuranpää 2014 (Finland, heavy bleeding treatment and ferritin) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S90] https://pubmed.ncbi.nlm.nih.gov/31693131/ · PubMed, Joffe 2020, JCEM (estradiol variability and mood) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S91] https://pubmed.ncbi.nlm.nih.gov/29322164/ · PubMed, Gordon 2018 (hormone therapy and depressive symptoms) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S92] https://pubmed.ncbi.nlm.nih.gov/17627402/ · PubMed, Woods 2007 (Seattle, urinary hormones) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S93] https://pubmed.ncbi.nlm.nih.gov/24633816/ · PubMed, Eliasson 2015 (fatigue in women with sleep apnea) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S94] https://www.cdc.gov/nchs/products/databriefs/db527.htm · CDC NCHS Data Brief 527 (depression, NHANES 2021–2023) · cdc.gov refused the fact-check's request on 27 Dec 2026; search extract only: unverified; lower confidence (method)
+- [S95] https://pubmed.ncbi.nlm.nih.gov/23589584/ · PubMed, Peppard 2013 (sleep-disordered breathing prevalence) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S96] https://pubmed.ncbi.nlm.nih.gov/40067757/ · PubMed, 2025 brain-energy imaging study of 156 women · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S97] https://pubmed.ncbi.nlm.nih.gov/27557747/ · PubMed, Cadegiani 2016 (adrenal fatigue systematic review) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S98] https://pubmed.ncbi.nlm.nih.gov/24781854/ · PubMed, Woods 2014 (Seattle, cortisol and symptom classes) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S99] https://pubmed.ncbi.nlm.nih.gov/16645535/ · PubMed, Woods 2006 (Seattle, overnight cortisol in the late transition, 91 women) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S100] https://pubmed.ncbi.nlm.nih.gov/19322116/ · PubMed, Woods 2009 (Seattle, cortisol and symptoms, 132 women) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S101] https://pubmed.ncbi.nlm.nih.gov/27867758/ · PubMed, Gordon 2016 (estradiol change and cortisol, 30 perimenopausal women) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S102] https://law.justia.com/cases/federal/district-courts/FSupp/354/521/1380830/ · Justia, United States v. J.B. Williams Co., 354 F. Supp. 521 (S.D.N.Y. 1973) · bot-blocked for the fact-check on 27 Dec 2026; the ruling was read the same day at https://static.case.law/f-supp/354/cases/0521-01.json (Caselaw Access Project)
+- [S103] https://www.acog.org/womens-health/faqs/perimenopausal-bleeding-and-bleeding-after-menopause · ACOG patient FAQ, Perimenopausal Bleeding and Bleeding After Menopause · read 27 Dec 2026 by our researcher; not re-opened in the fact-check
+- [S104] https://pubmed.ncbi.nlm.nih.gov/9643513/ · PubMed, Alder 1998 (on the Blatt-Kupperman index) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S105] https://pubmed.ncbi.nlm.nih.gov/25268407/ · PubMed abstract listing the 11 items of the Kupperman index · opened 27 Dec 2026 by the fact-check
+- [S106] https://menopause.org/patient-education/menopause-topics/perimenopause · The Menopause Society patient page · opened by the fact-check 27 Dec 2026 (word count is the fact-checker's, on that day's page text)
+- [S107] https://orwh.od.nih.gov/toolkit/recruitment/history · NIH Office of Research on Women's Health, page updated 24 Apr 2024 · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S108] https://pubmed.ncbi.nlm.nih.gov/30711122/ · PubMed, Kling 2019, Mayo Clin Proc (resident survey) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S109] https://pubmed.ncbi.nlm.nih.gov/37738034/ · PubMed, Allen 2023 (OB-GYN programme directors) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S110] https://pubmed.ncbi.nlm.nih.gov/42808766/ · PubMed, O'Dwyer 2026 (family medicine directors) · read 27 Dec 2026; opened and checked by the fact-check the same day
+- [S111] https://pubmed.ncbi.nlm.nih.gov/32345788/ · PubMed, Manson 2020 (WHI investigators) · read 27 Dec 2026; opened and checked by the fact-check the same day

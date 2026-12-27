@@ -1,0 +1,24 @@
+- Any ad that states perimenopause and uses a tiredness word anywhere: The 'Pause Life, 460 days (it lists "chronic fatigue" among misdiagnoses; not a tiredness pitch); Megelin, 399 days; Nourial's page "Dr. Sarah Mitchell", 397 days (mood-led); Modern Health Insider, 386 days (hair-led).
+- **Opening on her tiredness and stating perimenopause:** Loose Leaf Tea Market, **ran 19 Mar to at least 7 Dec 2026** (the tool's first and last sighting) — "Exhausted. Weight changing. Brain fog. Not sleeping. My mom went through all of it during perimenopause. She made this tea to fix it." (https://www.facebook.com/ads/library/?id=1275826411180389) VERBATIM. On 27 Dec Meta showed the same link titles under new ad ids that started 8–12 Dec, so the old ad was probably relaunched and is not running now; the page had 362 active US ads [S12] DATA. WelleCo, started 2026-06-04, 198 days (an Australian seller). No tiredness-first, perimenopause-stated ad was found with a longer first-to-last sighting. A long run is not proof of profit.
+- Google: the long-running menopause ads name other pains (O Positiv MENO, first shown 2022-05-05, 1,674 days: "…MENO Support For Hot Flash & Mood Swings") [S66] VERBATIM. TikTok: 5 "perimenopause" ads in the tool, none on tiredness; coverage is thin.
+
+### Is there money here? (market and money signals)
+
+- **Market reports:** "USD 6.15 billion in 2025 to USD 6.41 billion in 2026 and reach USD 8.03 billion by 2031, growing at a CAGR of 4.61%"; "dietary supplements & OTC support products led with 84.87% share in 2025" [S67] VERBATIM. Spherical Insights: "USD 5545.6 Million in 2024" [S68] VERBATIM. Grand View Research: \$5.56B in 2024 [S69] SNIPPET. The Spherical Insights and Grand View figures were not re-opened at the fact-check. **No report found sizes perimenopause apart from menopause, and none sizes fatigue as a segment** (searched: the three report pages named here).
+- **Prescription side:** "Monthly dispensing of menopause hormone therapy (MHT) to female patients aged 40 to 74 years in the United States grew from 2.0 million to 4.9 million between July 2023 and June 2026, a 141% increase" [S34] VERBATIM (trade-press report of a JAMA research letter; the letter's body was not read). These are prescriptions dispensed, not women (28 → 67 per 1,000 women aged 40–74), for any menopause reason; a third of the rise (+33%) came after the November 2025 warning change. It is context. It is not proof of demand for a non-prescription fix for tiredness. The FDA announcement of 10 Nov 2025 is titled "HHS Advances Women's Health, Removes Misleading FDA Warnings on Hormone Replacement Therapy" [S70] VERBATIM.
+- **Venture:** Midi "raised \$100 million in a Series D financing round… The round values the company at over \$1 billion" (3 Feb 2026) [S71] VERBATIM.
+- **Retail:** Bonafide is "now available in more than 1,800 Target stores across the U.S." [S72] VERBATIM. "54% of women aged 35–49 are actively seeking supplements to ease symptoms associated with menopause" (sample and method not stated) [S73] VERBATIM. Neither retail line was re-opened at the fact-check.
+- **Community:** "the subreddit r/perimenopause nearly quadrupled from Jan. 1 to June 30, 2025, compared to the same period in 2024" [S74] VERBATIM (news article citing a report; not re-opened at the fact-check).
+
+### Verdict
+
+- **Growing, stable or declining?** Growing on the five-year view ("perimenopause fatigue" is about 7× 2022 and +28% in 2026, from a near-zero base: about 1% of searches for "perimenopause"). **Declining year-on-year since autumn 2026**, with supplement searches down since July. Do not plan on 2025's growth rate continuing [S54] DATA.
+- **Where the momentum is:** on the prescription and telehealth side. Supplement-seeking searches went flat, then fell [S54][S34].
+- **Peak months:** March to July (2026 peak in May; five-year index highest in July).
+- **Worst months:** November and December, for every term, growing or flat.
+- **Launch-timing call:** today, 27 Dec, is the seasonal floor. Prepare in January and February (the step up from December is reliable but modest). Be fully live for March to July. Do not judge a test on November–December numbers. Read the trend again in January before scaling.
+- **NOT PROVEN:** absolute US search volume; monthly sales by season; ad costs by month (searched: Google Trends, Exploding Topics, Amazon and Walmart page 1, TikTok Shop and Etsy title searches; none gives these).
+
+**So What → do this:** There is money around this buyer (a \$5.5–6.4B menopause category, 80 advertisers in our sample, 941 clinic ads), but the tiredness slice has no published size, its searches are a small and cooling share, and on TikTok Shop and Etsy nobody sells a fix for it by name. Write to the phrase "perimenopause fatigue" and its question forms, not "exhaustion". Aim the launch at March–July and re-check the January trend first.
+
+---

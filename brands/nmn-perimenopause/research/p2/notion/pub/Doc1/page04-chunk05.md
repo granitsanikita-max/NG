@@ -1,0 +1,56 @@
+- **Causes (a cause word anywhere in the ad text; keyword tags):** hormones 115 ads / 45 advertisers (in the separate 209-ad hand-read sample of §8 it is 99 / 36; two different bases) · nutrient depletion 105 / 23 · magnesium 81 / 17 · iron or ferritin 64 / 11 (see the iron note below) · cortisol or stress 63 / 15 · thyroid 59 / 10 (40 of the 59 are Haima listing tests, not blaming the thyroid) · nervous system or grounding 49 / 12 · liver 24 / 5 · sleep quality 23 / 9 · blood sugar 16 / 7 · gut 15 / 11 · inflammation 15 / 10 · cellular energy, mitochondria, NAD, creatine 15 / 10 · dehydration 13 / 5 · carbon monoxide 2 / 1 · no cause named 37 / 20.
+- **Iron, counted three ways.** Anywhere in the text: 64 ads / 11 advertisers, of which Haima is 40. The draft worried that Haima's product word "hematite" inflated this; a re-count without "hematite", on the 266 base ads whose text is stored, gives 63 / 11, because Haima's ads use the word "iron" itself ("The iron stopped flowing"). **As the opening cause: 10 ads / 3 advertisers** (Ferritin Fish 8, Eknest 1, Goodmonk.in 1 in Hindi); in the very first line, 4 ads / 1 advertiser (Ferritin Fish). The draft's "43 ads / 3 advertisers in the opening" was a keyword artefact ("Hematite" in Haima's link titles) and is withdrawn.
+- **Several causes in one ad.** In the whole 650-row log, 150 ads / 35 advertisers carry three or more cause tags (Haima 40, Primal Queen 16, SPNutrition 15, 'Pause Life 13, Phoenix Goods 13). It is a loose keyword rule: Haima's 40 are there because the ad lists the tests her doctor ran. **No ad opens by saying her tiredness has several causes: 0 of 650 first lines** (§2).
+- **"It isn't just hormones":** about 4 advertisers on a hand check (Ferritin Fish 4 ads, GroundingWell 2, Better Life Doctor 1, thesolsone 1). The draft said "at least 7".
+- **First pain named (loose rule: brain fog, "crashed" and "slump" count as tiredness):** tiredness 77 ads / 29 advertisers. **On a strict rule (a plain tiredness word in the first line): 52 ads / 23 advertisers; strict and perimenopause stated: 34 ads / 16 advertisers** (WelleCo 8, Ferritin Fish 7, Rumi 3, Mira 2, Happy Mammoth 2, Loose Leaf 2, ten with one each). Other first pains (loose rule): mood 51 / 14 · weight 46 / 19 · sleep 42 / 15 · hot flashes 17 / 10 · hair 16 / 3 · brain fog 9 / 5 · afternoon crash 5 / 3 · skin 6 / 3 · bones or joints 3 / 3 · sex life 2 / 1.
+- **The "dismissed patient" scene, counted four ways.** Loose rule (any doctor, bloodwork or lab word): 113 ads / 30 advertisers with Haima. Strict ("tests came back normal" or a dismissal line): 75 / 22 with Haima, **35 / 21 without**. As an opening: 12 ads / 4 advertisers. As an opening together with a tiredness word: **2 ads / 2 advertisers**.
+- **The work scene, counted three ways.** 94 ads / 28 advertisers with Haima; about 40 / 21 without; a work word in the opening: 14 ads / 5 advertisers (Haima 7, Pridola 3, O Positiv 2, two with one each).
+- **Other buyers and scenes (loose rule):** no role named 144 / 54 · mother 89 / 21 · afternoon crash 85 / 21 · husband or marriage 85 / 24 · age 40–49 stated 73 / 16 · wakes unrefreshed 71 / 13 · coffee as a prop 54 / 26 · tried everything 50 / 8 (10 ads without Haima) · 3 AM waking 44 / 20 · age 50+ 25 / 10 · offered antidepressants 18 / 6 · age 35–39 stated 13 / 5 · "too young" 8 / 3 · manager or executive 11 / 3 · on HRT and still struggling 5 / 3 · will not or cannot take HRT 5 / 3 · caring for ageing parents 5 / 1 · teacher 4 / 2 · thyroid patient 4 / 2 · heavy periods 10 / 3 (Ferritin Fish 6, WilderGlow 3, SPNutrition 1; the draft said 4 / 2) · nurse 2 / 2 · works from home 2 / 1 · single mother, business owner, Latina, Black women (in ad text) 0 / 0.
+- **Formats:** image 145 / 37 · DCO 65 / 29 · video 63 / 37 · carousel 1 / 1 · long copy (800+ characters) 210 / 59 · first person in the opening 184 / 48 · persona page 108 / 31 · husband or marriage story 56 / 10 · "doctor said normal" story 50 / 7 · work-failure story 41 / 4 · timestamped diary 40 / 6 (Haima 33) · us-versus-them comparison 39 / 13 · "nobody told you" 21 / 13 · short copy (under 300) 20 / 9 · numbered list 18 / 6 · ingredient and dose first 17 / 11 · named professional speaking as herself 6 / 1 · test first 5 / 3 · humour 1 / 1. Landing: product page 164 / 53; store landers 87 ads (advertorial 24 / 6, listicle 14 / 6, other 49 / 16).
+- **Quizzes:** 2 ads in the log land on a quiz: Arctic Goddess's "hormone quiz" (weight-led) and **Bloomin's tiredness quiz** [S3]. 6 of 50 Winona titles point to its intake quiz. Methodiq Health runs 84 active US ads titled "Take the Quiz" under a "perimenopause fatigue" search; its site blocked the read, so the quiz topic is unverified [S12] DATA. The draft's "quiz 1 / 1" missed Bloomin.
+
+**The pattern the counts support most strongly** [S2][S102] DATA: no large seller in the sample opens on her tiredness.
+
+- In the 30 top ads of Haima, Primal Queen and SPNutrition, a tiredness word is in the first line of 1.
+- On 0 of the 12 seller pages walked in §1.2B is tiredness the lead promise.
+- The clinics' 150 titles: 0 with a tired, fatigue or energy word (2 if brain fog counts).
+- The sellers that do open on it and state perimenopause are small or not sized: 34 ads / 16 advertisers on the strict count, led by WelleCo (Australian) and Ferritin Fish.
+- An earlier tally in this research said tiredness opens 20 of the 200 longest-running ads of 10 large sellers (13 of the 20 are WelleCo). The fact-check did not re-count it: **unverified**.
+
+**Against** (what this does not prove): that opening on tiredness pays. It may be thin among big sellers because it converts worse than weight or sleep. Their continued spend on other pains is evidence for that reading too. NOT PROVEN either way (searched: the ad log, three stores' top ads, 12 walked offers, 102 creatives; none shows results by message).
+
+**So What → do this:** Do not treat this as an empty market: 80 advertisers are in the sample, "it isn't just hormones" is already used by about 4 of them, a tiredness quiz already exists, and the "dismissed patient" scene is common deep inside long copy (35 ads / 21 advertisers without Haima), though rare as an opening. Take three things that work elsewhere and rebuild them, never copy them: Midi's "you are believed", SPNutrition's attack on the fix she already takes, and the 'Pause Life's real named expert. Aim at the three weak points the direct picks share: tiredness is not their opening pain (Haima, Primal Queen), each ends in one cause or one product for everyone, and none helps her find out which cause is hers.
+
+---
+
+## §2 · Your gap (Purple Ocean) — LOCKED after §11
+
+**Status.** The draft of this section said the gate was passed. The fact-check called that pass "partly wishful". This version claims only what survived the fact-check, and it was then locked against the objections work in Doc 3 (§11). **The lock is on an angle to test, not on a passed gate.** It is built on §1: change the angle on demand that is already there; do not invent a market.
+
+**What the sample is.** Every ad count below comes from 650 logged ads (616 different ad texts) out of roughly 19,000 active ads that match "perimenopause" on Meta [S4][S12]. "Not found" means not found in that sample. It never means nobody does it.
+
+### What changed at the lock
+
+The input is Doc 3's note "What the objections change for §2, §4 and §4B" (114 objection rows and 27 low-star reviews; thin evidence).
+
+1. **The market did not change.** Nothing in the objections points to a different buyer or a different problem.
+2. **The format gap is not empty.** A tiredness quiz already runs (Bloomin) [S3]. A self-check is now "a format to do better", not an open one.
+3. **"It isn't one thing" now has a fixed meaning:** the named drains that studies tie to her tiredness (hot flashes, broken sleep, low mood, stress; heavy bleeding in a minority) [S1][S59]. It never means "it isn't your hormones".
+4. **Honesty about limits joins the wedge.** Her top two worries are "it will make me worse" (37 objection rows) and "it will not work" (31). The flaw to raise first is "this will not fix every kind of tired" (Doc 3 §11).
+5. **The iron caution is reversed.** The draft said iron already opens 43 ads. That was a keyword artefact. Iron opens 10 ads from 3 advertisers [S2].
+6. **Three guardrails.** Do not make "dismissed by doctors" the enemy. Do not let the stand against one-answer selling turn into a stand against hormones or hormone therapy: in her own reports it worked in 20 and partly worked in 19 of the 89 discussion rows that name it [S9] DATA, and one small trial in perimenopausal women found low-dose estrogen lowered fatigue [S103]. And a brand that sells one product while attacking one-answer selling must admit the limit on the page.
+
+### The three gaps, checked in the playbook's order
+
+**1 · Creative-format gap — WEAK. A tiredness quiz already exists.**
+
+- **Closed:** the long first-person story on an image, from a persona page, to a product page. 210 of 274 ads are long copy; 108 run from persona pages; 164 land on a product page. Video is well used too (63 ads / 37 advertisers) [S2] DATA.
+- **The draft's "0 found" was wrong.** Bloomin (trybloomin.com; ad page "Everyday Women's Health"; ads since 15 Oct 2026) runs a 10-question quiz: "FREE 2-MINUTE ASSESSMENT — Discover the Hidden Reason You Have No Energy, Desire, or Motivation". It asks "How would you describe your energy levels on a typical day?", gives a result that names three causes ("Estrogen is dropping · Cortisol is spiking · Minerals are depleted"), and then sells one gummy [S3] VERBATIM. Limits: it is small (3 active ads on that page), it mixes energy with desire, and it says menopause, not perimenopause.
+- **A second one may exist.** Methodiq Health has 84 active US ads titled "Take the Quiz" under a "perimenopause fatigue" search. Its site blocked the read, so the quiz topic is **unverified** [S12] DATA.
+- **Other quizzes near her:** Arctic Goddess (a "hormone quiz", weight-led), 6 of 50 Winona titles, the Evernow home page, Frøya's quiz pop-up [S2][S100] DATA.
+- **What was not found in the sample:** a check whose answer differs from woman to woman and that sends some of them to a doctor. Bloomin's result ends in the same gummy for everyone. INFERENCE; NOT PROVEN that this is open.
+- **Still thin by count:** test first, then sell (5 ads / 3 advertisers); short plain copy (20 ads / 9 advertisers; one of them is the longest-running tiredness-first ad found, Loose Leaf Tea Market, which ran 19 Mar to at least 7 Dec 2026); a real named professional speaking as herself (6 ads / 1 advertiser); humour (1 / 1) [S2] DATA.
+- **From the 102 creatives viewed (§1):** a woman shown tired at work 0; a notes-app screenshot 0; a news layout 0; tiredness as the headline on the picture 4, all one small seller [S63] DATA. That is a hand-picked sample, and a gap in pictures is not proof that such pictures pay.
+- **Grade: weak.** A quiz is easy to copy and one already runs. That a tiredness self-check would pay is NOT PROVEN.
+
+**2 · Mechanism gap — closed for any single cause. "It isn't one thing" is not found as an opening in a 616-ad sample.**

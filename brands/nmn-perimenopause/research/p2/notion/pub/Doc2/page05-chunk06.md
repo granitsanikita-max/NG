@@ -1,0 +1,62 @@
+- [S288] https://www.reddit.com/r/Perimenopause/comments/1v3y632/hrt_and_still_so_exhausted/ · reddit: r/Perimenopause | thread: HRT and still so exhausted : r/Perimenopause · read 27 Dec 2026 · rows P2C-0497
+- [S289] https://www.facebook.com/groups/1405682240649555/posts/1635138894370554/ · facebook group: Wonder Women Worldwide Only PUBLIC Group (inspired by WDNC Movement) · read 27 Dec 2026 · rows P2C-0129
+- [S290] https://www.reddit.com/r/Perimenopause/comments/1hdixvn/fatigue_what_works_for_you/ · reddit: r/Perimenopause | thread: Fatigue. What works for you? : r/Perimenopause · read 27 Dec 2026 · rows P2C-0521
+- [S291] https://www.dcurbanmom.com/jforum/posts/list/1224868.page#28244974 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: I feel tired all the time · read 27 Dec 2026 · rows P2C-0423
+- [S292] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1462946292380586/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0145, P2C-0144
+- [S293] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1160098395998712/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0082
+- [S294] https://www.dcurbanmom.com/jforum/posts/list/1333683.page#32574499 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Has progesterone caused extreme fatigue? · read 27 Dec 2026 · rows P2C-0411
+- [S295] https://www.dcurbanmom.com/jforum/posts/list/1202034.page#30572640 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Perimenopause and lack of sleep · read 27 Dec 2026 · rows P2C-0422
+- [S296] https://www.amazon.com/s?k=magnesium+glycinate · Amazon search page (read through Firecrawl's data provider) · read 27 Dec 2026
+- [S297] https://www.facebook.com/groups/2079000062644112/posts/2184668365410614/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0159
+- [S298] https://www.reddit.com/r/Perimenopause/comments/1t4uzgj/testosterone/ · reddit: r/Perimenopause | thread: Testosterone : r/Perimenopause · read 27 Dec 2026 · rows P2C-0509
+- [S299] https://www.reddit.com/r/Perimenopause/comments/1s5l87s/constant_fatigue/ · reddit: r/Perimenopause | thread: Constant fatigue : r/Perimenopause · read 27 Dec 2026 · rows P2C-0466
+- [S300] https://www.reddit.com/r/Menopause/comments/1rylww0/beef_b12_i_am_exhausted/ · reddit: r/Menopause | thread: Beef? B12? I am exhausted! : r/Menopause · read 27 Dec 2026 · rows P2C-0501
+- [S301] https://www.reddit.com/r/Menopause/comments/17vzwqk/exhausted_all_the_time/ · reddit: r/Menopause | thread: Exhausted all the time : r/Menopause · read 27 Dec 2026 · rows P2C-0516
+- [S302] https://www.facebook.com/groups/2079000062644112/posts/2385998621944253/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0150
+- [S303] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1MzE0Mjg3MA2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0414
+- [S304] https://www.trustpilot.com/reviews/692f2ed0bcf378efbda8fa39 · Trustpilot · read 27 Dec 2026 · rows B2-0709
+- [S305] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0MDI3Njk2NQ2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0535
+- [S306] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1MTY5NjAwNg2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0435
+- [S307] https://www.youtube.com/watch?v=KQxiYU1y2AI&lc=Ugwv1fPCVcXJzxFw89l4AaABAg · youtube: Kari Anne Wright | video: Perimenopausal and feel like you're dying? You're not alone! The true impact of menopause. · read 27 Dec 2026 · rows P2C-0196
+- [S308] https://vajenda.substack.com/p/new-research-on-fatigue-and-heavy/comment/100861734 · substack comments: The Vajenda | post: New Research on Fatigue and Heavy Bleeding in Perimenopause · read 27 Dec 2026 · rows P2C-0560
+- [S309] https://www.facebook.com/groups/1042448020420687/posts/1483202286345256/ · facebook group: Unmasking AuDHD Her · read 27 Dec 2026 · rows P2C-0030, P2C-0132
+- [S310] https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgzZNR70w-qpZxC8Ggd4AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · read 27 Dec 2026 · rows P2C-0276
+- [S311] https://www.youtube.com/watch?v=4BkyYiCvei4&lc=UgxDICLFSe0YR3l2SZp4AaABAg · youtube: Dr. Carrie Jones | video: 11 Signs of Early & Late Perimenopause You Need To Know! · read 27 Dec 2026 · rows P2C-0260
+- [S312] https://www.reddit.com/r/Perimenopause/comments/1tdisi8/how_much_has_hrt_helped_your_exhaustionlack_of/ · reddit: r/Perimenopause | thread: How much has HRT helped your exhaustion/lack of ... · read 27 Dec 2026 · rows P2C-0490
+- [S313] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1441150341226848/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0027
+- [S314] https://www.youtube.com/watch?v=8NxDQx1-uYE&lc=UgyMgBGBKQGi0flKbvZ4AaABAg · youtube: Amanda Thebe | video: Menopause and Chronic Fatigue · read 27 Dec 2026 · rows P2C-0167
+- [S315] https://www.youtube.com/watch?v=y0JbbC8Rb7I&lc=Ugz0FyvE5rJZfS79tm14AaABAg · youtube: BeautifulBrwnBabyDol | video: 9 Silent Perimenopause Symptoms EVERYONE Ignores | My Experience + Midi Health · read 27 Dec 2026 · rows P2C-0335
+- [S316] https://www.dcurbanmom.com/jforum/posts/list/1224868.page#28444086 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: I feel tired all the time · read 27 Dec 2026 · rows P2C-0368
+- [S317] https://www.reddit.com/r/adhdwomen/comments/1shrsxt/anyone_else_going_through_perimenopause_and/ · reddit: r/adhdwomen | thread: Anyone else going through perimenopause and having ... · read 27 Dec 2026 · rows P2C-0484
+- [S318] https://www.dcurbanmom.com/jforum/posts/list/1263269.page#29700650 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Insomnia: what has helped? · read 27 Dec 2026 · rows P2C-0420
+- [S319] https://www.youtube.com/watch?v=9_YZhDSnK7I&lc=UgxDLpB2e80cZZITb_F4AaABAg · youtube: ADHD Love  | video: PERIMENOPAUSE DIARIES: My first symptoms, HRT journey, and what I wish I knew sooner · read 27 Dec 2026 · rows P2C-0341
+- [S320] https://www.dcurbanmom.com/jforum/posts/list/1224868.page#28420711 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: I feel tired all the time · read 27 Dec 2026 · rows P2C-0419
+- [S321] https://www.reddit.com/r/Menopause/comments/1chm3sk/exhaustion/ · reddit: r/Menopause | thread: Exhaustion : r/Menopause · read 27 Dec 2026 · rows P2C-0518
+- [S322] https://www.reddit.com/r/Perimenopause/comments/1yqg5y5/the_holidays_make_me_realize_how_far_ive_fallen/ · reddit: r/Perimenopause | thread: The holidays make me realize how far I've fallen · read 27 Dec 2026 · rows P2C-0545
+- [S323] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1339539151387968/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0110
+- [S324] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1246918280650056/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0136
+- [S325] https://www.youtube.com/watch?v=8NxDQx1-uYE&lc=UgxMVhS1gvOP_Ii6c8F4AaABAg · youtube: Amanda Thebe | video: Menopause and Chronic Fatigue · read 27 Dec 2026 · rows P2C-0168
+- [S326] https://www.youtube.com/watch?v=Ifd6_BzLTh8&lc=UgwQhkgYZV5JjrX0quh4AaABAg · youtube: Sister's Keeper | video: Nobody Warns Women About THIS. My Story: 45 Menopause Symptoms #mentalhealth #LifeAfter45 · read 27 Dec 2026 · rows P2C-0177
+- [S327] https://www.youtube.com/watch?v=VWWHM9R66Jo&lc=UgymlgSCtanYjjWMkLx4AaABAg · youtube: We Talk Menopause | video: How do you stop fatigue during perimenopause? · read 27 Dec 2026 · rows P2C-0210
+- [S328] https://www.youtube.com/watch?v=XXGlGbe4T8s&lc=UgwLeGXgLyHIW8VbVGZ4AaABAg · youtube: Heather Hirsch MD, MS, MSCP | video: Perimenopause and Brain Fog: What’s Actually Happening to Your Brain · read 27 Dec 2026 · rows P2C-0215
+- [S329] https://www.youtube.com/watch?v=iuGCRxJ1jgc&lc=UgzqU5nvs4FFp9WIAJh4AaABAg · youtube: Kari Anne Wright | video: Crashing fatigue in menopause. Perimenopause/menopause fatigue. · read 27 Dec 2026 · rows P2C-0235
+- [S330] https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgwU28uqMIeS0cDkNs94AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · read 27 Dec 2026 · rows P2C-0271
+- [S331] https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgyO6IhTxvgjTFRxS914AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · read 27 Dec 2026 · rows P2C-0275
+- [S332] https://www.youtube.com/watch?v=ReH0Ep21HQU&lc=UgwDiNkcImArlWq9CNd4AaABAg · youtube: Dr. Shereene Idriss | video: HRT & Perimenopause in Your 40s: When to Start, What to Take & What Matters | Dr. Idriss · read 27 Dec 2026 · rows P2C-0313
+- [S333] https://www.dcurbanmom.com/jforum/posts/list/1333683.page#32537298 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Has progesterone caused extreme fatigue? · read 27 Dec 2026 · rows P2C-0408
+- [S334] https://www.reddit.com/r/Perimenopause/comments/1lo9vfq/what_does_your_fatigue_feel_like/ · reddit: r/Perimenopause | thread: What does your fatigue feel like? : r/Perimenopause · read 27 Dec 2026 · rows P2C-0436
+- [S335] https://www.reddit.com/r/Perimenopause/comments/1smhlck/working_fulltime_when_exhaustedfeeling_bad/ · reddit: r/Perimenopause | thread: working full-time when exhausted/feeling bad · read 27 Dec 2026 · rows P2C-0450
+- [S336] https://www.reddit.com/r/Perimenopause/comments/1sylul6/tired_of_being_tired/ · reddit: r/Perimenopause | thread: Tired of being tired : r/Perimenopause · read 27 Dec 2026 · rows P2C-0453
+- [S337] https://www.reddit.com/r/Perimenopause/comments/1ti7e63/tired_of_no_energy/ · reddit: r/Perimenopause | thread: Tired of NO Energy : r/Perimenopause · read 27 Dec 2026 · rows P2C-0454
+- [S338] https://www.reddit.com/r/Perimenopause/comments/1nb3fx1/tired/ · reddit: r/Perimenopause | thread: Tired : r/Perimenopause · read 27 Dec 2026 · rows P2C-0455
+- [S339] https://www.reddit.com/r/Perimenopause/comments/1xcie7f/has_perimenopause_seriously_affected_your_ability/ · reddit: r/Perimenopause | thread: Has perimenopause seriously affected your ability to ... · read 27 Dec 2026 · rows P2C-0456, P2C-0538
+- [S340] https://www.reddit.com/r/Perimenopause/comments/1oeitzs/low_motivationexhaustion/ · reddit: r/Perimenopause | thread: Low motivation/exhaustion : r/Perimenopause · read 27 Dec 2026 · rows P2C-0458
+- [S341] https://www.reddit.com/r/Perimenopause/comments/1meqcym/tired/ · reddit: r/Perimenopause | thread: Tired : r/Perimenopause · read 27 Dec 2026 · rows P2C-0460
+- [S342] https://www.reddit.com/r/Menopause/comments/18hkyhg/do_you_find_that_brain_fog_and_fatigue_vary_from/ · reddit: r/Menopause | thread: Do you find that brain fog and fatigue vary from day to day? · read 27 Dec 2026 · rows P2C-0476
+- [S343] https://www.reddit.com/r/Perimenopause/comments/1vmzvhh/exhausted_all_of_the_time_not_sure_if_i_should_be/ · reddit: r/Perimenopause | thread: Exhausted all of the time, not sure if I should be a mom. ... · read 27 Dec 2026 · rows P2C-0528
+- [S344] https://www.goodreads.com/book/show/177192239-the-menopause-brain · goodreads: The Menopause Brain: New Science Empowers Women to Navigate the Pivotal Transition with Knowledge and Confidence · read 27 Dec 2026 · rows P2C-0567
+- [S345] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1226200656055152/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0043
+- [S346] https://www.olly.com/products/balanced-perimeno · olly.com (Bazaarvoice on-site reviews) · read 27 Dec 2026 · rows B2-0638
+- [S347] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1NjQ3OTAyOQ2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0393
+- [S348] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0MjU2NDM4Nw2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0525
+- [S349] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0NzA1NTUyMg2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0491

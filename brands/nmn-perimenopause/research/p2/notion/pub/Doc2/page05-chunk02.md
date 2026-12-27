@@ -1,0 +1,64 @@
+- [S50] https://www.welleco.com/products/the-evening-elixir · welleco.com (Okendo on-site reviews) · read 27 Dec 2026 · rows B2-0141
+- [S51] https://www.youtube.com/watch?v=4BkyYiCvei4&lc=Ugy3_uUPKiR1Z3tw8TF4AaABAg · youtube: Dr. Carrie Jones | video: 11 Signs of Early & Late Perimenopause You Need To Know! · read 27 Dec 2026 · rows P2C-0268
+- [S52] https://blackgirlvitamins.co/products/meno-chill · blackgirlvitamins.co (Loox on-site reviews) · read 27 Dec 2026 · rows B2-0580, B2-0582, B2-0560, B2-0571
+- [S53] https://www.youtube.com/watch?v=5BtE73erUnk&lc=Ugw8LSPUhBtHE2emMAZ4AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · read 27 Dec 2026 · rows P2C-0353
+- [S54] https://www.trustpilot.com/reviews/69a95e96f11e25b0195fa1e0 · Trustpilot · read 27 Dec 2026 · rows B2-0701
+- [S55] https://www.youtube.com/watch?v=iuGCRxJ1jgc&lc=Ugw9Nh1QnusO-HJzdCJ4AaABAg · youtube: Kari Anne Wright | video: Crashing fatigue in menopause. Perimenopause/menopause fatigue. · read 27 Dec 2026 · rows P2C-0230
+- [S56] https://www.trustpilot.com/reviews/65c2259971dc75647c7dde34 · Trustpilot · read 27 Dec 2026 · rows B2-0714
+- [S57] https://www.facebook.com/groups/2079000062644112/posts/2247681195775997/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0013, P2C-0012
+- [S58] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1036990881642798/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0079, P2C-0022
+- [S59] https://www.welleco.com/products/the-goddess-elixir · welleco.com (Okendo on-site reviews) · read 27 Dec 2026 · rows B2-0166, B2-0165, B2-0168, B2-0177, B2-0231
+- [S60] https://www.youtube.com/watch?v=ReH0Ep21HQU&lc=Ugyi8xaVnJ1z7K7W9SJ4AaABAg · youtube: Dr. Shereene Idriss | video: HRT & Perimenopause in Your 40s: When to Start, What to Take & What Matters | Dr. Idriss · read 27 Dec 2026 · rows P2C-0311
+- [S61] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0NjMzNjgyMQ2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0496
+- [S62] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1474900254518523/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0072, P2C-0073
+- [S63] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1MDU5MTQzOA2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0438
+- [S64] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1100153231993229/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0117, P2C-0119
+- [S65] https://www.reddit.com/r/AskWomenOver40/comments/1hfral0/so_tired_all_the_time_is_this_perimenopause_or/ · reddit: r/AskWomenOver40 | thread: So tired all the time. Is this perimenopause or just life? · read 27 Dec 2026 · rows P2C-0530, P2C-0437
+- [S66] https://perelelhealth.com/products/peri-support-pack · perelelhealth.com (Okendo on-site reviews) · read 27 Dec 2026 · rows B2-0329, B2-0349, B2-0290, B2-0259, B2-0317, B2-0308, B2-0307, B2-0302, B2-0253, B2-0296, B2-0264, B2-0260, B2-0276, B2-0327, B2-0282, B2-0319
+- [S67] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1399515688723647/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0075, P2C-0074
+- [S68] https://www.youtube.com/watch?v=iuGCRxJ1jgc&lc=Ugw87tZkVUBd-FXhHWl4AaABAg · youtube: Kari Anne Wright | video: Crashing fatigue in menopause. Perimenopause/menopause fatigue. · read 27 Dec 2026 · rows P2C-0229
+- [S69] https://www.welleco.com/products/the-perimenopause-pack · welleco.com (Okendo on-site reviews) · read 27 Dec 2026 · rows B2-0131
+- [S70] https://www.youtube.com/watch?v=Ifd6_BzLTh8&lc=UgygZGap_h72nlCk91Z4AaABAg · youtube: Sister's Keeper | video: Nobody Warns Women About THIS. My Story: 45 Menopause Symptoms #mentalhealth #LifeAfter45 · read 27 Dec 2026 · rows P2C-0184
+- [S71] https://www.trustpilot.com/reviews/69679aecf65ef75b86e59123 · Trustpilot · read 27 Dec 2026 · rows B2-0719
+- [S72] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1404843254857557/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0031
+- [S73] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1385654423443107/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0020
+- [S74] https://www.youtube.com/watch?v=zefi3N2Wy6Y&lc=UgwxzB2PSW3OmNjzNfp4AaABAg · youtube: Kari Anne Wright | video: Overwhelming fatigue in midlife. Perimenopause fatigue. Perimenopause symptoms. · read 27 Dec 2026 · rows P2C-0240
+- [S75] https://www.youtube.com/watch?v=EJFFZxG2OEM&lc=UgyndAux9EdsqEHW-kV4AaABAg · youtube: Jennifer Roelands, MD Perimenopause, Longevity | video: 99% of Women Don’t Know What Stage of Perimenopause They’re In · read 27 Dec 2026 · rows P2C-0292
+- [S76] https://www.facebook.com/groups/2079000062644112/posts/2271225350088248/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0018
+- [S77] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1112445444097341/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0053, P2C-0006
+- [S78] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0MzMxNTg2Mw2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0517
+- [S79] https://www.youtube.com/watch?v=YdZWbSYBBMQ&lc=UgwGb9D3GfS89Uv9XF14AaABAg&pp=0gcJCUsANpG00pGi · youtube: Jennifer Roelands, MD Perimenopause, Longevity | video: 7 Perimenopause Symptoms No One Warns You About · read 27 Dec 2026 · rows P2C-0216
+- [S80] https://www.facebook.com/groups/2079000062644112/posts/2257013961509387/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0001
+- [S81] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1194283385913546/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0093, P2C-0094
+- [S82] https://www.facebook.com/groups/2079000062644112/posts/2166086087268842/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0068, P2C-0069
+- [S83] https://www.dcurbanmom.com/jforum/posts/list/1224868.page#28382009 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: I feel tired all the time · read 27 Dec 2026 · rows P2C-0364
+- [S84] https://www.reddit.com/r/Perimenopause/comments/1swrjmr/the_fatigue_is_unreal/ · reddit: r/Perimenopause | thread: The fatigue is UNREAL : r/Perimenopause · read 27 Dec 2026 · rows P2C-0441
+- [S85] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1364413178900565/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0050
+- [S86] https://www.mumsnet.com/talk/menopause/5401309-feel-like-im-crumbling-with-overwhelm-and-fatigue · mumsnet.com (UK) | thread: Feel like I'm crumbling with overwhelm and fatigue · read 27 Dec 2026 · rows P2C-0431
+- [S87] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1NDIwMTIyNw2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0406
+- [S88] https://www.youtube.com/watch?v=nC1CUs7Hc5A&lc=Ugz8gwKJZX2mssb8hwZ4AaABAg · youtube: Marlena Stell | video: I wasn't dying- It was perimenopause (WATCH THIS) · read 27 Dec 2026 · rows P2C-0350
+- [S89] https://www.youtube.com/watch?v=iuGCRxJ1jgc&lc=Ugye1bhFINEsyo2mxR94AaABAg&pp=0gcJCUsANpG00pGi · youtube: Kari Anne Wright | video: Crashing fatigue in menopause. Perimenopause/menopause fatigue. · read 27 Dec 2026 · rows P2C-0234
+- [S90] https://www.welleco.com/products/welle-membership · welleco.com (Okendo on-site reviews) · read 27 Dec 2026 · rows B2-0106
+- [S91] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1485848970090318/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0085, P2C-0086
+- [S92] https://www.facebook.com/groups/2079000062644112/posts/2348672399010209/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0163
+- [S93] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE2Nzc2NTQ2OA2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0375
+- [S94] https://www.youtube.com/watch?v=EJFFZxG2OEM&lc=UgzoRFhxIvZ_CcVvlG54AaABAg · youtube: Jennifer Roelands, MD Perimenopause, Longevity | video: 99% of Women Don’t Know What Stage of Perimenopause They’re In · read 27 Dec 2026 · rows P2C-0289
+- [S95] https://www.youtube.com/watch?v=iuGCRxJ1jgc&lc=Ugx5lG-OLsNNkjhwuGR4AaABAg · youtube: Kari Anne Wright | video: Crashing fatigue in menopause. Perimenopause/menopause fatigue. · read 27 Dec 2026 · rows P2C-0232
+- [S96] https://www.dcurbanmom.com/jforum/posts/list/1335846.page#32523132 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Tired of being the answer to everyone's problem. · read 27 Dec 2026 · rows P2C-0412
+- [S97] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1363748942300322/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0078, P2C-0077
+- [S98] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1379122704096279/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0126, P2C-0125
+- [S99] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1376221487719734/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0161, P2C-0160
+- [S100] https://www.youtube.com/watch?v=KQxiYU1y2AI&lc=Ugz2G1WW34G4qhPibIJ4AaABAg · youtube: Kari Anne Wright | video: Perimenopausal and feel like you're dying? You're not alone! The true impact of menopause. · read 27 Dec 2026 · rows P2C-0195
+- [S101] https://www.youtube.com/watch?v=KQxiYU1y2AI&lc=UgywHwECgUFlEIl4r3d4AaABAg · youtube: Kari Anne Wright | video: Perimenopausal and feel like you're dying? You're not alone! The true impact of menopause. · read 27 Dec 2026 · rows P2C-0197
+- [S102] https://www.reddit.com/r/Menopause/comments/1li38oi/for_those_of_us_dealing_with_brain_fog_and/ · reddit: r/Menopause | thread: For those of us dealing with brain fog and cognitive ... · read 27 Dec 2026 · rows P2C-0477
+- [S103] https://x.com/horangitsd/status/2060300868826608071 · x.com · read 27 Dec 2026 · rows P2C-0425
+- [S104] https://www.facebook.com/groups/perimenopausesupportgroup/posts/27955754347390678/ · facebook group: Perimenopause support group · read 27 Dec 2026 · rows P2C-0164
+- [S105] https://www.facebook.com/groups/2079000062644112/posts/2316249898919126/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0067, P2C-0019
+- [S106] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE2ODU4MjA2NA2 · primalqueen.com (Stamped on-site reviews) · read 27 Dec 2026 · rows B2-0369
+- [S107] https://www.facebook.com/groups/2079000062644112/posts/2251554142055369/ · facebook group: Perimenopause & Menopause Support for Women 40+ · read 27 Dec 2026 · rows P2C-0036, P2C-0037
+- [S108] https://www.target.com/p/-/A-14925633 · Target.com · read 27 Dec 2026 · rows B2-0778
+- [S109] https://www.amazon.com/dp/B0C3T4CHQ2#R29XRH2EX76HH0 · Amazon.com · read 27 Dec 2026 · rows B2-0668
+- [S110] https://pmc.ncbi.nlm.nih.gov/articles/PMC10651319/ · CDC QuickStats, NHIS 2022 · read 27 Dec 2026 (earlier pass)
+- [S111] https://www.youtube.com/watch?v=ReH0Ep21HQU&lc=Ugy0om65Olg2e_Tf4y14AaABAg · youtube: Dr. Shereene Idriss | video: HRT & Perimenopause in Your 40s: When to Start, What to Take & What Matters | Dr. Idriss · read 27 Dec 2026 · rows P2C-0315
+- [S112] https://www.facebook.com/groups/2115920672594471/posts/2188452235341314/ · facebook group: AuDHD Explained · read 27 Dec 2026 · rows P2C-0046
+- [S113] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1368457201829496/ · facebook group: HerSpace Perimenopause & Menopause Support Group · read 27 Dec 2026 · rows P2C-0154, P2C-0155
