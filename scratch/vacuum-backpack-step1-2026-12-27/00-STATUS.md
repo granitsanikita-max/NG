@@ -1,0 +1,17 @@
+# Vacuum backpack, Australia: status 27 Dec 2026
+Four of five collection parts are in (sellers, discussion, mechanism/rules, demand/supply). Product reviews still running. The four Step 1 docs are NOT written yet.
+
+Leaning: no-go for the vacuum backpack to women.
+- 0 confirmed women among 16 quotes mentioning a vacuum backpack (C). 60 of 109 overpacker quotes want to pack less.
+- Of 285 vacuum-backpack ads reaching AU, 2 name women, one stopped after 14 days (A).
+- Amazon AU sells 40x30x20 with pump at A$58-87.
+- "Overpacker" already run by Rhona (loose kit), Weekender (foldable), others.
+- No other demographic passes the owner's swap rule: sizes for couples, families, 60+, budget flyers not sourced.
+
+Lead to decide on: garment travel bag for women 40/50/60+ (Luhxe).
+- luhxe.com: 2.22M visits Nov (462K Dec 2025); est. US$11.2-22.4M Nov; 88% US, 1.14% AU (about 25K visits). Tool estimates, Black Friday month.
+- Ads reaching AU: 635 days ("It's not about packing less"), 471 days ("Over 60?"). A$201 + US$5.99 post.
+- Supply AU: AliExpress 1005007541920758 A$48.39 free ship, 516 sold, 4.7 (matched by title only, not photo). A$201/48.39 = 4.2x.
+- Amazon AU similar bags A$60-97, one with 11,447 ratings.
+- Luhxe complaints: zips and snaps break, bag tips over, returns to China, slow post.
+- NOT checked: photo match, design rights, other AU sellers, AU women's demand.

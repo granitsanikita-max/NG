@@ -1,0 +1,14 @@
+# Shared tag rules (lanes B and C use the same words)
+- CSV columns exactly as databank-header.csv. IDs: B-0001... (reviews), C-0001... (discussion). Use python csv module, UTF-8.
+- Tags: snake_case joined with ";". Blank = the quote does not support a tag. NEVER infer. New tag needed: add it and list it in your *-tags.md with meaning and count.
+- quote: exact text, trimmed with "..." only at the ends. solidity: VERBATIM or SNIPPET.
+- source_type: reddit | amazon_review | store_review | trustpilot | forum | facebook | youtube_comment | tiktok_comment | x | other
+- gender_signal: woman | man | unknown. "woman" ONLY when the poster's own words say so (I'm a woman, my husband, as a mum...), the post is in a women-only community (say women_community), or the reviewer displays an unmistakably stated female identity. A first name alone = name_f or name_m, kept separate, never counted as "woman". Everything else unknown. Report counts for each.
+- age_signal: only the poster's own words.
+- country: only if stated or the site/sub is country-specific.
+- product_type: vacuum_backpack | foldable_bag | ordinary_carryon | vacuum_or_compression_bags | packing_cubes | suitcase | none
+- buyer_group (multi): overpacker; budget_flyer; carry_on_only; weekend_tripper; family_visitor; mum_with_kids; couple; work_traveller; student_backpacker; cruise; hospital_or_health; older_traveller; plus_size; gift_buyer; minimalist; fifo_or_commuter; other
+- pain starters: bag_fee; gate_stress; suitcase_wont_close; not_enough_room; heavy_bag_or_back_pain; weight_limit; forgot_or_missing_outfit; creased_clothes; messy_bag; lost_luggage; carousel_wait; return_trip_shopping; bulky_winter_clothes; shoes_and_toiletries; shame_overpacking
+- objection starters: weight_still_counts; price; aliexpress_copy; pump_weak_or_dies; seal_leaks; zip_or_stitching_broke; holds_less_than_claimed; creases; too_big_for_airline; heavy_empty; ugly_or_masculine; hard_to_repack_without_pump; delivery; returns_or_service; gimmick; dont_like_backpacks
+- outcome in belief column: outcome_worked; outcome_no_difference; outcome_worse; outcome_returned; outcome_unsure
+- incentivised: add "incentivised" to collected_by if gifted, sponsored or affiliate.
