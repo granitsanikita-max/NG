@@ -1,5 +1,5 @@
 # Vacuum backpack, Australia: status 27 Dec 2026
-Four of five collection parts are in (sellers, discussion, mechanism/rules, demand/supply). Product reviews still running. The four Step 1 docs are NOT written yet.
+All five collection parts are in. The four Step 1 docs are NOT written: paused for the owner's call on switching product.
 
 Leaning: no-go for the vacuum backpack to women.
 - 0 confirmed women among 16 quotes mentioning a vacuum backpack (C). 60 of 109 overpacker quotes want to pack less.
@@ -15,3 +15,10 @@ Lead to decide on: garment travel bag for women 40/50/60+ (Luhxe).
 - Amazon AU similar bags A$60-97, one with 11,447 ratings.
 - Luhxe complaints: zips and snaps break, bag tips over, returns to China, slow post.
 - NOT checked: photo match, design rights, other AU sellers, AU women's demand.
+
+## Reviews (added after the first save)
+- 504 reviews banked, 210 at 1-3 stars; pool of 4,159 vacuum backpack reviews, 97.6% with no stated sex.
+- Stated sex: 55 women, 43 men; 26 of the 55 women bought it only for a man. 3 of 4,159 say they overpack.
+- Fit at 40x30x20 when full: about 53 yes, 24 no, 4 paid a fee (script-tagged).
+- The Foldie: 440 women vs 79 men; 75% of 1,040 AU reviewers who gave an age are 55+. Brand-hosted, mostly incentivised.
+- This supports older AU women buying FOLDABLE bags. It is not proof for a garment bag.
