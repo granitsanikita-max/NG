@@ -1,12 +1,14 @@
-# STATE — NMN for perimenopause exhaustion
+# STATE — perimenopause tiredness (slug nmn-perimenopause)
 
 > The handoff file. EVERY station updates this before it stops. Read it first.
 
-- **Current stage:** deep-research
-- **Status:** IN PROGRESS
-- **Next action (for the next station):** wait for Step 1 to finish (four docs in a new Notion folder)
-- **Blocked on:** nothing
+- **Current stage:** deep-research → offer / positioning
+- **Status:** Step 1 DELIVERED to Notion, NOT "verified & self-approved" (5 of 13 gate boxes cannot be ticked: 4 need a product, 1 because the wedge is a hypothesis)
+- **Next action (for the next station):** positioning session with Nikita. Confirm the product (he says magnesium glycinate, Supliful), get its cost, supplier link and planned price, then re-run the product-blocked lines (Pre-0 economics, §2B rows R2/R3/R10/R12, §11 objection answers, §13 last step, §15 offer, §17, Funnel Map stages 3+).
+- **Blocked on:** product confirmation + COGS + price; Nikita's ruling on three items (Amazon/Walmart rows via Firecrawl's paid provider; Reddit paid-provider rows held out; SimilarWeb lower-confidence label)
 - **Last touched:** 2026-12-27 by deep-research
+- **Notion folder:** https://app.notion.com/p/443d53123cd681d38350c2a65794372b  (Start here: https://app.notion.com/p/443d53123cd6815d92ffccd20bd66001)
+- **Docs in repo:** research/p2/docs/Doc1.md … Doc4.md · bank: research/p2/DATABANK.csv (1,353 rows) + P2G-lowstar.csv (67)
 
 ## Log (newest first)
 - 2026-12-27 · deep-research · Brand folder created. Step 1 started on Nikita's live Notion page (338 lines, unchanged since the last run; 350-row checklist). Market under test: US women in perimenopause with exhaustion. Six collection lanes launched.
@@ -37,3 +39,10 @@
 - Quote bank sub-page (full CSV attached): https://app.notion.com/p/443d53123cd6812db3c8cc5d095bdc65 ; database of 290 target-buyer rows: https://app.notion.com/p/443d53123cd6816fb91dcd0f2021c6af (data source collection://443d5312-3cd6-812f-9995-000b6e7dfd4e), rows being loaded from research/p2/notion/bank-batch-*.json.
 - Docs 2 and 3 corrected; Docs 1 and 4 being corrected (fact-check FC1–FC3, AUDIT.md, CANON.md, gap files P2G-*). Then: Top 5 takeaways, §20 report, publish four doc sub-pages, attach .md copies.
 - Notion file uploads work from bash: notion-create-file-upload → curl -F file=@… to upload_url with the returned authorization header → put the returned <file source="file-upload://…"/> on a page within the hour.
+
+## Update 2026-12-27 (deep-research) — Step 1 delivered
+- Four docs corrected after three adversarial fact-checks (253 claims: 157 confirmed, 68 corrected, 26 not verifiable) and a 350-row checklist audit (230 done / 56 partly / 64 blocked / 0 missing before corrections; no second audit run). Corrections applied: Doc 1 46, Doc 2 43, Doc 3 54, Doc 4 61.
+- Lead's steps done: Top 5 takeaways in each doc; §20 Verify report at the end of Doc 4 (tools table, corrections, 13-box gate answered honestly).
+- Notion: folder + "Start here" page + 4 doc pages (Top 5 + whole-doc .md attached) + 17 section sub-pages published chunk by chunk and word-checked against the source with research/p2/notion/verify.py + quote bank page (full CSV, low-star CSV, 290-row database).
+- The session's worker restarted mid-run (about 12:13 → 19:00 UTC); publishing resumed after it.
+- Not done: knee-sleeve patent/ARTG checks from an earlier thread; slug rename.
