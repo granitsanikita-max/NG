@@ -27,13 +27,13 @@ Every doc uses these wordings and bases. Where a fact-check file (FC1-market.md,
 23. **History hooks** "fell off the list" and "women rank it first": fail at source. Remove.
 24. **Money-back on the page**: 12 of 13 pages in lane A's sample; 19 of 26 offers in lane A2's. Print both with the base.
 25. **Midi traffic**: 1.39M visits (Apr 2026, WinningHunter estimate) and 3.1M (Nov 2026, SimilarWeb estimate, lower confidence (method)). Print both.
-26. **Reviews**: 694 of 786 flagged brand-hosted; 148 incentivised; 27 are 1–3★.
+26. **Reviews**: 694 of 786 flagged brand-hosted; at least 148 incentivised; 27 are 1–3★ in the bank, plus 67 more in the low-star add-on file (P2G-lowstar.csv), 94 in all.
 27. **Target-buyer row definitions**, always named: stated perimenopause + tiredness, discussion = 105; stated-or-implied + tiredness, discussion = 126; stated-or-implied, any topic, discussion = 196; stated + tiredness including reviews = 319.
 28. **Method labels.** SimilarWeb rows and CDC pages read through Firecrawl's default engine chain: "lower confidence (method)". Amazon and Walmart marketplace rows: "read through Firecrawl's data provider". Reddit: search snippets only.
 29. **Two weeks**: 120 of 201 review rows that name a time say within two weeks; review-only, brand-filtered, a reported time, not a promise.
 30. **Heavy bleeding, exact figures (FC3 + FC1):** any heavy bleeding, unadjusted OR 1.33; adjusted OR 1.16, not significant; three or more heavy episodes, adjusted OR 1.62, significant (about 5% of women).
 31. **Hormone family outcomes (her self-reports):** without birth control, 43 of 115 said no difference, worse or stopped; with birth control, 49 of 127. Print the base.
 32. **Age in the discussion bank:** median 47 (not 45).
-33. **ICP caution:** "tired no matter how she sleeps" rests on 7 perimenopause-stated discussion rows, "tests normal" on 8, "usually a mother" on 6; 214 of the 319 core rows are brand-hosted reviews. Print the row count next to every ICP attribute and mark any attribute under 15 discussion rows as "thin".
+33. **ICP caution:** "tired no matter how she sleeps" rests on 7 perimenopause-stated discussion rows, "tests normal" on 8, "usually a mother" on 6; 214 of the 319 core rows are reviews (186 of them brand-hosted). Print the row count next to every ICP attribute and mark any attribute under 15 discussion rows as "thin".
 34. **Funnel pick:** the Funnel Selection Board (notion-refs.md) does not contain "the match for cold, problem-aware traffic". It tags the advertorial for unaware readers and the quiz stack for supplements; 41–45% of her rows are solution-aware. Re-derive the pick from the Board's actual wording and quote it.
 35. **Geritol (FTC history):** the $456,000 and $356,000 penalties were largely reversed on appeal in 1974. Do not present them as final.

@@ -8,7 +8,79 @@ Problem being researched: US women in perimenopause who are tired all day, every
 
 (written by the lead after the fact-check)
 
-@@CORRECTIONS@@
+## Corrections made during verification
+
+Everything the fact-check, the fixed-numbers sheet and the audit changed in this doc. "Draft said" is the version before checking.
+
+### A. Wrong or overstated in the draft
+
+| # | Draft said | What is true | Source |
+|---|---|---|---|
+| 1 | Median age 45 (§3). | 47. Median of the 83 stated-perimenopause discussion rows that give an age is 47 (90 stated-or-implied rows: also 47). 45 is the median of all 171 discussion rows with an age, most of which do not state perimenopause. Rows with any age: 295, not 294. | [S2] |
+| 2 | One-person portrait: "tired all day no matter how she sleeps", with no row counts; household "usually a mother". | Portrait now claims only traits carried by 15 or more stated-perimenopause discussion rows. 14 thinner traits ("no matter how she sleeps" 7 rows, "tests are normal" 8, "can't do her job" 14, mother 6, and others) are listed apart as "seen, but thin" with their counts. | [S2] |
+| 3 | "Write for the 319" as if the 319 were her own words. | The 319 are 214 review rows (186 on the brand's own site, 55 incentivised, 181 five-star) and 105 discussion rows. Only the 105 are unfiltered. The four bases (105 / 126 / 196 / 319) are now named every time. | [S2] |
+| 4 | 148 review rows were incentivised. | At least 148. One more brand feed labels reviews "received a free sample" that the bank does not flag (row B2-0591). | [S267] [S2] |
+| 5 | US share: "348 rows tagged US" with no word on non-US rows. | 348 US-tagged (65 discussion, all one forum; 283 reviews), 69 tagged non-US, 936 with no country. Among stated-perimenopause discussion rows: 9 US, 4 non-US, the rest unknown. One review source with 141 rows is an Australian brand. | [S2] [S69] |
+| 6 | "About one in four women (24%) had to push to be taken seriously" (Gallup). | The 24% is of the 30% who sought care, not of all 3,845 women; 78% of those who sought care were satisfied. | [S26] |
+| 7 | Heavy bleeding: odds ratio 1.33 for feeling tired. | 1.33 is the unadjusted figure. After adjustment it is 1.16 and not significant. Only three or more heavy episodes stayed significant (1.62), which is about 5% of women. | [S38] |
+| 8 | "SWAN found menopause status unrelated to vitality", with nothing else. | That holds only after adjustment for things that include hot flashes and sleep. Before it, late perimenopause had higher odds of low vitality (odds ratio 1.59). Her tiredness travels with perimenopause mostly through hot flashes, broken sleep, low mood and stress. | [S5] |
+| 9 | SWAN "26.63% reported feeling tired" stated as a rate for perimenopausal women. | Kept with its base and limits; it is a figure for the whole cohort across visits. | [S38] |
+| 10 | Women Living Better survey (50% and 55% with new or worse fatigue) with no base. | Base added: 1,436 women analysed; self-selected. | [S6] |
+| 11 | "43 hormone rows did not get relief", with a 115-row base that was described as including birth control. | Two bases printed everywhere: 43 of 115 without birth control, 49 of 127 with it, said no difference, worse or stopped. "Stopped" may be for other reasons. | [S2] |
+| 12 | "Results within two weeks" for 120 of 201 review rows, as a count from the bank. | Kept as the review lane's pattern count, marked unverified (not re-countable from the bank) and review-only. The bank's own time tags are shown beside it: days 93, weeks 252, months 106. | [S4] [S2] |
+| 13 | Awareness "56% problem-aware" used as the headline. | Base 567 discussion rows: 290 / 253 / 24, split about evenly between problem-aware and solution-aware. The 196-row split is shown as a second line. No row can be "unaware". | [S2] |
+| 14 | Burned share given without bases. | 17 of 567 discussion rows (3.0%) and 25 of 786 review rows (3.2%). | [S2] |
+| 15 | Top trigger described as "a doctor or a test sends her away", read as "normal labs". | 36 of 108 trigger rows are "sent away by a doctor". "Normal tests" specifically is about 10 of the 108. 9 rows say a test found something. | [S2] |
+| 16 | "44 of 650 logged ad hook lines (20 advertisers)" as the measure of the doctor scene in ads. | The dismissed-patient scene is in 113 ads from 30 advertisers (35 from 21 without Haima); 2 ads open on it with tiredness. The 44 is kept only as a narrower first-line word search. | [S370] |
+| 17 | Work scene in ads stated without the Haima split. | 94 ads from 28 advertisers; about 40 from 21 without Haima; 14 ads from 5 advertisers open on it. In the bank a job is stated in 70 discussion rows, 18 of them stated-perimenopause. | [S370] [S2] |
+| 18 | "US dispensing of menopause hormone therapy rose 141%" as proof of demand. | Prescriptions dispensed to US women aged 40–74, July 2023 to June 2026, from a trade-press report of a JAMA research letter that was not itself read. Context only. | [S259] |
+| 19 | Women who only suspect perimenopause: "ages given run 31–48". | Ages in those rows run 31–52. | [S2] |
+| 20 | Hormone-clinic trust: "Midi 1, Winona 1". | Midi 2 (one of them only considering it), Winona 1. Trust counts re-run: 55 rows name an authority, 35 distrust, 27 trust. | [S2] |
+
+### B. Word counts re-run (the draft kept no search patterns)
+
+| # | Draft said | What is true | Source |
+|---|---|---|---|
+| 21 | "for N years" 44 · 31 | 35 · 31 | [S2] |
+| 22 | "natural" 4 · 44 | 2 · 38 | [S2] |
+| 23 | Times of day: morning 53 · 81; afternoon 18 · 32; evening 21 · 18; 1–4am 13 · 8 | 51 · 80; 10 · 25; 18 · 17; 11 · 8 | [S2] |
+| 24 | Kid words 30 · 34; partner 11 · 22; money 12 · 19; work 99 · 104; nurse 4 · 4; full time 7 · 6; homemaker 1 · 0; faith 7 · 10 | 25 · 20; 11 · 21; 11 · 32; 109 · 129; 3 · 4; 4 · 4; 0 · 0; 9 · 13 | [S2] |
+| 25 | §14: nap 18 · 15; bone-deep 4 · 1; "by 2pm / 3pm / noon" 7 · 3; perimenopause 181 · 475; normal labs 23 · 7; "in my head" 4 · 3; "feel like myself" 7 · 59; hormone balance 1 · 16; thrive 0 · 1; "balance" 71 review rows; "get my energy back" 3 · 12; "not alone / just me" 6 · 4 | 18 · 13; 2 · 0; 4 · 1; 174 · 392; 17 · 2; 3 · 3; 7 · 51; 1 · 14; 0 · 0; 67; 3 · 9; 6 · 5. "Zombie by 3pm" was removed from a summary line because the two do not appear together. | [S2] |
+
+### C. Ladders and lists (audit rows)
+
+| # | Draft said | What is true | Source |
+|---|---|---|---|
+| 26 | §10A ladders were 1–2 steps deep, with rungs marked INFERENCE. | All 15 rebuilt from posts: six reach a 4th why, seven a 3rd, two stop at a 2nd. Each prints why it stops. Two invented rungs were removed ("choose what goes into her body", "her own energy, not borrowed"). | [S2] |
+| 27 | Core driver Freedom / autonomy for ladders 5 and 9; Identity ranked first. | Ladder 5 ends on safety in her words, so it moved to Security; ladder 9's core is not proven. Security 16 discussion rows, Identity 13. Still no clear first. | [S2] |
+| 28 | §10 Needs: "Other — 7." with nothing listed. | The 7 sentences are listed with row ids. | [S2] |
+| 29 | §10B left out the solutions named once. | All 30 are listed with row ids (the audit counted 29; the tag count is 30). Total 70 solutions, 238 rows. | [S2] |
+| 30 | §10B ranks ran 3, 3, 5 … with no note. | A note says ties share a rank. | — |
+| 31 | §14 stage 3: 58 rows beside five named emotion tags, which give 56. | 58 is right once two more tags (misery, sadness) are counted; both are now named. | [S2] |
+
+### D. Confirmed, or could not be confirmed
+
+| # | Draft said | What is true | Source |
+|---|---|---|---|
+| 32 | Mitschke survey figures marked "not verifiable". | Confirmed in the full text, with bases: 47.1% of 206; 75.3% of 223; 47.0% / 27.8% / 25.2% of 115 supplement users; hormone-therapy worries of 226. | [S30] |
+| 33 | Census median income cited from search-result text. | Confirmed in the PDF: $116,800 for householders aged 45 to 54. | [S13] |
+| 34 | BLS 75.3% of women 45–54 in work, stated as fact. | Unverified: the BLS page returned HTTP 403 on re-check. | [S1] |
+| 35 | CDC sleep figure with no method note. | 47.0% as in the abstract; labelled lower confidence (method). | [S42] |
+| 36 | Primal Queen feed: "zero 1–3★ of 23,964" as checked. | The total 23,964 is confirmed. The zero low-star split was not re-read. | [S430] [S4] |
+| 37 | Quotes implied to be re-checked at the page. | 40 of 40 sampled quotes match the bank. 21 were reopened at the source; 19 could not be (YouTube 10, Reddit 6, Trustpilot 2, X 1) and are "unverified at the source". | [S2] |
+| 38 | Two smaller video titles (84 and 67 comments) cited to a project notes file. | Unverified: no link was kept for either. | — |
+| 39 | Low-star reviews: 27 rows, all from the bank. | 27 in the bank plus 67 from a separate low-star pass = 94. Only 15 of the 67 state perimenopause (9 US); 46 do not say their stage. Folded into §2C, §10 Objections and §10B as a labelled add-on; bank counts are unchanged. | [S2] [S441] |
+
+### E. Sources and labels
+
+| # | Draft said | What is true | Source |
+|---|---|---|---|
+| 40 | Six source entries pointed at project notes files ([S4], [S7], [S10], [S15], [S263], [S370]); six more said "via" a notes file. | Each now gives the page URLs, or says "our tally of" the data bank or ad log and how it was counted. Amazon prices say "read through Firecrawl's data provider". 12 source numbers added ([S421]–[S432]). | Sources |
+| 41 | Typical day, worldview, mother and household lines read as facts about her. | Each carries its stated-row count and a caveat where it is thin; one cut quote (P2C-0068) is shown in full. | [S2] |
+| 42 | The 7,640-woman survey on "unsure of my stage" cited with no note on who ran it. | The authors work at Flo Health; it is the period-app company's own survey. | [S36] |
+| 43 | No folder-link line; no corrections section. | Both added. | — |
+
+Total: 43 corrections. Not changed, and still open: Amazon 1★ and 5★ review pages and Reddit pages stay blocked; product-dependent lines stay "BLOCKED: product not chosen (owner's instruction)".
 
 ## Conflicts with the spine
 
@@ -24,7 +96,7 @@ None of these overturns the spine. Five places where the evidence is thinner tha
 
 ### How to read every quote and count in this doc
 
-- Every quote is copied letter for letter from the data bank (DATABANK.csv). Spelling mistakes are hers. "..." marks where a longer post was cut. " / " marks a line break in her post.
+- Every quote is copied letter for letter from the data bank (DATABANK.csv), or, for the eight quotes whose row id starts P2G, from the separate low-star file (P2G-lowstar.csv). Spelling mistakes are hers. "..." marks where a longer post was cut. " / " marks a line break in her post.
 - After each quote: (row id, where it was posted, who she is) [source number] and a label. **VERBATIM** = copied from the page. **SNIPPET** = copied from a search-result preview, not the full page (all Reddit rows). **DATA** = a count or a published figure. **INFERENCE** = my reading, not a fact.
 - "Who she is" uses the bank's buyer-group tag: *stated* = she says she is in perimenopause · *implied* = she describes it without the word · *suspects* = she thinks she might be · *venue-only* = she posted in a perimenopause group or under a perimenopause video but did not state her stage · *post-meno* = past menopause · *peri-product buyer* = bought a perimenopause-named product, stage not stated · *general* = tired adult, stage not stated.
 - Counts are shown as **discussion · reviews**. Discussion = 567 rows from groups, comments and forums. Reviews = 786 rows from product reviews. Review rows are filtered by the brands that host them (see §2C), so **no ranking in this doc rests on review rows alone**.
@@ -75,7 +147,7 @@ None of these overturns the spine. Five places where the evidence is thinner tha
 ### Four limits to keep in view
 
 1. **The 250-row discussion target was missed.** Stated-or-implied perimenopause + tiredness, discussion = **126** rows (105 stated + 21 implied) [S2] DATA. NOT MET. Searched (the discussion lane's log): 4 Facebook searches (135 public posts opened), 20 YouTube searches (954 tiredness comments pooled; all 265 that mention perimenopause read), 26 DC Urban Moms threads (581 posts), 6 Reddit snippet searches, the comments on 4 Substack posts, 150 Goodreads reviews. Why it fell short: most women describe the tiredness without writing "I am in perimenopause". 262 rows are venue-only, and 188 of those carry a tiredness tag. They are probably the same woman, but the bank cannot prove it.
-2. **The review filter problem.** The review lane read 154,103 reviews on 16 public review feeds. 2,663 used a perimenopause word. Only 136 of those were 1–3 stars, and only 27 of those were also about tiredness [S4] DATA (the lane's count of the live feeds; the feeds are not stored in the bank, so this cannot be re-run from the file). In the bank, 694 of 786 review rows are flagged brand-hosted, **at least 148** were incentivised, and 27 are 1–3★ (5★ 681 · 4★ 67 · 3★ 14 · 2★ 5 · 1★ 8 · none 11) [S2] DATA. "At least": the fact-check found a row the bank does not flag. B2-0591 (Estroven) is marked a free-sample review, dated 2018, in the store's live feed; in that product's feed 42 of 105 reviews are free-sample reviews and 88 of 105 date from 2017–2018 [S267]. **Low-star rows: 27; a further attempt is in progress.** One brand feed (Primal Queen) holds 23,964 reviews (total confirmed on re-check [S430]); the lane recorded zero at 1–3 stars, and that split was not re-read [S4]. So review rows show what happy buyers say. They cannot show how often products fail.
+2. **The review filter problem.** The review lane read 154,103 reviews on 16 public review feeds. 2,663 used a perimenopause word. Only 136 of those were 1–3 stars, and only 27 of those were also about tiredness [S4] DATA (the lane's count of the live feeds; the feeds are not stored in the bank, so this cannot be re-run from the file). In the bank, 694 of 786 review rows are flagged brand-hosted, **at least 148** were incentivised, and 27 are 1–3★ (5★ 681 · 4★ 67 · 3★ 14 · 2★ 5 · 1★ 8 · none 11) [S2] DATA. "At least": the fact-check found a row the bank does not flag. B2-0591 (Estroven) is marked a free-sample review, dated 2018, in the store's live feed; in that product's feed 42 of 105 reviews are free-sample reviews and 88 of 105 date from 2017–2018 [S267]. **Low-star rows: 27 in the bank, plus 67 from a separate low-star pass = 94.** The 67 arrived while this doc was being checked and are folded in here and in §10 and §10B. They sit in their own file and are not merged into the bank, so every other count in this doc still rests on the 1,353 rows. What the 67 are [S441] DATA: 1★ 37 · 2★ 16 · 3★ 14; US 51 · other countries 16; Trustpilot 65 · BBB 1 · CVS 1; Amberen 24 · Winona 15 · Happy Mammoth 14 · Midi 5 · Primal Queen 4 · Alloy 4 · WelleCo 1. **Only 15 of the 67 say they are in perimenopause (9 of them US); 46 do not say which stage they are in.** 29 carry a tiredness tag. They were found by searching low-star reviews for tiredness words, so they show how a product failed the women who wrote about tiredness. They cannot show how often products fail. One brand feed (Primal Queen) holds 23,964 reviews (total confirmed on re-check [S430]); the lane recorded zero at 1–3 stars, and that split was not re-read [S4]. So review rows show what happy buyers say. They cannot show how often products fail.
 3. **US share is NOT PROVEN.** 348 rows are tagged US (discussion 65 · reviews 283). All 65 US discussion rows are DC Urban Moms posts, tagged by the site. **US-tagged discussion rows from her own words: 0.** 69 rows are tagged another country: discussion 11 (GB 3, ZA 2, JM 2, CA 2, KE 1, IN 1) · reviews 58 (GB 22, CA 11, AU 7, IE 7, eight other countries 11). 936 rows have no country [S2] DATA. Two more signs the bank is not all-American: 141 review rows come from welleco.com, an Australian brand (139 of them carry no country tag) [S69], and 2 discussion rows are from Mumsnet (UK). Searched: country field, site, spelling. Facebook, YouTube and Reddit rows do not show where the writer lives.
 4. **Gender.** 970 rows carry a signal that the writer is a woman (872 "woman" + 98 "woman in a women's community"). 241 are only "posted in a women's community", 141 are unknown, 1 is a man [S2] DATA. For 259 discussion rows (241 + 18 unknown) gender is NOT PROVEN [S2].
 
@@ -395,6 +467,25 @@ How much of each count is her own stated perimenopause? Stated-perimenopause dis
 **So What → do this:** Lead with "tired all day". Put brain fog and broken sleep right behind it; they travel together. Use the work, kids and "tests are normal" pains as scenes, not as the headline pain.
 
 ### Objections — all 26, ranked
+
+**Added by the low-star pass (67 more 1–3★ reviews; not part of the 26-tag ranking below).** The ranking that follows counts the bank only. These 67 rows are kept apart because they were searched for, and 46 of them do not state a stage. Their objection tags, with the bank's count beside each (bank discussion · bank reviews → low-star pass, of which stated perimenopause) [S2] [S441] DATA:
+
+- It did nothing: 8 · 23 → 34 (5 stated)
+- Side effects: 19 · 18 → 34 (10 stated)
+- Price for what it did: 3 · 16 → 13 (2 stated)
+- Fell for the hype or the ads: 2 · 2 → 8 (1 stated)
+- Worked, then stopped working: 1 · 0 → 4 (0 stated)
+- Poor customer service: 0 · 1 → 4 (1 stated)
+- Refund or guarantee refused: 0 · 0 → 3 (2 stated). New tag.
+- "Placebo": 0 · 0 → 2 (1 stated). New tag.
+- Takes too long 1 · subscription trap 1 · too many tests 1 · brand of the medicine switched 1 · one script for everyone 1.
+
+What it changes: nothing in the order of the top two (side effects, it did nothing). What it adds: 12 of the 67 say the product left her **more** tired (Amberen 6, Happy Mammoth 4, Winona 2), and 14 say it helped other symptoms but not her energy. Among stated-perimenopause rows the numbers are small (15 rows), so these are thin.
+
+- “...YOU WOULD NOT BELIEVE how low energy, tired, and moody I HAVE BEEN FEELING....” (P2G-0009, 1★ Trustpilot review of Amberen, US, stated) [S433] VERBATIM
+- “...My sleep is unchanged, mood unchanged, energy unchanged....” (P2G-0035, 1★ Trustpilot review of Happy Mammoth, CA, stated) [S436] VERBATIM
+- “...I am peri menopause at age 47, prior to this treatment I had mild symptoms of dry skin, occasional night sweats, lower energy...after 90 + days no improvement...” (P2G-0044, 2★ Trustpilot review of Winona, US, stated) [S434] VERBATIM
+- “...I was also told by her that because I wasn't having hot flashes, I wasn't experiencing perimenopause....” (P2G-0059, 1★ Trustpilot review of Midi, US, stated) [S435] VERBATIM
 
 **1. Side effects** (`side_effects`) — discussion 19 · reviews 18 · all 37
 - “HRT was helping with the perimenopause symptoms, but it was giving me extreme acne....” (P2C-0315, YouTube comment, stated) [S111] VERBATIM
@@ -992,7 +1083,7 @@ Counts are discussion · reviews [S2] DATA.
 → **CORE: IDENTITY / SELF-IMAGE**
 
 **14. Not be alone in it (1 · 0)**
-→ Why 1: because she thought it was only her. "Not alone" or "just me" in 6 discussion and 4 review rows; feeling validated 8 rows; loneliness 5. “...I'm so glad it's not just me!...” (P2C-0089, Facebook group, venue-only) [S200] VERBATIM “...Is it the Perimenopause thing or just me?” (P2C-0005, Facebook group, suspects) [S380] VERBATIM
+→ Why 1: because she thought it was only her. "Not alone" or "just me" in 6 discussion and 5 review rows; feeling validated 8 rows; loneliness 5. “...I'm so glad it's not just me!...” (P2C-0089, Facebook group, venue-only) [S200] VERBATIM “...Is it the Perimenopause thing or just me?” (P2C-0005, Facebook group, suspects) [S380] VERBATIM
 → Why 2: because thinking it was only her made her blame herself. “...I thought I had become super lazy....” (P2C-0089, Facebook group, venue-only) [S200] VERBATIM
 → Why 3: because nobody told her, and nobody around her talks about it. “Nobody told me!...” (P2C-0213, YouTube comment, stated) [S157] VERBATIM “...In Jamaica women don’t speak about this  issue....” (P2C-0173, YouTube comment, stated) [S426] VERBATIM “...And no one seems to understand the severity of what we as women go through during this time” (P2C-0249, YouTube comment, stated) [S361] VERBATIM
 → Why 4: because hearing other women makes it bearable. “...So glad to know I'm not alone in these symptoms.” (P2C-0232, YouTube comment, stated) [S95] VERBATIM
@@ -1006,7 +1097,7 @@ Counts are discussion · reviews [S2] DATA.
 → **Ladder stops here: no row goes further.**
 → **CORE: SIGNIFICANCE / SELF-WORTH**
 
-**Depth reached.** Why 4: ladders 1, 2, 7, 11, 12, 14. Why 3: ladders 3, 4, 5, 6, 8, 10, 15. Why 2: ladders 9 and 13. No ladder was padded to five. Nine ladders stop because her words run out; six stop because the next answer repeats (the playbook's stop rule).
+**Depth reached.** Why 4: ladders 1, 2, 7, 11, 12, 14. Why 3: ladders 3, 4, 5, 6, 8, 10, 15. Why 2: ladders 9 and 13. No ladder was padded to five. Eight ladders stop because her words run out; seven stop because the next answer repeats (the playbook's stop rule).
 
 ### 2. Ranked core drivers
 
@@ -1046,7 +1137,7 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 
 **Mirror of §13.** §13 ladders the problem to its root ("why is this happening to me?"). This section ladders the desire to its root ("why do I want it fixed?"). A launch needs both: §13 gives her the explanation, §10A gives her the reason to act.
 
-**So What → do this:** Hook on tiredness, sell on getting herself back, and prove you believe her before either. Do not build the page on "energy" alone; every menopause blend already says it.
+**So What → do this:** Hook on tiredness, sell on getting herself back, and prove you believe her before either. Do not build the page on "energy" alone; blend pages already use the word (Estroven's product page 22 times, Happy Mammoth's lander 8 times, on the pages read [S263]).
 
 ## §10B · Existing solutions teardown
 
@@ -1064,6 +1155,7 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 - **What she likes:** when it works, it is the biggest win in the bank. “...I could not believe the before and after difference...” (P2C-0375, forum, stated) [S251] VERBATIM “...hrt changed everything...” (P2C-0064, Facebook group, venue-only) [S252] VERBATIM
 - **What she hates:** it is slow, it needs a willing doctor, and it often leaves the tiredness. “Yes, even with HRT. I prioritize sleep, eat healthy, workout daily, take supplements and I’m tired all the time.” (P2C-0101, Facebook group, venue-only) [S253] VERBATIM “...slowly I'm getting back to myself after five months since I started HRT...” (P2C-0498, Reddit, search snippet, venue-only) [S254] SNIPPET
 - **Horror story:** “I don't know how to get better. I'm doing HRT, iron, B12, had to take a leave of absence from work. I am so frustrated. I'm trying to ...” (P2C-0433, Reddit, search snippet, post-meno) [S255] SNIPPET “...All my blood tests come back normal, I’m on HRT and levels are normal now, I eat healthy, take supplements, try to get at least 7 hours of sleep, strength train 5 times a week and cardio/ 10k steps every day. I never have energy, even after working out. I’m at a loss and struggling to get through each day.” (P2C-0142, Facebook group, venue-only) [S256] VERBATIM
+- **Added by the low-star pass (24 reviews at 1–3★ of online hormone clinics: Winona 15, Midi 5, Alloy 4; all US; 6 state perimenopause)** [S441] DATA: no effect 9 · helped other symptoms but not her energy 7 · side effects 6 · price 5 · poor service 3 · fell for the hype 3 · more tired 2 · felt some energy 3. These are complaints about a clinic visit and what it prescribed, searched for by tiredness words; they are not a failure rate. “I love that I don't have hot flashes or night sweats anymore but my energy level is still low and still gaining weight.” (P2G-0053, 3★ Trustpilot review of Winona, US, stage not stated) [S439] VERBATIM
 - **Estrogen alone (14 rows):** worked 9 · partly 1 · no difference 2. “...I noticed huge improvements with estrogen patch...” (P2C-0485, Reddit, search snippet, stated) [S257] SNIPPET “...I’m still suffering unfortunately...” (P2C-0284, YouTube comment, stated) [S258] VERBATIM
 - **Does she believe it works?** Yes, more than anything else: "hormone therapy fixes it" is a belief tag in 10 rows (thin). For context only: prescriptions of menopause hormone therapy dispensed to US women aged 40–74 rose 141% between July 2023 and June 2026, according to a trade-press report of a JAMA research letter (the letter itself was not read) [S259]. That is context, not proof of demand for a non-prescription fix. INFERENCE: more convincing is needed for anything that is not hormones.
 - **Price seen:** telehealth progesterone $39 a month and estrogen patch $149 a month (Winona) [S260]; pill from $39.99 plus a $49 doctor fee (Alloy) [S261]; clinic visits $250 first, $150 follow-up self-pay (Midi) [S262]. Prices as printed on each site on 27 Dec 2026.
@@ -1076,6 +1168,7 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 - **What she likes:** “I’ve been in perimenopause for a bit, and these gummies give me relief. I don’t feel as overheated and tired, and I feel like I’m slowly gaining some momentum back!” (B2-0629, 5★ brand-site review, incentivised, stated) [S264] VERBATIM
 - **What she hates:** “I am 43 yo perimenopause. Complete 1 jar of Hormone harmony (3 capsules/day pause on the weekend) can't feel anything change at all. I always eating healthy and workout 3-4 times/week. Before I took this I have been a great sleeper but now I can´t sleep longer than 3 hour at night. I am so tired allday...” (B2-0695, 1★ Trustpilot, stated) [S265] VERBATIM
 - **Horror story:** “I have to stop taking these because I'm more sleepy than before, and I'm less attentive at work....” (B2-0765, 1★ brand-site review, peri-product buyer) [S266] VERBATIM
+- **Added by the low-star pass (39 blend reviews at 1–3★: Amberen 24, Happy Mammoth 14, WelleCo 1; only 9 state perimenopause)** [S441] DATA: side effects 27 · no effect 21 · left her more tired 10 · helped other things but not energy 5. “...I have been extremely tired to the point of falling asleep at my desk or at a red light starting about 2 in the afternoon...it only started since taking this.” (P2G-0021, 2★ Trustpilot review of Amberen, US, stage not stated) [S437] VERBATIM “...The only thing this pill did for me after taking it daily for 2 months was maintain a LOWER energy overall....” (P2G-0013, 2★ Trustpilot review of Amberen, US, stage not stated) [S438] VERBATIM 22 of the 24 Amberen rows date from 2022 or earlier, and 13 of the 14 Happy Mammoth rows are from outside the US.
 - **Does she believe it works?** Split. Buyers who review say yes. In the wider check of 92 more 1–3★ perimenopause reviews, the complaints were no effect 34 · packaging 23 · billing, subscription or refund 22 · side effects 16 · price 13 · taste 12 [S4] DATA (the review lane's word-pattern count of the live feeds, not hand-read; one review can count twice; not re-countable from the bank). In 7 unhappy review rows the product left her more tired, sleepy or groggy (B2-0177, 0535, 0588, 0695, 0698, 0738, 0765) [S2].
 - **Price seen:** store-shelf blends $17.09 on subscription (Estroven, own site) [S267] to $21.81 (Amberen, Amazon listing, read through Firecrawl's data provider) [S429]; direct-to-consumer capsules $30–54 a month on subscription across 12 brand pages [S263].
 - **The gap (INFERENCE):** none of these leads with tiredness (among the monthly products priced $17–54 that name perimenopause in the title, on the 26 offer pages read, 0 lead with exhaustion [S263]; 26 pages, not the whole shelf), and "another blend" is the phrase of the burned buyer.
@@ -1207,7 +1300,8 @@ So "to be believed" is rarely stated as a wish, yet it is the hurt she describes
 - **What she likes:** “...For me it is a complete game changer...” (P2C-0149, Facebook group, venue-only) [S224] VERBATIM “...I decided to give primal queen a try as I had nothing to lose since theres a money back guarantee....” (B2-0414, 5★ brand-site review, stated) [S303] VERBATIM
 - **What she hates:** “I'm at Month 4 and I have not noticed any difference in my energy level....” (B2-0709, 3★ Trustpilot, suspects) [S304] VERBATIM
 - **Horror story:** “...I’ve had low energy, sore breast, food cravings and anxiety issues. I was barely functioning. I decided to not take my PQ for two days and I feel better....” (B2-0535, 5★ brand-site review, stated) [S305] VERBATIM “...I did feel the energy boost right away but I stopped taking it two month in due to the way it made me feel....” (B2-0435, 5★ brand-site review, suspects) [S306] VERBATIM
-- **Does she believe it works?** Buyers on the brand's site say yes. Outside that site the bank has 1 discussion row. NOT PROVEN either way.
+- **Added by the low-star pass (4 Trustpilot reviews at 1–3★ of Primal Queen, all US; none states perimenopause)** [S441] DATA: no effect 4 · price 3. Too few to count as anything but examples. “...No change in my energy level, no better sleep. Just a waste of money!!...” (P2G-0039, 1★ Trustpilot review of Primal Queen, US, post-meno) [S440] VERBATIM
+- **Does she believe it works?** Buyers on the brand's site say yes. Outside that site the bank has 1 discussion row, and the low-star pass adds 4 unhappy rows. NOT PROVEN either way.
 - **Price seen:** $39 a month for the best-known brand ($78 for the first three months) [S430]; organ capsules on Amazon $9.95–58.95 [S431] (read through Firecrawl's data provider).
 
 ### 18. Doing nothing — pushing through, napping, waiting
@@ -2033,3 +2127,12 @@ Each entry: URL · platform · date read. Bank rows share a number when they sha
 - [S430] https://primalqueen.com/pages/beef-organs-for-perimenopause · Primal Queen ad landing page (price as printed; live review feed total 23,964) · read 27 Dec 2026
 - [S431] https://www.amazon.com/s?k=beef+organ+supplement+for+women · Amazon search page (read through Firecrawl's data provider) · read 27 Dec 2026
 - [S432] https://vajenda.substack.com/p/running-on-empty-the-hidden-impact · https://vajenda.substack.com/p/hormone-therapy-and-perimenopause · https://vajenda.substack.com/p/is-it-perimenopause-or-is-it-aging · https://vajenda.substack.com/p/menopause-iron-and-cognition · https://vajenda.substack.com/p/new-research-on-fatigue-and-heavy · Substack, The Vajenda (comment counts as shown on each post) · read 27 Dec 2026
+- [S433] https://www.trustpilot.com/reviews/5f7bdfe3798e6f0b341efbba · Trustpilot review · read 27 Dec 2026 · rows P2G-0009 (low-star pass)
+- [S434] https://www.trustpilot.com/reviews/6351ddc38056669a30a6ef05 · Trustpilot review · read 27 Dec 2026 · rows P2G-0044 (low-star pass)
+- [S435] https://www.trustpilot.com/reviews/69f23a40af4b34050cf8143c · Trustpilot review · read 27 Dec 2026 · rows P2G-0059 (low-star pass)
+- [S436] https://www.trustpilot.com/reviews/688ca763f03e2accf9f5ad1b · Trustpilot review · read 27 Dec 2026 · rows P2G-0035 (low-star pass)
+- [S437] https://www.trustpilot.com/reviews/61648d6cd12ab8ef5164125e · Trustpilot review · read 27 Dec 2026 · rows P2G-0021 (low-star pass)
+- [S438] https://www.trustpilot.com/reviews/5ff24107755dc107e0d61916 · Trustpilot review · read 27 Dec 2026 · rows P2G-0013 (low-star pass)
+- [S439] https://www.trustpilot.com/reviews/69d11c3abd1882ab98846f07 · Trustpilot review · read 27 Dec 2026 · rows P2G-0053 (low-star pass)
+- [S440] https://www.trustpilot.com/reviews/67ed7fc364c7522be71b98cd · Trustpilot review · read 27 Dec 2026 · rows P2G-0039 (low-star pass)
+- [S441] Our tally of P2G-lowstar.csv (the low-star pass: 67 review rows at 1–3★, ids P2G-0001 to P2G-0067, each with its own URL in the file; 65 Trustpilot review pages for Amberen, Winona, Happy Mammoth, Midi, Alloy, Primal Queen and WelleCo, 1 BBB customer review, 1 CVS.com review) · how counted: a python count of the stars, country, buyer_group, objection, belief and product_type columns, split on ";"; kept separate from DATABANK.csv (no URL appears in both) · tallied 27 Dec 2026
