@@ -27,4 +27,6 @@ ad-creation → live → scaling
 
 | electric-flosser | deep-research | PARKED | Step 1 done. Verdict: don't sell this CJ unit. Reopen only if Doc 1 section 2 conditions are met. | 2026-12-26 | deep-research |
 
+| nmn-perimenopause | deep-research | IN PROGRESS | Step 1 running: NMN capsules (Supliful) for US women in perimenopause with exhaustion. Backup product. | 2026-12-27 | deep-research |
+
 <!-- Add new brands below. -->
