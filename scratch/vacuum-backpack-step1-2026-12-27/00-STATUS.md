@@ -27,3 +27,8 @@ Lead to decide on: garment travel bag for women 40/50/60+ (Luhxe).
 Owner chose the vacuum backpack for men, with one condition: the TAM must be big enough. Foldable bag dropped.
 Four collection lanes running: M1 market size, M2 rivals and ads, M3 reviews, M4 discussions. Lanes A-E above are reused.
 Gate before the four docs: a sourced male group of 1M+ people, needing about 3% or less to buy per year for US$300K a month (my threshold).
+
+## Men: market-size gate (27 Dec 2026)
+PASS on size: about 6.4M Australian men flew in the past year (inference from Treasury + government flyer survey, range 6.0-6.8M). US$300K/month = 2,579 bags = 0.48% of them a year.
+Demand NOT PROVEN: 720 AU searches/month for "vacuum backpack"; most short trips are by car (2019). Fallback country: UK. Details in men/M1-tam.md.
+Still running: rivals/ads, reviews, discussions. Four docs not started.
