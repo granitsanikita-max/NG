@@ -1,6 +1,6 @@
 # Doc 1 — Market & Competition
 
-**The problem:** US women in perimenopause who are exhausted. **Country and language:** United States, English. **Product:** not chosen (owner's instruction). **Written:** 27 Dec 2026, from evidence already collected.
+**The problem:** US women in perimenopause who are exhausted. **Country and language:** United States, English. **Product:** not chosen (owner's instruction). **Written:** 27 Dec 2026, from evidence already collected. **Corrected** the same day after the fact-check; every change is listed under "Corrections made during verification".
 
 The question this doc answers: is there money here, and where is the opening?
 
@@ -12,36 +12,112 @@ Drive folder link: *(added by the lead at delivery)*
 
 ## Conflicts with the spine
 
-The evidence was not bent to fit. Where the lane files and the spine differ, both numbers are shown here and the evidence number is used in the section.
+The evidence was not bent to fit. Where the spine and the checked evidence differ, both are shown here and the checked figure is used in the section. The lead's one-version list of contested numbers (CANON) overrides the spine.
 
-1. **Runner-up count (§2).** The spine says heavier periods → iron is run by "2 ads / 1 advertiser". That figure is the earlier 209-ad sample [S1] DATA. In this pass's 274-ad base, heavy periods appear as a buyer scene in 4 ads / 2 advertisers, and iron or ferritin is in the opening of 43 ads / 3 advertisers (Haima 34, Ferritin Fish 8); the word appears anywhere in 64 ads / 11 advertisers [S2] DATA. So iron as a cause is **not** thin. Only the link "heavier periods → iron" is thin. §2 uses the pass-2 numbers.
-2. **"The pile-up: 0 of 209 ads" (§2).** That count is also from the earlier sample [S1] DATA. I re-checked it by keyword in this pass's raw ad texts (629 ads, 127 landing domains): 0 ads explain her tiredness as several causes at once [S3] DATA. It is a keyword check, not a hand-read. Nearest lines found: WelleCo "perimenopause doesn't come one symptom at a time" (3 ads; several symptoms, not several causes) [S4] VERBATIM and the Midi link title "Your Symptoms Are Connected" [S5] VERBATIM.
-3. **Midi's traffic.** Two figures exist: 1,387,504 visits (Apr 2026, SimilarWeb figure inside WinningHunter) [S6] DATA and 3.1M (Nov 2026, SimilarWeb public page; lower confidence (method)) [S7] DATA. Both are shown wherever Midi's size is used.
-4. **Burned-buyer share (§8).** The spine's source for the level (A3) counted burned language in the earlier bank: 30 of 432 review rows (6.9%) and 5 of 208 forum rows (2.4%) [S8] DATA. The current bank gives 25 of 786 review rows (3.2%) and 17 of 567 discussion rows (3.0%) [S9] DATA. Both are reported in §8; neither is high.
-5. **How many ads were strictly classified (§8).** The playbook asks for every §1 ad to be classified. The strict hand classification covers the 209 earlier-pass ads only [S8] DATA. The other 441 rows of the 650-row ad log carry a loose rule tag, and that loose rule is the one correction 2 below showed to be wrong. So the level rests on 209 ads, not 650. This is a gap, stated in §8.
-6. **Small number differences between files.** SPNutrition's oldest ad is 287 days in the long-list and 294 days in the ad log; Primal Queen's is 392 and 394 [S5][S4] DATA. Each number below says which file it is from.
-7. **"Who still have periods" (§0 one line).** The age band 38–52 fits the ages stated in the discussion bank (see §0). "Still has periods" is the medical meaning of perimenopause; the evidence files for this doc do not count it row by row. Doc 2 holds the buyer detail.
+1. **Is the gate passed (§2).** The spine treats the wedge as a gap to lock. The fact-check called the draft gate "partly wishful". What survives is a **testable angle, not a passed gate** (§2).
+2. **"The pile-up: 0 of 209 ads" (§2).** Checked wording: "not found as an opening in a 616-ad sample" (0 of 650 first lines). Inside the ad text, 150 ads / 35 advertisers already list three or more causes [S2] DATA. One seller, Haima, sells the opposite line [S10] VERBATIM. It is never "nobody says it".
+3. **"A self-check / quiz built on her tiredness (0 found)" (§2).** Wrong. Bloomin runs one [S3] VERBATIM.
+4. **Runner-up count (§2).** The spine says heavier periods → iron is run by "2 ads / 1 advertiser" (the earlier 209-ad sample). In this pass's base, heavy periods are a buyer scene in 10 ads / 3 advertisers, and iron opens as the cause in 10 ads / 3 advertisers, in practice one seller (Ferritin Fish) [S2] DATA. The draft's "43 ads / 3 advertisers" was a keyword artefact and is withdrawn.
+5. **"At least 7 advertisers already say it isn't just hormones" (§2, §8).** About 4 on a hand check: Ferritin Fish, GroundingWell, Better Life Doctor, thesolsone [S2] DATA.
+6. **Haima as proof that the market pays (§0).** The spine's "for" uses Haima "with 6,651 active ads on a tiredness story". Meta showed 3,916 active US ads (6,459 worldwide) on 27 Dec 2026 [S12] DATA. Its ads do not open on tiredness. Its revenue estimate does not fit its traffic estimate. It is taken out of every "tiredness pays" line.
+7. **"SWAN found vitality unrelated to menopause status" (§0).** True only after the study adjusted for hot flashes, sleep and other symptoms. Before that, late perimenopause had higher odds of low vitality (odds ratio 1.59) [S1] VERBATIM. §0 uses the careful wording.
+8. **"Top trigger group: 36 of 108" (§2).** 36 of 108 is "sent away by a doctor". "Normal tests" specifically is about 10 of 108, and 9 trigger rows say a test found something [S9] DATA.
+9. **"Her most-followed doctor says the same" (§2).** The line is from The 'Pause Life blog, which is staff-written. It is the brand's blog, not Dr. Haver speaking [S82].
+10. **Awareness (§5).** The spine's "problem-aware 290, solution-aware 253, product-aware 24" is the count as tagged. Under this doc's own rule it is 265 / 278 / 24. Either way: split about evenly between problem-aware and solution-aware [S9] DATA.
+11. **Level (§8).** The spine says "Level 4 (late)". Checked wording: Level 3–4, most likely 4; not 5.
+12. **Midi's traffic.** Two figures exist: 1.39M visits (Apr 2026, WinningHunter estimate) [S41] DATA and 3.1M (Nov 2026, SimilarWeb estimate; lower confidence (method)) [S7] DATA. Both are shown wherever Midi's size is used.
+13. **Burned-buyer share (§8).** Earlier bank: 30 of 432 review rows (6.9%) and 5 of 208 forum rows (2.4%) [S8] DATA. Current bank: 17 of 567 discussion rows (3.0%) and 25 of 786 review rows (3.2%) [S9] DATA. The current bank is the one used. Neither is high.
+14. **How many ads were strictly classified (§8).** The playbook asks for every §1 ad. The strict hand classification covers 209 of the 650 rows (59 advertisers in the hand file; 62 names in the ad log after re-tagging). 137 of those 209 came from searches worded around NAD or NMN. Haima and SPNutrition are outside it [S8][S4] DATA. This is a gap, stated in §8.
+15. **Small number differences between files.** SPNutrition's oldest ad is 287 days in the seller long-list and 294 days in the ad log; Primal Queen's is 392 and 394 [S5][S4] DATA. This doc uses the ad-log figures (294 and 394). Both are the tool's first sighting to last sighting, not days to today.
+16. **"Who still have periods" (§0 one line).** The age band 38–52 fits the ages stated in the discussion bank (see §0). "Still has periods" is the medical meaning of perimenopause; the evidence for this doc does not count it row by row. Doc 2 holds the buyer detail.
+
+## Corrections made during verification
+
+After the draft was written, three checks were run on it: a fact-check of 62 claims (34 confirmed, 20 corrected, 8 could not be verified), a line-by-line audit against the playbook, and a gap pass that ran the tools the draft had skipped. Every change they caused is listed here: what the draft said → what is true → source. Nothing was removed quietly.
+
+**A · Changes that alter a decision**
+
+1. **The gate.** Draft: "PAINKILLER — passes" and the wedge was treated as a gap to lock → the fact-check called the pass "partly wishful". True: a testable angle, not a passed gate. That opening on tiredness pays is NOT PROVEN (§2).
+2. **Format gap.** Draft: a tiredness quiz or self-check, "0 found" → wrong. Bloomin runs one: "Discover the Hidden Reason You Have No Energy, Desire, or Motivation", 10 questions, a three-cause result, one gummy [S3]. Methodiq Health has 84 ads titled "Take the Quiz"; topic unread [S12].
+3. **"It isn't one thing".** Draft: "0 of 209 ads… 0 of 629 raw ad texts", "unclaimed in ads" → "not found as an opening in a 616-ad sample" (0 of 650 first lines). 150 ads / 35 advertisers list three or more causes inside the text. Nearest rivals are named (Primal Queen, Bloomin, Martin Clinic, Frøya), and Haima sells the opposite line [S4][S10][S101]. The draft's "nearest line" (WelleCo) was not the nearest.
+4. **Iron as an opening cause.** Draft: "iron itself already opens 43 ads from 3 advertisers" → a keyword artefact ("Hematite" in Haima's link titles). True: 10 ads / 3 advertisers, in practice Ferritin Fish [S2]. The "anywhere in the text" count (64 ads / 11 advertisers) was re-counted without "hematite": 63 / 11, Haima 40.
+5. **Heavy-periods scene.** Draft: 4 ads / 2 advertisers → 10 ads / 3 advertisers [S2].
+6. **"It isn't just hormones".** Draft: "at least 7 advertisers" → about 4 [S2].
+7. **The "dismissed patient" scene.** Draft: 113 ads / 30 advertisers → that is a loose rule and includes Haima. Strict and without Haima: 35 ads / 21 advertisers; as an opening with tiredness: 2 ads [S2].
+8. **The "normal tests" trigger.** Draft: "my tests are normal" is "the largest trigger group (36 of 108)" → 36 of 108 is "sent away by a doctor". "Normal tests" is about 10 of 108; 9 trigger rows say a test found something; 12 of the 47 normal-bloodwork rows are from women who state or imply perimenopause [S9].
+9. **Haima's size and message.** Draft: "6,651 active ads on a tiredness story"; "Dr. Ellen Hart" page 235 ads → Meta showed 3,916 active US ads (6,459 worldwide) and 75 on the "Dr." page [S12]. Its ads do not open on tiredness (strict count 0 of 40). Its revenue estimate does not fit its traffic estimate: "unverified, inconsistent tool estimate". It is out of every "tiredness pays" line.
+10. **Hormone-therapy dispensing +141%.** Draft: used as proof that "she already pays" in the gate → it is prescriptions, ages 40–74, from a trade-press report of a research letter whose body was not read [S34]. Now context only; removed from the gate's "for".
+11. **Awareness.** Draft: "problem-aware (51%…)" → that was the count as tagged. Under the doc's own rule: solution-aware 49.0%, problem-aware 46.7% (567 rows). Wording now: "split about evenly" [S9].
+12. **Funnel type.** Draft: the advertorial stack "fits" her stage, as if the Board said so → the Board has no such line. The pick is re-derived from the Board's own words, a listicle pre-sell is weighed, and the match is labelled INFERENCE [S89].
+13. **Sophistication.** Draft: "Level 4 (late)" → "Level 3–4, most likely 4; not 5". The base is now disclosed: 209 of 650 ads, 137 of them from NAD/NMN-worded searches, Haima and SPNutrition outside [S8][S4].
+14. **Work scene.** Draft: 94 ads / 28 advertisers; "tiredness in the opening plus a work scene in 13 ads / 8 advertisers" → 94 / 28 with Haima, about 40 / 21 without, 14 ads / 5 advertisers with a work word in the opening [S2].
+
+**B · Numbers and wording corrected**
+
+15. **Audience range.** Draft: "range 1.2–4.3 million" → about 1.9–4.3 million; the stale 1.2 is removed. The 8–16 million step is our multiplication of an unsourced "about 2 million a year", not a published count [S58][S59].
+16. **SWAN vitality.** Draft: vitality tracked symptoms, "not the stage" → true only after adjustment. Before it, late perimenopause had higher odds of low vitality (OR 1.59) [S1].
+17. **Heavy bleeding.** Draft: "OR 1.33… after adjusting for the rest" → 1.33 is unadjusted. Adjusted it is 1.16 and not significant; only three or more heavy episodes (about 5% of women) stays significant, OR 1.62 [S59].
+18. **Who said it.** Draft: "Her most-followed doctor's own site says" → The 'Pause Life blog, staff-written; the brand, not Dr. Haver [S82].
+19. **Primal Queen ad count.** Draft: 5,186 → Meta showed 4,790 active US ads [S12].
+20. **Primal Queen's other pages.** Draft: none → the store's top-ads pull lists 25 pages [S102].
+21. **Primal Queen's traffic fall.** Draft: "fell about 78% in 2026" → 78% is from its January peak; from mid-year it is about 35% [S41].
+22. **Primal Queen page wording and reviews.** Page quotes were re-read and corrected [S38][S39]; the Trustpilot figure is the tool's, shown with that caveat [S41].
+23. **Loose Leaf Tea Market.** Draft: "263 days" → "ran 19 Mar to at least 7 Dec 2026"; the same creative shows on Meta with an 8 Dec start [S12].
+24. **Meta's keyword total.** Draft: 19,534 → 18,987 at the fact-check; both are shown [S12].
+25. **Clinic titles.** Draft: "0 of 150" → 0 of 150 with a tired, fatigue or energy word; 2 of 150 if brain fog counts, which is this doc's own rule elsewhere [S65].
+26. **Tiredness as the first pain.** Draft: 77 ads / 29 advertisers only → that is a loose rule. Strict: 52 / 23; strict with perimenopause stated: 34 / 16 [S2].
+27. **Advertisers in the hand-read sample.** Draft: 59 → 59 in the hand file, 62 names in the ad log [S4].
+28. **"Hormones" counts.** Draft: 99 / 36 in §8 and 115 / 45 in §1.5 with no note → both kept, each with its base (209-ad sample; 274-ad base).
+29. **Fixes tried.** Draft: 238 rows "name a fix that already failed" → 238 rows name a fix she tried; the outcome tags are mixed (no difference 84, worked 80) [S9].
+30. **Midi traffic.** Draft: one figure in some places → both figures everywhere: 1.39M (Apr 2026) and 3.1M (Nov 2026) [S41][S7].
+31. **Google Trends "7×".** Now shown with its near-zero base (zero in 43 of 262 weeks) [S54].
+32. **Median age in the discussion bank:** 47 [S9].
+
+**C · Kept only as "unverified" (not for ad copy)**
+
+33. Google Trends figures: Google refused the live re-check; reproduced from saved responses [S54].
+34. CDC Data Brief 286 (the 49.9% figure): page returned 403; not used [S50].
+35. The 441-comment Facebook post: needs a login to re-read [S92].
+36. Primal Queen's checkout line ("First payment $78.00, then $117.00 every 90 days"): checkout not walked at the fact-check.
+37. Primal Queen's placebo-study quote: not in the page source; do not use.
+38. The 'Pause Life's 1,040-day ad: run length is the tool's first and last sighting; unverified on Meta.
+39. "Tiredness opens 20 of 200 long-running big-seller ads": an earlier tally, not re-counted.
+40. The 83–95% app-survey figure and the Spherical Insights and Grand View market sizes: not re-opened [S61][S68][S69].
+
+**D · Gaps the draft admitted, now filled by the gap pass**
+
+41. **Skipped tools, now run:** duplicate-creative search, similar-shops search, store top ads, competitor brief, ad transcripts, search by landing address (§1.1, §1.2, §1.4) [S102].
+42. **Creatives.** Draft: "the creatives were not viewed" → 102 viewed; see "How the ads look" in §1 [S63].
+43. **Etsy.** Draft: "not searched" → first page of three terms read (§0B) [S35].
+44. **TikTok Shop.** Product history and metrics pulled for the three closest products (§0B) [S64].
+45. **Offers.** SPNutrition's offer and 11 more sellers were walked to the cart (§1.2B, §1.3) [S14][S99][S100].
+
+**E · Sources**
+
+46. 19 source entries pointed to working files of this research and one to a temporary file that could not be re-checked. Each now gives the page URL, or says which file was counted and how. The claim that rested on the temporary file ("0 of 629 raw ad texts") is replaced by the fact-checker's count on the ad log (0 of 650 first lines).
+
+**Still open after verification:** paging each ad search until no new advertisers appear; Reddit thread counts; an AI-overview and the Mayo Clinic, Cleveland Clinic and NHS pages; Winona's and Alloy's creatives; everything that needs the product.
 
 ## Corrections on record
 
-These earlier conclusions were wrong or weakened. They are reported, not hidden [S10] DATA.
+These earlier conclusions (before this pass) were wrong or weakened. They are reported, not hidden.
 
 1. "Perimenopause is nearly empty for sellers" was **wrong**. 274 ads from 80 advertisers pair tiredness with perimenopause, menopause or a midlife woman [S2] DATA.
 2. "153 of 209 ads lead with identity" was **wrong**. Under a strict rule it is 13 of 209 [S8] DATA.
-3. "The work angle is nearly unused (3 ads / 1 advertiser)" was **wrong**. A work scene is in 94 ads / 28 advertisers; a tiredness opening plus a work scene is in 13 ads / 8 advertisers [S2] DATA.
-4. Iron as the lead product idea was **weakened**. The fatigue trials used 80 mg a day; none tested 30 mg or less; two placebo trials found nothing; none was run in perimenopausal women [S11] DATA.
-5. The earlier audience figure of 1.2–3.2 million was **replaced** by about 1.9–4.3 million (an estimate; see §0) [S12] INFERENCE.
+3. "The work angle is nearly unused (3 ads / 1 advertiser)" was **wrong**. A work scene is in 94 ads / 28 advertisers (about 40 / 21 without Haima), and a work word sits in the opening of 14 ads / 5 advertisers [S2] DATA.
+4. Iron as the lead product idea was **weakened**. The two trials that found less fatigue used 80 mg a day, in women aged 18–55 in Switzerland and France; neither was run in perimenopausal women [S11] VERBATIM (abstracts).
+5. The earlier audience figure of 1.2–3.2 million was **replaced** by about 1.9–4.3 million (an estimate; see §0) [S58][S59] INFERENCE.
 
 ## How to read this doc
 
-- **Labels.** VERBATIM = the page or file was opened and the words copied. SNIPPET = search-result text only; confirm at the URL before it goes into live creative. DATA = a tool figure or a count (an estimate, not a census). INFERENCE = arithmetic or a reading; kept rare.
+- **Labels.** VERBATIM = the page was opened and the words copied. SNIPPET = search-result text only; confirm at the URL before it goes into live creative. DATA = a tool figure or a count (an estimate, not a census). INFERENCE = arithmetic or a reading; kept rare. **unverified** = the fact-check could not confirm it; it is kept for the record and must not be used in an ad.
 - **Source tags** [S1], [S2]… point to the numbered list at the end. Every ad link in a table row comes from the ad log [S4].
-- **Lower confidence (method).** SimilarWeb traffic, age and gender figures, and one CDC page, were read through a tool whose default settings can use a stealth mode on its own [S10][S7]. Those rows carry the words "lower confidence (method)". The lane files do not say which CDC page it was, so both CDC survey figures in §0 carry the flag.
-- **Reviews are filtered.** 694 of 786 review rows are brand-hosted, 148 are incentivised and only 27 are 1–3 star [S10] DATA. No pain is ranked on reviews alone; discussion and review counts are shown side by side.
-- **Reddit rows are search snippets** (SNIPPET). Reddit pages could not be opened from here. The earlier pass's Reddit rows are on hold and are not used.
+- **The ad log is a sample, never "the market".** It has 650 rows (616 different ad texts) out of roughly 19,000 active US ads that match "perimenopause" [S4][S12] DATA. A count means "found at least this many". A zero means "none in the sample", not "none exist".
+- **Lower confidence (method).** SimilarWeb rows and the CDC pages were read through Firecrawl's default engine chain, which can switch to a stealth mode on its own: they carry the words "lower confidence (method)". Amazon and Walmart rows were read through Firecrawl's data provider. Reddit rows are search snippets only (SNIPPET); Reddit pages could not be opened from here, and the earlier pass's Reddit rows are on hold and not used.
+- **Reviews are filtered.** 694 of 786 review rows are brand-hosted, 148 are incentivised and only 27 are 1–3 star [S9] DATA. No pain is ranked on reviews alone; discussion and review counts are shown side by side.
 - **US share of the discussion bank is NOT PROVEN.** 65 of 567 rows are US by site; 491 state no country [S13] DATA.
 - **"She" means the buyer the data shows, not an assumption.** In the discussion bank 307 of 567 rows show a woman in her own words, 241 come from a women's venue with no signal in her own words, 18 are unknown and 1 is a man [S13] DATA. Gender is NOT PROVEN for 259 rows.
-- **Ad counts are a keyword slice, not a census.** A count means "found at least this many". A zero means "none in the sample", not "none exist" [S2].
+- **Tool revenue and traffic figures are estimates.** No seller's sales were seen. Where two estimates for one store do not fit each other, the doc says so.
 
 ---
 
@@ -51,7 +127,7 @@ These earlier conclusions were wrong or weakened. They are reported, not hidden 
 
 | Input the playbook asks for | Status |
 |---|---|
-| Target country + language | **United States, English** (owner's instruction) [S10] |
+| Target country + language | **United States, English** (owner's instruction) |
 | Current product page / store URL | None given |
 | Supplier product link (real price + spec) | BLOCKED: product not chosen (owner's instruction) |
 | Landed cost per unit | BLOCKED: product not chosen (owner's instruction) |
@@ -62,7 +138,7 @@ The target region is known, so the run does not stop. Costs are missing, which t
 
 ### 1 · What can be answered now: the price ladder she already pays
 
-What a US woman in perimenopause who is exhausted pays today for each kind of fix, lowest to highest. Read 27 Dec 2026; most stores had a New Year sale banner [S14].
+What a US woman in perimenopause who is exhausted pays today for each kind of fix, lowest to highest. Read 27 Dec 2026; most stores had a New Year sale banner. The source for each row is in its last column.
 
 | Kind of fix | She pays per month | Example and exact price | Source |
 |---|---|---|---|
@@ -83,9 +159,9 @@ What a US woman in perimenopause who is exhausted pays today for each kind of fi
 | 14. Telehealth hormone therapy, cash (names perimenopause or menopause) | about $39–150 per month, plus a visit fee at some | Winona: free visit; Progesterone $39/month, Estrogen Tablets $54/month, Estrogen Body Cream $89/month, Estrogen Patch $149/month. Alloy: "One time $49 doctor fee"; Estradiol Pill "Starting at $39.99 /month", gel $69.99/month, patch $100/month. Joi: Estrogen "Starting at $49/mo", Progesterone "Starting at $34/mo", Testosterone "$238 for your first 90 days, then $297 billed and shipped quarterly". Evernow: membership $49 / $43 / $35 a month (1 / 3 / 12-month plans), or $150 per visit; medicine cost NOT PROVEN. | [S25][S26][S22][S27] VERBATIM |
 | 15. Telehealth through insurance (names perimenopause or menopause) | her copay, or $250 first visit and $150 each follow-up self-pay; medicines extra | Midi: "Self-pay $250" / "Self-pay $150"; "in-network with most major insurance providers" | [S28] VERBATIM; "medicines extra" is SNIPPET [S29] |
 
-**Arithmetic on the rows above (INFERENCE).** A woman on Winona taking an estrogen patch plus progesterone pays $149 + $39 = $188 a month; on tablets plus progesterone, $54 + $39 = $93; on Alloy's pill, $39.99 a month after $49 once. Whether a given woman is prescribed two medicines is a clinical matter and is NOT PROVEN here [S14].
+**Arithmetic on the rows above (INFERENCE).** A woman on Winona taking an estrogen patch plus progesterone pays $149 + $39 = $188 a month; on tablets plus progesterone, $54 + $39 = $93; on Alloy's pill, $39.99 a month after $49 once. Whether a given woman is prescribed two medicines is a clinical matter and is NOT PROVEN here [S25][S26].
 
-**Where the crowd is** [S14]:
+**Where the crowd is** (from the rows above):
 
 - **Floor that names her:** $9.99–14.99 for a no-name "perimenopause" bottle on Amazon. VERBATIM
 - **Known-brand floor:** $17.09–21.81 (Estroven, Amberen). VERBATIM
@@ -99,15 +175,16 @@ What a US woman in perimenopause who is exhausted pays today for each kind of fi
 - Among supplement users, "23% between $50 and $100 and another 5% spending over $100", so about 72% spend under $50 a month. [S30] VERBATIM (republication); the 72% is INFERENCE
 - "42% found [OTC treatments and supplements] at least somewhat difficult to afford"; "Nearly 1 in 5 women (21%) have put off or avoided menopause treatment due to financial concerns". [S30] VERBATIM (republication)
 - The shelf price she sees for "perimenopause fatigue": median $21.49 on Amazon page 1 and $21.99 on Walmart. [S31][S32] DATA
-- Average yearly spend per perimenopausal woman: NOT PROVEN. AARP gives a national total only ("over $13 billion annually"); GoodRx gives bands, not a mean [S33][S12].
+- Average yearly spend per perimenopausal woman: NOT PROVEN. AARP gives a national total only ("over $13 billion annually"); GoodRx gives bands, not a mean [S33][S30].
 
-**Nobody offers (0 found)** [S14][S18] DATA:
+**Not found on the pages read (a sample of 26 offers and 5 clinics, not the market)** [S18] DATA:
 
 - 0 of 26 product offers put a test and a product at one price.
 - 0 of the 5 priced clinics show an all-in monthly price (visit + medicine + labs) on the page read.
-- Among monthly products at $17–54 that name perimenopause in the title, 0 lead with exhaustion. The pages that do lead with tiredness for this buyer are one-time objects (Ferritin Fish $70, Haima $39.90) and Primal Queen's general page ("For Low Energy, Hormonal Chaos…", $39 a month, perimenopause named once).
+- Among monthly products at $17–54 that name perimenopause in the title, 0 lead with exhaustion. The pages that put tiredness first for this buyer are Ferritin Fish's (a one-time object, $70) and Primal Queen's general page ("For Low Energy, Hormonal Chaos…", $39 a month, perimenopause named once). Haima's $39.90 page lists "Fatigue" first in an all-symptoms block, but the product is titled "Your Natural Menopause Solution" [S19] VERBATIM.
+- In 12 more sellers walked on 27 Dec 2026 (§1.2B), tiredness is the lead promise on 0 of 12 pages [S14][S19][S100] DATA.
 
-**Not priced (NOT PROVEN)** [S14]: Walmart, Target and Walgreens shelf prices (pages loaded without product prices); vitamin B12 on Amazon; Hers, Gennev and Elektra; generic pharmacy cash prices for estradiol and progesterone; coffee, energy drinks, sleep aids, in-person doctor visits, coaching and apps.
+**Not priced (NOT PROVEN):** Walmart, Target and Walgreens shelf prices (pages loaded without product prices); vitamin B12 on Amazon; Hers, Gennev and Elektra; generic pharmacy cash prices for estradiol and progesterone; coffee, energy drinks, sleep aids, in-person doctor visits, coaching and apps.
 
 ### 2 · The KPI table
 
@@ -150,10 +227,10 @@ At a CM% of 30% or less the scale target cannot be reached; at 20% or less the k
 
 ### 3 · What the evidence says a price must do or avoid
 
-- **It will be judged against $20–25 on the shelf and $30–41 on subscription.** A price above the cluster needs a reason she can see [S14][S31] DATA.
-- **It sits beside a prescription that can cost the same.** Cash hormone therapy starts at $34–54 a month, and dispensing rose 141% from July 2023 to June 2026 [S14][S34] VERBATIM. A price cannot assume she has no medical option.
-- **Subscription by default is normal (19 of 26), and it is also where the complaints are.** Primal Queen's complaint themes include cancellation or unauthorised charges (4) and inflexibility (4) in a tool summary of its Trustpilot page [S18] DATA. Its checkout reads "First payment $78.00, then $117.00 every 90 days" [S18] VERBATIM.
-- **The two sellers that open on her tiredness both sell once, not monthly** (Haima $39.90, Ferritin Fish $70 "Buy once. No subscription") [S18] VERBATIM. Whether one-time beats subscription for this buyer is NOT PROVEN.
+- **It will be judged against $20–25 on the shelf and $30–41 on subscription.** A price above the cluster needs a reason she can see [S15][S18][S31] DATA.
+- **It sits beside a prescription that can cost the same.** Cash hormone therapy starts at $34–54 a month [S22][S25][S26] VERBATIM. Prescriptions dispensed for menopause hormone therapy to women aged 40–74 rose 141% from July 2023 to June 2026, in a trade-press report of a JAMA research letter (the letter itself was not read) [S34] VERBATIM (report). That counts prescriptions, not women. It is context, not proof that she wants a non-prescription fix. A price cannot assume she has no medical option.
+- **Subscription by default is normal (19 of 26), and it is also where the complaints are.** Primal Queen's complaint themes include cancellation or unauthorised charges (4) and inflexibility (4) in a tool summary of its Trustpilot page [S41] DATA. Those are counts inside a small analysed set, not shares of its 1,567 reviews. Its page shows no one-time option: "3 Month AutoShip & Save — 2 Month Supply (2 bags) $117 $78 … Free 3rd Bag On First Order … Delivered every 3 months" [S38] VERBATIM. An earlier capture of its checkout read "First payment $78.00, then $117.00 every 90 days"; the fact-check did not walk the checkout, so that line is **unverified**.
+- **The one seller whose ads open on her tiredness sells once, not monthly** (Ferritin Fish $70 "Buy once. No subscription") [S20] VERBATIM. Haima also sells once ($39.90) [S19] VERBATIM, but its ads do not open on tiredness. Whether one-time beats subscription for this buyer is NOT PROVEN.
 - **Most of these buyers spend under $50 a month and 42% say even that is hard** [S30] VERBATIM.
 
 **So What → do this:** Send COGS, the supplier link and the planned price as soon as a product is picked; the KPI table cannot be finished without them (reminder repeated just above the Sources list). Until then, plan the offer against a $30–41 monthly cluster, a $20–25 shelf price and a $34–54 prescription floor, and do not assume a subscription-only offer is safe.
@@ -166,7 +243,7 @@ There is no page of ours to audit. For a new product the playbook says to audit 
 
 ### Which page, and why
 
-Traffic tools give visits per **domain**, not per page. Page-level traffic is NOT PROVEN for every page below [S35].
+Traffic tools give visits per **domain**, not per page. Page-level traffic is NOT PROVEN for every page below [S7].
 
 | Domain | Visits Nov 2026 (lower confidence (method)) | Built for this buyer? |
 |---|---|---|
@@ -179,13 +256,13 @@ Traffic tools give visits per **domain**, not per page. Page-level traffic is NO
 | ritual.com | 771.3K | Partly. One perimenopause product |
 | myalloy.com | 533.8K | Yes. Menopause clinic |
 
-[S7] DATA. Primal Queen's figure matches a second tool (849,823, WinningHunter) [S35] DATA.
+[S7] DATA. Primal Queen's figure matches a second tool (849,823, WinningHunter) [S41] DATA.
 
 ### Audit A — Midi home page (the highest-traffic site built for this buyer)
 
-**URL audited:** https://www.joinmidi.com/ [S36]. Word counts on the page: perimenopause 1 · menopause 10 · energy 1 · tired / fatigue / exhaust 0 · brain fog 2 · sleep 6 · hot flash 4 [S35] DATA.
+**URL audited:** https://www.joinmidi.com/ [S36]. Word counts on the page: perimenopause 1 · menopause 10 · energy 1 · tired / fatigue / exhaust 0 · brain fog 2 · sleep 6 · hot flash 4 (our count on the page as read) DATA.
 
-**What is weak for an exhausted woman in perimenopause** (all quotes [S36] VERBATIM, as captured in [S35]):
+**What is weak for an exhausted woman in perimenopause** (all quotes [S36] VERBATIM):
 
 - **Tiredness is not the hook.** The hero rotates first-person lines: "My brain won't shut up and my jeans won't zip up." · "I'm bloated, cranky, and can't tell if I need a nap or a snack." · "I'm awake and sweaty at 3 a.m. but not in a good way." · "Why am I so sweaty and upset at the dishwasher?" None of the six lines is about being exhausted.
 - **Perimenopause appears once** on the whole page. The positioning line says "women".
@@ -204,9 +281,9 @@ Traffic tools give visits per **domain**, not per page. Page-level traffic is NO
 
 ### Audit B — Primal Queen's perimenopause page (the highest-traffic store with a page for perimenopause that names tiredness)
 
-**URL audited:** https://primalqueen.com/pages/beef-organs-for-perimenopause [S38]. The ad log has 14 ad rows landing on it [S4] DATA. Word counts: perimenopause 20 · menopause 6 · energy 24 · tired / fatigue / exhaust 7 · brain fog / focus 10 · sleep 10 · hot flash 7 [S35] DATA.
+**URL audited:** https://primalqueen.com/pages/beef-organs-for-perimenopause [S38]. The ad log has 14 ad rows landing on it [S4] DATA. Word counts: perimenopause 20 · menopause 6 · energy 24 · tired / fatigue / exhaust 7 · brain fog / focus 10 · sleep 10 · hot flash 7 (our count on the page as read) DATA.
 
-**What is weak** (quotes [S38] VERBATIM, as captured in [S35]):
+**What is weak** (quotes [S38] VERBATIM):
 
 - **The offer leads and the problem waits.** Top bar: "New Years Sale: Get $93 FREE · 1st month free + $54 in gifts · Claim $93 Free".
 - **The headline is identity loss, not exhaustion:** "Perimenopause Doesn't Have to Feel Like Losing Yourself".
@@ -215,33 +292,33 @@ Traffic tools give visits per **domain**, not per page. Page-level traffic is NO
 - **The founder is not the buyer.** Her own change came "at the age of 28"; the perimenopause proof is a friend's story.
 - **A whole block is copied from the general page:** "Busy women · Female athletes · Mothers · Health-conscious queens". Perimenopause is not in it.
 - **The urgency lines disagree:** a "December has a very high risk of selling out ⚠️" warning under a "New Year sale". "4,168 purchases made today" cannot be checked.
-- **Subscription only.** Checkout shows "First payment $78.00, then $117.00 every 90 days". The page's big number is the first payment.
+- **Subscription only.** The page shows "3 Month AutoShip & Save — 2 Month Supply (2 bags) $117 $78 … Free 3rd Bag On First Order … Delivered every 3 months" and "1 Month AutoShip & Save … Delivered Monthly $39". No one-time option is shown. The big number is the first payment. (An earlier capture of the checkout read "First payment $78.00, then $117.00 every 90 days". The fact-check did not walk the checkout: **unverified**.)
 - **Two review counts on one page:** "4.6 Based on 182 Reviews" while the star rows add up to about 21,000. The footer says "*Testimonials found at primalqueen.com are unverified results".
 - **The 365-day guarantee shrinks in the small print:** "your product must be shipped back (We don’t cover return shipping). Only your most recent order qualifies for a refund (not all orders over time)."
-- **The product page's own study note** [S39] VERBATIM: "the placebo group also improved, and differences between groups were not statistically significant."
+- **A study note on the product page is unverified.** The draft quoted a line saying the placebo group also improved and the difference was not significant [S39]. The fact-check did not find it in the page's static source. It may sit in a block that loads later. **unverified: do not use it until someone screenshots it.**
 
 **What it does well:** it names perimenopause in the headline; it has the strongest line found for this problem, "Perimenopause is natural. But feeling depleted, foggy, and exhausted every single day is not something you have to accept"; it tells a tried-everything story that includes hormone therapy ("She tried hormone therapy, supplements, everything the internet told her to try. Nothing really worked."); every gift has a dollar value; one click to checkout; reviews can be filtered by "Low Energy" and "Perimenopause".
 
 ### Audit C (short) — Ferritin Fish advertorial (the closest message match; traffic NOT PROVEN)
 
-**URL audited:** https://www.ferritinfish.com/pages/perifati5rsns [S40]. It is the only page found whose headline is the exact problem: "5 Reasons Ferritin Fish Is a Game-Changer for Perimenopausal Women Running on Empty". SimilarWeb returned an empty page twice, so it cannot be called high-traffic [S35].
+**URL audited:** https://www.ferritinfish.com/pages/perifati5rsns [S40]. It is the only page found whose headline is the exact problem: "5 Reasons Ferritin Fish Is a Game-Changer for Perimenopausal Women Running on Empty". SimilarWeb returned an empty page twice, so it cannot be called high-traffic [S7].
 
 - **Does well** [S40] VERBATIM: refuses the usual advice ("Nobody here is going to tell you to sleep more. You've tried that."); speaks to normal bloodwork ("And if you were told your bloods were “normal”, the line they were judged against just moved. Being told “it's your age” isn't an answer. It's a shrug."); gives a second cause ("tiredness that sleep doesn't touch has a second suspect. It isn't only your hormones. Very often, it's your iron.").
 - **Weak:** "Very often, it's your iron" is a claim about her body made without a test; sources are named but not linked; no reviews shown under "What Women Say Once Their Iron Is Back Up" in the captured text; no price on the advertorial; the refund wording differs between the advertorial and the product page. No medical claim on this page was checked for this doc.
 
 ### Not audited, flagged
 
-The most-advertised landing page in the ad log is Haima's product page, https://myhaima.com/products/haima-bracelet (35 ad rows) [S4] DATA. Its store is far smaller by the traffic tool (102,848 monthly visits) [S41] DATA, so it is not the highest-traffic page. Its problem block opens "Fatigue. Brain fog. Mood swings. Constant cravings. Your labs say "normal", but you don't feel normal." [S19] VERBATIM. Its offer is in §1.
+The most-advertised landing page in the ad log is Haima's product page, https://myhaima.com/products/haima-bracelet (35 ad rows) [S4] DATA. Its store is far smaller by the traffic tool (102,848 monthly visits) [S41] DATA, so it is not the highest-traffic page. Its problem block opens "Fatigue. Brain fog. Mood swings. Constant cravings. Your labs say "normal", but you don't feel normal." [S19] VERBATIM. The product is titled "Your Natural Menopause Solution": an all-symptoms page that includes tiredness, not a tiredness page. Its offer is in §1.
 
 ### What the audits show together
 
 - The biggest site for this buyer (Midi) does not sell exhaustion. It sells being listened to and insurance cover.
 - The biggest supplement page that names perimenopause (Primal Queen) lists fatigue 4th of 6 and sells "feel like yourself".
-- The pages that lead with tiredness for this buyer are a one-time iron fish with unproven traffic, a $39.90 bracelet, and Primal Queen's general page. None is a perimenopause-named monthly product.
+- The pages that put tiredness first for this buyer are a one-time iron fish with unproven traffic and Primal Queen's general page. Haima's $39.90 bracelet page lists fatigue first inside an all-symptoms story. None is a perimenopause-named monthly product.
 - All three end at the same feeling: Midi "start feeling like yourself again"; Primal Queen "I feel like myself again."; Ferritin Fish "Time to Refuel Yours." VERBATIM
-- **Against:** none of these pages shows results by message. Whether leading with exhaustion converts better than leading with identity or "hormones" is NOT PROVEN [S35].
+- **Against:** none of these pages shows results by message. Whether leading with exhaustion converts better than leading with identity or "hormones" is NOT PROVEN (searched: the three pages audited, the ad log, the store tools; none shows results by message).
 
-**So What → do this:** Treat "exhaustion first, perimenopause named, with a reason her tests looked normal" as the page nobody big has built. Do not copy Midi's single cause or Primal Queen's six-symptom spread. Expect to compete with "covered by insurance" and with a 365-day guarantee, so the offer needs its own risk reversal (Doc 4).
+**So What → do this:** Treat "exhaustion first, perimenopause named" as a page no large seller in this sample has built. That is a test to run, not a proven opening: whether it pays is NOT PROVEN. Do not copy Midi's single cause or Primal Queen's six-symptom spread. Expect to compete with "covered by insurance" and with a 365-day guarantee, so the offer needs its own risk reversal (Doc 4).
 
 ---
 
@@ -250,15 +327,15 @@ The most-advertised landing page in the ad log is Haima's product page, https://
 ### The one line
 
 - **What it is:** open. BLOCKED: product not chosen (owner's instruction).
-- **The ONE problem it must solve:** being tired all day, every day, in perimenopause, with tests that come back "normal" and no one tying it together [S10].
-- **Who for:** US women about 38–52 who still have periods [S10].
-- **What the evidence says a product must do:** speak to tiredness first, not as one item in a list of six; make sense next to hormone therapy; and not claim that perimenopause is the proven cause (the best US cohort did not find that; see "against" below).
+- **The ONE problem it must solve:** being tired all day, every day, in perimenopause, with tests that come back "normal" and no one tying it together (the lead's working line; the "normal tests" part rests on a small count, shown below).
+- **Who for:** US women about 38–52 who still have periods (the lead's working line; ages checked against the bank below).
+- **What the evidence says a product must do:** speak to tiredness first, not as one item in a list of six; make sense next to hormone therapy; and not claim that hormones alone are the proven cause. In the best US cohort her tiredness travels with perimenopause mostly through hot flashes, broken sleep, low mood and stress (see "against" below).
 
 ### What the one line rests on
 
-- **Tiredness is the most-tagged pain in the bank:** exhausted_all_day is in 378 discussion rows and 231 review rows. Next are brain fog (143 discussion / 155 review), night sweats and hot flashes (68 / 211), rage or mood (49 / 178) and insomnia or 3 AM waking (111 / 37) [S9] DATA. **Read this with care:** the discussion bank was built by searching for tiredness words, so tiredness ranking first is partly how the bank was made [S13]. It shows the problem is talked about a lot. It does not show tiredness is the number one perimenopause symptom.
-- **"My tests are normal":** bloodwork_normal is in 47 discussion rows and 3 review rows; dismissed_by_doctor is in 51 and 4 [S9] DATA. Of 108 trigger moments, the largest group (36) is a doctor visit or test result that sends her away with nothing [S13] DATA.
-- **Her age:** of the 170 discussion rows that state an age, 155 are 38–54 (38–39: 10 · 40–44: 55 · 45–49: 61 · 50–54: 29). Under 38: 7. 55 and over: 8 [S13] DATA.
+- **Tiredness is the most-tagged pain in the bank:** exhausted_all_day is in 378 discussion rows and 231 review rows. Next are brain fog (143 discussion / 155 review), night sweats and hot flashes (68 / 211), rage or mood (49 / 178) and insomnia or 3 AM waking (111 / 37) [S9] DATA. **Read this with care:** the discussion bank was built by searching for tiredness words, so tiredness ranking first is partly how the bank was made [S9]. It shows the problem is talked about a lot. It does not show tiredness is the number one perimenopause symptom.
+- **"My tests are normal" (a smaller base than the draft said):** bloodwork_normal is in 47 discussion rows and 3 review rows; only 12 of the 47 are from women who state or imply perimenopause. dismissed_by_doctor is in 51 and 4 [S9] DATA. Of 108 trigger moments, 36 are "sent away by a doctor" (a hand grouping, INFERENCE). Inside that group, "normal tests" specifically is about 10 of 108; about 12 are "too young / in your head / just age". Against: 9 trigger rows say a test **found** something [S9] DATA.
+- **Her age:** of the 170 discussion rows that state an age, 155 are 38–54 (38–39: 10 · 40–44: 55 · 45–49: 61 · 50–54: 29). Under 38: 7. 55 and over: 8. Median stated age: 47 [S9] DATA.
 - **In her words:**
   - "Is anyone else feeling abnormally exhausted? . All my blood tests come back normal, I’m on HRT and levels are normal now, I eat healthy, take supplements, try to get at least 7 hours of sleep, strength train 5 times a week and cardio/ 10k steps every day. I never have energy, even after working out. I’m at a loss and struggling to get through each day." — P2C-0142 [S42] VERBATIM
   - "I'm 48, in perimenopause & self diagnosed autistic and/or adhd. I can't afford to get officially diagnosed at the moment. I have a 7 year old who's autistic & possibly adhd. Over the last 5 years or so I find myself exhausted daily. I've had my bloods checked & all came back normal. I'm just looking for tips on how to deal with the exhaustion. Thanks" — P2C-0030 [S43] VERBATIM
@@ -268,40 +345,51 @@ The most-advertised landing page in the ad log is Haima's product page, https://
 
 **For "need":**
 
-- **It reaches her job.** cant_function_at_work is in 47 discussion rows and 7 review rows [S9] DATA. "What is everyone taking for the fatigue all day tiredness?  It doesn’t matter how much sleep I get. I’m still a zombie in the morning and thru out the day. It’s now starting to affect my job." — P2C-0072 [S45] VERBATIM. "Does anyone else feel like they barely make it through the work week, then do absolutely nothing on the weekends?  I feel like I just want to lay in bed all the time.  No energy,  no ambition,  no will power, no nothing." — P2C-0096 [S46] VERBATIM; that post shows 214 comments and 706 reactions [S13] DATA.
+- **It reaches her job.** cant_function_at_work is in 47 discussion rows and 7 review rows [S9] DATA. "What is everyone taking for the fatigue all day tiredness?  It doesn’t matter how much sleep I get. I’m still a zombie in the morning and thru out the day. It’s now starting to affect my job." — P2C-0072 [S45] VERBATIM. "Does anyone else feel like they barely make it through the work week, then do absolutely nothing on the weekends?  I feel like I just want to lay in bed all the time.  No energy,  no ambition,  no will power, no nothing." — P2C-0096 [S46] VERBATIM; that post showed 214 comments and 706 reactions when it was captured [S46] DATA.
 - **She has already tried to fix it.** 238 of 567 discussion rows name a fix that did not work for her tiredness. The full list is in §8 [S9] DATA.
 - **She already pays.** See the price ladder in Pre-0. US women with symptoms report spending "over $13 billion annually on treating their menopause symptoms" (survey of 1,510 women, self-reported) [S33] VERBATIM.
-- **The crowd shows up.** The most-engaged post on the exact problem, "This fatigue on perimenopause is so hard. Does anyone else struggle", shows 441 comments and 703 reactions [S13] DATA.
+- **The crowd shows up.** The most-engaged post on the exact problem, "This fatigue on perimenopause is so hard. Does anyone else struggle", showed 441 comments and 703 reactions when it was captured [S92] DATA. **unverified:** the fact-check could not re-open the post without logging in.
 - **Work outcomes in a clinic sample:** "597 women (13.4%) reported at least one adverse work outcome due to menopause symptoms". That is all menopause symptoms, not tiredness alone; women aged 45–60, mean age 53.9, 93.0% White, 16.1% response rate [S47] VERBATIM.
 
 **Against "need", reported as fully:**
 
-- **The best US cohort did not tie low energy to the stage.** SWAN, 3,302 US women: "Menopause status was unrelated to bodily pain, vitality, role-emotional, or social functioning." [S48] VERBATIM
+- **In the best US cohort, her tiredness travels with perimenopause mostly through hot flashes, broken sleep, low mood and stress.** SWAN, 3,302 US women aged 42–52. Before adjusting for those symptoms, low vitality was more likely in early perimenopause (odds ratio 1.31) and late perimenopause (1.59) than before it [S1] VERBATIM (full paper). After adjusting: "Menopause status was unrelated to bodily pain, vitality, role-emotional, or social functioning." [S48] VERBATIM. So the stage is linked to tiredness, and the link runs through the symptoms that come with it. This does **not** say perimenopause does not cause tiredness.
 - **Younger women report more tiredness, not less.** Very tired or exhausted most days: women 18–44 20.3%, women 45–64 15.3% [S49] VERBATIM (lower confidence (method)).
-- **Unrested mornings are almost as common before perimenopause** (47.0%) as in it (49.9%) [S50] VERBATIM (lower confidence (method)).
+- **Unrested mornings, by stage (unverified).** The draft said 47.0% before perimenopause and 49.9% in it, from a CDC data brief [S50] (lower confidence (method)). The fact-check could not re-open the CDC page (HTTP 403). The PubMed record of the brief confirms only 47.0% for premenopausal against 55.1% for postmenopausal women. And the brief counts a woman as "perimenopausal" only once her periods have stopped for up to a year, which is not the woman this doc is about. **unverified; do not use the 49.9%.**
 - **Fatigue was as common before cycle changes (50%) as in the transition (55%)** in the Women Living Better survey (self-selected) [S51] VERBATIM.
 - **The wish "give me my energy back" is mostly voiced in brand-hosted reviews:** energy_back is tagged in 8 discussion rows and 597 review rows [S9] DATA. In discussion she describes the problem; she seldom states the wish.
 - **Some do nothing.** The ladder starts at $0, and 21% say they put off treatment because of money [S30] VERBATIM.
 
-**Read:** for the woman whose work or home life is slipping, this is a need. What is **not** shown is that perimenopause is the cause. The copy can say she is in perimenopause and exhausted. It should not say perimenopause is why.
+**Read:** for the woman whose work or home life is slipping, this is a need. What is **not** shown is that hormones alone are the cause. The copy can say she is in perimenopause and exhausted. It should not say hormones are the one reason, and it should never say perimenopause has nothing to do with it.
 
 ### Mass desire test (Schwartz) — scores with evidence
 
 | Test | Score | Evidence for | Evidence against |
 |---|---|---|---|
-| **Urgency** (how badly she wants it fixed now) | **4 of 5** | Work is at risk: 47 discussion rows [S9]. "How do one manage to keep a job if you always feel EXHAUSTED?" — P2C-0012 [S52] VERBATIM (excerpt). "i feel like i could die" — P2C-0250 [S53] VERBATIM (excerpt; full quote in §8). 441 comments on one post about this exact problem [S13]. | It is a daily grind, not an emergency with a deadline. Her searches are questions about cause ("does perimenopause cause fatigue" +80%), not buying searches [S54] DATA. 21% put off treatment over cost [S30]. Not a 5. |
-| **Staying power** (does it nag, or fade?) | **5 of 5** | It lasts years in her words: "This has been going on for almost ten years now." — P2C-0003 [S55]; "Over the last 5 years or so I find myself exhausted daily." — P2C-0030 [S43]; "It's been like that for years." — P2C-0102 [S56]. All VERBATIM (excerpts). The transition itself lasted a median 4.37–8.57 years in SWAN, by onset quartile [S57] DATA. HRT is named as a fix that did not solve the tiredness in 89 discussion rows [S9] DATA. | Hormone therapy use is rising fast (+141% in three years) [S34]; for some women it may end the problem. How many is NOT PROVEN. |
-| **Scope** (how many feel it) | **3 of 5** | About 2–4 million US women (range 1.2–4.3 million): 8–16 million in perimenopause × 24.2–26.6% tired or worn out "a good bit of the time" or more in SWAN [S58][S59] INFERENCE (the multiplication; SWAN mixes pre- and perimenopausal women). 43,251,368 US women are 35–54 [S60] DATA. Self-selected surveys run much higher (52%; 83–95%) and are not the market size [S51][S61]. | No survey counts "perimenopausal and fatigued"; the base is a society estimate, not a census [S58]. "perimenopause fatigue" is about 1% of searches for "perimenopause" on the same chart [S54] DATA. On Amazon page 1 for "perimenopause fatigue", the only 2 titles with a tiredness word are books [S31] DATA. |
+| **Urgency** (how badly she wants it fixed now) | **4 of 5** | Work is at risk: 47 discussion rows [S9]. "How do one manage to keep a job if you always feel EXHAUSTED?" — P2C-0012 [S52] VERBATIM (excerpt). "i feel like i could die" — P2C-0250 [S53] VERBATIM (excerpt; full quote in §8). 441 comments on one post about this exact problem (unverified: login needed to re-read) [S92]. | It is a daily grind, not an emergency with a deadline. Her searches are questions about cause ("does perimenopause cause fatigue" +80%), not buying searches [S54] DATA. 21% put off treatment over cost [S30]. Not a 5. |
+| **Staying power** (does it nag, or fade?) | **5 of 5** | It lasts years in her words: "This has been going on for almost ten years now." — P2C-0003 [S55]; "Over the last 5 years or so I find myself exhausted daily." — P2C-0030 [S43]; "It's been like that for years." — P2C-0102 [S56]. All VERBATIM (excerpts). The transition itself lasted a median 4.37–8.57 years in SWAN, by onset quartile [S57] DATA. HRT is named as a fix that did not solve the tiredness in 89 discussion rows [S9] DATA. | Prescriptions dispensed for menopause hormone therapy rose 141% in three years (women 40–74; prescriptions, not women) [S34]. For some women it may end the problem: one small US pilot in 38 perimenopausal women found low-dose estradiol lowered a fatigue score against placebo (P = 0.026) [S103] VERBATIM (abstract). How many women that covers is NOT PROVEN. |
+| **Scope** (how many feel it) | **3 of 5** | **About 1.9–4.3 million US women, an estimate.** About 2 million US women begin the transition each year and stay in it for 4–8 years (The Menopause Society; given as "It is estimated", no reference) [S58] VERBATIM. That makes 8–16 million in perimenopause (our multiplication, not a published count). × SWAN: "feeling tired" 26.6% and "worn out" 24.2% a good bit of the time or more (N = 2,329) [S59] VERBATIM (full paper). INFERENCE for the result. 43,251,368 US women are 35–54 [S60] DATA. Self-selected surveys run higher (52% [S51]; 83–95% in an app survey, not re-opened at the fact-check: unverified [S61]) and are not the market size. | No survey counts "perimenopausal and fatigued". 8–16 million would be 25–51% of all US women aged 40–54, so the base may be high. The SWAN women were pre- or early-perimenopausal and still menstruating, enrolled about 1996–97, not a national sample, with no comparison group; the two figures are two overlapping questions, not a low and a high [S59]. "perimenopause fatigue" is about 1% of searches for "perimenopause" on the same chart [S54] DATA. On Amazon page 1 for "perimenopause fatigue", the only 2 titles with a tiredness word are books [S31] DATA. |
 
 **Low scores?** Scope is the weak one. This is a mid-sized market, not a mass one. Urgency and staying power are strong.
 
 ### Pressure test of the market we were handed
 
-- **For:** 274 ads from 80 advertisers already pair tiredness with this buyer [S2] DATA. Haima reached an estimated USD 650,000–1,300,000 in November 2026 on a tiredness story, with 6,651 active ads on its main page, five months after its store was created [S41] DATA (tool estimate; November includes Black Friday). Primal Queen is estimated at USD 3.2–5.2 million a month [S41] DATA. The most-engaged post found is on the exact problem (441 comments) [S13].
-- **Against:** SWAN found vitality unrelated to menopause status [S48]. Searches have been cooling since mid-2026 (§0B). Hormone-therapy dispensing is up 141% [S34]. The share of perimenopausal women who are fatigued is NOT PROVEN as a count. And "opening on tiredness pays" is NOT PROVEN: the big sellers open on weight, sleep and skin [S6].
-- **Verdict:** real and paying, mid-sized, crowded among small sellers, and not led by any large seller [S10] INFERENCE.
+- **For:**
+  - In the sample, 274 ads from 80 advertisers already pair tiredness with this buyer [S2] DATA. That shows sellers spend around the problem. It does not show the spend pays.
+  - She talks about it a lot and has tried to fix it: exhausted_all_day is in 378 discussion rows, and 238 of 567 name a fix that failed [S9] DATA.
+  - She already pays for fixes: the price ladder in Pre-0, and a menopause category of about USD 5.5–6.4 billion (§0B).
+  - The most-engaged post captured is on the exact problem (441 comments; unverified, login needed to re-read) [S92].
+- **Against:**
+  - **"Opening on tiredness pays" is NOT PROVEN.** In the 30 top ads of the three biggest stores checked (Haima, Primal Queen, SPNutrition), a tiredness word is in the first line of 1 (SPNutrition) [S102] DATA. The big sellers open on weight, sleep, mood and skin [S6] DATA.
+  - **The big revenue estimates are not tiredness money.** Primal Queen's estimated USD 3.2–5.2 million a month is the whole brand (organ capsules, creatine bites, joints, colostrum), with 48.79% of visits from the US; its perimenopause ads began on 15 Nov 2026 and lead on weight [S41][S4] DATA. SPNutrition's estimated USD 9.0–15.5 million is a sleep-led magnesium gummy that names neither perimenopause nor menopause on its page [S41][S14] DATA.
+  - **Haima proves nothing either way.** Meta showed 3,916 active US ads (6,459 worldwide) on 27 Dec 2026, not 6,651 [S12] DATA. Its ads do not open on tiredness (§1.2). Its revenue estimate (USD 650,000–1,300,000 in November) does not fit its traffic estimate (102,848 visits at a $39.90 product would need about 6–32% of all visits to buy): **unverified, inconsistent tool estimate** [S41] DATA.
+  - In SWAN her tiredness travels with perimenopause mostly through hot flashes, broken sleep, low mood and stress, not through the stage alone [S1][S48].
+  - Searches have been cooling since mid-2026 (§0B).
+  - Hormone-therapy prescriptions are up 141% (women 40–74; context only) [S34].
+  - The share of perimenopausal women who are fatigued is NOT PROVEN as a count.
+- **Verdict:** a real, much-discussed problem that sellers already spend around; mid-sized; crowded among small sellers; no large seller in the sample leads on it. Whether it pays to open on it is NOT PROVEN. INFERENCE.
 
-**So What → do this:** Keep the one line as written, with the product left open. Sell to the tiredness itself and the "normal tests" moment. Never state that perimenopause causes the tiredness. Plan for a mid-sized market: about 2–4 million women, not tens of millions.
+**So What → do this:** Keep the one line as a working line, with the product left open. Sell to the tiredness itself. Use the "sent away by a doctor" moment with care: "normal tests" specifically is about 10 of 108 trigger moments. Never say hormones alone cause the tiredness, and never say perimenopause does not. Plan for a mid-sized market: about 1.9–4.3 million women (an estimate), not tens of millions. Treat "tiredness first" as the thing the first test must prove.
 
 ---
 
@@ -311,13 +399,13 @@ All figures US, read 27 Dec 2026, unless marked.
 
 ### Search trend (Google Trends, 5 years, US)
 
-Read with a headless browser: 9 charts, no fallback needed. Trends is an **index** (0–100 inside one chart), not a count. Yearly figure = mean of the weekly index [S54] DATA.
+Read with a headless browser: 9 charts, no fallback needed. Trends is an **index** (0–100 inside one chart), not a count. Yearly figure = mean of the weekly index [S54] DATA. **Check status:** the fact-check's own request to Google Trends was refused (HTTP 429), so the charts are **unverified live**; every figure below was re-computed from the saved Google responses and reproduces exactly.
 
 **The problem in her words:**
 
 | Term | Yearly index 2022 → 2026 | 2026 vs 2025 | Read |
 |---|---|---|---|
-| perimenopause fatigue | 7.5 · 17.1 · 25.0 · 40.0 · 51.2 | +28% | The live phrase. About 7× its 2022 level |
+| perimenopause fatigue | 7.5 · 17.1 · 25.0 · 40.0 · 51.2 | +28% | The live phrase. About 7× its 2022 level, but from a near-zero base: it is zero in 43 of 262 weeks |
 | perimenopause brain fog | – · – · 4.2 · 21.9 · 35.0 | +60% | Newer, rising faster |
 | perimenopause tired | – · – · – · 13.7 · 20.6 | +50% | Small |
 | perimenopause exhaustion | 0 · 0.2 · 0.8 · 1.8 · 1.2 | – | Near zero: 248 of 262 weeks at zero |
@@ -351,7 +439,7 @@ Rising brand searches under "perimenopause supplements": happy mammoth, primal q
 - perimenopause (head term): Oct −1% · Nov −7% · Dec −6%
 - tired all the time (any adult): Oct +35% · Dec +38%
 
-A second source agrees on direction, but it is **worldwide, not country-filtered**: Exploding Topics shows "Perimenopause" at 823,000 monthly volume, 3 months −25%, 12 months −12%; for "perimenopause fatigue" it returned "No topic found." [S62] DATA. Why searches fell is NOT PROVEN (seasonal low, a partial last week, attention moving to prescriptions and AI answers replacing search are all untested) [S63].
+A second source agrees on direction, but it is **worldwide, not country-filtered**: Exploding Topics shows "Perimenopause" at 823,000 monthly volume, 3 months −25%, 12 months −12%; for "perimenopause fatigue" it returned "No topic found." [S62] DATA. Why searches fell is NOT PROVEN (seasonal low, a partial last week, attention moving to prescriptions and AI answers replacing search are all untested).
 
 **Peak months** [S54] DATA:
 
@@ -379,54 +467,84 @@ A second source agrees on direction, but it is **worldwide, not country-filtered
 Top listings for "perimenopause fatigue", with review counts and badges [S31] DATA: Estroven Complete $19.97, 19,985 ratings, "20K+" bought, Best Seller · Amberen Menopause $24.97, 24,092 ratings, "3K+" · Estroven Stress Relief & Energy Boost $18.19, 6,184 ratings, "6K+" · Estroven Perimenopause & Pre-Menopause $18.99, 4,566 ratings, "3K+" · Health & Her Perimenopause $23.68, 3,477 ratings, "1K+" · Amberen Perimenopause $21.81, 1,333 ratings, "1K+" · OLLY Balanced Perimenopause $21.49, 499 ratings, "2K+" · Ritual Perimenopause Health $30.09, 68 ratings, "1K+", Overall Pick · THORNE Perimenopause Complete $52.00, 80 ratings, "1K+" · Stonehenge Menopause Support $57.95, 382 ratings, "800+" · Nature's Way Alive! Perimenopause $14.60, 26 ratings, "400+" · Needed Perimenopause $47.99 / $37.99, 35 ratings.
 
 - **Tired women buy in the generic aisles in far larger numbers:** page-1 floor volume for "perimenopause fatigue" (74,100) is 5.6× smaller than "iron supplement for women" (418,300) and 14× smaller than "magnesium glycinate" (1,034,000). Those pages are not perimenopause-only buyers [S31] INFERENCE.
-- Amazon's badges are rounded figures for the listing, not for perimenopausal buyers. Sales beyond page 1 are NOT PROVEN [S63].
+- Amazon's badges are rounded figures for the listing, not for perimenopausal buyers. Sales beyond page 1 are NOT PROVEN (searched: page 1 of eight queries only) [S31].
 
 **Walmart.com** [S32] DATA: "perimenopause fatigue" returns 91 items; 12 of 40 slots are sponsored; 0 titles use a tiredness word; median price $21.99. Top item: Estroven Complete $19.97, 4,817 reviews. Walmart shows no monthly-bought badge.
 
-**TikTok Shop US** (tool estimates; the 30 days include Black Friday and Cyber Monday) [S64] DATA: "perimenopause" returns 5 products and no energy or fatigue supplement. The money sits under other words: HerAuré 20-in-1 Magnesium Complex (found under "brain fog") $159.18k and 4,151 units in 30 days; iTREE Hormone Balance tea $71.63k and 2,887 units. Only five searches were run, and the per-product "metrics" and "history" slices the playbook names were not pulled, so this is a sample.
+**TikTok Shop US** (tool estimates; the 30 days include Black Friday and Cyber Monday) [S64] DATA. Title searches, run in two passes:
+
+- **"perimenopause":** 5 products, none an energy or fatigue supplement: a vaginal moisturiser (NeuEve Silver, $84.50, $9.67K in 30 days, 92 sold), three armpit-odour masks and a humour handbook.
+- **"menopause":** 10 products. The largest: UPSA FEM Urovital bladder support $57.06 ($71.01K in 30 days, 1,167 sold) · Kellie's Menopause Bundle $139.95 ($33.54K, 233 sold) · Gynable Uro Collagen $75.37 ($27.09K) · Advanced Progesto-Life cream $34.95 ($23.34K) · DIAGNOX FSH test kit $12.95 ($13.80K).
+- **"perimenopause energy" and "menopause fatigue":** 0 products. "fatigue": 4, all off-topic.
+- **No TikTok Shop product title pairs energy, fatigue, tired or exhaust with perimenopause or menopause.**
+- The money sits under other words: HerAuré 20-in-1 Magnesium Complex (found under "brain fog") $159.18k and 4,151 units in 30 days; iTREE Hormone Balance tea $71.63k and 2,887 units.
+- **History of the three closest products** (7 / 30 / 90 / 180 days): Kellie's Menopause Bundle $2,239 · $33,536 · $128,921 · $294,477; lifetime $372,407 and 2,661 sold; 7 creators; top video 210,400 views; 90-day trend −26.4%. Advanced Progesto-Life cream $2,062 · $23,338 · $74,003 · $162,835; lifetime $1,767,422 and 50,570 sold; 14 creators, 18 videos. Zenzsual "Bye Bye Menopause" $203 · $1,081 · $2,894 · $5,168; lifetime $23,166; 0 creators.
+- **Limit:** title search only. A tiredness product that does not use these words in its title would be missed. No product matched the problem by title, so the three history pulls are the nearest substitutes.
+
+**Etsy** (public search page, first page only, three terms; read through Firecrawl because no Etsy tool exists here) [S35] DATA:
+
+| Search term | Listings on page 1 (paid) | Median price |
+|---|---|---|
+| perimenopause fatigue | 51 (22) | $19.78 |
+| perimenopause energy | 47 (19) | $22.49 |
+| perimenopause tired | 56 (21) | $22.69 |
+
+- Across the 154 first-page listings, 9 titles carry a tiredness or energy word: 7 are humour merchandise (a poster, shirts, mugs, a hat), 1 is a remedy (a fatigue patch, $16.04, 5 sales) and 1 is an "energy flow" bracelet ($21.78).
+- For "perimenopause fatigue": apparel 25 · gifts 14 · remedies 10 · other 2; prices $6.87–$160.
+- Best seller that names it: "Perimenopause Fatigue Poster… Battery Low Print", $10.69 (5.0 from 51 reviews, 354 sales). The remedy that ranks: Moonflow Balance tincture, $22 (5.0 from 32 reviews, 147 sales).
+- 62 of 154 are paid placements, so Etsy sellers do pay to be found on these words. They sell gifts and apparel.
+- **Read:** on Etsy her tiredness is a joke on a T-shirt, not a product claim. INFERENCE.
+- **Limits:** first page only, one day, Etsy personalises results, the category split is an approximate sort of titles, and review counts are known for 3 listings only.
 
 ### Ad demand
 
 **How many advertisers are running this problem now** [S6][S2] DATA:
 
 - In the sample: **274 ads from 80 advertisers** pair a tiredness word with perimenopause, menopause or a midlife woman. Perimenopause is stated in 185 ads / 63 advertisers. All ran in the US; 96 ran in the US only. The whole sample is 616 readable ads from 122 advertisers [S5].
-- Tool totals (loose word matches, so ceilings; they include duplicates): "perimenopause" 18,172 ads in WinningHunter and 19,534 active in the Meta Ad Library. With "exhausted" 5,396 / 4,223 · with "tired" 9,467 / 2,718 · with "fatigue" 4,993 / 3,777 · with "energy" 7,584 / 7,929 · with "brain fog" 6,085 / 5,144. Exact phrase "perimenopause fatigue": 15 ads.
+- Tool totals (loose word matches, so ceilings; they include duplicates): "perimenopause" 18,172 ads in WinningHunter (not re-pulled at the fact-check) and 19,534 active in the Meta Ad Library at collection; 18,987 on the fact-check's pull later the same day (the count moves daily) [S12]. With "exhausted" 5,396 / 4,223 · with "tired" 9,467 / 2,718 · with "fatigue" 4,993 / 3,777 · with "energy" 7,584 / 7,929 · with "brain fog" 6,085 / 5,144. Exact phrase "perimenopause fatigue": 15 ads.
 - Three hormone clinics run 941 active US ads between them (Winona 645, Midi 239, Alloy 57) [S65] DATA.
 
 **Queries used** [S5]: exact phrases "tired all the time", "afternoon crash", "labs normal", "waking up at 3am", "brain fog at work", "hormone replacement therapy", "hormone therapy", "menopause fatigue", "perimenopause fatigue"; all-words searches "perimenopause" with exhausted / tired / fatigue / energy / brain fog / bloodwork / labs / afternoon / meetings / career / ferritin, plus "bloodwork normal exhausted", "afternoon crash women hormones", "brain fog women 40s", "3am awake exhausted hormones", "exhausted mom 40s", "exhausted hormones women"; and the word "perimenopause" from the earlier pass.
 
-**Limit:** each search returned the top 20–50 ads of a result set in the thousands. The playbook's "page until no new advertisers appear, max 5 pages per keyword" was not done, so 80 advertisers is a floor, not a count of the market [S5].
+**Limit:** each search returned the top 20–50 ads of a result set in the thousands. The playbook's "page until no new advertisers appear, max 5 pages per keyword" was not done, so 80 advertisers is a floor, not a count of the market [S5]. Paging and removing duplicates across pages is still NOT PROVEN after the gap pass (searched: one page per query; the gap pass ran the duplicate-creative search below instead).
+
+**Duplicate-creative search (ads with 2 or more copies, US)** [S102] DATA. This is the playbook's "which creatives are being copied" check, run on three tiredness searches:
+
+- Matching ads: "perimenopause fatigue" 592 · "perimenopause exhausted" 618 · "perimenopause tired" 1,379. "perimenopause energy" timed out.
+- Haima and its persona page "Dr. Ellen Hart" hold 19, 16 and 13 of the top 20 in the three searches.
+- Most copied: Haima, 854 duplicates, 36 days, "My husband found me crying in the car at 9:47 PM in a Target parking lot." VERBATIM. Next: Luminshop 20 · Dr. Ellen Hart 18 (94 days, "I told hundreds of women over 40 they were 'fine.'…") · Latisha Davis 16.
+- **Limit:** this view rewards operators who clone creatives. Copies are not spend, and not proof of profit.
 
 **How long the longest have run** [S6] DATA:
 
 - Any ad that states perimenopause and uses a tiredness word anywhere: The 'Pause Life, 460 days (it lists "chronic fatigue" among misdiagnoses; not a tiredness pitch); Megelin, 399 days; Nourial's page "Dr. Sarah Mitchell", 397 days (mood-led); Modern Health Insider, 386 days (hair-led).
-- **Opening on her tiredness and stating perimenopause:** Loose Leaf Tea Market, started 2026-03-19, **263 days** — "Exhausted. Weight changing. Brain fog. Not sleeping. My mom went through all of it during perimenopause. She made this tea to fix it." (https://www.facebook.com/ads/library/?id=1275826411180389) VERBATIM; WelleCo, started 2026-06-04, 198 days. None was found running longer than 263 days.
+- **Opening on her tiredness and stating perimenopause:** Loose Leaf Tea Market, **ran 19 Mar to at least 7 Dec 2026** (the tool's first and last sighting) — "Exhausted. Weight changing. Brain fog. Not sleeping. My mom went through all of it during perimenopause. She made this tea to fix it." (https://www.facebook.com/ads/library/?id=1275826411180389) VERBATIM. On 27 Dec Meta showed the same link titles under new ad ids that started 8–12 Dec, so the old ad was probably relaunched and is not running now; the page had 362 active US ads [S12] DATA. WelleCo, started 2026-06-04, 198 days (an Australian seller). No tiredness-first, perimenopause-stated ad was found with a longer first-to-last sighting. A long run is not proof of profit.
 - Google: the long-running menopause ads name other pains (O Positiv MENO, first shown 2022-05-05, 1,674 days: "…MENO Support For Hot Flash & Mood Swings") [S66] VERBATIM. TikTok: 5 "perimenopause" ads in the tool, none on tiredness; coverage is thin.
 
 ### Is there money here? (market and money signals)
 
-- **Market reports:** "USD 6.15 billion in 2025 to USD 6.41 billion in 2026 and reach USD 8.03 billion by 2031, growing at a CAGR of 4.61%"; "dietary supplements & OTC support products led with 84.87% share in 2025" [S67] VERBATIM. Spherical Insights: "USD 5545.6 Million in 2024" [S68] VERBATIM. Grand View Research: $5.56B in 2024 [S69] SNIPPET. **No report sizes perimenopause apart from menopause, and none sizes fatigue as a segment** [S63].
-- **Prescription side:** "Monthly dispensing of menopause hormone therapy (MHT) to female patients aged 40 to 74 years in the United States grew from 2.0 million to 4.9 million between July 2023 and June 2026, a 141% increase" [S34] VERBATIM (trade-press report of a JAMA research letter). The FDA announcement of 10 Nov 2025 is titled "HHS Advances Women's Health, Removes Misleading FDA Warnings on Hormone Replacement Therapy" [S70] VERBATIM.
+- **Market reports:** "USD 6.15 billion in 2025 to USD 6.41 billion in 2026 and reach USD 8.03 billion by 2031, growing at a CAGR of 4.61%"; "dietary supplements & OTC support products led with 84.87% share in 2025" [S67] VERBATIM. Spherical Insights: "USD 5545.6 Million in 2024" [S68] VERBATIM. Grand View Research: $5.56B in 2024 [S69] SNIPPET. The Spherical Insights and Grand View figures were not re-opened at the fact-check. **No report found sizes perimenopause apart from menopause, and none sizes fatigue as a segment** (searched: the three report pages named here).
+- **Prescription side:** "Monthly dispensing of menopause hormone therapy (MHT) to female patients aged 40 to 74 years in the United States grew from 2.0 million to 4.9 million between July 2023 and June 2026, a 141% increase" [S34] VERBATIM (trade-press report of a JAMA research letter; the letter's body was not read). These are prescriptions dispensed, not women (28 → 67 per 1,000 women aged 40–74), for any menopause reason; a third of the rise (+33%) came after the November 2025 warning change. It is context. It is not proof of demand for a non-prescription fix for tiredness. The FDA announcement of 10 Nov 2025 is titled "HHS Advances Women's Health, Removes Misleading FDA Warnings on Hormone Replacement Therapy" [S70] VERBATIM.
 - **Venture:** Midi "raised $100 million in a Series D financing round… The round values the company at over $1 billion" (3 Feb 2026) [S71] VERBATIM.
-- **Retail:** Bonafide is "now available in more than 1,800 Target stores across the U.S." [S72] VERBATIM. "54% of women aged 35–49 are actively seeking supplements to ease symptoms associated with menopause" (sample and method not stated) [S73] VERBATIM.
-- **Community:** "the subreddit r/perimenopause nearly quadrupled from Jan. 1 to June 30, 2025, compared to the same period in 2024" [S74] VERBATIM (news article citing a report).
+- **Retail:** Bonafide is "now available in more than 1,800 Target stores across the U.S." [S72] VERBATIM. "54% of women aged 35–49 are actively seeking supplements to ease symptoms associated with menopause" (sample and method not stated) [S73] VERBATIM. Neither retail line was re-opened at the fact-check.
+- **Community:** "the subreddit r/perimenopause nearly quadrupled from Jan. 1 to June 30, 2025, compared to the same period in 2024" [S74] VERBATIM (news article citing a report; not re-opened at the fact-check).
 
 ### Verdict
 
-- **Growing, stable or declining?** Growing on the five-year view ("perimenopause fatigue" is about 7× 2022 and +28% in 2026). **Declining year-on-year since autumn 2026**, with supplement searches down since July. Do not plan on 2025's growth rate continuing [S54] DATA.
+- **Growing, stable or declining?** Growing on the five-year view ("perimenopause fatigue" is about 7× 2022 and +28% in 2026, from a near-zero base: about 1% of searches for "perimenopause"). **Declining year-on-year since autumn 2026**, with supplement searches down since July. Do not plan on 2025's growth rate continuing [S54] DATA.
 - **Where the momentum is:** on the prescription and telehealth side. Supplement-seeking searches went flat, then fell [S54][S34].
 - **Peak months:** March to July (2026 peak in May; five-year index highest in July).
 - **Worst months:** November and December, for every term, growing or flat.
 - **Launch-timing call:** today, 27 Dec, is the seasonal floor. Prepare in January and February (the step up from December is reliable but modest). Be fully live for March to July. Do not judge a test on November–December numbers. Read the trend again in January before scaling.
-- **NOT PROVEN:** absolute US search volume; monthly sales by season; ad costs by month [S63].
+- **NOT PROVEN:** absolute US search volume; monthly sales by season; ad costs by month (searched: Google Trends, Exploding Topics, Amazon and Walmart page 1, TikTok Shop and Etsy title searches; none gives these).
 
-**So What → do this:** There is money here ($5.5–6.2B category, 80+ advertisers, 941 clinic ads), but the tiredness slice has no published size and its searches are cooling. Write to the phrase "perimenopause fatigue" and its question forms, not "exhaustion". Aim the launch at March–July and re-check the January trend first.
+**So What → do this:** There is money around this buyer (a $5.5–6.4B menopause category, 80 advertisers in our sample, 941 clinic ads), but the tiredness slice has no published size, its searches are a small and cooling share, and on TikTok Shop and Etsy nobody sells a fix for it by name. Write to the phrase "perimenopause fatigue" and its question forms, not "exhaustion". Aim the launch at March–July and re-check the January trend first.
 
 ---
 
 ## §1 · Competitor scan
 
-**Is real demand out there?** Yes. Winning ads and scaled stores exist: 274 ads from 80 advertisers on this exact pairing, sellers estimated in the millions of dollars a month, and three hormone clinics with 941 active US ads [S2][S6][S65] DATA. The rule for this section: learn what works, never copy it.
+**Is real demand out there?** Sellers are spending around this buyer: in the sample, 274 ads from 80 advertisers pair tiredness with her, several stores are estimated in the millions of dollars a month (tool estimates), and three hormone clinics run 941 active US ads [S2][S41][S65] DATA. What is **not** shown: that any of the large sellers earns that money by opening on tiredness. None of them does (§1.2, §1.5). The rule for this section: learn what works, never copy it.
 
 ### 1.1 · The long-list (every seller found)
 
@@ -434,23 +552,29 @@ Top listings for "perimenopause fatigue", with review counts and badges [S31] DA
 
 **How many:** 78 sellers in group A + 15 rows in group B + 40 sellers in group C = 133 rows, plus 34 names in group D. The playbook's aim was 10 or more.
 
-**Tools the playbook names that were not run as written** [S6]: `find_similar_shops` was not re-run (the earlier pass got 7 unrelated shops from it); `brief_competitor` and `get_store_top_ads` were replaced by pulls of each seller's ads by landing URL, sorted by longest running. Same data, different route.
+**Tools the playbook names: status after the gap pass** [S102] DATA. The draft said these were not run. They have now been run (27 Dec 2026):
+
+- **Similar-shops search**, run for 3 stores. Every row came back with a similarity score of 0, so read it as a loose list. primalqueen.com → 19 shops, 1 relevant (mymarrow.com, "Marrow by Primal Queen": 4,387 active ads, 12,274 visits in November). myhaima.com → 5 shops, 0 relevant. spnutrition-us.com → 5 copy storefronts of SPNutrition itself (see Indirect 1).
+- **Store top ads (Meta)**, run for Haima, Primal Queen and SPNutrition: 10 ads each. Results are in each seller's block and in "How the ads look". TikTok and Google top ads per store were not pulled: NOT PROVEN (searched: Meta only).
+- **Competitor brief**, run for the same 3 stores. It returned the same traffic and revenue estimates as the store-details pull. Its "opportunities" text is boilerplate and is not used.
+- **Duplicate-creative search**: run for three tiredness searches (results in §0B Ad demand). It was run by keyword, not per competitor by landing address.
+- **Paging until no new advertisers appear** (max 5 pages per keyword) and removing duplicates across pages: still not done. NOT PROVEN — searched one page per query.
 
 **Small differences:** the long-list's "oldest ad" for a seller can differ by a few days from the ad log (for example SPNutrition 287 days here, 294 in the log) because the two files were pulled at different moments. Each ad link opens the ad itself.
 
 **Group A — ads pair tiredness with perimenopause, menopause or a midlife woman (78 sellers)**
 
-Sorted by days running, longest first. Active ads = the tool's count for the seller's biggest ad page. Region: every ad here ran in the US; "US-only x of y" = how many sampled ads ran in the US alone.
+Sorted by days running, longest first. **Active ads = the tool's all-country count for the seller's biggest ad page. It is not Meta's US count** (where Meta's US count was checked, it is shown beside it). **Days = from the tool's first sighting to its last sighting, not to today.** Region: every ad here ran in the US; "US-only x of y" = how many sampled ads ran in the US alone.
 
 | Seller (site) | Active ads | Longest-running ad found | Region |
 |---|---|---|---|
-| The Pause Life by Dr. Mary Claire Haver (thepauselife.com) | 851 | 2024-02-14 · 1040 d · [ad](https://www.facebook.com/ads/library/?id=7562285540462854) | US; US-only 0 of 27 |
+| The Pause Life by Dr. Mary Claire Haver (thepauselife.com) | 851 | 2024-02-14 · 1040 d (tool sightings 2024-02-14 to 2026-12-20; unverified on Meta, which needs a login for single ads) · [ad](https://www.facebook.com/ads/library/?id=7562285540462854) | US; US-only 0 of 27 |
 | Nordic Wellness Secrets / Frøya Organics (froyaorganics.com) | 10293 | 2025-08-07 · 505 d · [ad](https://www.facebook.com/ads/library/?id=649682678175244) | US; US-only 0 of 2 |
 | Elavate (elavate.com) | 2574 | 2025-10-15 · 438 d · [ad](https://www.facebook.com/ads/library/?id=1921546572121612) | US; US-only 0 of 2 |
 | Megelin (megelin.com) | 1882 | 2025-10-29 · 399 d · [ad](https://www.facebook.com/ads/library/?id=2562786777438577) | US; US-only 0 of 1 |
 | GroundingWell / Greg Becker / Charlotte Miller (groundingwell.com) | 729 | 2025-11-22 · 398 d · [ad](https://www.facebook.com/ads/library/?id=1292839272889375) | US; US-only 0 of 26 |
 | Dr. Sarah Mitchell (nourial.com) | 0 | 2025-10-30 · 397 d · [ad](https://www.facebook.com/ads/library/?id=1337098244559836) | US; US-only 1 of 1 |
-| Primal Queen (primalqueen.com) | 5186 | 2025-11-03 · 392 d · [ad](https://www.facebook.com/ads/library/?id=622253347550107) | US; US-only 0 of 48 |
+| Primal Queen (primalqueen.com) | 5186 (tool). Meta: 4,790 active US ads on 27 Dec 2026 | 2025-11-03 · 392 d · [ad](https://www.facebook.com/ads/library/?id=622253347550107) | US; US-only 0 of 48 |
 | Modern Health Insider (trynutrivance.com) | 29 | 2025-12-04 · 386 d · [ad](https://www.facebook.com/ads/library/?id=1360508905872562) | US; US-only 10 of 10 |
 | O Positiv / MENO Vitamins / URO (opositiv.com) | 523 | 2025-12-20 · 352 d · [ad](https://www.facebook.com/ads/library/?id=4081465435399441) | US; US-only 22 of 22 |
 | Reset Digestion (restartyourdigestion.com) | 91 | 2026-01-26 · 334 d · [ad](https://www.facebook.com/ads/library/?id=854989600708565) | US; US-only 2 of 2 |
@@ -459,7 +583,7 @@ Sorted by days running, longest first. Active ads = the tool's count for the sel
 | Everly / Dr. Anastasia Chamberlen / Dr. Lisa Downing (shopeverly.shop) | 356 | 2026-02-10 · 295 d · [ad](https://www.facebook.com/ads/library/?id=831500859943549) | US; US-only 3 of 4 |
 | SPNutrition / Dr. May Garcia / Deborah Rustad (spnutrition-us.com) | 3378 | 2026-03-07 · 287 d · [ad](https://www.facebook.com/ads/library/?id=34303746032607028) | US; US-only 0 of 37 |
 | SlenderFlora (slenderflora.com) | 27 | 2026-02-26 · 279 d · [ad](https://www.facebook.com/ads/library/?id=919517860720438) | US; US-only 1 of 1 |
-| Loose Leaf Tea Market (looseleafteamarket.com) | 395 | 2026-03-19 · 263 d · [ad](https://www.facebook.com/ads/library/?id=1275826411180389) | US; US-only 0 of 2 |
+| Loose Leaf Tea Market (looseleafteamarket.com) | 395 (tool). Meta: 362 active US ads | ran 2026-03-19 to at least 2026-12-07 (263 d between sightings; relaunched under new ad ids 8–12 Dec) · [ad](https://www.facebook.com/ads/library/?id=1275826411180389) | US; US-only 0 of 2 |
 | Women's Health Blog (trynaturesroots.com) | 0 | 2026-04-04 · 256 d · [ad](https://www.facebook.com/ads/library/?id=1660559408416553) | US; US-only 1 of 1 |
 | Better Digestion Daily / Swollen Legs Relief (jevawell.com) | 66 | 2026-04-02 · 255 d · [ad](https://www.facebook.com/ads/library/?id=1312681457430982) | US; US-only 0 of 2 |
 | Happy Mammoth (happymammoth.com) | 437 | 2026-04-17 · 253 d · [ad](https://www.facebook.com/ads/library/?id=25723530817320400) | US; US-only 0 of 22 |
@@ -484,7 +608,7 @@ Sorted by days running, longest first. Active ads = the tool's count for the sel
 | Men's Skincare Tips (tryoros.com) | 231 | 2026-07-13 · 166 d · [ad](https://www.facebook.com/ads/library/?id=918491274384234) | US; US-only 2 of 5 |
 | Dr. Amanda Graham Trichologist / Glov Beauty / Beauty After 40 (glovbeauty.com) | 6442 | 2026-07-18 · 161 d · [ad](https://www.facebook.com/ads/library/?id=992143547150617) | US; US-only 0 of 9 |
 | Down To Ground (downtoground.co) | 665 | 2026-07-26 · 153 d · [ad](https://www.facebook.com/ads/library/?id=977305768228545) | US; US-only 0 of 1 |
-| Haima / Dr. Ellen Hart Perimenopause & Hormone Health (myhaima.com) | 6651 | 2026-07-28 · 151 d · [ad](https://www.facebook.com/ads/library/?id=1573757774395642) | US; US-only 35 of 40 |
+| Haima / Dr. Ellen Hart Perimenopause & Hormone Health (myhaima.com) | 6651 (tool, all countries). Meta: 3,916 active US ads, 6,459 worldwide, on 27 Dec 2026 | 2026-07-28 · 151 d · [ad](https://www.facebook.com/ads/library/?id=1573757774395642) | US; US-only 35 of 40 |
 | Caroline Moore / Blood Sugar Balance Community (metabolae.com) | 1100 | 2026-08-01 · 148 d · [ad](https://www.facebook.com/ads/library/?id=1650063023797241) | US; US-only 0 of 9 |
 | Dr. Amie Hornaman (betterlifedoctor.com) | 28 | 2026-07-23 · 144 d · [ad](https://www.facebook.com/ads/library/?id=1030952996521542) | US; US-only 1 of 1 |
 | Rachel Whitmore (sf-zero.com) | 118 | 2026-08-03 · 131 d · [ad](https://www.facebook.com/ads/library/?id=1288253249884131) | US; US-only 0 of 1 |
@@ -596,13 +720,13 @@ General tired adults, or big menopause brands that lead with other pains. Same c
 
 Nnabi · Cinabella · Soluma · Wildtype · Encha · Exoh Wellness · Hugh & Grace · Laura Posada · Lumity (UK) · Make Time Wellness · Numy · Nuropod · Metabiotics · Slender Flora · Snoozeband (UK) · Vahdam · Elavate (UK) · Vital Menopause Patches (walmart.com) · Good Monk (India) · Key For Her (IE) · She Bang Woman (AU) · The Patch Remedy (AU) · Thorne Perimenopause Complete (Google) · Blume SuperBelly (Google) · Her Vitality (Google) · Wellbel (Google) · Flo Health app (Google) · hellobonafide.com (282K visits Nov 2026, SimilarWeb; lower confidence (method)). NMN / NAD sellers that named perimenopause in the earlier pass: Happy Aging · Toniiq · CedarLabs · Wonderfeel · AgeMate · Youth & Earth. Several of these also appear in group A where this pass's searches caught them.
 
-**NOT PROVEN in the long-list** [S5]: revenue or visits for any seller not sized; any clinic's revenue, patient numbers or ad spend; Evernow, Hers, Reverse Health, any app or any book as an active advertiser to this buyer; a marketplace seller list (lane A could not load Amazon; the demand lane read Amazon page 1 separately, see §0B).
+**NOT PROVEN in the long-list** [S5]: revenue or visits for any seller not sized; any clinic's revenue, patient numbers or ad spend; Evernow, Hers, Reverse Health, any app or any book as an active advertiser to this buyer; a marketplace seller list (Amazon page 1, TikTok Shop and Etsy first pages are read in §0B; none gives a seller ranking for this problem).
 
 ### 1.2 · Three direct competitors
 
 **How they were picked.** The playbook says the three with the most proven spend (longest-running + most active ads). Read on raw numbers alone, that would pick sellers that do not sell energy to this buyer: Frøya Organics (10,293 active ads, 505 days; a skin product, 2 sampled ads), The 'Pause Life (1,040 days; 0 of its 20 longest-running ads are about tiredness) and SPNutrition (294 days; sleep-led, perimenopause stated in 0 of its 20 longest-running ads) [S5][S6] DATA. So the picks are the three with the most proven spend **among sellers whose ads sell energy to a woman in perimenopause**. The bigger off-problem sellers are the indirect picks in 1.3.
 
-"Leads with" in the ad tables below is the ad log's loose rule tag. The strict hand classification in §8 covers the earlier 209 ads only. Hooks are shown as the log recorded them (the tool cuts them at about 240 characters). Formats are the tool's labels (image, video, DCO = auto-assembled); the creatives were not viewed, so UGC / native / static / animation is NOT PROVEN [S2].
+"Leads with" in the ad tables below is the ad log's loose rule tag. The strict hand classification in §8 covers the earlier 209 ads only. Hooks are shown as the log recorded them (the tool cuts them at about 240 characters). Formats are the tool's labels (image, video, DCO = auto-assembled); In the draft the creatives had not been viewed. The gap pass has now looked at 102 of them: see "How the ads look" after the three direct competitors.
 
 #### Direct 1 — Haima (myhaima.com): a hematite bracelet
 
@@ -610,19 +734,20 @@ Nnabi · Cinabella · Soluma · Wildtype · Encha · Exoh Wellness · Hugh & Gra
 
 - **Monthly traffic:** 102,848 visits in November 2026 (3,079 in July · 14,213 in August · 1,583 in September · 24,508 in October). 92.12% US.
 - **How long in business:** Shopify store created 2026-06-27. Six months.
-- **Estimated revenue:** USD 650,000–1,300,000 for November (October: USD 150,000–285,000). November includes Black Friday.
-- **Active ads:** 6,651 on the page "Haima" [S4] DATA.
+- **Estimated revenue:** USD 650,000–1,300,000 for November (October: USD 150,000–285,000). November includes Black Friday. **unverified, inconsistent tool estimate:** 650,000–1,300,000 on 102,848 visits at a $39.90 product would mean roughly 6–32% of every visit buying. One of the two estimates is wrong, and nothing outside the tool confirms either. It is not used as proof of anything.
+- **Active ads:** Meta showed **3,916 active US ads** on the page "Haima" (6,459 worldwide) on 27 Dec 2026 [S12] DATA. The draft's 6,651 is the tool's all-country figure.
 - **Longest-running ad:** started 2026-07-28, 151 days (row 1 below).
-- **Most-duplicated ad:** the playbook's `min_duplicates` search was not run. Two substitutes: (a) one text, the Target-parking-lot diary, is the copy in 33 of the 40 sampled ads [S4] DATA; (b) the raw capture's duplicate field is highest (18) for ad id 1418196960242369, started 2026-09-23, which opens "I told hundreds of women over 40 they were "fine."" [S3] DATA.
-- **Other pages running ads to the same domain:** "Dr. Ellen Hart Perimenopause & Hormone Health" (235 active ads; 16 of the 40 sampled ads) [S4] DATA. Whether that person is real was not checked.
+- **Most-duplicated ad** [S102] DATA: in the duplicate-creative search, the Target-parking-lot diary on the "Haima" page has 854 duplicates (36 days), and "I told hundreds of women over 40 they were 'fine.'…" on the "Dr. Ellen Hart" page has 18 (94 days). In our sample the diary is the copy in 33 of the 40 Haima ads [S4] DATA.
+- **Other pages running ads to the same domain:** the store's top-ads pull lists 5 pages: Haima · "Dr. Ellen Hart Perimenopause & Hormone Health" · HAIMA Canada (178 ads, tool) · "Claire Donnelly Acupuncture Specialist" (0) · "Rebecca Caldwell" (0) [S102] DATA. The "Dr. Ellen Hart" page had **75 active US ads** on Meta on 27 Dec 2026 (the draft's 235 was the tool's figure) [S12] DATA; it runs 16 of the 40 sampled ads [S4] DATA. Whether that person is real was not checked.
+- **Its top 10 ads (store top-ads pull):** 8 image, 1 multi-version, 1 video; all 10 land on /products/haima-bracelet. 7 of 10 open on the Target parking lot diary, 3 on "I told hundreds of women over 40 they were 'fine.'" [S102] DATA.
 
 **Ads (40 sampled; all 40 state perimenopause; 35 of 40 ran in the US only)** [S4] DATA:
 
-- **Pain it leads with:** mood. The first pain named is mood, anxiety or rage in 30 of 40; tiredness in 6; weight in 3; hot flashes in 1. Tiredness is in all 40 texts but in the first 300 characters of only 1.
-- **Mechanism:** iron that "stopped flowing". Product page: "Your iron isn't low, it stopped flowing." [S19] VERBATIM. The ads also list the tests her doctor ran ("thyroid, ferritin, B12, vitamin D, the works") [S2] VERBATIM.
+- **Pain it leads with:** mood, inside an all-symptoms story. **It does not open on tiredness.** The first pain named is mood, anxiety or rage in 30 of 40; tiredness in 6; weight in 3; hot flashes in 1. A tiredness word is somewhere in all 40 texts, but a strict tiredness word is in the first 300 characters of 0 of 40 (1 of 40 if "crashed" counts).
+- **Mechanism:** one cause for everything: iron that "stopped flowing". Product page: "Your iron isn't low, it stopped flowing." [S19] VERBATIM. The "Dr. Ellen Hart" ads say it outright: "It was never five separate problems. It was one. The iron stopped flowing." [S10] VERBATIM. A video ad says: "That's why your blood work looks normal. Your iron isn't low, it's stuck." and "Keto, cardio, supplements, even HRT. None of them gets those parked trucks moving again." [S102] VERBATIM (tool transcript). The diary ads also list the tests her doctor ran ("thyroid, ferritin, B12, vitamin D, the works") (https://www.facebook.com/ads/library/?id=1573757774395642) VERBATIM.
 - **Avatar:** a woman of 46 in perimenopause, a wife and mother with a desk job. The log's buyer tag reads "perimenopause stated; age cue: I'm 46; mom; working woman" in 29 of 40.
 - **Creative format:** image 34, video 4, DCO 2. Long first-person copy.
-- **Hooks that repeat:** "My husband found me crying in the car at 9:47 PM in a Target parking lot." (33 of 40) and "I told hundreds of women over 40 they were "fine."" (7 of 40). Inside the diary: "2:14 PM — crashed so hard at my desk I put my head down for "one second" and woke up 40 minutes later. Third time this week." [S6] VERBATIM
+- **Hooks that repeat:** "My husband found me crying in the car at 9:47 PM in a Target parking lot." (33 of 40) and "I told hundreds of women over 40 they were "fine."" (7 of 40). Inside the diary: "2:14 PM — crashed so hard at my desk I put my head down for "one second" and woke up 40 minutes later. Third time this week." (same ad, id 1573757774395642) VERBATIM
 
 **Top 10 ads by days running** [S4]:
 
@@ -641,15 +766,19 @@ Nnabi · Cinabella · Soluma · Wildtype · Encha · Exoh Wellness · Hugh & Gra
 
 **Funnel:** 35 of 40 ads click to the product page; 5 go to a "7 reasons" listicle (for example "7 Reasons Women Over 40 Are Choosing One Bracelet Instead of Pills") [S4][S75]. The product page's one job: make her feel seen ("Your labs say "normal", but you don't feel normal.") and then sell a one-time, not-a-pill fix at an impulse price.
 
-**Offer** [S19][S18] VERBATIM unless marked:
+**Offer** [S19][S99] VERBATIM unless marked (product page → cart → checkout walked on 27 Dec 2026 without ordering):
 
-- **Price:** $39.90, compare-at $67.00. One-time.
-- **Guarantee:** "30-day money-back guarantee".
-- **Bonus:** none seen on the page.
-- **Bundle:** NOT PROVEN (the cart was not walked). The store runs a quantity-breaks app [S41] DATA.
-- **Upsell:** "Jojoba Ritual Oil" at 19.90 is listed as an upsell in the store data [S41] DATA. What is shown after purchase is NOT PROVEN.
-- **Urgency:** "Restocks aren't guaranteed".
-- **Weak or missing:** the product's own FAQ says "It doesn't add iron to your body and doesn't replace any treatment prescribed by your doctor." So the page's cause (iron) and the page's product (a bracelet) do not connect. No test, no way for her to check the claim. Six months old; Trustpilot 4.5 from 137 reviews [S41] DATA. It opens on mood, not tiredness.
+- **Price:** "ADD TO CART — $39.90", shown as "$39.90 $79.90" on the page; the product data carries a compare-at price of $67.00. One-time. No subscription.
+- **In the cart:** "Haima Hematite Bracelet | Your Natural Menopause Solution" × 1 = $39.90.
+- **Ad against cart:** the ads say "1+1 FREE TONIGHT". The cart shows one bracelet at $39.90 and no second line. How a second bracelet is delivered is NOT PROVEN.
+- **Guarantee, on the page:** "30-day money-back guarantee" · "If you're not satisfied, we offer a 30-day return guarantee."
+- **Guarantee, in the policy** [S99]: "The product must be unused, in its original packaging, and in the same condition in which you received it." · "Return shipping costs are the responsibility of the customer unless the product arrived defective". **The page promise is looser than the policy.**
+- **Shipping:** page "Order before 5PM → ships today." Policy "The estimated delivery time is 6 to 12 business days from order confirmation." Cost at checkout NOT PROVEN (the checkout page failed to load).
+- **Bonus / bundle:** no gift in the cart. Cross-sell on the page: "Christmas Gift Bundle $79.90 $338.50". A second product, Jojoba Ritual Oil, at $19.90 [S41] DATA.
+- **Upsell:** none seen before checkout. After purchase NOT PROVEN (a post-purchase offer app is installed; INFERENCE that one is shown).
+- **Urgency:** "HOLIDAY SEASON · STOCK IS LIMITED, NEXT RESTOCK IN JANUARY" · "Restocks aren't guaranteed".
+- **Proof on the page:** "1,246 reviews": 811 at 5 stars, 435 at 4 stars, 0 at 3, 2 or 1 (brand-hosted; a feed with no rating under 4 is filtered, INFERENCE).
+- **Weak or missing:** the product's own FAQ says "It doesn't add iron to your body and doesn't replace any treatment prescribed by your doctor." So the page's cause (iron) and the page's product (a bracelet) do not connect. No test, no way for her to check the claim. Refund only if unused. 6–12 business days against "ships today". Six months old; Trustpilot 4.5 from 137 reviews [S41] DATA. It opens on mood, not tiredness.
 
 #### Direct 2 — Primal Queen (primalqueen.com): beef organ capsules for women
 
@@ -657,15 +786,17 @@ Nnabi · Cinabella · Soluma · Wildtype · Encha · Exoh Wellness · Hugh & Gra
 
 - **Monthly traffic:** 849,823 visits in November 2026, down from 3,933,675 in January 2026. US share 48.79%. SimilarWeb shows 849.8K (lower confidence (method)) [S7].
 - **How long in business:** store created 2023-08-09. About 3 years 4 months.
-- **Estimated revenue:** USD 3.2–5.2 million a month. Average order about $55.95.
-- **Active ads:** 5,186 on the one page "Primal Queen" [S4] DATA.
-- **Longest-running ad:** 394 days (row 1 below). The log gives its start as 2025-11-07; the competitor file gives the oldest ad as 2025-11-03 [S6]. The tool counts days its own way, so the day counts and dates do not line up exactly.
-- **Most-duplicated ad:** not re-run this pass. The earlier pass recorded ad id 3546388268857563, 11 copies, started 2026-09-23, "Not all nutrients are absorbed the same." [S76] DATA (earlier pass, not re-checked). In this pass's log, one offer text is the copy in 22 of 48 sampled ads and one perimenopause text in 16 of 48 [S4] DATA.
-- **Other pages running ads to the same domain:** none found. All 48 sampled ads run from the brand page.
+- **Estimated revenue:** USD 3.2–5.2 million a month. Average order about $55.95. **This is the whole brand** (organ capsules, creatine bites, joints, colostrum), with under half of visits from the US. It is not perimenopause money and not tiredness money: its perimenopause ads began on 15 Nov 2026 and lead on weight.
+- **Active ads:** Meta showed **4,790 active US ads** on the page "Primal Queen" on 27 Dec 2026 [S12] DATA (the draft's 5,186 is the tool's figure).
+- **Longest-running ad:** 394 days (row 1 below). The log gives its start as 2025-11-07; the seller long-list gives the oldest ad as 2025-11-03 [S5]. The tool counts days from first sighting to last sighting, so the day counts and dates do not line up exactly. This doc uses the ad-log figure, 394.
+- **Most-duplicated ad:** the gap pass's duplicate-creative search was run by keyword, not for this store, so a per-store figure is NOT PROVEN. In the store's top-10 pull, 7 of 10 ads open "Not all nutrients are absorbed the same." [S102] DATA. The earlier pass recorded ad id 3546388268857563 with 11 copies, started 2026-09-23, same line [S76] DATA (earlier pass, not re-checked). In this pass's log, one offer text is the copy in 22 of 48 sampled ads and one perimenopause text in 16 of 48 [S4] DATA.
+- **Other pages running ads to the same domain:** the draft said none. The store's top-ads pull lists **25 pages** (tool counts): Primal Queen 5,186 · Nominal 402 · Well Well Wellness 225 · Nourished Women 175 · Vital Women 169 · Katia Zakarian 157 · Ancestral Living 127 · The Peri Years 121 · Hormonal Harmony 116 · and others [S102] DATA. All 48 ads in our own sample run from the brand page [S4] DATA.
+- **Its top 10 ads (store top-ads pull):** 8 video, 2 other. Landers: /pages/tiktok, /pages/beef-organs-libido, /pages/beef-organs-for-perimenopause, try.primalqueen.com. The one transcript pulled opens on libido, not tiredness [S102] DATA.
+- **A sister store:** mymarrow.com, "Marrow by Primal Queen" (4,387 active ads, 12,274 visits in November) [S102] DATA.
 
 **Ads (48 sampled; 16 state perimenopause, 32 name no stage; none ran in the US only)** [S4] DATA:
 
-- **Pain it leads with:** an offer first, then weight or belly. Tiredness is in the first 300 characters of 0 of 48. In the 20 longest-running, 20 of 20 are Black Friday offer ads [S6].
+- **Pain it leads with:** an offer first, then weight or belly. Tiredness is in the first 300 characters of 0 of 48. In the 20 longest-running, 20 of 20 are Black Friday offer ads [S6]. Its 16 perimenopause ads (since 15 Nov 2026) explain **weight** as several causes at once: "shifting hormones can change WHERE your body stores fat... At the same time, age-related muscle loss … Poor sleep can … leave you too exhausted to move" [S101] VERBATIM. That is the nearest thing in the sample to an "it isn't one thing" explanation, and it is about weight (§2).
 - **Mechanism:** missing nutrients. Page: "B vitamins, iron, copper, zinc, and CoQ10 are consumed more quickly during this time." [S38] VERBATIM
 - **Avatar:** women in general; since 2026-11-15, a perimenopause push (16 ads, one hook).
 - **Creative format:** image 37, video 11.
@@ -688,33 +819,33 @@ Nnabi · Cinabella · Soluma · Wildtype · Encha · Exoh Wellness · Hugh & Gra
 
 **Funnel:** long sales pages on the store, then straight to checkout (2 steps, no cart). Landing pages in the sample: /pages/tiktok 23 · /pages/beef-organs-for-perimenopause 14 · /pages/marrow 5 · /pages/glp1 4 · two others 1 each [S4] DATA. The page's one job: stack value on a first subscription order. The general page's headline is "For Low Energy, Hormonal Chaos, and Feeling Like a Stranger in Your Own Body" [S77] VERBATIM.
 
-**Offer** [S18] VERBATIM unless marked:
+**Offer** [S38][S39] VERBATIM unless marked:
 
-- **Price:** subscription only. Pre-selected: "3 Month Supply Delivered every 3 months $117 $78 SAVE 33%". Checkout: "First payment $78.00, then $117.00 every 90 days". Also "1 Month Supply Delivered monthly $39".
+- **Price:** subscription only; no one-time option is shown. Page wording at the fact-check: "3 Month AutoShip & Save — 2 Month Supply (2 bags) $117 $78 … Free 3rd Bag On First Order … Delivered every 3 months" and "1 Month AutoShip & Save … Delivered Monthly $39". The draft's capture read "3 Month Supply Delivered every 3 months $117 $78 SAVE 33%" (same prices, older wording). Checkout line "First payment $78.00, then $117.00 every 90 days": **unverified** (the fact-check did not walk the checkout).
 - **Guarantee:** "365-Day Money Back Guarantee". Conditions: "To be eligible for a refund, your last order must be within 365 days from the purchase date, and your product must be shipped back (We don’t cover return shipping). Only your most recent order qualifies for a refund (not all orders over time)." [S78]
 - **Bonus:** "New Years Sale: Get $93 FREE" = "Free 3rd Bag On First Order $39 · Free bamboo lid glass jar $24 · Free on-the-go pill case $9 · Free mystery gift · Free USA Shipping on 1st Order $12".
 - **Bundle:** the 3-month supply is the default.
 - **Upsell:** no order bump at checkout. After purchase: NOT PROVEN.
 - **Urgency:** countdown clock; "🚨 New Year sale has a high risk of selling out 4,168 purchases made today."
 - **Other:** "Save With HSA/FSA".
-- **Weak or missing:** no way to buy once; the first charge is for 3 months; the renewal is 50% higher than the first payment; the guarantee needs her to post the product back at her cost and covers only the latest order; the product page's own study note says "the placebo group also improved, and differences between groups were not statistically significant." [S39]; complaint themes in a tool summary of its Trustpilot page (rating 4, 1,567 reviews): ineffective 5, cancellation or unauthorised charges 4, inflexibility 4 [S18] DATA; visits down about 78% since January [S41] DATA (INFERENCE for the percentage).
+- **Weak or missing:** no way to buy once; the first charge is for 3 months; the renewal is 50% higher than the first payment if the checkout line above is right ($117 against $78); the guarantee needs her to post the product back at her cost and covers only the latest order [S78]; complaint themes in a tool summary of its Trustpilot page (rating 4, 1,567 reviews): ineffective 5, cancellation or unauthorised charges 4, inflexibility 4. Those are counts inside a small analysed set, not shares of 1,567 [S41] DATA. Visits are down about 78% from January, which was the year's peak (New Year); against the June–October level of 1.25–1.47 million the fall is about 35% [S41] DATA (INFERENCE for the percentages). A study note the draft quoted from the product page (placebo group also improved) is **unverified** and is not used (see Audit B).
 
 #### Direct 3 — WelleCo (welleco.com and regional stores): greens powder and "The Perimenopause Pack"
 
 **Shop signals:**
 
-- **Monthly traffic:** 31,786 visits in November for the .com store only; US share 47.3% [S5] DATA (WinningHunter tool estimate, earlier pass). Traffic for the Australian, UK and EU stores is NOT PROVEN.
-- **How long in business:** NOT PROVEN in the files read (no store-creation date was captured).
+- **Monthly traffic:** 31,786 visits in November for the .com store only; US share 47.3% [S76] DATA (WinningHunter tool estimate, earlier pass). Traffic for the Australian, UK and EU stores is NOT PROVEN.
+- **How long in business:** NOT PROVEN (searched: the store-data pulls and the store pages read; no store-creation date was captured, and the gap pass did not pull this store). It is an Australian brand; the US is one of four regional stores.
 - **Estimated revenue:** USD 125,000–220,000 a month, .com store only [S76] DATA.
 - **Active ads:** 190 on "WelleCo", 40 on "Elle Macpherson", 6 on "Tracy Campoli" [S4] DATA.
 - **Longest-running ad:** started 2026-02-21, 295 days (rows 1 and 2 below).
-- **Most-duplicated ad:** not re-run this pass. The earlier pass recorded 3 copies each for "For the woman over 45, "feeling your age" is often just a symptom of an acidic, nutrient-starved system." and "Tired all day? Meno belly that won't budge? That's not just stress, it's high cortisol." (id 4342440449312784, started 2026-07-30) [S76] DATA (earlier pass, not re-checked).
+- **Most-duplicated ad:** NOT PROVEN for this store (the gap pass's duplicate-creative search was by keyword and its top 20 were mostly Haima). The earlier pass recorded 3 copies each for "For the woman over 45, "feeling your age" is often just a symptom of an acidic, nutrient-starved system." and "Tired all day? Meno belly that won't budge? That's not just stress, it's high cortisol." (id 4342440449312784, started 2026-07-30) [S76] DATA (earlier pass, not re-checked).
 - **Other pages running ads to the same domain:** "Elle Macpherson" (11 of 41 sampled ads) and "Tracy Campoli" (3 of 41) [S4] DATA. This is the creator route.
 
 **Ads (41 sampled across four regional stores; 13 state perimenopause, 9 menopause, 18 no stage, 1 midlife; 3 of 41 ran in the US only)** [S4] DATA:
 
-- **Pain it leads with:** tiredness. It is in the first 300 characters of 23 of the 41 sampled ads [S4] DATA. In its 20 longest-running ads, 13 open on it; but perimenopause is stated in only 3 of those 20 [S6] DATA.
-- **Mechanism:** two. An "acidic, nutrient-starved system", and cortisol ("It's not you. It's cortisol.") [S2] VERBATIM.
+- **Pain it leads with:** tiredness. It is in the first 300 characters of 23 of the 41 sampled ads [S4] DATA. In its 20 longest-running ads, 13 open on it; but perimenopause is stated in only 3 of those 20 [S6] DATA. On a strict count (a plain tiredness word in the first line, perimenopause stated) WelleCo has 8 ads [S2] DATA.
+- **Mechanism:** two. An "acidic, nutrient-starved system", and cortisol ("It's not you. It's cortisol.") (https://www.facebook.com/ads/library/?id=974492555299573) VERBATIM.
 - **Avatar:** "the woman over 45"; a creator who says perimenopause made her tired; the founder at 62.
 - **Creative format:** DCO 22, video 10, image 9. Testimonial voice.
 - **Hooks that repeat:** "When perimenopause hit, I was exhausted all the time and just felt so blah." (5) · "This is what nobody warned you about. The exhaustion, the cortisol, the skin that stopped looking like you. You tried the supplements that didn't work and gave up." (4) · "Belly fat, poor sleep, brain fog? High cortisol in perimenopause causes this." (3) · "Hot flushes, mood swings, low energy, a shorter fuse — perimenopause doesn't come one symptom at a time." (3).
@@ -743,7 +874,74 @@ Nnabi · Cinabella · Soluma · Wildtype · Encha · Exoh Wellness · Hugh & Gra
 - **Bonus:** "FREE THE EVENING ELIXIR® GOLD TEASPOON (-$25.00)"; a pop-up scratch card "Mystery Discount".
 - **Bundle:** the pack itself is two products (The Goddess Elixir + The Super Elixir).
 - **Upsell:** at checkout, "Try The Goddess Elixir for 20% off."
-- **Weak or missing:** $101–119 a month is at the top of the ladder; the word "tired" appears 0 times on the pack's page though the ads open on exhaustion; the cortisol cause is the one the mechanism lane excluded as contradicted [S10]; US Trustpilot 2 from 43 reviews [S76] DATA; only 3 of 41 sampled ads ran in the US alone.
+- **Weak or missing:** $101–119 a month is at the top of the ladder; the word "tired" appears 0 times on the pack's page though the ads open on exhaustion; the cortisol cause is the one Doc 3 (§13) sets aside as contradicted by the studies read; US Trustpilot 2 from 43 reviews [S76] DATA; only 3 of 41 sampled ads ran in the US alone.
+
+#### How the ads look (102 creatives viewed in the gap pass)
+
+**What was looked at** [S63] DATA: 113 ads were picked from the ad log because they ran long or were copied a lot. 102 of them, from 25 advertisers, could be opened (11 returned an error). For videos only the thumbnail frame was seen, plus the first spoken lines of 3. For carousels only the first card. This is a hand-picked sample, not a random one. "Looks AI-made", "looks like a post" and how old the woman looks are judgement calls (INFERENCE).
+
+| What the picture is | Ads (of 102) |
+|---|---|
+| Designed product shot or brand graphic | 30 (29%) |
+| Plain phone-photo look | 22 (22%) |
+| Creator, customer or doctor talking to a phone camera (video) | 21 (21%) |
+| Photo with a designed headline on it | 16 (16%) |
+| AI-made story, skit or explainer video | 7 (7%) |
+| Illustration, comic or 3D | 4 (4%) |
+| Other | 2 (2%) |
+
+- **Format (Meta's label):** still image 50 · multi-version 28 · video 22 · carousel 2. What she sees first: a still in 74, a video in 28.
+- **Ad or post?** 48 look like an ad, 53 look like an ordinary post, 1 is unclear.
+- **Who is in it:** a real-looking woman in 41 (she looks 40s–50s in 19, 30s–40s in 11, under 40 in 7, 50s–60s or older in 4) · hands only 8 · a man only 3 · a drawn figure 5 · no person 45. The product is visible in 53.
+- **Looks AI-made:** 19 of 102. **No words on the picture:** 24 of 102.
+- **Words on the picture:** price 13 · iron 12 (Haima 8, Ferritin Fish 4) · sleep 11 · "free" 10 · energy 8 · perimenopause 8 (Ferritin Fish 4, Needed 3, Haima 1) · guarantee 7 · fatigue 5 · exhausted 5 · tired 0.
+- **Tiredness on the picture:** any tiredness word on 9 of 102. Perimenopause and a tiredness word on the same picture: 5 of 102 (Ferritin Fish 4, Needed 1). **Tiredness is the headline on 4 of 102, all Ferritin Fish** ("Perimenopause fatigue isn't always hormones").
+- **Rare or absent in these 102:** a woman shown tired at work 0 · a notes-app or text-message screenshot 0 · a news or magazine layout 0 · a doctor in a white coat or scrubs 3 · before and after 5 (Glov 3, Haima 1, Everly 1).
+
+**By seller** [S63] (what was seen; the style words are INFERENCE):
+
+- **Haima:** studio product shots of the bracelet with callouts ("Meno belly isn't fat. It's iron."), "1+1 FREE" and price badges, and AI-made story videos.
+- **Primal Queen:** selfie videos with TikTok-style captions, plus pink offer graphics. The lead is libido or marriage, not tiredness.
+- **WelleCo:** premium studio and fashion photography.
+- **Ferritin Fish:** staged kitchen and sofa photos with handwritten notepads.
+- **SPNutrition:** navy night-sky product graphics ("WIDE AWAKE AT 3 AM?") and phone photos with no words, run from persona pages.
+- **Needed:** "Mood swings. Fatigue. Brain fog. Might be perimenopause.*"
+- **Clinics:** 4 Midi ads were seen. No Winona or Alloy creative could be opened, so their look is NOT PROVEN (searched: the tool's search by landing address, which returned 4 ads for joinmidi.com and none for Winona or Alloy).
+
+**Limits:** hand-picked, long-running or much-copied ads only; videos judged from one frame; carousels from the first card. A long run or many copies is not proof of profit.
+
+**So What → do this:** In these 102, nobody shows a tired woman at work, and only one small seller puts tiredness in the headline of the picture. Those are things to test in the creative, not proven winners. About half the ads look like ordinary posts, so plain, post-like creative is the norm to match. Use the per-seller looks above as what to look different from.
+
+### 1.2B · Twelve more sellers walked to the cart (gap pass, 27 Dec 2026)
+
+Product page → cart → checkout for 12 sellers from the long-list, without ordering and without entering any personal detail [S14][S19][S99][S100] VERBATIM for quoted words, DATA for counts. It was New Year sale week. Haima and SPNutrition also have their own blocks (Direct 1, Indirect 1).
+
+| Seller (what the page speaks to) | Pre-selected pick · one-time price | Guarantee: on the page · in the policy | Tiredness on the page |
+|---|---|---|---|
+| Haima bracelet (menopause) | 1 bracelet $39.90, one-time · $39.90 | 30-day money-back · unused only; she pays return | tired 3, fatigue 3; not the lead |
+| IM8, menopause lander (menopause) | Subscription $89 / 4 weeks · $112 | 30 days, no questions · first order only; 90 days on quarterly | 0 |
+| Arctic Goddess ("mature women") | Buy 2 get 1 on subscription $124.99, then $164 / 48 days · 1 jar $74 | 30-day money-back · an unfinished template ("[INSERT RETURN ADDRESS]") | fatigue 1 |
+| SPNutrition (sleep, "wired but tired") | 3 bags + free D3/K2, subscription mode · 1 bag $40 + $6.99 shipping | 30/60/90 days, "email us" · return it, unused, in its packaging | tired 4, exhaust 2 (sleep 42) |
+| Frøya Organics (mature skin) | Subscription $119 first, then $139 / 40 days · $200 | 60-day money-back · 30 days, unopened, first order | 0 |
+| mindbodygreen (sleep) | 3 months $107.98–119.98 / 90 days · $49.99 | 30 days, no questions · return at her cost; first month only | tired 1 |
+| Elavate (skin, joints) | Subscription $51 / 4 weeks · $64 | 90 days, keep the product · the same, up to 3 bags | 0 |
+| Neubrain (energy, focus) | Subscription $34.99 first bag + kit · $60 | 30-day risk-free · first order, 30 days from order date | energy 16 |
+| BrickHouse CreaTone (women's strength) | Subscription $62.96 / month · $69.95 | 60-day money-back · bottle must arrive back inside 60 days | fatigue 1 |
+| The Collagen Co. (hydration, skin) | 2 packs $51.20, one-time · 1 pack $32 list | 30-day money-back · first order, one claim per customer | 0 |
+| Megelin (pain device) | $159 one-time · $159 | 60-day money-back · 10–20% restocking fee | fatigue 1 |
+| Pridola (home goods) | $69 one-time (2 blankets) · $69 | none on the page · sale items are final sale | 0 |
+
+**What the 12 show:**
+
+- **Tiredness is the lead promise on 0 of 12.** Neubrain leads with energy for everyone. SPNutrition leads with 3 a.m. waking and mentions being "exhausted all day". Haima leads with belly weight and stuck iron.
+- **Perimenopause is named on 2 of 12**, both in passing (Haima 2 mentions, IM8's lander 1).
+- **Subscription is pre-selected at 8 of 12.** One-time is the default at 4 (Haima, The Collagen Co., Megelin, Pridola).
+- **The page promise is looser than the written policy at 8 of 12** (Haima, SPNutrition, Frøya, mindbodygreen, Neubrain, BrickHouse, Megelin, and Arctic Goddess's unfinished template). Page and policy agree at Elavate, which has the strongest guarantee found (90 days, keep the product), and roughly at IM8 and The Collagen Co. (the policy adds "first order only", which is not next to the badge). Pridola shows no guarantee.
+- **Gift ladders at 5** (SPNutrition, Frøya, Arctic Goddess, IM8, Elavate). **Countdown or stock pressure at 7.** A quiz pop-up or quiz funnel at 2 (Frøya, Arctic Goddess).
+- **Price to try once:** from $34.99 (Neubrain, on subscription) and $39.90 (Haima) to $159 (Megelin).
+- **Not reached:** the checkout page failed to load for Haima, Elavate, Pridola, Neubrain and BrickHouse, so shipping cost at checkout is NOT PROVEN for those five. Post-purchase upsells cannot be seen without ordering, at any store.
+
+**So What → do this:** These are the biggest advertisers reaching this buyer, and none of the 12 sells tiredness first or names perimenopause in more than a passing line. That fits "no large seller leads on it"; it does not prove the opening pays. Two offer facts to carry into Doc 4: subscription by default is the norm, and a guarantee that reads the same on the page and in the policy is uncommon (clearly so at 1 of 12; looser on the page than in the policy at 8 of 12).
 
 ### 1.3 · Three indirect competitors (searched by the pain, not the product)
 
@@ -751,52 +949,69 @@ The dominant pain around this buyer is tired-but-can't-sleep, "hormones", and be
 
 **Indirect 1 — SPNutrition (spnutrition-us.com): magnesium gummies sold on 3 AM waking**
 
-- **Size:** estimated USD 9.0–15.5 million a month; 1,657,287 visits in November; US 72.27%; store created 2025-05-15 [S41] DATA. Pages: SPNutrition 577 active ads, "Dr. May Garcia" 55, "Deborah Rustad" 287, "Alice Williams" 3,378 [S4] DATA.
+- **Size (tool estimates; November includes Black Friday):** USD 9.0–15.5 million a month; 1,657,287 visits in November (164,965 in June); average order $44.92; US 72.27%, Australia 10.94%, Vietnam 5.13%; store created 2025-05-15 [S41] DATA. No sales figure was seen; this is the tool's estimate.
+- **Ad pages:** the store's top-ads pull lists **15 pages** (tool counts, all countries): "Alice Williams" 3,378 · "Wellness Tips" 2,201 · "Jacob Nash" 985 · SPNutrition 577 · "Deborah Rustad" 287 · "Dr. May Garcia" 55 [S102] DATA. Most of its ads run from persona pages, not the brand page. Whether those people are real was not checked.
+- **Copy storefronts:** the similar-shops search returned 5 look-alike SPNutrition stores: spnutritionsusa.shop (1,803 active ads) · sp-nutritionlive.shop (1,252) · spnutritionsus.live (678) · spnutritionsleep.shop (199) · spnutritionwell.shop (199). Owner country New Zealand; $34.99 on subscription or $40.00 without; a "Shipping Protection" line of $3.99–4.99 [S102] DATA.
+- **Its top 10 ads (store top-ads pull):** all 10 from the "Alice Williams" page; 8 image, 1 multi-version, 1 video. Opening lines include "Last month we received 1,140 refund requests…" and "If you're taking magnesium and still feeling tired, wired at night, or waking up at 3am — it's probably not a dosage problem." [S102] VERBATIM. That last one is the only one of the 30 top ads checked (Haima, Primal Queen, SPNutrition) with a tiredness word in the first line; a tiredness word is somewhere in 16 of the 30 [S102] DATA. A video transcript opens "Before you buy another magnesium supplement, check the back label." 
 - **What it runs:** oldest ads started 2026-03-07 (294 days): "Please STOP Taking Magnesium Until You Read This!" (https://www.facebook.com/ads/library/?id=34303746032607028) and "I Finally Sleep Through the Night Now. Quiet Mind. No 3 AM Wake-Ups. Just Rest." [S4] VERBATIM. In its 20 longest-running ads: sleep leads 18; tiredness is in the body of 19; perimenopause is stated in 0, menopause in 3 [S6] DATA.
 - **Funnel:** product page (21 of 37 sampled) or advertorial (12): "Sleep Neurologist Discovers Why Millions Of Women Wake Up At 3AM And Can't Fall Back To Sleep..." and "Your exhaustion is their business model." [S80] VERBATIM
+- **Offer** [S14] VERBATIM unless marked (page source, cart and checkout read on 27 Dec 2026 without ordering; the page refused a headless browser with an "Access Restricted" notice, which was not worked around, so the page source was read by a plain request):
+  - **Price:** "Buy 1 Bag" $40.00 (compare $50.00) · "Buy 2 Bags" $80.00 · "Buy 3 Bags" $120.00.
+  - **Pre-selected:** "Get 3 Bags + Free Gift — 3 Months Supply", badge "Most Popular", in subscription mode. The one-time choice is labelled "Buy Once - No Savings and Gifts".
+  - **Guarantee, on the page:** "If you don't feel a real difference within 30/60 or 90 days, email us and we'll refund every penny".
+  - **Guarantee, in the policy:** "To be eligible for a refund, your item must be in the same condition that you received it, unworn or unused, with tags, and in its original packaging." **The page promise is looser than the policy.**
+  - **Shipping:** "$6.99 for orders below $50 USD"; "USA Shipping : 3 - 5 Business Days". One bag pays shipping; two or more ship free.
+  - **Urgency:** at checkout, "Your items are reserved for the next 10 minutes".
+  - **Order bumps at checkout:** "SPNutrition D3 + K2 Gummies (90 Day Supply) $29.99 $60.00" and "x3 Magnesium Lotion with Arnica (For Feet Before Bed) $29.99 $60.00".
+  - **Proof on the page:** "Rated 4.8 Excellent 12,470+ Reviews" (brand-hosted).
+  - **Message:** "Unlike regular magnesium, SPNutrition breaks the cortisol loop that's keeping you up at 3am".
+  - **Word counts on the page (our count):** perimenopause 0 · menopause 0 · tired 4 · exhaust 2 · sleep 42 · "3am" 14.
 - **What is working there:** an attack on the fix she already takes ("stop taking magnesium"), a night-time scene she knows, and an advertorial before the product page.
-- **Weak:** it does not name perimenopause; the cause is cortisol again; persona "Dr." pages (whether real was not checked).
+- **Weak:** it never names perimenopause or menopause; it sells sleep, with tiredness as a by-product; the cause is cortisol again; the page guarantee and the policy disagree; it opens on a 3-bag subscription; persona pages and five look-alike storefronts.
+- **What it is not:** proof that tiredness pays. It is the biggest store near this buyer, and it sells sleep to everyone.
 
 **Indirect 2 — Midi Health, with Winona and Alloy (telehealth hormone clinics)**
 
-- **Size:** Midi 239 active US ads, Winona 645, Alloy 57 [S65] DATA. Midi visits: 1,387,504 (Apr 2026) [S6] DATA and 3.1M (Nov 2026; lower confidence (method)) [S7] DATA. Midi raised $100 million at a valuation over $1 billion [S71] VERBATIM.
-- **What they run:** of 150 link titles read (50 per clinic), **0 name tired, fatigue, energy or exhausted**. Winona: 21 of 50 "Target The Underlying Cause of Weight Gain." Midi: "Hormones meet GLP-1s" (8), "Perimenopause, Meet HRT" (5), "It Could Be Hormones". Alloy: 34 of 50 are discount codes [S6] VERBATIM for titles. The ad bodies could not be read (the Ad Library asked for a login; not done), so tiredness inside the body text is NOT PROVEN either way.
+- **Size:** Midi 239 active US ads, Winona 645, Alloy 57 [S65] DATA. Midi visits: 1.39M (1,387,504; Apr 2026, WinningHunter estimate) [S41] DATA and 3.1M (Nov 2026, SimilarWeb estimate; lower confidence (method)) [S7] DATA. Midi raised $100 million at a valuation over $1 billion [S71] VERBATIM.
+- **What they run:** of 150 link titles read (50 per clinic), **0 use the words tired, fatigue, energy or exhausted. If brain fog is counted as tiredness, as this doc's 274-ad base does, it is 2 of 150** (Winona: "Target The Underlying Cause of Brain Fog."). Winona: 21 of 50 "Target The Underlying Cause of Weight Gain." Midi: "Hormones meet GLP-1s" (8), "Perimenopause, Meet HRT" (5), "It Could Be Hormones". Alloy: 34 of 50 are discount codes [S65] VERBATIM for titles. The ad bodies could not be read (the Ad Library asked for a login; not done), so tiredness inside the body text is NOT PROVEN either way.
 - **Offer:** Midi "Self-pay $250" / "Self-pay $150", in-network with insurance, no guarantee [S28]. Winona: free visit, Progesterone $39 a month, Estrogen Tablets $54 a month, and "Winona does not require any type of bloodwork or hormone testing…" [S25]. Alloy: "One time $49 doctor fee", pill "Starting at $39.99 /month" [S26]. All VERBATIM.
 - **What is working there:** being believed is the promise. Winona's home page: "It’s not in your head. It’s hormonal." [S25] VERBATIM. A customer quote on Midi's home page: "I’d been to a PCP, 2 gynecologists, a neurologist, and the ER — and nobody listened. Midi listened immediately." [S36] VERBATIM. Insurance or a free visit removes the price fear. Quizzes (6 of 50 Winona titles).
-- **Weak:** one cause for everything; an appointment, not a thing she can hold; no tiredness in any title; 0 of 5 priced clinics show a money-back promise [S18] DATA.
+- **Weak:** one cause for everything; an appointment, not a thing she can hold; no tired, fatigue or energy word in any title read; 0 of 5 priced clinics show a money-back promise [S18] DATA.
 
 **Indirect 3 — The 'Pause Life (thepauselife.com): a doctor-founder's supplement store**
 
-- **Size:** estimated USD 1.4–2.45 million a month; 236,452 visits; US 85.63% [S18] DATA. 851 active ads on one page [S4] DATA.
-- **What it runs:** the longest-running ad found anywhere in the sample: started 2024-02-14, 1,040 days, "Introducing Skin and Bone - our newest product…" (https://www.facebook.com/ads/library/?id=7562285540462854) [S4] VERBATIM. Of its 20 longest-running ads: 18 are video in the founder's voice; 0 open on tiredness; they lead with skin, bones and fibre [S6] DATA.
+- **Size:** estimated USD 1.4–2.45 million a month; 236,452 visits; US 85.63% [S41] DATA (tool estimate). 851 active ads on one page [S4] DATA; a search by landing address returned 806 ads for thepauselife.com [S102] DATA.
+- **What it runs:** the ad with the longest first-to-last sighting in the sample: started 2024-02-14, last seen 2026-12-20, 1,040 days, "Introducing Skin and Bone - our newest product…" (https://www.facebook.com/ads/library/?id=7562285540462854) [S4] VERBATIM. **unverified on Meta** (single-ad pages need a login). It is a bone-and-skin ad, so it says nothing about tiredness. Of its 20 longest-running ads: 18 are video in the founder's voice; 0 open on tiredness; they lead with skin, bones and fibre [S6] DATA.
 - **Offer (MenoMulti):** one-time $45.00; pre-selected "Recommended Build the Habit (Save up to 15%) 60 Servings (2 units) $76.94 USD $90.00"; "30-day satisfaction guarantee"; a $99 online programme [S81] VERBATIM.
-- **What is working there:** a real, named doctor on video, for years. Her own site says of tiredness: "Hormones may be part of the picture, but persistent fatigue shouldn't automatically be attributed to perimenopause." [S82] VERBATIM (brand-hosted; she sells supplements).
-- **Weak:** nothing on the product page is aimed at tiredness; shipping is charged on the default pick [S18].
+- **What is working there:** a real, named doctor on video, for years. The brand's blog says of tiredness: "Hormones may be part of the picture, but persistent fatigue shouldn't automatically be attributed to perimenopause." [S82] VERBATIM. That is The 'Pause Life blog, which is staff-written: it is the brand speaking, not Dr. Haver herself, and the brand sells supplements.
+- **Weak:** nothing on the product page is aimed at tiredness; shipping is charged on the default pick [S81].
 
 ### 1.4 · How the map was made, and the Audit-first re-check
 
-- **Ran** [S6]: WinningHunter ad search (longest running, most active, relevance), store details for 3 stores, TikTok and Google ad searches; the Meta Ad Library connector (keyword counts and 3 clinic page pulls); 19 landing pages fetched (18 returned).
+- **Ran in the first pass:** WinningHunter ad search (longest running, most active, relevance), store details for 3 stores, TikTok and Google ad searches; the Meta Ad Library connector (keyword counts and 3 clinic page pulls); 19 landing pages fetched (18 returned) [S4][S41][S65].
+- **Ran in the gap pass** [S102]: duplicate-creative search (3 of 4 queries; 1 timed out); similar-shops search for 3 stores; store top ads for 3 stores (Meta only); competitor brief for 3 stores; 3 video transcripts (none opens on tiredness); search by landing address (joinmidi.com 4 ads, thepauselife.com 806, trynutrivance.com 28); 102 creatives viewed [S63]; 12 more sellers walked to the cart (§1.2B); TikTok Shop and Etsy title searches (§0B).
 - **Facebook Ad Library:** used through the connector. The public page asked for a login to show single ads; that was not done.
 - **TikTok:** 5 "perimenopause" ads and 27 "menopause" ads in the tool; the three longest are Midi (667–700 days). Thin coverage.
-- **Google:** O Positiv MENO since 2022-05-05 (1,674 days) and Provitalize since 2022-08-22 (1,554 days); both sell hot flashes, mood, weight and bloating, not tiredness [S66][S6].
-- **Amazon:** page 1 read by the demand lane (§0B). **Etsy:** not searched by any lane. NOT PROVEN.
-- **Failed** [S6]: sort by monthly revenue (timeouts); landing-URL search for Winona, Alloy and Evernow (not indexed); a TikTok Shop keyword count (the filter was ignored).
+- **Google:** O Positiv MENO since 2022-05-05 (1,674 days) and Provitalize since 2022-08-22 (1,554 days); both sell hot flashes, mood, weight and bloating, not tiredness [S66].
+- **Amazon:** page 1 of eight searches read (§0B). **Etsy:** the draft said "not searched". It has now been searched: first page of three terms (§0B). Her tiredness shows up there as humour merchandise, almost never as a remedy.
+- **Failed:** sort by monthly revenue (timeouts); landing-address search for Winona, Alloy and Evernow (not indexed); a TikTok Shop keyword count (the filter was ignored); the "perimenopause energy" duplicate-creative search (timeout).
+- **Still NOT PROVEN after the gap pass:** paging each keyword until no new advertisers appear; top ads per store on TikTok and Google; Winona's and Alloy's creatives; WelleCo's time in business.
 - **Re-check of Audit first:** the highest-traffic competitor built for this buyer is Midi (3.1M visits, lower confidence (method)), and Midi's home page is the page audited. Nothing to add. The most-advertised landing page, Haima's product page, is covered above.
 
 ### 1.5 · TAKEN map
 
 One line per incumbent: the angle it owns, the region, and whether it is still running. First the 18 that matter most, then every other seller on the long-list.
 
-**The 18 main incumbents** [S2] (status on 27 Dec 2026; visit shares and revenue are tool estimates):
+**The 18 main incumbents** [S4][S41] (status on 27 Dec 2026; visit shares and revenue are tool estimates):
 
 | Incumbent | Angle it owns with this buyer | Region | Status |
 |---|---|---|---|
 | By Winona | "It’s not in your head. It’s hormonal." Online HRT; ad titles lead with weight gain | US | active, 645 ads |
 | Midi Health | Insurance-covered menopause care; "It’s not you, it’s hormonal"; GLP-1 weight | US | active, 239 ads; TikTok ads ran 667–700 days to spring 2026 |
 | Alloy | HRT by discount code; prescription skincare | US | active, 57 ads |
-| Haima | The diary of one wrecked day (desk crash, crying in the car); cause "your iron isn't low, it stopped flowing"; "not a pill" | US 92% of visits | active, 6,651 ads; oldest 2026-07-28 |
-| SPNutrition | 3 AM waking; "stop taking magnesium until you read this"; cortisol spike | US 72% | active; oldest 2026-03-07 |
-| Primal Queen | Beef organs for women; sale-led; "more energized" | US 49% | active, 5,186 ads; visits down from 3.9M (Jan 2026) to 850K (Nov 2026) |
+| Haima | The diary of one wrecked day (desk crash, crying in the car); one cause for every symptom: "It was never five separate problems. It was one."; "your iron isn't low, it stopped flowing"; "not a pill". Does not open on tiredness | US 92% of visits | active; 3,916 US ads on Meta, 27 Dec 2026 (6,459 worldwide); oldest 2026-07-28 |
+| SPNutrition | 3 AM waking; "stop taking magnesium until you read this"; cortisol spike; names neither perimenopause nor menopause on its page | US 72% | active; 15 ad pages and 5 copy storefronts; oldest 2026-03-07 |
+| Primal Queen | Beef organs for women; sale-led; "more energized" | US 49% | active; 4,790 US ads on Meta, 27 Dec 2026; visits down from 3.9M (Jan 2026, the year's peak) to 850K (Nov 2026) |
 | The 'Pause Life | Doctor-founder nutrition for menopause (fiber, collagen) | US 86% | active; oldest 2024-02-14 |
 | Happy Mammoth | "Hormone Harmony"; weight first, "puffy, moody, exhausted" second | US ads (an Australian storefront was served) | active |
 | WelleCo | "Get Your Vitality Back" for the woman over 45; "It's not you. It's cortisol." | AU, UK, EU, US | active; oldest 2026-02-21 |
@@ -806,13 +1021,13 @@ One line per incumbent: the angle it owns, the region, and whether it is still r
 | Modern Health Insider (Nutrivance) | "My doctor just said "welcome to perimenopause."" Dismissed-by-doctor stories | US ads | active; oldest 2025-12-04 (386 d) |
 | Black Girl Vitamins | Black women; menopause = hot flashes (Meno-Chill) | US | active, 1,419 ads; not on tiredness |
 | O Positiv | Menopause = hot flashes, mood, vaginal health | US | active; Google ad since 2022 |
-| Bloomin (page "Emma Livy") | Thyroid patient still tired: "Four years on levothyroxine. My TSH is 1.9. And I still feel like I'm slowly disappearing." | US ads | active; started 2026-10-08 |
+| Bloomin (pages "Emma Livy", "Everyday Women's Health") | Thyroid patient still tired: "Four years on levothyroxine. My TSH is 1.9. And I still feel like I'm slowly disappearing." **Also runs a tiredness quiz:** "Discover the Hidden Reason You Have No Energy, Desire, or Motivation" (10 questions; result names three causes; sells one gummy) [S3] | US ads | active; started 2026-10-08; quiz ads from 2026-10-15; small (3 active ads on the quiz page) |
 | Mira | Test, don't guess ("Perimenopause? Get answers.") | US 70% | active, 1,670 ads |
 | Happy Aging (page "Biohack Her Energy") | NAD+ "for Women"; late 30s | US 63% | active; small (est. USD 130–190K / 30d) |
 
 Small file difference: Mira's US share is 70% in this table and 60.77% in the SimilarWeb read (lower confidence (method)) [S7].
 
-**Abandoned or fading:** none of the 18 has stopped. Two have shifted: Ferritin Fish's newest ads dropped the word perimenopause, and Primal Queen's traffic fell about 78% in 2026 while it started a perimenopause push in November. **Abandoned:** Mixhers. Its ad page still showed 15 ads and one was seen in the last 30 days [S4], but its site now redirects to a page that says "With heavy hearts, Mixhers is discontinuing operations. We are no longer accepting orders or processing subscriptions." [S83] VERBATIM. Also gone or not selling, from the brief's list: Wile (its domain did not resolve) and Perry (a provider directory with no product) [S18] DATA.
+**Abandoned or fading:** none of the 18 has stopped. Two have shifted: Ferritin Fish's newest ads dropped the word perimenopause, and Primal Queen's traffic fell about 78% from its January peak (about 35% from its mid-year level) while it started a perimenopause push in November. **Abandoned:** Mixhers. Its ad page still showed 15 ads and one was seen in the last 30 days [S4], but its site now redirects to a page that says "With heavy hearts, Mixhers is discontinuing operations. We are no longer accepting orders or processing subscriptions." [S83] VERBATIM. Also gone or not selling, from the brief's list: Wile (its domain did not resolve) and Perry (a provider directory with no product) [S18] DATA.
 
 **Every other seller on the long-list** [S5][S4]. "Cause blamed" is the long-list's own column: words found in the ad text (INFERENCE) or a quoted line (VERBATIM), as marked in each line. Every ad was last seen between 27 Nov and 27 Dec 2026.
 
@@ -933,92 +1148,161 @@ Small file difference: Mira's US share is 70% in this table and 60.77% in the Si
 
 **What is taken** [S2] DATA (base 274 ads / 80 advertisers):
 
-- **Causes:** hormones 115 ads / 45 advertisers · nutrient depletion 105 / 23 · magnesium 81 / 17 · iron or ferritin 64 / 11 · cortisol or stress 63 / 15 · thyroid 59 / 10 (40 of the 59 are Haima listing tests, not blaming the thyroid) · nervous system or grounding 49 / 12 · liver 24 / 5 · sleep quality 23 / 9 · blood sugar 16 / 7 · gut 15 / 11 · inflammation 15 / 10 · cellular energy, mitochondria, NAD, creatine 15 / 10 · dehydration 13 / 5 · carbon monoxide 2 / 1 · no cause named 37 / 20.
-- **First pain named:** tiredness 77 ads / 29 advertisers · mood 51 / 14 · weight 46 / 19 · sleep 42 / 15 · hot flashes 17 / 10 · hair 16 / 3 · brain fog 9 / 5 · afternoon crash 5 / 3 · skin 6 / 3 · bones or joints 3 / 3 · sex life 2 / 1.
-- **Buyers and scenes:** no role named 144 / 54 · told by a doctor it is normal 113 / 30 · at work 94 / 28 (54 without Haima) · mother 89 / 21 · afternoon crash 85 / 21 · husband or marriage 85 / 24 · age 40–49 stated 73 / 16 · wakes unrefreshed 71 / 13 · coffee as a prop 54 / 26 · tried everything 50 / 8 (10 ads without Haima) · 3 AM waking 44 / 20 · age 50+ 25 / 10 · offered antidepressants 18 / 6 · age 35–39 stated 13 / 5 · "too young" 8 / 3 · manager or executive 11 / 3 · on HRT and still struggling 5 / 3 · will not or cannot take HRT 5 / 3 · caring for ageing parents 5 / 1 · teacher 4 / 2 · thyroid patient 4 / 2 · heavy periods 4 / 2 · nurse 2 / 2 · works from home 2 / 1 · single mother, business owner, Latina, Black women (in ad text) 0 / 0.
-- **Formats:** image 145 / 37 · DCO 65 / 29 · video 63 / 37 · carousel 1 / 1 · long copy (800+ characters) 210 / 59 · first person in the opening 184 / 48 · persona page 108 / 31 · husband or marriage story 56 / 10 · "doctor said normal" story 50 / 7 · work-failure story 41 / 4 · timestamped diary 40 / 6 (Haima 33) · us-versus-them comparison 39 / 13 · "nobody told you" 21 / 13 · short copy (under 300) 20 / 9 · numbered list 18 / 6 · ingredient and dose first 17 / 11 · named professional speaking as herself 6 / 1 · test first 5 / 3 · quiz 1 / 1 · humour 1 / 1. Landing: product page 164 / 53; store landers 87 ads (advertorial 24 / 6, listicle 14 / 6, other 49 / 16); quiz 1 / 1.
+- **Causes (a cause word anywhere in the ad text; keyword tags):** hormones 115 ads / 45 advertisers (in the separate 209-ad hand-read sample of §8 it is 99 / 36; two different bases) · nutrient depletion 105 / 23 · magnesium 81 / 17 · iron or ferritin 64 / 11 (see the iron note below) · cortisol or stress 63 / 15 · thyroid 59 / 10 (40 of the 59 are Haima listing tests, not blaming the thyroid) · nervous system or grounding 49 / 12 · liver 24 / 5 · sleep quality 23 / 9 · blood sugar 16 / 7 · gut 15 / 11 · inflammation 15 / 10 · cellular energy, mitochondria, NAD, creatine 15 / 10 · dehydration 13 / 5 · carbon monoxide 2 / 1 · no cause named 37 / 20.
+- **Iron, counted three ways.** Anywhere in the text: 64 ads / 11 advertisers, of which Haima is 40. The draft worried that Haima's product word "hematite" inflated this; a re-count without "hematite", on the 266 base ads whose text is stored, gives 63 / 11, because Haima's ads use the word "iron" itself ("The iron stopped flowing"). **As the opening cause: 10 ads / 3 advertisers** (Ferritin Fish 8, Eknest 1, Goodmonk.in 1 in Hindi); in the very first line, 4 ads / 1 advertiser (Ferritin Fish). The draft's "43 ads / 3 advertisers in the opening" was a keyword artefact ("Hematite" in Haima's link titles) and is withdrawn.
+- **Several causes in one ad.** In the whole 650-row log, 150 ads / 35 advertisers carry three or more cause tags (Haima 40, Primal Queen 16, SPNutrition 15, 'Pause Life 13, Phoenix Goods 13). It is a loose keyword rule: Haima's 40 are there because the ad lists the tests her doctor ran. **No ad opens by saying her tiredness has several causes: 0 of 650 first lines** (§2).
+- **"It isn't just hormones":** about 4 advertisers on a hand check (Ferritin Fish 4 ads, GroundingWell 2, Better Life Doctor 1, thesolsone 1). The draft said "at least 7".
+- **First pain named (loose rule: brain fog, "crashed" and "slump" count as tiredness):** tiredness 77 ads / 29 advertisers. **On a strict rule (a plain tiredness word in the first line): 52 ads / 23 advertisers; strict and perimenopause stated: 34 ads / 16 advertisers** (WelleCo 8, Ferritin Fish 7, Rumi 3, Mira 2, Happy Mammoth 2, Loose Leaf 2, ten with one each). Other first pains (loose rule): mood 51 / 14 · weight 46 / 19 · sleep 42 / 15 · hot flashes 17 / 10 · hair 16 / 3 · brain fog 9 / 5 · afternoon crash 5 / 3 · skin 6 / 3 · bones or joints 3 / 3 · sex life 2 / 1.
+- **The "dismissed patient" scene, counted four ways.** Loose rule (any doctor, bloodwork or lab word): 113 ads / 30 advertisers with Haima. Strict ("tests came back normal" or a dismissal line): 75 / 22 with Haima, **35 / 21 without**. As an opening: 12 ads / 4 advertisers. As an opening together with a tiredness word: **2 ads / 2 advertisers**.
+- **The work scene, counted three ways.** 94 ads / 28 advertisers with Haima; about 40 / 21 without; a work word in the opening: 14 ads / 5 advertisers (Haima 7, Pridola 3, O Positiv 2, two with one each).
+- **Other buyers and scenes (loose rule):** no role named 144 / 54 · mother 89 / 21 · afternoon crash 85 / 21 · husband or marriage 85 / 24 · age 40–49 stated 73 / 16 · wakes unrefreshed 71 / 13 · coffee as a prop 54 / 26 · tried everything 50 / 8 (10 ads without Haima) · 3 AM waking 44 / 20 · age 50+ 25 / 10 · offered antidepressants 18 / 6 · age 35–39 stated 13 / 5 · "too young" 8 / 3 · manager or executive 11 / 3 · on HRT and still struggling 5 / 3 · will not or cannot take HRT 5 / 3 · caring for ageing parents 5 / 1 · teacher 4 / 2 · thyroid patient 4 / 2 · heavy periods 10 / 3 (Ferritin Fish 6, WilderGlow 3, SPNutrition 1; the draft said 4 / 2) · nurse 2 / 2 · works from home 2 / 1 · single mother, business owner, Latina, Black women (in ad text) 0 / 0.
+- **Formats:** image 145 / 37 · DCO 65 / 29 · video 63 / 37 · carousel 1 / 1 · long copy (800+ characters) 210 / 59 · first person in the opening 184 / 48 · persona page 108 / 31 · husband or marriage story 56 / 10 · "doctor said normal" story 50 / 7 · work-failure story 41 / 4 · timestamped diary 40 / 6 (Haima 33) · us-versus-them comparison 39 / 13 · "nobody told you" 21 / 13 · short copy (under 300) 20 / 9 · numbered list 18 / 6 · ingredient and dose first 17 / 11 · named professional speaking as herself 6 / 1 · test first 5 / 3 · humour 1 / 1. Landing: product page 164 / 53; store landers 87 ads (advertorial 24 / 6, listicle 14 / 6, other 49 / 16).
+- **Quizzes:** 2 ads in the log land on a quiz: Arctic Goddess's "hormone quiz" (weight-led) and **Bloomin's tiredness quiz** [S3]. 6 of 50 Winona titles point to its intake quiz. Methodiq Health runs 84 active US ads titled "Take the Quiz" under a "perimenopause fatigue" search; its site blocked the read, so the quiz topic is unverified [S12] DATA. The draft's "quiz 1 / 1" missed Bloomin.
 
-**The pattern the counts support most strongly** [S6][S2] DATA: nobody big opens on her tiredness. In the 20 longest-running ads of 10 large sellers, tiredness opens 20 of 200 (13 of those are WelleCo). The clinics' 150 titles: 0. The sellers that do open on it and state perimenopause are small or not sized.
+**The pattern the counts support most strongly** [S2][S102] DATA: no large seller in the sample opens on her tiredness.
 
-**Against** (what this does not prove): that opening on tiredness pays. It may be thin among big sellers because it converts worse than weight or sleep. Their continued spend on other pains is evidence for that reading too. NOT PROVEN either way [S2].
+- In the 30 top ads of Haima, Primal Queen and SPNutrition, a tiredness word is in the first line of 1.
+- On 0 of the 12 seller pages walked in §1.2B is tiredness the lead promise.
+- The clinics' 150 titles: 0 with a tired, fatigue or energy word (2 if brain fog counts).
+- The sellers that do open on it and state perimenopause are small or not sized: 34 ads / 16 advertisers on the strict count, led by WelleCo (Australian) and Ferritin Fish.
+- An earlier tally in this research said tiredness opens 20 of the 200 longest-running ads of 10 large sellers (13 of the 20 are WelleCo). The fact-check did not re-count it: **unverified**.
 
-**So What → do this:** Do not treat this as an empty market: 80+ advertisers are here and "it isn't just hormones" is already used by at least 7. Take three things that work elsewhere and rebuild them, never copy them: Midi's "you are believed", SPNutrition's attack on the fix she already takes, and the 'Pause Life's real named expert. Aim at the three weak points the direct picks share: tiredness is not their opening pain (Haima, Primal Queen), each blames one cause, and none helps her find out which cause is hers.
+**Against** (what this does not prove): that opening on tiredness pays. It may be thin among big sellers because it converts worse than weight or sleep. Their continued spend on other pains is evidence for that reading too. NOT PROVEN either way (searched: the ad log, three stores' top ads, 12 walked offers, 102 creatives; none shows results by message).
+
+**So What → do this:** Do not treat this as an empty market: 80 advertisers are in the sample, "it isn't just hormones" is already used by about 4 of them, a tiredness quiz already exists, and the "dismissed patient" scene is common deep inside long copy (35 ads / 21 advertisers without Haima), though rare as an opening. Take three things that work elsewhere and rebuild them, never copy them: Midi's "you are believed", SPNutrition's attack on the fix she already takes, and the 'Pause Life's real named expert. Aim at the three weak points the direct picks share: tiredness is not their opening pain (Haima, Primal Queen), each ends in one cause or one product for everyone, and none helps her find out which cause is hers.
 
 ---
 
-## §2 · Your gap (Purple Ocean) — DRAFT
+## §2 · Your gap (Purple Ocean) — LOCKED after §11
 
-**This section is a draft.** The lead adds the lock line after the objections section (§11) is written. It is built on §1: change the angle on demand that is already proven; do not invent a market.
+**Status.** The draft of this section said the gate was passed. The fact-check called that pass "partly wishful". This version claims only what survived the fact-check, and it was then locked against the objections work in Doc 3 (§11). **The lock is on an angle to test, not on a passed gate.** It is built on §1: change the angle on demand that is already there; do not invent a market.
+
+**What the sample is.** Every ad count below comes from 650 logged ads (616 different ad texts) out of roughly 19,000 active ads that match "perimenopause" on Meta [S4][S12]. "Not found" means not found in that sample. It never means nobody does it.
+
+### What changed at the lock
+
+The input is Doc 3's note "What the objections change for §2, §4 and §4B" (114 objection rows and 27 low-star reviews; thin evidence).
+
+1. **The market did not change.** Nothing in the objections points to a different buyer or a different problem.
+2. **The format gap is not empty.** A tiredness quiz already runs (Bloomin) [S3]. A self-check is now "a format to do better", not an open one.
+3. **"It isn't one thing" now has a fixed meaning:** the named drains that studies tie to her tiredness (hot flashes, broken sleep, low mood, stress; heavy bleeding in a minority) [S1][S59]. It never means "it isn't your hormones".
+4. **Honesty about limits joins the wedge.** Her top two worries are "it will make me worse" (37 objection rows) and "it will not work" (31). The flaw to raise first is "this will not fix every kind of tired" (Doc 3 §11).
+5. **The iron caution is reversed.** The draft said iron already opens 43 ads. That was a keyword artefact. Iron opens 10 ads from 3 advertisers [S2].
+6. **Three guardrails.** Do not make "dismissed by doctors" the enemy. Do not let the stand against one-answer selling turn into a stand against hormones or hormone therapy: in her own reports it worked in 20 and partly worked in 19 of the 89 discussion rows that name it [S9] DATA, and one small trial in perimenopausal women found low-dose estrogen lowered fatigue [S103]. And a brand that sells one product while attacking one-answer selling must admit the limit on the page.
 
 ### The three gaps, checked in the playbook's order
 
-**1 · Creative-format gap — partly open.**
+**1 · Creative-format gap — WEAK. A tiredness quiz already exists.**
 
 - **Closed:** the long first-person story on an image, from a persona page, to a product page. 210 of 274 ads are long copy; 108 run from persona pages; 164 land on a product page. Video is well used too (63 ads / 37 advertisers) [S2] DATA.
-- **Open by count:** a quiz or self-check built on her tiredness. Searched: the 274-ad base, 150 clinic link titles and 19 landing pages. Found: 0. The nearest are quizzes about hormones or HRT: Arctic Goddess (1 ad, since 2026-06-03), 6 of 50 Winona titles, the Evernow home page, and one unidentified "Crazy Or Right? Find Out In 60 Seconds" page [S2] DATA. My own keyword check of the raw ad texts found 13 quiz ads from 2 advertisers (a hair quiz and a hormone quiz); none on tiredness [S3] DATA.
-- **Also thin:** test first, then sell (5 ads / 3 advertisers; Raena, Mira, Joi + Blokes, Ferritin Fish); short plain copy (20 ads / 9 advertisers, and the longest-running tiredness-first ad, 263 days, is one of them); a real named professional speaking as herself (6 ads / 1 advertiser); humour (1 / 1) [S2] DATA.
-- **Against:** the creatives were not viewed, so how the ads look is NOT PROVEN. A quiz is easy to copy, and Winona and Evernow already run one. That a tiredness quiz would pay is NOT PROVEN.
+- **The draft's "0 found" was wrong.** Bloomin (trybloomin.com; ad page "Everyday Women's Health"; ads since 15 Oct 2026) runs a 10-question quiz: "FREE 2-MINUTE ASSESSMENT — Discover the Hidden Reason You Have No Energy, Desire, or Motivation". It asks "How would you describe your energy levels on a typical day?", gives a result that names three causes ("Estrogen is dropping · Cortisol is spiking · Minerals are depleted"), and then sells one gummy [S3] VERBATIM. Limits: it is small (3 active ads on that page), it mixes energy with desire, and it says menopause, not perimenopause.
+- **A second one may exist.** Methodiq Health has 84 active US ads titled "Take the Quiz" under a "perimenopause fatigue" search. Its site blocked the read, so the quiz topic is **unverified** [S12] DATA.
+- **Other quizzes near her:** Arctic Goddess (a "hormone quiz", weight-led), 6 of 50 Winona titles, the Evernow home page, Frøya's quiz pop-up [S2][S100] DATA.
+- **What was not found in the sample:** a check whose answer differs from woman to woman and that sends some of them to a doctor. Bloomin's result ends in the same gummy for everyone. INFERENCE; NOT PROVEN that this is open.
+- **Still thin by count:** test first, then sell (5 ads / 3 advertisers); short plain copy (20 ads / 9 advertisers; one of them is the longest-running tiredness-first ad found, Loose Leaf Tea Market, which ran 19 Mar to at least 7 Dec 2026); a real named professional speaking as herself (6 ads / 1 advertiser); humour (1 / 1) [S2] DATA.
+- **From the 102 creatives viewed (§1):** a woman shown tired at work 0; a notes-app screenshot 0; a news layout 0; tiredness as the headline on the picture 4, all one small seller [S63] DATA. That is a hand-picked sample, and a gap in pictures is not proof that such pictures pay.
+- **Grade: weak.** A quiz is easy to copy and one already runs. That a tiredness self-check would pay is NOT PROVEN.
 
-**2 · Mechanism gap — closed for any single cause; open, by keyword, for "it isn't one thing".**
+**2 · Mechanism gap — closed for any single cause. "It isn't one thing" is not found as an opening in a 616-ad sample.**
 
-- **Closed:** every cause searched for is in use. Hormones 45 advertisers, nutrient depletion 23, magnesium 17, cortisol 15, nervous system 12, iron 11, gut 11 [S2] DATA. A new single cause would be one more of the same.
-- **The reframe is taken too:** at least 7 advertisers already open with "it isn't (just) hormones" — GroundingWell, Ferritin Fish, Better Life Doctor, Haima, SPNutrition, WilderGlow, Voru [S2] DATA. Each of them then names **one** other cause.
-- **Open by keyword:** an explanation that her tiredness is several small drains adding up. 0 of 209 ads in the earlier sample [S1] DATA; 0 of 629 raw ad texts in my keyword re-check [S3] DATA. Nearest line: WelleCo, "perimenopause doesn't come one symptom at a time" (3 ads; that is several symptoms, not several causes) [S4] VERBATIM.
-- **It matches what studies found:** in SWAN (3,302 women), vitality tracked "vasomotor symptoms, urine leakage, poor sleep, arthritis, depressed mood, perceived stress, and stressful life events", not the stage [S1] VERBATIM (as quoted by the mechanism lane). Any heavy bleeding raised the odds of feeling tired (OR 1.33; 1.62 for three or more episodes) after adjusting for the rest [S59] DATA. Her most-followed doctor's own site says: "Hormonal changes may contribute, along with disrupted sleep, hot flashes and night sweats, mood changes, heavy menstrual bleeding, stress, and other health conditions." [S82] VERBATIM (brand-hosted)
-- **Against:** it is an association picture; no trial has shown that fixing several drains at once beats fixing one. It can sound like "it's complicated", which she has already been told. One product can honestly cover only part of it [S1]. And the playbook's own example of a mechanism gap is "faster / easier / better how"; speed and ease are product claims, and the product is not chosen, so that half is BLOCKED: product not chosen (owner's instruction).
+- **Closed:** every single cause searched for is in use. Hormones 45 advertisers, nutrient depletion 23, magnesium 17, cortisol 15, nervous system 12, iron 11, gut 11 (a cause word anywhere in the text) [S2] DATA. A new single cause would be one more of the same.
+- **"It isn't just hormones" is used, but by few:** about 4 advertisers on a hand check (Ferritin Fish 4 ads, GroundingWell 2, Better Life Doctor 1, thesolsone 1) [S2] DATA. The draft said "at least 7". Each then names one other cause.
+- **Lists of causes are common inside ad text:** 150 ads / 35 advertisers carry three or more cause tags [S4] DATA (a loose keyword rule).
+- **What was not found:** an ad that **opens** by explaining her tiredness as several causes at once. 0 of 650 first lines. The fact-checker also searched all 616 texts with a wider pattern and read the 165 hits by hand: none [S4] DATA.
+- **The nearest rivals, named:**
+  - **Primal Queen** explains weight this way in 16 perimenopause ads since 15 Nov 2026: "shifting hormones can change WHERE your body stores fat... At the same time, age-related muscle loss … Poor sleep can … leave you too exhausted to move" (https://www.facebook.com/ads/library/?id=2096746317680299). Its joint ads say "Most joint supplements focus on just one thing… your joints rely on multiple systems at once" [S101] VERBATIM. It would take them one ad to say the same about tiredness.
+  - **Bloomin's** quiz result names three causes [S3]. Its ads say "Three things. Mineral foundation. Hormonal pathways. Mood signal." [S4] VERBATIM
+  - **Martin Clinic** (one ad, 178 days): "It's the perfect storm. Fatigue. Stress. Hormones out of rhythm." [S101] VERBATIM
+  - **Frøya:** "broken sleep, stress, hormone swings… it adds up." (https://www.facebook.com/ads/library/?id=896930522958359) [S4] VERBATIM
+- **The biggest direct advertiser sells the opposite.** Haima (3,916 active US ads): "It was never five separate problems. It was one. The iron stopped flowing." [S10][S12] VERBATIM. If Haima's growth is real, it is evidence that this buyer rewards **one** clear cause. Its revenue figure is an unverified, inconsistent tool estimate, so this cuts neither way with certainty.
+- **It matches what studies found, with limits.** In SWAN, her tiredness travels with perimenopause mostly through hot flashes, broken sleep, low mood and stress. Before those are taken into account, women in late perimenopause had higher odds of low vitality (OR 1.59); once they are, the stage itself no longer stood out [S1][S48] DATA. Heavy bleeding: any heavy bleeding, OR 1.33 before adjustment and 1.16 after (not significant); only three or more heavy episodes, about 5% of women, stays significant after adjustment (OR 1.62) [S59] DATA. The 'Pause Life's blog (staff-written; the brand sells supplements) says: "Hormonal changes may contribute, along with disrupted sleep, hot flashes and night sweats, mood changes, heavy menstrual bleeding, stress, and other health conditions." [S82] VERBATIM
+- **Against:** these are associations. No trial has shown that working on several drains at once beats working on one. "It's complicated" is what she has already been told. One product can honestly cover only part of it. And the playbook's own example of a mechanism gap is "faster / easier / better how": speed and ease are product claims, so that half is BLOCKED: product not chosen (owner's instruction).
+- **Grade: thin, and easy to close.** Not found as an opening; three sellers are one step away; the largest one argues the reverse.
 
-**3 · Avatar gap — closed for the main buyers; thin sub-buyers exist but none is proven big enough.**
+**3 · Avatar gap — NOT OPEN.**
 
-- **Closed:** the generic woman in perimenopause (144 ads / 54 advertisers), the mother (89 / 21), the dismissed patient (113 / 30), ages 40–49 (73 / 16) [S2] DATA.
-- **The working woman is a scene, not a gap:** a work scene is in 94 ads / 28 advertisers; tiredness in the opening plus a work scene in 13 ads / 8 advertisers. Haima already runs the desk-crash diary in 33 sampled ads [S2] DATA.
-- **Thin sub-buyers (ads / advertisers):** single mother 0 / 0 · business owner 0 / 0 · works from home 2 / 1 · nurse 2 / 2 · teacher 4 / 2 · thyroid patient still tired 4 / 2 · heavy periods 4 / 2 · caring for ageing parents 5 / 1 · on HRT and still tired 5 / 3 · will not or cannot take HRT 5 / 3 · "too young" / late 30s 8 / 3 · manager or executive 11 / 3 [S2] DATA.
-- **Against:** ad counts do not show that any thin sub-buyer is a large enough group or hurts enough to buy. No narrower buyer is proposed here.
+- **Closed:** the generic woman in perimenopause (144 ads / 54 advertisers), the mother (89 / 21), ages 40–49 (73 / 16) [S2] DATA.
+- **The working woman is a scene, not a gap:** a work scene is in 94 ads / 28 advertisers with Haima, about 40 / 21 without, and in the opening of 14 ads / 5 advertisers [S2] DATA. In the 102 creatives viewed, none shows her tired at work [S63].
+- **Thin sub-buyers (ads / advertisers):** single mother 0 / 0 · business owner 0 / 0 · works from home 2 / 1 · nurse 2 / 2 · teacher 4 / 2 · thyroid patient still tired 4 / 2 · caring for ageing parents 5 / 1 · on HRT and still tired 5 / 3 · will not or cannot take HRT 5 / 3 · "too young" / late 30s 8 / 3 · heavy periods 10 / 3 · manager or executive 11 / 3 [S2] DATA.
+- **Against:** ad counts do not show that any thin sub-buyer is a big enough group or hurts enough to buy. No narrower buyer is proposed.
 
-### The pick (draft)
+### Which gap is strongest, which are weak, and what is NOT PROVEN
 
-**The first gap that can genuinely be won is the mechanism gap.** The format gap comes first in the playbook's order and is open by count, but a quiz alone is easy to copy and unproven, so it is used as the way to deliver the message, not as the wedge. The avatar gap is not open (INFERENCE from the counts above).
+- **Strongest (it is a gap in emphasis, not one of the playbook's three):** tiredness first, with perimenopause stated, is run only by small or unsized sellers. On a strict count it is 34 ads / 16 advertisers (WelleCo 8, Ferritin Fish 7, Rumi 3, Mira 2, Happy Mammoth 2, Loose Leaf 2, ten with one each) [S2] DATA. In the 30 top ads of Haima, Primal Queen and SPNutrition, a tiredness word is in the first line of 1 [S102]. On 0 of the 12 seller pages walked is tiredness the lead promise [S100]. Of 150 clinic titles, 0 use a tired, fatigue or energy word (2 if brain fog counts) [S65].
+- **Second, and thin:** "it isn't one thing" as an opening. Not found in a 616-ad sample; nearest rivals and Haima's opposite line are named above.
+- **Weak:** the format gap (a tiredness quiz exists).
+- **Weak as a scene:** "my tests are normal". The details are in the next block.
+- **Not open:** the avatar gap.
+- **Weak as a runner-up, but less crowded than the draft said:** iron. It opens as the cause in 10 ads / 3 advertisers (Ferritin Fish 8, Eknest 1, Goodmonk.in 1). The heavy-periods scene is in 10 ads / 3 advertisers [S2] DATA. The science is the weak part: after adjustment the heavy-bleeding link holds only for the roughly 5% of women with three or more heavy episodes [S59], and the two iron trials were in women aged 18–55 in Switzerland and France, not in perimenopausal women [S11].
 
-**Draft wedge:**
+**NOT PROVEN, in order of how much it matters:**
+
+1. **That opening on tiredness pays.** No large seller does it. That can mean an opening, or it can mean it converts worse than weight, sleep or hot flashes. Searched: the ad log, three stores' top ads, 12 walked offers, 102 creatives. None shows results by message. Only a paid test can answer it.
+2. **That she believes "several drains" more than one clear villain.** Haima's line is evidence for the villain.
+3. **That an honest self-check would pay,** or that the kind described above is open.
+4. **That the 650-ad sample stands for the market.** The searches were never paged until no new advertisers appeared (§0B).
+5. **Anything about how a product would make this "faster, easier or better".** BLOCKED: product not chosen (owner's instruction).
+
+### The "normal tests" scene, as the evidence has it
+
+- **In her words:** the largest trigger group is being **sent away by a doctor**: 36 of 108 trigger moments (a hand grouping). "Normal tests" specifically is about 10 of the 108. 9 trigger rows say a test **found** something. The normal-bloodwork tag is on 47 discussion rows, of which 12 are from women who state or imply perimenopause [S9] DATA.
+- **In ads:** the "dismissed patient" scene is in 113 ads / 30 advertisers with Haima on a loose rule, and 35 ads / 21 advertisers without Haima on a strict one. As an opening it is in 12 ads / 4 advertisers; as an opening together with tiredness, **2 ads** [S2] DATA. So it is common deep inside long copy and rare as an opening.
+- **Lines already running:** Modern Health Insider: "Something is wrong. But my bloodwork came back "normal."" (https://www.facebook.com/ads/library/?id=1385942966421693) [S4] VERBATIM. Haima's page: "Your labs say "normal", but you don't feel normal." [S19] VERBATIM. Ferritin Fish's advertorial: "And if you were told your bloods were “normal”, the line they were judged against just moved." [S40] VERBATIM
+- **What that means:** it is an entry scene, never the market, and never the enemy. The 12-row base among perimenopausal women is thin. Some women's tests do find something, so the page must tell her to get checked.
+
+### The wedge, as locked
 
 - **Market (who + the painful problem):** US women in perimenopause who are tired all day, every day.
-- **How we attack:** her tiredness comes **first**, not as one item in a list. The explanation is "it isn't one thing": several small drains that add up, which is why each single fix she tried fell short and why each test looked normal.
-- **Scene:** "my tests are normal and I'm still exhausted." This is the largest trigger group in the bank (36 of 108 trigger moments), with 47 discussion rows on normal bloodwork and 51 on being dismissed by a doctor [S13][S9] DATA.
-- **Format to test:** a self-check or quiz built on her tiredness (0 found).
+- **How we attack:** her tiredness comes **first**, not as one item in a list. The explanation is "more than one thing": the named drains (hot flashes, broken sleep, low mood, stress; heavy bleeding in a minority), which is why each single fix she tried fell short.
+- **Honest limit, said first:** this will not fix every kind of tired, and some kinds need a doctor.
+- **Entry scene to test, one of several:** "they told me I'm fine and I'm still exhausted." The desk crash, the 3 AM waking and the work week are other scenes.
+- **Format to test:** a self-check that gives different women different answers. A tiredness quiz already exists, so ours has to be the honest one.
 
 ### The Purple Ocean Gate, run honestly
 
-**PAINKILLER — passes, with one limit.**
+**Verdict: a testable angle, not yet a passed gate.**
 
-- For: it reaches her job (47 discussion rows); 238 of 567 discussion rows name a fix that already failed; she already pays ($20–54 a month on the ladder; hormone-therapy dispensing up 141%) [S9][S14][S34] DATA. It is under-served by the big sellers: tiredness opens 20 of 200 of their longest-running ads and 0 of 150 clinic titles [S6] DATA.
-- Against: the best US cohort did not link low energy to the menopause stage [S48]; searches are cooling (§0B); the share of perimenopausal women who are fatigued is NOT PROVEN as a count. "Under-served" may mean "does not convert": NOT PROVEN either way.
+**PAINKILLER — likely, not proven.**
+
+- For: it reaches her job (47 discussion rows say she cannot function at work); 238 of 567 discussion rows name a fix she already tried; the price ladder in Pre-0 shows what she is already asked to pay ($20–25 on the shelf, $30–41 a month on subscription, $34–54 a month for a prescription) [S9][S15][S18] DATA.
+- Against: the best US cohort links her low energy to hot flashes, sleep, mood and stress more than to the stage itself [S1][S48]; age-tagged tiredness searches are flat or falling (§0B); the share of perimenopausal women who are tired is an estimate, not a count.
+- **Removed from "for":** the 141% rise in hormone-therapy dispensing. It is prescriptions, for women aged 40–74, from a trade-press report of a research letter whose body was not read [S34]. It is context, not proof that she pays for a non-prescription fix.
+- **Removed from "for":** Haima as proof that tiredness pays. Its ads do not open on tiredness, and its revenue figure is an unverified, inconsistent tool estimate [S41][S12]. Primal Queen's and SPNutrition's estimates are for whole brands that lead on other pains.
+- "No large seller leads on it" may mean "does not convert". NOT PROVEN either way.
 
 **A MARKET, not an ANGLE — passes as worded, fails if narrowed.**
 
-- The market is the large group: an estimated 2–4 million US women (range 1.2–4.3 million) [S58][S59] INFERENCE. That can carry a brand and 20 ads.
-- "My tests are normal" is **one entry scene**. On its own it would be an angle sold as a market: it is in 47 of 567 discussion rows [S9] DATA. It stays a scene. So do the desk crash, the 3 AM waking and the work week.
+- The market is the large group: about 1.9–4.3 million US women, an estimate. About 2 million begin the transition each year, for 4–8 years (a Menopause Society figure; the multiplication to 8–16 million is ours, not a published count), times SWAN's 24.2–26.6% who felt worn out or tired a good bit of the time or more (2,329 women at mixed stages) [S58][S59] INFERENCE. That can carry a brand and 20 ads.
+- "My tests are normal" is **one entry scene**. On its own it would be an angle sold as a market. It stays a scene.
 
 **The two automatic fails.**
 
-- **(1) Vitamin ("a nicer [product]").** At problem level this is not a nicer product; it is a different explanation. But this check cannot be fully passed yet: BLOCKED: product not chosen (owner's instruction). What the evidence says the product must do to avoid this fail: address more than one drain, or help her find which drain is hers. A standard multi-ingredient capsule at $30–41 with a new story on top would read as a vitamin (INFERENCE).
-- **(2) Angle-as-market.** Passes, as long as the "normal tests" scene is not written as the market (see above).
+- **(1) Vitamin ("a nicer [product]").** Cannot be passed yet: BLOCKED: product not chosen (owner's instruction). What the evidence says the product must do to avoid this fail: speak honestly to more than one drain, or help her find which drain is hers, and say what it does not touch. A standard multi-ingredient capsule at $30–41 with a new story on top would read as a vitamin (INFERENCE).
+- **(2) Angle-as-market.** Passes only while the "normal tests" scene stays a scene.
 
 **"Which competitor is already running this exact angle, and where?"**
 
-- **Tiredness first + perimenopause stated:** Haima (US; perimenopause in 40 of 40 sampled ads, tiredness in all 40 but in the first 300 characters of 1), Ferritin Fish (US), WelleCo (AU / UK / EU / US), Happy Healthy You (AU), Loose Leaf Tea Market (US), Loaded Rush (US), Avantera (US), Better Life Doctor (US) [S2] DATA. In the whole base, tiredness is the first pain named in 77 ads / 29 advertisers.
-- **"My tests are normal / the doctor sent me away":** already in 113 ads from 30 advertisers. Modern Health Insider: "Something is wrong. But my bloodwork came back "normal."" [S2] VERBATIM. Haima's page: "Your labs say "normal", but you don't feel normal." [S19] VERBATIM. Ferritin Fish's advertorial: "And if you were told your bloods were “normal”, the line they were judged against just moved." [S40] VERBATIM
-- **"It isn't just hormones":** at least 7 advertisers (listed above).
-- **"It isn't one thing" (several causes at once):** no ad found. Outside ads, Dr. Haver's own site says it (quoted above), and she sells supplements through The 'Pause Life.
-- **So the honest answer:** two of the three parts of the wedge are already running. Tiredness-first is run by small sellers. The normal-tests scene is widely run. Only the "several drains" explanation is unclaimed in ads.
+- **Tiredness first + perimenopause stated:** small sellers only. WelleCo (AU / UK / EU / US), Ferritin Fish (US), Rumi, Mira, Happy Mammoth, Loose Leaf Tea Market (US) and ten with one ad each: 34 ads / 16 advertisers on the strict count [S2] DATA. Haima states perimenopause in 40 of 40 sampled ads but does not open on tiredness.
+- **A tiredness quiz:** Bloomin (US ads) [S3].
+- **"The doctor sent me away / my tests are normal":** 35 ads / 21 advertisers without Haima; 2 ads open on it together with tiredness [S2].
+- **"It isn't just hormones":** about 4 advertisers [S2].
+- **"It isn't one thing" for tiredness, as the opening:** not found in the 616-ad sample. Nearest: Primal Queen (for weight), Bloomin (quiz result), Martin Clinic, Frøya.
+- **The opposite, at scale:** Haima, "It was never five separate problems. It was one." [S10]
+- **So the honest answer:** every part of the wedge is already running somewhere. No one in the sample runs all of them together, and no large seller leads with tiredness. That is an angle worth a test. It is not a protected position: Primal Queen or Bloomin could run it next month.
 
-**How ours will be different.** Every one of those advertisers ends in **one** cause: iron that "stopped flowing" (Haima), low iron (Ferritin Fish), cortisol (WelleCo), progesterone (WilderGlow), the wrong magnesium (SPNutrition), missing nutrients (Primal Queen). Ours says there is no single cause, shows her the drains, and opens on the tiredness instead of on mood or weight. Whether she finds that more believable than one clear villain is NOT PROVEN; it is the main thing the objections section (§11) and the first ad tests have to answer.
+**How ours would be different.** The sellers that open on her tiredness, and the big ones near her, end in **one** cause and one product for everyone: iron that "stopped flowing" (Haima), low iron (Ferritin Fish), cortisol (WelleCo), progesterone (WilderGlow), the wrong magnesium (SPNutrition), three causes and one gummy (Bloomin). Ours would open on the tiredness, name the drains, say which of them it does not touch, and send her to a doctor when the signs point there. Whether she finds that more believable than one clear villain is NOT PROVEN. It is the first thing the ad tests have to answer.
 
-### Commit (draft)
+### Commit
 
-**Pick:** exhausted women in perimenopause, tiredness first, explained as several small drains adding up ("it isn't one thing"), entered through the "my tests are normal and I'm still exhausted" moment, and delivered first as a self-check. Evidence: 0 ads use the several-causes explanation (keyword counts on 209 and 629 ads); the normal-tests moment is the top trigger group (36 of 108); nobody big opens on tiredness (20 of 200; 0 of 150).
+**Pick (locked as a test, not as a proven position):** exhausted women in perimenopause; tiredness first; explained as more than one named drain; the limit said up front; delivered through an honest self-check; "they told me I'm fine" as one entry scene among several.
 
-**Runner-up, in one line:** heavier periods → iron ("the slow leak") — only Ferritin Fish ties iron to periods (2 ads, 27 days, in the earlier sample [S1]; heavy periods are in 4 ads / 2 advertisers in this pass [S2]), but iron itself already opens 43 ads from 3 advertisers, and the iron step is not proven in perimenopausal women [S10] DATA.
+**Evidence for the pick:** tiredness-first with perimenopause stated is run only by small sellers (34 ads / 16 advertisers, strict count); no ad in the 616-ad sample opens by explaining tiredness as several causes; being sent away by a doctor is the largest trigger group in her own words (36 of 108) [S2][S4][S9].
 
-**So What → do this:** Build the first tests on the draft wedge and treat it as unproven: one ad set that opens on tiredness with the several-drains explanation, against one that opens on tiredness with a single cause. Do not lock this section until §11 is written.
+**Evidence against the pick:** the largest direct advertiser sells one cause; a tiredness quiz already exists; three sellers are one step from the same explanation; and nothing shows that opening on tiredness pays.
+
+**Runner-up, in one line:** heavier periods → iron ("the slow leak"). It is thin in ads (iron opens 10 ads / 3 advertisers, in practice Ferritin Fish; heavy periods 10 ads / 3 advertisers) [S2], but the link survives adjustment only for the roughly 5% of women with three or more heavy episodes [S59], and the iron step is not proven in perimenopausal women [S11].
+
+**So What → do this:** Treat §2 as a locked hypothesis. The first test is one ad set that opens on tiredness with the "more than one drain" explanation, against one that opens on tiredness with a single cause, against one that opens on another pain (sleep or weight) with the same offer. The third cell is the only way to learn whether opening on tiredness pays. Keep "it isn't your hormones" and "your doctor failed you" out of every version.
 
 ---
 
@@ -1030,7 +1314,7 @@ Where is she: unaware → problem → solution → product → most aware?
 
 Counts are as shown on each page on 27 Dec 2026, for the threads this research opened; not a census [S13] DATA.
 
-- **Facebook groups (135 posts opened):** the top posts on the exact problem have hundreds of comments: "This fatigue on perimenopause is so hard. Does anyone else struggle" 441 comments · "Does anyone have a supplement they take for energy? I am so fatigued." 302 · "Why am I always so tired? All I want to do is sleep! What can I take t…" 285 · "What people use for energy feel tired all the time" 276 · "Does anyone else feel like they barely make it through the work week,…" 214 · "What does everyone use to increase energy?" 206 · "What can I do or take for fatigue despite getting enough sleep?" 178 · "Is anyone else feel completely exhausted lately? I can barely wake up…" 173 · "I’m SO tired! What are you doing to address fatigue??" 173 · "What are women using for perimenopause fatigue?" 139.
+- **Facebook groups (135 posts opened):** the top posts on the exact problem have hundreds of comments: "This fatigue on perimenopause is so hard. Does anyone else struggle" 441 comments (**unverified**: the fact-check could not open this post without a login) · "Does anyone have a supplement they take for energy? I am so fatigued." 302 · "Why am I always so tired? All I want to do is sleep! What can I take t…" 285 · "What people use for energy feel tired all the time" 276 · "Does anyone else feel like they barely make it through the work week,…" 214 · "What does everyone use to increase energy?" 206 · "What can I do or take for fatigue despite getting enough sleep?" 178 · "Is anyone else feel completely exhausted lately? I can barely wake up…" 173 · "I’m SO tired! What are you doing to address fatigue??" 173 · "What are women using for perimenopause fatigue?" 139.
 - **DC Urban Moms (US forum; 26 threads opened):** "I feel tired all the time" 31 replies, 4,187 views · "Tests are good, am I in perimenopause?" 31 replies, 3,664 views · "Why are doctors so useless? Went to my Endo and also to my PCP complaining of long term symptoms like fatigue, getting…" 41 replies, 2,280 views · "Has progesterone caused extreme fatigue?" 26 replies, 2,624 views.
 - **YouTube:** 954 tiredness comments were pooled from 20 searches. 52 videos had at least one; 15 of those 52 are about tiredness itself (the largest, "Crashing fatigue in menopause. Perimenopause/menopause fatigue.", has 285 comments). The biggest video with tiredness comments, a Mel Robbins interview, has 5,355 comments in total, 30 of them about tiredness in what loaded.
 - **Substack (The Vajenda):** "Running on Empty: The Hidden Impact of Iron Deficiency in Perimenopausal Women" 54 comments.
@@ -1041,22 +1325,27 @@ Counts are as shown on each page on 27 Dec 2026, for the threads this research o
 
 ### Way 2 · The real-data split
 
-Each discussion row was sorted by what it shows: describes the tiredness and names no fix = problem-aware · names a kind of fix she tried, is on, or asks about = solution-aware · names a brand, clinic or product = product-aware · asks for a deal or a code = most aware [S13] DATA.
+**The rule.** Each discussion row is sorted by what it shows: describes the tiredness and names no fix = problem-aware · names a kind of fix she tried, is on, or asks about = solution-aware · names a brand, clinic or product = product-aware · asks for a deal or a code = most aware [S9] DATA.
 
-| Stage | All discussion rows (567) | Perimenopause stated or implied (196) | Label |
+**Two counts, and why.** The draft printed the stage tags as first written ("as tagged"). The fact-check found 25 rows tagged problem-aware that also name a fix she tried (for example iron in P2C-0027; more sleep and coffee in P2C-0036). Under the rule above those rows are solution-aware. Both counts are shown; the second one follows the rule.
+
+| Stage | All discussion rows (567), as tagged | All 567, rule applied | Stated or implied perimenopause, any topic (196), rule applied |
 |---|---|---|---|
-| Unaware | cannot be seen in posts | cannot be seen in posts | INFERENCE only (below) |
-| Problem-aware | 290 (51.1%) | 110 (56%) | DATA |
-| Solution-aware | 253 (44.6%) | 80 (41%) | DATA |
-| Product-aware | 24 (4.2%) | 6 (3%) | DATA |
-| Most aware | 0 (0%) | 0 (0%) | DATA |
+| Unaware | cannot be seen in posts | cannot be seen in posts | cannot be seen in posts |
+| Problem-aware | 290 (51.1%) | 265 (46.7%) | 100 (51.0%) |
+| Solution-aware | 253 (44.6%) | 278 (49.0%) | 90 (45.9%) |
+| Product-aware | 24 (4.2%) | 24 (4.2%) | 6 (3.1%) |
+| Most aware | 0 | 0 | 0 |
 
-- **Other cuts:** women who only suspect perimenopause (66 rows): problem 53 · solution 12 · product 1. Venue is a perimenopause or menopause group but her stage is not stated (262 rows): problem 104 · solution 144 · product 14 [S13] DATA.
-- **What the product-aware rows name:** HRT 5 · telehealth HRT 4 · iron or B12 3 · magnesium 2 · and 1 each for a menopause supplement, caffeine, an organ supplement, NAD, NMN and a test kit [S13] DATA.
+- **The 196 rows as tagged:** problem 110 · solution 80 · product 6.
+- **The split depends on where the row came from:** YouTube comments are 68% problem-aware, forum rows 71% solution-aware, Facebook rows 48% solution-aware [S9] DATA. So the mix of sources sets the answer as much as the women do.
+- **Who these rows are:** women already posting about the problem. Nobody in the bank can be "unaware" by design. The split describes forum and comment writers, not the cold audience an ad reaches.
+- **Other cuts (as tagged):** women who only suspect perimenopause (66 rows): problem 53 · solution 12 · product 1. Venue is a perimenopause or menopause group but her stage is not stated (262 rows): problem 104 · solution 144 · product 14 [S9] DATA.
+- **What the product-aware rows name:** HRT 5 · telehealth HRT 4 · iron or B12 3 · magnesium 2 · and 1 each for a menopause supplement, caffeine, an organ supplement, NAD, NMN and a test kit [S9] DATA.
 - **Bias to know about:** two of the Reddit searches asked for "what helped / tried everything", which pulls rows toward solution-aware [S13]. Review rows are left out of this split on purpose: a review is written by someone who already bought, so it would count every reviewer as product-aware.
 - **The unaware slice (INFERENCE):** it cannot be counted, because women who have not tied their tiredness to anything do not post about it. Two facts suggest it is large. "34% (95% CI: 33%-35%) of participants reported being unsure of their reproductive stage… peaking at 42%… among those aged 40-44" (7,640 US women 35+; a Flo Health survey with Mayo Clinic co-authors, not shown to be a population sample) [S84] VERBATIM. And general tiredness searches are large while age-tagged ones are zero [S54] DATA. No percentage is given for this slice.
 
-**Where the majority sits:** problem-aware (51%, and 56% among women who state perimenopause), with solution-aware close behind (45% / 41%). Almost nobody is product-aware about tiredness (4%). **She is problem-aware to solution-aware.**
+**Where the majority sits:** there is no clear majority. **She is split about evenly between problem-aware and solution-aware**: 46.7% and 49.0% of all 567 discussion rows under the rule; 51.0% and 45.9% of the 196 rows from women who state or imply perimenopause. Almost nobody is product-aware about tiredness (4%). The draft's "51% problem-aware" was the as-tagged count and is withdrawn.
 
 ### The symptom → hidden problem → product bridge
 
@@ -1070,42 +1359,63 @@ exhausted all day 378 / 231 · brain fog 143 / 155 · insomnia or 3 AM waking 11
 
 - ACOG: "Hot flashes that happen at night (night sweats) may wake you up and cause you to feel tired and sluggish during the day." [S85] VERBATIM
 - NIH National Institute on Aging: "during the menopausal transition, the body begins to use energy differently" [S86] VERBATIM
-- The Menopause Society's perimenopause page uses the words fatigue, tired or exhaust 0 times [S87] DATA (count by the authority lane).
+- The Menopause Society's perimenopause page uses the words fatigue, tired or exhaust 0 times [S87] DATA (our word count on the page).
 - The US Office on Women's Health lists "Not feeling like yourself (NFLM)" [S88] VERBATIM.
-- **Gap:** the Mayo Clinic, Cleveland Clinic and NHS "signs of" pages the playbook names were not read by any research lane, and no AI-overview was captured. The four pages above were read in their place. "Each symptom + Reddit" was covered by the Reddit snippet searches (117 rows) [S13].
+- **Gap:** the Mayo Clinic, Cleveland Clinic and NHS "signs of" pages the playbook names were not read, in the first pass or the gap pass, and no AI-overview was captured. NOT PROVEN — the four pages above were read in their place. "Each symptom + Reddit" was covered by the Reddit snippet searches (117 rows) [S13].
 
 **The bridge, in three steps:**
 
-1. **Symptom she would act on anyway:** tired all day though she sleeps, with tests that came back normal. (378 discussion rows; 47 on normal bloodwork.)
-2. **The hidden problem:** it is not one thing. Broken nights, heavier periods and a full load each take a little, and none shows up alone on a routine test. This is what the cohort studies describe; it is not a diagnosis of her [S1][S59].
-3. **The product:** BLOCKED: product not chosen (owner's instruction). What the evidence says it must do: address more than one drain, or help her find which drain is hers.
+1. **Symptom she would act on anyway:** tired all day though she sleeps. (378 discussion rows. For some of them the tests also came back normal: 47 rows, 12 of them from women who state or imply perimenopause.) [S9] DATA
+2. **The hidden problem:** it is more than one thing. In the cohort studies her tiredness travels with hot flashes, broken sleep, low mood and stress, and for a minority (about 5% of women, those with three or more heavy episodes) with heavy bleeding [S1][S59] DATA. That none of these "shows up alone on a routine test" is INFERENCE. This is what the studies describe in groups of women; it is not a diagnosis of her.
+3. **The product:** BLOCKED: product not chosen (owner's instruction). What the evidence says it must do: speak honestly to more than one drain, or help her find which drain is hers, and say what it does not touch.
 
 The symptom that "turns scary once tied to a cause" is not used. The bank's fear rows (felt like dying or seriously ill, 11 discussion rows) are about not knowing what is wrong, and the honest message is the calmer one.
 
 ### The funnel type her stage needs
 
-From the Funnel Selection Board [S89]: an Advertorial is for traffic that is "fully unaware / skeptical" and "works best problem-unaware to aware"; the board's default is "Discovery Stack: Advertorial -> Offer Page". A Quiz Pre-sell into a Quiz Funnel ("Personalization Stack") is for "personalisation-heavy" products such as supplements. The board's rule: "never send cold paid traffic to a Home Page."
+**What the Funnel Selection Board says, in its own words** [S89] VERBATIM:
 
-- **Named here:** a **pre-sell first** funnel. For a problem-aware to solution-aware reader who has heard "it's your hormones" many times, the Advertorial → Offer Page stack fits. The Quiz Pre-sell → Quiz → Offer stack is the one to test against it, because the self-check is the open format in §2.
-- **Against:** the market mostly does the opposite. 164 of 274 ads click straight to a product page; 87 go to a store lander [S2] DATA. Haima, the fastest-growing direct seller, sends 35 of 40 sampled ads to its product page [S4] DATA. That a pre-sell beats a product page for this buyer is NOT PROVEN.
-- **The final pick is made once, in the Funnel Map (Doc 4).**
+- Advertorial: "(fully unaware / skeptical; shift beliefs via third-party story)".
+- Listicle: "(cold to warm; handle multiple objections)".
+- Quiz Pre-sell Page: "(warm skeptical traffic before a quiz; e.g. gut health)".
+- Stacks: "1 Discovery Stack: Advertorial -> Offer Page (novel single-hero; OUR DEFAULT). 2 Personalization Stack: Quiz Pre-sell -> Quiz Funnel -> Offer Page (supplements, skincare, consumables). 3 Variety Stack: Listicle -> Selection Page -> Offer Page."
+- Rules: "never send cold paid traffic to a Home Page. Advertorial works best problem-unaware to aware; if fully unaware it must agitate the problem first."
 
-**So What → do this:** Enter at problem-aware. Open on the tiredness in her words, give the new explanation, and only then bring in a product. Do not write for a buyer who is comparing brands: 4% of discussion rows are there.
+**What that wording does and does not support** (the draft's reasoning is re-derived here):
+
+- The Board has no line that says which funnel matches "cold, problem-aware traffic". The draft implied one. It is not there.
+- **Advertorial:** the Board tags it for unaware or skeptical readers, "problem-unaware to aware". About half of her rows are problem-aware, which is inside that band. The other 45–49% are solution-aware, which is past it.
+- **Listicle:** the Board's tag is "cold to warm; handle multiple objections". That fits a reader who has already tried fixes and has objections. It has to be weighed as a pre-sell page; the draft did not weigh it.
+- **Quiz stack:** the Board tags it for "supplements, skincare, consumables". If the product turns out to be a supplement, the Board's own tag points here. Its pre-sell page is tagged for "warm skeptical traffic", and cold traffic is not warm.
+- **Discovery Stack:** it is the Board's default, tagged "novel single-hero". That is a condition on the product, and no product is chosen.
+
+**Named here (INFERENCE):** a **pre-sell first** funnel, with the choice of pre-sell page left open between three candidates:
+
+1. Advertorial → Offer Page: the Board's default. Keep it only as "the default until the product is known".
+2. Listicle as the pre-sell page → Offer Page: the Board's tag fits the solution-aware half.
+3. Quiz Pre-sell → Quiz → Offer Page: where the Board's tag points if the product is a supplement. A tiredness quiz already runs (Bloomin), so the format is not new to her.
+
+The match between her stage and any of these is INFERENCE: the awareness split comes from women already posting about the problem, not from the cold audience the funnel is built for.
+
+- **Against:** the market mostly does the opposite. 164 of 274 ads click straight to a product page; 87 go to a store lander [S2] DATA. Haima, the largest direct advertiser by ad count, sends 35 of 40 sampled ads to its product page [S4] DATA. That a pre-sell beats a product page for this buyer is NOT PROVEN.
+- **The final pick is made once, in the Funnel Map (Doc 4).** The part of it that depends on the product is BLOCKED: product not chosen (owner's instruction).
+
+**So What → do this:** Write for a reader who knows she is tired and has, about half the time, already tried something. Open on the tiredness in her words, say why the fixes she tried fell short, and only then bring in a product. Do not write for a buyer who is comparing brands: 4% of discussion rows are there. Do not call any funnel "the Board's match"; test the advertorial against a listicle pre-sell, and add the quiz stack if the product is a supplement.
 
 ---
 
 ## §7 · Funnel level
 
-**"This traffic"** = the cold traffic the launch ads will reach: the buyer in Doc 2 (§3) at her §5 stage, problem-aware to solution-aware.
+**"This traffic"** = the cold traffic the launch ads will reach: the buyer in Doc 2 (§3) at her §5 stage, split about evenly between problem-aware and solution-aware.
 
-**Level: top of funnel. Cold.** [S10]
+**Level: top of funnel. Cold.** (INFERENCE from the two facts below.)
 
-- **Why:** almost none of her talk is about a brand (24 of 567 discussion rows are product-aware; 0 are most-aware) [S13] DATA. We have no brand, no audience and no product page of our own. She does not know us.
-- **What it means for the ad's job:** stop her on her own tiredness and give her one new idea (it isn't one thing). The ad is not there to sell the product or the price. It earns the click.
-- **What it means for the first page:** a pre-sell page (advertorial or self-check), not straight to a product page. The page's job is to move her from "I'm exhausted and my tests are normal" to "there is a reason, and it is more than one thing" before any offer.
+- **Why:** almost none of her talk is about a brand (24 of 567 discussion rows are product-aware; 0 are most-aware) [S9] DATA. We have no brand, no audience and no product page of our own. She does not know us.
+- **What it means for the ad's job:** stop her on her own tiredness and give her one new idea (it is more than one thing). The ad is not there to sell the product or the price. It earns the click.
+- **What it means for the first page:** a pre-sell page (advertorial, listicle or self-check; §5), not straight to a product page. The page's job is to move her from "I'm exhausted and they told me I'm fine" to "there is a reason, and it is more than one thing" before any offer.
 - **Against:** most competitors send cold traffic straight to a product page (164 of 274 ads), and some have done so for over a year (Primal Queen to a long sales page for 394 days) [S2][S4] DATA. Their product pages are long and carry their own story, so the line between "pre-sell" and "product page" is thin in this market. Which one wins for us is a test, not a fact.
 
-**So What → do this:** Write launch ads for cold, top-of-funnel readers and send them to a pre-sell page first. Keep one test cell that sends the same ad straight to the offer page, because the market's habit says that can work too.
+**So What → do this:** Write launch ads for cold, top-of-funnel readers and send them to a pre-sell page first. Keep one test cell that sends the same ad straight to the offer page, because the market's habit says that can work too. That a pre-sell wins here is NOT PROVEN.
 
 ---
 
@@ -1123,7 +1433,14 @@ How tired the market is. Skepticism rises with every level.
 
 ### The ad count: what each competitor ad leads with
 
-**What was classified.** 209 ads from 59 advertisers (97 distinct ad texts), each read in full and classified by hand by one coder, using a strict rule: naming her life stage or age alone does **not** count as identity [S8] DATA. **Not classified this way:** the other 441 rows of the 650-row ad log, including all 40 Haima ads and all 37 SPNutrition ads. Those rows carry only the log's loose rule tag (identity 256, offer-led plain claim 54, mechanism 45, plain claim 38, title only 34, upgraded mechanism 14) [S4] DATA. That loose rule is the one that produced the wrong "153 of 209 lead with identity", so it is not used to set the level. **The playbook's "classify every §1 ad" is met for 209 of 650.**
+**What was classified, and its limits.** Read these before any number below.
+
+- **The base is 209 of the 650 logged ads.** Each of the 209 was read in full and classified by hand by one coder in the earlier pass, using a strict rule: naming her life stage or age alone does **not** count as identity [S8] DATA. They are 97 different ad texts.
+- **Advertisers:** 59 in the hand file. The same 209 rows carry 62 advertiser names in the ad log after re-tagging [S4]. The "of 59" figures below are from the hand file.
+- **137 of the 209 came from searches worded around NAD or NMN** ("NAD+ menopause energy" 70, "NAD+ perimenopause exhausted" 49, "NMN perimenopause" 14, and 4 more) [S4] DATA. So the hand-read sample leans toward one kind of seller, and "mechanism" ads are likely over-counted in it (INFERENCE).
+- **Haima and SPNutrition are outside it.** So are the other 441 rows. Those rows carry only the log's loose rule tag (identity 256, offer-led plain claim 54, mechanism 45, plain claim 38, title only 34, upgraded mechanism 14) [S4] DATA. That loose rule is the one that produced the wrong "153 of 209 lead with identity", so it is not used to set the level.
+- **A rough check on the ads that were not hand-read:** the fact-checker ran a keyword pass over the 182 ads of the 274-ad base that are outside the 209. 76 attack an older fix and name a cause, 67 name a cause only, 32 are a claim or a story. Haima 33 of 40 and SPNutrition 17 of 24 are the "attack an older fix and name a cause" type [S2] DATA. It is a keyword pass, not a hand reading, and it points the same way.
+- **The playbook's "classify every §1 ad" is met for 209 of 650.** The hand reading cannot be re-derived by machine.
 
 **By ad (after reading past symptom or story openers to the first selling move)** [S8] DATA:
 
@@ -1145,18 +1462,19 @@ How tired the market is. Skepticism rises with every level.
 - **Pills, powders and drinks only (168):** upgraded 49 · plain 42 · mechanism 34 · bigger 29 · identity 13 · unclear 1.
 - **By advertiser, the lead each uses most (59):** upgraded 20 · mechanism 17 · plain 15 · bigger 4 · identity 2 · tie 1.
 - **Identity ads:** 13 ads from 5 advertisers (trybloomin 4, WelleCo 3, well-gummies 3, shopbeam 2, lauraposada 1). The longest has run 54 days.
-- **Older fixes attacked:** 45 of 209 ads, from 17 of 59 advertisers, name an older fix that failed. 6 of the 10 biggest sellers' landing pages attack an older cause or fix. The word "hormones" is in 99 ads from 36 advertisers.
+- **Older fixes attacked:** 45 of 209 ads, from 17 of 59 advertisers, name an older fix that failed. 6 of the 10 biggest sellers' landing pages attack an older cause or fix.
+- **The word "hormones", on two bases:** in 99 ads from 36 advertisers in this 209-ad hand-read sample; in 115 ads from 45 advertisers in the 274-ad base of §1.5 [S2]. Two different samples, so the two numbers are not in conflict.
 
 ### The burned count (from the customer data bank)
 
 **Current bank (1,353 rows)** [S9] DATA:
 
 - Rows tagged burned: **42**. Discussion: 17 of 567 (3.0%). Reviews: 25 of 786 (3.2%); 21 of those 25 are 5-star reviews that say "I tried everything, then this worked", so they are praise, not disbelief.
-- My keyword re-tally of the quotes (regular-expression count; one row can match more than one): "tried everything / tried it all / tried all sorts" 8 discussion, 2 review · "nothing works / nothing helps" 4 discussion, 3 review · "scam / rip-off / snake oil / waste of money / gimmick" 1 discussion, 1 review.
+- Our keyword re-tally of the quotes (regular-expression count; one row can match more than one): "tried everything / tried it all / tried all sorts" 8 discussion, 2 review · "nothing works / nothing helps" 4 discussion, 3 review · "scam / rip-off / snake oil / waste of money / gimmick" 1 discussion, 1 review.
 - Emotional-state tags (discussion / review): skeptical 0 / 58 (plus "skepticism" 1 / 0) · desperation 26 / 0 · despair 21 / 0 · desperate 0 / 19 · disappointed 0 / 10 · resignation 5 / 0 · hopelessness 3 / 0 · defeated 3 / 0 · ripped off 0 / 2. Objection tags: no effect 8 / 23 · "hype or influencer scam" 2 / 2.
-- **A wider sign of wear:** 238 of 567 discussion rows (42%) name at least one fix that did not solve her tiredness. Ranked: HRT 89 · exercise 27 · blood tests 27 · diet change 24 · progesterone 23 · iron 18 · birth control 16 · estrogen 14 · more sleep 12 · vitamin D 12 · coffee or energy drinks 11 · magnesium 11 · unspecified supplements 9 · B vitamins 9 · antidepressant 9 · thyroid medicine 9 · strength training 8 · testosterone 7 · creatine 7 · hydration 6 · doctor visit 6 · functional or naturopathic care 5 · B12 5 · GLP-1 5 · quitting alcohol 5 · sleep aid 5. Another 32 tags have 1–4 discussion rows each; the full list is in the customer doc (Doc 2) and the counts file. (Review rows are not ranked here: reviews name the brand's own product. For example "menopause blend" is tagged in 1 discussion row and 45 review rows.)
+- **A wider sign of wear:** 238 of 567 discussion rows (42%) name at least one fix she tried for it. Trying is not the same as being burned: in those rows the outcome tags are "no difference" 84, "worked" 80, "unsure" 63, "partly worked" 42, "worse" 17, "stopped" 11 (a row can carry more than one). Ranked by fix: HRT 89 · exercise 27 · blood tests 27 · diet change 24 · progesterone 23 · iron 18 · birth control 16 · estrogen 14 · more sleep 12 · vitamin D 12 · coffee or energy drinks 11 · magnesium 11 · unspecified supplements 9 · B vitamins 9 · antidepressant 9 · thyroid medicine 9 · strength training 8 · testosterone 7 · creatine 7 · hydration 6 · doctor visit 6 · functional or naturopathic care 5 · B12 5 · GLP-1 5 · quitting alcohol 5 · sleep aid 5. Another 32 tags have 1–4 discussion rows each; the full list is in the customer doc (Doc 2). (Review rows are not ranked here: reviews name the brand's own product. For example "menopause blend" is tagged in 1 discussion row and 45 review rows.)
 
-**Earlier bank, as counted by the sophistication lane** [S8] DATA: 30 of 432 review rows (6.9%) and 5 of 208 non-Reddit forum rows (2.4%) carried "tried everything / nothing works / just another / scam" language. The Reddit rows of that pass are on hold and were not quoted.
+**Earlier bank, as counted in the earlier pass** [S8] DATA (not re-counted at the fact-check): 30 of 432 review rows (6.9%) and 5 of 208 non-Reddit forum rows (2.4%) carried "tried everything / nothing works / just another / scam" language. The Reddit rows of that pass are on hold and were not quoted.
 
 **In her words (discussion):**
 
@@ -1176,44 +1494,46 @@ How tired the market is. Skepticism rises with every level.
 
 ### The level
 
-**Level 4 (late). Not Level 5.** Confidence: moderate that it is not 5; lower on 4 versus 3 [S8] INFERENCE.
+**Level 3–4, most likely 4; not 5.** Confidence: moderate that it is not 5; lower on 4 versus 3 [S8] INFERENCE. The draft said "Level 4 (late)". The word "late" had no support and is withdrawn. This reading rests on 209 hand-read ads of 650, 137 of them from NAD/NMN-worded searches, with Haima and SPNutrition outside.
 
 **Evidence for Level 4** [S8] DATA:
 
 - Upgraded mechanism is the largest group by ad (72 of 209) and by advertiser (the most-used lead for 20 of 59).
 - It holds among ads still being paid for: 34 of 93 at 90+ days; 20 of 40 at 180+ days.
 - Among ads that name perimenopause it is 58 of 134.
-- Sellers already argue against each other's causes: "hormones" is in 99 ads from 36 advertisers, and at least 7 advertisers in this pass open by saying it isn't just hormones [S2].
+- Sellers already argue against each other's causes: "hormones" is in 99 ads from 36 advertisers of the 209, and about 4 advertisers in the 274-ad base say it isn't just hormones (Ferritin Fish, GroundingWell, Better Life Doctor, thesolsone) [S2]. The draft said "at least 7".
+- The keyword pass over the 182 ads outside the hand-read sample points the same way (76 attack an older fix and name a cause), and so do the two biggest sellers left out of it, Haima and SPNutrition [S2].
 
 **Evidence against Level 5** [S8][S9] DATA:
 
 - Identity leads 13 of 209 ads, from 5 of 59 advertisers; none has run 90 days.
 - Where identity shows up on the big sellers' pages (Primal Queen's "queens", The 'Pause Life's doctor-led community), it sits on top of a named cause. Nobody found sells identification instead of a mechanism.
-- Blanket disbelief is rare in what was collected: about 3% of rows in the current bank; 6.9% and 2.4% in the earlier one.
+- Blanket disbelief is rare in what was collected: 17 of 567 discussion rows (3.0%) and 25 of 786 review rows (3.2%) in the current bank; 6.9% and 2.4% in the earlier one.
 
-**What cuts against Level 4** (why confidence is only moderate) [S8] DATA:
+**What cuts against Level 4 and toward Level 3** (why the call is "3–4") [S8] DATA:
 
 1. **The strict reading does not put upgraded mechanism first.** On the first two lines alone it is plain claim 50, upgraded 47. Upgraded leads only after resolving 36 openers, and one Primal Queen ad text supplies 16 of the 25 openers that resolve to it.
-2. **On the exact problem, the long-running ads are mostly simple claims.** Of the 42 ads that have run 90+ days and name tiredness or energy in the first two lines: plain claim 19, bigger claim 17, upgraded 5, mechanism 1. These are WelleCo testimonials, Timeline's "only clinically proven", Happy Healthy You testimonials and Walmart / PlusOne patches. Established brands with reviews, a famous founder or a patented ingredient still pay for claim-plus-proof ads. Whether a new brand with none of those can do the same is NOT PROVEN.
+2. **On the exact problem, the long-running ads are mostly simple claims.** Of the 42 ads that have run 90+ days and name tiredness or energy in the first two lines: plain claim 19, bigger claim 17, upgraded 5, mechanism 1. That is 36 of 42 plain or bigger claims. These are WelleCo testimonials, Timeline's "only clinically proven", Happy Healthy You testimonials and Walmart / PlusOne patches. Established brands with reviews, a famous founder or a patented ingredient still pay for claim-plus-proof ads. Whether a new brand with none of those can do the same is NOT PROVEN.
 3. **Pills, powders and drinks only:** by advertiser, mechanism (14) beats plain claim (11) and upgraded (10). That reads closer to Level 3.
 4. **Off-problem ads inflate the long-running upgraded count:** 19 of the 34 are about facial hair (11), joints (5) and hair loss (3), not tiredness.
 5. **Sampling:** a keyword-built sample; ad text, not the spoken video hook; one coder; six cut-off texts.
-6. **Coverage (this doc's own limit):** 441 of 650 logged ads were not hand-classified. The fastest-growing direct seller, Haima, is among them. Its ads open as a first-person story and then give a new cause ("Your iron isn't low, it stopped flowing."). Under the strict rule that would most likely count as an upgraded mechanism, not identity; that is my reading, not a hand count (INFERENCE).
-7. **The burned share is low (about 3%).** That argues against Level 5. It also means "she has tried everything" should not be over-stated in copy: 42% name a failed fix, but only a few say nothing works.
+6. **Coverage (this doc's own limit):** 441 of 650 logged ads were not hand-classified, and 137 of the 209 that were came from NAD/NMN-worded searches. Haima, the largest direct advertiser by ad count, is among the unread. Its ads open as a first-person story and then give a new cause ("Your iron isn't low, it stopped flowing."). In the fact-checker's keyword pass 33 of its 40 sampled ads are the "attack an older fix and name a cause" type, which under the strict rule would most likely count as an upgraded mechanism, not identity. That is a keyword pass and a reading, not a hand count (INFERENCE).
+7. **The burned share is low (about 3%).** That argues against Level 5. It also means "she has tried everything" should not be over-stated in copy: 42% name a fix they tried, but only a few say nothing works.
 8. **Reviews are filtered.** 694 of 786 are brand-hosted and only 27 are 1–3 star, so disbelief is under-counted on the review side. Reddit rows are snippets.
 
 **NOT PROVEN** [S8]: that video ads open the way their text does; that any long-running ad is profitable (run length shows continued spend only); that the 209 ads stand for the whole US market; anything about TikTok.
 
 ### What the level means for the message
 
-The playbook's rule for Level 4 is "create a BETTER mechanism, or an upgraded version of the previous one." Applied here (INFERENCE):
+The playbook's rule for Level 3 is "introduce a mechanism"; for Level 4 it is "create a BETTER mechanism, or an upgraded version of the previous one." The market reads as Level 3–4, most likely 4. Applied here (INFERENCE):
 
 - The lead has to explain **why the explanations she has already heard fall short.** The one to beat is "it's your hormones".
 - Several upgrades are already taken and would not be new to her: cortisol, nutrient depletion, iron, blood sugar, thyroid, nervous system, dehydration (§1 TAKEN map).
-- Proof has to travel with the mechanism: the long-running tiredness ads are proof-led.
+- Proof has to travel with the mechanism: the long-running tiredness ads are proof-led (36 of 42 are plain or bigger claims).
+- The largest direct advertiser sells **one** cause, loudly (Haima, §2). A several-drains explanation is an upgrade on paper; whether she rewards it is NOT PROVEN.
 - Identity belongs as a supporting layer, not as the lead: no identity-led ad in the sample has lasted 90 days.
 
-**So What → do this:** Write for a Level 4 (late) market: lead with an upgraded mechanism ("it isn't one thing" explains why each single fix fell short) and carry proof with it. Do not lead with identity alone. Because the strict count is close (50 plain vs 47 upgraded) and simple claim-plus-proof ads still run long on this exact problem, keep one plain-claim-plus-proof ad in the first test as a check on the level.
+**So What → do this:** Write for a market at Level 3–4, most likely 4; not 5. Lead with an upgraded mechanism ("more than one drain" explains why each single fix fell short) and carry proof with it. Do not lead with identity alone. Because the strict count is close (50 plain vs 47 upgraded) and simple claim-plus-proof ads still run long on this exact problem, keep one plain-claim-plus-proof ad in the first test as a check on the level.
 
 ---
 
@@ -1221,30 +1541,30 @@ The playbook's rule for Level 4 is "create a BETTER mechanism, or an upgraded ve
 
 **Still needed from Nikita:** the product; the supplier link (real price, not a first-order teaser, plus the full spec and feature list); landed cost per unit (product + shipping + fulfilment); planned selling price and offer shape; any other per-order cost; processing % if it is not 3%. With those, the Pre-0 KPI table (contribution margin, break-even ROAS and CPA, the kill line and the scale line) can be filled in for up to 4 offer variants.
 
-Also open for the lead: the Drive folder link and the Top 5 takeaways at the top of this doc; the lock line on §2 after §11.
+Also open for the lead: the Drive folder link and the Top 5 takeaways at the top of this doc. §2 is now locked after §11 (as a test, not a passed gate).
 
 ## Sources
 
-Every URL used in this doc. Format: URL · platform · date read. Repo files are the lane evidence files; each one carries the page-level URLs behind its rows. Single ad links are given in the text beside the ad they belong to (all Meta Ad Library, read 27 Dec 2026).
+Every source used in this doc. Format: URL · platform · date read. Where a number is our own count, the entry says which file was counted and how. Tool data with no public page (WinningHunter) is named as a tool estimate. Single ad links are given in the text beside the ad they belong to (all Meta Ad Library, read 27 Dec 2026).
 
-- [S1] research/p2/P2D-mechanism.md · lane D mechanism file; study quotes as given there with PubMed ids (repo) · 27 Dec 2026
-- [S2] research/p2/P2A-whitespace.md · lane A taken / thin map, base 274 ads / 80 advertisers (repo) · 27 Dec 2026
-- [S3] lane A raw capture ads.jsonl (629 ad texts; session scratch file, not in the repo) · WinningHunter search_facebook_ads output; keyword counts run by this writer · 27 Dec 2026
-- [S4] research/p2/P2A-ad-log.csv · ad log, 650 rows: WinningHunter search_facebook_ads + Meta Ad Library connector; each row links to https://www.facebook.com/ads/library/?id=… (repo) · 27 Dec 2026
-- [S5] research/p2/P2A-longlist.md · lane A long-list of sellers (repo) · 27 Dec 2026
-- [S6] research/p2/P2A-competitors.md · lane A competitor scan: WinningHunter, Meta Ad Library connector, landing pages (repo) · 27 Dec 2026
-- [S7] https://www.similarweb.com/website/<domain>/ (as recorded in research/p2/P2A2-similarweb.md) · SimilarWeb, November 2026 data, read through Firecrawl; lower confidence (method) · 27 Dec 2026
-- [S8] research/A3-sophistication.md · sophistication lane: hand classification of 209 ads / 59 advertisers (repo) · 27 Dec 2026
-- [S9] research/p2/DATABANK.csv and research/p2/DATABANK-counts.md · customer data bank, 1,353 rows: 567 discussion + 786 review (repo); every row carries its own URL · 27 Dec 2026
-- [S10] research/p2/SPINE.md · lead's decisions file (repo) · 27 Dec 2026
-- [S11] research/D2-candidates.md · ingredient-evidence lane, earlier pass (repo) · 27 Dec 2026
-- [S12] research/p2/P2E-audience.md · lane E audience file (repo) · 27 Dec 2026
-- [S13] research/p2/P2C-notes.md · lane C social notes: Facebook public groups, YouTube comments, DC Urban Moms, Reddit search snippets, Substack (repo) · 27 Dec 2026
-- [S14] research/p2/P2A2-priceladder.md · lane A2 price ladder (repo) · 27 Dec 2026
+- [S1] https://pmc.ncbi.nlm.nih.gov/articles/PMC2743857/ · PMC full text (Avis NE et al., Menopause 2009; SWAN vitality paper, PubMed 19436224) · 27 Dec 2026
+- [S2] Our tally of the ad log (P2A-ad-log.csv): the 274-ad / 80-advertiser base = ads that pair a tiredness word with perimenopause, menopause or a midlife woman; counted with keyword rules over each ad's text, plus the fact-check's stricter re-counts and its keyword pass over the 182 base ads outside the hand-read sample. Ad texts from WinningHunter Meta ad search (https://winninghunter.com/) and https://www.facebook.com/ads/library/ · Meta ads · 27 Dec 2026
+- [S3] https://trybloomin.com/pages/quiz-v1 (reached from the ad https://www.facebook.com/ads/library/?id=2256758389059153) · Bloomin store, quiz page · 27 Dec 2026
+- [S4] Our ad log (P2A-ad-log.csv): 650 rows, 616 different ad texts, collected with WinningHunter Meta ad search (https://winninghunter.com/) and the Meta Ad Library; each row links to https://www.facebook.com/ads/library/?id=… ; counts are our tally of that file, as described beside each number · Meta ads · 27 Dec 2026
+- [S5] Our tally of the ad log (P2A-ad-log.csv) by advertiser: the seller long-list and the list of search terms used; Group D names come from the earlier pass and were not re-pulled. Ad data from WinningHunter Meta ad search (https://winninghunter.com/) and https://www.facebook.com/ads/library/ · Meta ads · 27 Dec 2026
+- [S6] WinningHunter Meta ad search (https://winninghunter.com/), US, sorted by longest running and by most active, per keyword and per seller landing address; our counts over each seller's 20 longest-running ads and over the advertisers returned per keyword · Meta ads, tool data · 27 Dec 2026
+- [S7] https://www.similarweb.com/website/<domain>/ for forhers.com, blackgirlvitamins.co, joinmidi.com, opositiv.com, glovbeauty.com, primalqueen.com, ritual.com, myalloy.com, happymammoth.com, miracare.com, thisisneeded.com, hellobonafide.com, thepauselife.com, perelelhealth.com, shopbeam.com, joiandblokes.com, evernow.com, womaness.com, estroven.com, ourkindra.com, mixhers.com (bywinona.com, timeline.com and betterbody.co failed twice) · SimilarWeb, November 2026 data, read through Firecrawl; lower confidence (method) · 27 Dec 2026
+- [S8] Our hand classification of 209 ads (earlier pass; one coder; strict rule), the same 209 rows that are marked as reused in the ad log (P2A-ad-log.csv); ad texts from WinningHunter Meta ad search (https://winninghunter.com/) and https://www.facebook.com/ads/library/. Also the earlier bank's burned-language count (432 review rows, 208 forum rows), not re-counted · Meta ads; customer rows · 27 Dec 2026
+- [S9] Our tally of the customer data bank (DATABANK.csv): 1,353 rows = 567 discussion + 786 review; counted by tag, and by hand grouping where the text says so; every row carries its own page URL (examples: [S42]–[S46], [S52], [S53], [S90]–[S98]) · Facebook public groups, YouTube comments, DC Urban Moms, Reddit search snippets, Substack, store reviews · 27 Dec 2026
+- [S10] https://www.facebook.com/ads/library/?id=1482539117041582 (same line in https://www.facebook.com/ads/library/?id=943687321667353) · Meta Ad Library, Haima ad on the page "Dr. Ellen Hart Perimenopause & Hormone Health", started 2026-09-18 · 27 Dec 2026
+- [S11] https://pubmed.ncbi.nlm.nih.gov/12763985/ and https://pubmed.ncbi.nlm.nih.gov/22777991/ · PubMed abstracts (Verdon F et al., BMJ 2003; Vaucher P et al., CMAJ 2012; iron and fatigue trials) · 27 Dec 2026
+- [S12] https://www.facebook.com/ads/library/ (counts re-pulled at the fact-check: page "Haima" 3,916 active US ads, 6,459 worldwide; "Dr. Ellen Hart Perimenopause & Hormone Health" 75; "Primal Queen", page id 1097356373470471, 4,790; keyword "perimenopause" 18,987 active US ads, 19,534 at first collection; Loose Leaf Tea Market 362 and its 8 Dec relaunch; Methodiq Health 84 ads titled "Take the Quiz") · Meta Ad Library · 27 Dec 2026
+- [S13] Our tally of the 567 discussion rows of the customer data bank (DATABANK.csv) by country, gender signal and venue, and the comment, reply and view counts shown on each thread page when it was opened; thread pages include https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/ , https://www.facebook.com/groups/2079000062644112/ , https://www.dcurbanmom.com/jforum/posts/list/1263269.page and https://vajenda.substack.com/p/is-it-perimenopause-or-is-it-aging ; Reddit through search snippets only · Facebook public groups, DC Urban Moms, YouTube, Substack, Reddit snippets · 27 Dec 2026
+- [S14] https://spnutrition-us.com/products/maximum-absorption-magnesium-bisglycinate-gummies and https://spnutrition-us.com/policies/refund-policy · SPNutrition store (page source read by a plain request; the page refused a headless browser, which was not worked around; cart and checkout read without ordering) · 27 Dec 2026
 - [S15] https://www.amazon.com/s?k=iron+supplement+for+women (also k=magnesium+glycinate, ashwagandha+supplement, menopause+test+kit, the+new+menopause+book, perimenopause+supplement, beef+organ+supplement+for+women, perimenopause+energy+supplement) · Amazon US search pages · 27 Dec 2026
 - [S16] https://estroven.com/products/menopause-stress-relief-energy-boost and https://estroven.com/products.json · Estroven store · 27 Dec 2026
 - [S17] https://www.cvs.com/search?searchTerm=perimenopause · CVS.com search · 27 Dec 2026
-- [S18] research/p2/P2A2-offers.md · lane A2 offer teardowns: seller pages and checkouts read without ordering (repo) · 27 Dec 2026
+- [S18] Seller product pages and checkouts read without ordering (26 product offers, 5 priced clinics): https://blackgirlvitamins.co/products/peri-meno-chill · https://estroven.com/products/menopause-stress-relief-energy-boost · https://estroven.com/products/pre-menopause-relief-body-cycle-changes · https://glovbeauty.com/products/nad-advanced-anti-aging-support-capsules · https://happyaging.com/products/nad-women-longevity-formula · https://hellobonafide.com/products/thermella · https://hellobonafide.com/products/noctera · https://menolabs.com/products/menofit-probiotic-menopause-relief-supplement-plus-metabolism-support · https://mypause.com/products/hormone-balance-plus · https://mypause.com/products/womens-b-energy-complex · https://nnabilife.com/products/peri-essential-5-perimenopause-support · https://opositiv.com/products/meno-menopause-vitamin-capsule · https://perelelhealth.com/products/peri-support-pack · https://ritual.com/collections/perimenopause-support/products/perimenopause-health · https://shopbeam.com/products/glow-hormone-balance · https://store.happymammoth.com/products/hormone-harmony-new-capsules · https://thebbco.com/products/inergyplus · https://thebbco.com/products/provitalize · https://thisisneeded.com/products/perimenopause-multivitamin · https://thisisneeded.com/products/perimenopause-supplement-plan · https://www.elixhealing.com/products/menopause-trio · https://www.piquelife.com/pages/listicle-shlp-womens-health-perimenopause · https://www.thorne.com/products/dp/perimenopause-complete · https://www.timeline.com/promotions-v2/muscle-meta · https://www.welleco.com/products/the-perimenopause-pack · https://shop.joinmidi.com/products.json · https://www.myalloy.com/ · https://www.evernow.com/ · https://www.forhers.com/menopause · https://avanterahealth.com/pages/elevate-shop · https://drinkloadedrush.com/products/loaded-water · https://heyperry.com/ · https://ourkindra.com/products.json · https://womaness.com/products.json · seller stores · 27 Dec 2026
 - [S19] https://myhaima.com/products/haima-bracelet · Haima store · 27 Dec 2026
 - [S20] https://www.ferritinfish.com/products/ferritin-fish-starter-kit · Ferritin Fish store · 27 Dec 2026
 - [S21] https://thepauselife.com/products.json · The 'Pause Life store (public product feed) · 27 Dec 2026
@@ -1261,13 +1581,13 @@ Every URL used in this doc. Format: URL · platform · date read. Repo files are
 - [S32] https://www.walmart.com/search?q=perimenopause+fatigue (also perimenopause+supplement, menopause+fatigue+supplement, perimenopause+energy, perimenopause+brain+fog) · Walmart.com search, through a Firecrawl data provider · 27 Dec 2026
 - [S33] https://www.aarp.org/pri/topics/work-finances-retirement/employers-workforce/menopause-workplace/ · AARP Research, January 2024 · 27 Dec 2026
 - [S34] https://www.contemporaryobgyn.net/view/menopausehormonetherapy-dispensing-rose-141-percent-2023-2026 (letter record: https://pubmed.ncbi.nlm.nih.gov/43056087/) · Contemporary OB/GYN report of a JAMA research letter · 27 Dec 2026
-- [S35] research/p2/P2A2-audit.md · lane A2 page audits (repo) · 27 Dec 2026
+- [S35] https://www.etsy.com/ · Etsy public search page for the terms "perimenopause fatigue", "perimenopause energy" and "perimenopause tired" (first page of each, plus 3 listing pages), read through Firecrawl; the exact search addresses were not recorded · 27 Dec 2026
 - [S36] https://www.joinmidi.com/ · Midi Health site · 27 Dec 2026
 - [S37] https://www.joinmidi.com/lp/menopause-care · Midi Health site · 27 Dec 2026
 - [S38] https://primalqueen.com/pages/beef-organs-for-perimenopause · Primal Queen store · 27 Dec 2026
 - [S39] https://primalqueen.com/products/primal-queen-superfood-organs · Primal Queen store · 27 Dec 2026
 - [S40] https://www.ferritinfish.com/pages/perifati5rsns · Ferritin Fish store · 27 Dec 2026
-- [S41] WinningHunter get_store_details for myhaima.com, spnutrition-us.com, primalqueen.com (no public URL; saved in lane A raw store_details.md) · WinningHunter, tool estimates · 27 Dec 2026
+- [S41] WinningHunter store data (https://winninghunter.com/; no public page per store) for myhaima.com, spnutrition-us.com, primalqueen.com, thepauselife.com and joinmidi.com: visits, revenue range, average order, country shares, store age, Trustpilot figure shown by the tool · WinningHunter, tool estimates · 27 Dec 2026
 - [S42] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1313172767357940/ · facebook group: HerSpace Perimenopause & Menopause Support Group · bank row P2C-0142 · 27 Dec 2026
 - [S43] https://www.facebook.com/groups/1042448020420687/posts/1483202286345256/ · facebook group: Unmasking AuDHD Her · bank row P2C-0030 · 27 Dec 2026
 - [S44] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1100153231993229/ · facebook group: HerSpace Perimenopause & Menopause Support Group · bank row P2C-0117 · 27 Dec 2026
@@ -1276,11 +1596,11 @@ Every URL used in this doc. Format: URL · platform · date read. Repo files are
 - [S47] https://pubmed.ncbi.nlm.nih.gov/37115119/ · PubMed (Faubion SS et al., Mayo Clinic Proceedings 2023) · 27 Dec 2026
 - [S48] https://pubmed.ncbi.nlm.nih.gov/19436224/ and https://pubmed.ncbi.nlm.nih.gov/14583689/ · PubMed (Avis NE et al., 2009 and 2003; SWAN) · 27 Dec 2026
 - [S49] https://pmc.ncbi.nlm.nih.gov/articles/PMC10651319/ · CDC QuickStats (NHIS 2022) on PMC; lower confidence (method) · 27 Dec 2026
-- [S50] https://www.cdc.gov/nchs/products/databriefs/db286.htm · CDC NCHS Data Brief 286 (NHIS 2015); lower confidence (method) · 27 Dec 2026
+- [S50] https://www.cdc.gov/nchs/products/databriefs/db286.htm (record: https://pubmed.ncbi.nlm.nih.gov/28922102/) · CDC NCHS Data Brief 286 (NHIS 2015); the page returned 403 at the fact-check, so its figures are unverified and not used · 27 Dec 2026
 - [S51] https://pmc.ncbi.nlm.nih.gov/articles/PMC8549458/ · PMC (Coslov N et al., Menopause 2021; Women Living Better survey) · 27 Dec 2026
 - [S52] https://www.facebook.com/groups/2079000062644112/posts/2247681195775997/ · facebook group: Perimenopause & Menopause Support for Women 40+ · bank row P2C-0012 · 27 Dec 2026
 - [S53] https://www.youtube.com/watch?v=SVLNiL9SexU&lc=Ugzw2V0bxOVLhukXm5p4AaABAg · youtube: Herstasis Health Foundation | video: My Perimenopause Story: How Anxiety and Depression Turned My Life Upside Down. · bank row P2C-0250 · 27 Dec 2026
-- [S54] https://trends.google.com/trends/explore?date=today%205-y&geo=US&hl=en-US&q=<terms> (9 charts) · Google Trends, US, 5 years, read with Playwright · 27 Dec 2026
+- [S54] https://trends.google.com/trends/explore?date=today%205-y&geo=US&q=perimenopause%20fatigue (and 8 more charts with other terms) · Google Trends, US, 5 years, read with Playwright; Google refused the fact-check's live request (429), so the figures are reproduced from the saved responses · 27 Dec 2026
 - [S55] https://www.facebook.com/groups/2115920672594471/posts/2188452235341314/ · facebook group: AuDHD Explained · bank row P2C-0003 · 27 Dec 2026
 - [S56] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1280738190601398/ · facebook group: HerSpace Perimenopause & Menopause Support Group · bank row P2C-0102 · 27 Dec 2026
 - [S57] https://pubmed.ncbi.nlm.nih.gov/27676632/ · PubMed (Paramsothy P et al., Menopause 2017; SWAN) · 27 Dec 2026
@@ -1288,10 +1608,10 @@ Every URL used in this doc. Format: URL · platform · date read. Repo files are
 - [S59] https://menopause.org/wp-content/uploads/press-release/MENO-D-24-00371.pdf · Harlow SD et al., Menopause 2025 (SWAN; PubMed 40067756), full paper · 27 Dec 2026
 - [S60] https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/national/asrh/nc-est2025-agesex-res.csv · US Census Bureau, Vintage 2025 estimates · 27 Dec 2026
 - [S61] https://pubmed.ncbi.nlm.nih.gov/41603602/ · PubMed (Hedges MS et al., Menopause 2026; Flo app survey with Mayo Clinic) · 27 Dec 2026
-- [S62] WinningHunter search_exploding_topics / get_exploding_topic_detail (no public URL) · Exploding Topics through WinningHunter; worldwide, not country-filtered · 27 Dec 2026
-- [S63] research/p2/P2E-demand.md · lane E demand file: methods and NOT PROVEN list (repo) · 27 Dec 2026
-- [S64] WinningHunter search_tiktok_products, country US (no public URL) · TikTok Shop US, tool estimates · 27 Dec 2026
-- [S65] https://www.facebook.com/ads/library/ (page pulls: By Winona, Midi Health, Alloy; keyword counts) · Meta Ad Library connector · 27 Dec 2026
+- [S62] WinningHunter Exploding Topics search and topic detail (https://winninghunter.com/; no public page per topic) · Exploding Topics through WinningHunter; worldwide, not country-filtered · 27 Dec 2026
+- [S63] The 102 ad creatives viewed in the gap pass, each at https://www.facebook.com/ads/library/?id=<ad id> (ids from the ad log; image and thumbnail files as served for those ads); our viewing and hand count · Meta Ad Library · 27 Dec 2026
+- [S64] WinningHunter TikTok Shop product search and product history, country US (https://winninghunter.com/; no public page per product) · TikTok Shop US, tool estimates · 27 Dec 2026
+- [S65] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=102856784719441 (By Winona; also page ids 109164875099412 and 106248924869724 for Midi Health and Alloy; 50 link titles per clinic; keyword counts) · Meta Ad Library connector · 27 Dec 2026
 - [S66] https://adstransparency.google.com/advertiser/AR05157057804577538049/creative/CR17874423738598948865?region=anywhere · Google Ads Transparency Center (found through WinningHunter search_google_ads) · 27 Dec 2026
 - [S67] https://www.mordorintelligence.com/industry-reports/united-states-menopause-market · Mordor Intelligence · 27 Dec 2026
 - [S68] https://www.sphericalinsights.com/reports/united-states-menopause-market · Spherical Insights · 27 Dec 2026
@@ -1302,20 +1622,20 @@ Every URL used in this doc. Format: URL · platform · date read. Repo files are
 - [S73] https://nielseniq.com/global/en/insights/report/2025/hot-flashes-cold-shoulders-the-underserved-womens-health · NielsenIQ report page · 27 Dec 2026
 - [S74] https://stacker.com/stories/womens-health/women-are-building-online-communities-get-answers-about-whether-theyre · Stacker news article · 27 Dec 2026
 - [S75] https://myhaima.com/pages/lp-207-meno-7-reasons · Haima store · 27 Dec 2026
-- [S76] research/A-competitors.md · earlier-pass competitor file: WinningHunter figures not re-checked this pass (repo) · 27 Dec 2026
+- [S76] WinningHunter store and ad data from the earlier pass for welleco.com and primalqueen.com (https://winninghunter.com/; ad ids are given in the text, each at https://www.facebook.com/ads/library/?id=<ad id>); not re-checked this pass · WinningHunter, tool estimates · 27 Dec 2026
 - [S77] https://primalqueen.com/pages/tiktok · Primal Queen store · 27 Dec 2026
 - [S78] https://primalqueen.com/policies/refund-policy · Primal Queen store · 27 Dec 2026
 - [S79] https://www.welleco.com/products/the-perimenopause-pack · WelleCo US store · 27 Dec 2026
 - [S80] https://spnutrition-us.com/pages/adv1 · SPNutrition store · 27 Dec 2026
 - [S81] https://thepauselife.com/products/meno-multi · The 'Pause Life store · 27 Dec 2026
 - [S82] https://thepauselife.com/blogs/the-pause-blog/perimenopause-fatigue-exhaustion · The 'Pause Life blog (brand-hosted) · 27 Dec 2026
-- [S83] https://mixhers.com/ · Mixhers site (closure notice; read by lane A2) · 27 Dec 2026
+- [S83] https://mixhers.com/ · Mixhers site (closure notice) · 27 Dec 2026
 - [S84] https://pubmed.ncbi.nlm.nih.gov/42445976/ · PubMed (Xu Y et al., Menopause 2026; Flo Health survey) · 27 Dec 2026
-- [S85] https://www.acog.org/womens-health/faqs/the-menopause-years · ACOG patient FAQ (read by the authority lane, P2D-authority.md) · 27 Dec 2026
+- [S85] https://www.acog.org/womens-health/faqs/the-menopause-years · ACOG patient FAQ · 27 Dec 2026
 - [S86] https://www.nia.nih.gov/health/menopause/what-menopause · NIH National Institute on Aging · 27 Dec 2026
 - [S87] https://menopause.org/patient-education/menopause-topics/perimenopause · The Menopause Society patient page · 27 Dec 2026
-- [S88] https://www.womenshealth.gov/menopause/menopause-symptoms-and-relief · US Office on Women's Health (read by the authority lane, P2D-authority.md) · 27 Dec 2026
-- [S89] https://app.notion.com/p/3e0d53123cd681bda4d6fbc54fd7b296 (as copied in research/p2/notion-refs.md) · Notion, Funnel Selection Board · 27 Dec 2026
+- [S88] https://www.womenshealth.gov/menopause/menopause-symptoms-and-relief · US Office on Women's Health · 27 Dec 2026
+- [S89] https://app.notion.com/p/3e0d53123cd681bda4d6fbc54fd7b296 · Notion, Funnel Selection Board (last edited 2026-09-30) · 27 Dec 2026
 - [S90] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/997249168950303/ · facebook group: HerSpace Perimenopause & Menopause Support Group · bank row P2C-0039 · 27 Dec 2026
 - [S91] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1280738190601398/ · facebook group: HerSpace Perimenopause & Menopause Support Group · bank row P2C-0101 · 27 Dec 2026
 - [S92] https://www.facebook.com/groups/2079000062644112/posts/2385998621944253/ · facebook group: Perimenopause & Menopause Support for Women 40+ · bank row P2C-0150 · 27 Dec 2026
@@ -1325,3 +1645,8 @@ Every URL used in this doc. Format: URL · platform · date read. Repo files are
 - [S96] https://thisisneeded.com/products/perimenopause-multivitamin · brand-hosted store review (thisisneeded.com (Okendo on-site reviews)) · bank row B2-0012 · 27 Dec 2026
 - [S97] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0ODQ2NjA3MQ2 · brand-hosted store review (primalqueen.com (Stamped on-site reviews)) · bank row B2-0465 · 27 Dec 2026
 - [S98] https://www.target.com/p/-/A-1010847952 · brand-hosted store review (Target.com) · bank row B2-0782 · 27 Dec 2026
+- [S99] https://myhaima.com/policies/refund-policy · Haima store, refund policy · 27 Dec 2026
+- [S100] The ten other stores walked to the cart in the gap pass, without ordering: https://im8health.com/pages/menopause?view=menopause-nov3 · https://arcticgoddess.com/products/ancestral-waist-thighs-slimmer-for-mature-women (and https://arcticgoddess.com/pages/hormone-quiz) · https://froyaorganics.com/products/the-complete-system-for-mature-women-s-skin · https://shop.mindbodygreen.com/products/magnesium-rest-recovery (and https://shop.mindbodygreen.com/pages/lp-magnesium-listicle) · https://elavate.com/products/collagen · https://drinkneubrain.com/products/smart-coffee-free-starter-kit · https://brickhousenutrition.com/products/creatone-creatine-for-women · https://us.thecollagen.co/pages/hydraglow · https://megelin.com/products/megelin-wraplux-laser-led-wear-for-neck-shoulder · https://pridola.co/products/muslin-blanket · seller stores (product page, cart, checkout and policy pages) · 27 Dec 2026
+- [S101] https://www.facebook.com/ads/library/?id=2096746317680299 (Primal Queen perimenopause weight ad, started 2026-11-15), https://www.facebook.com/ads/library/?id=35690803607233778 (Primal Queen joint ad) and https://www.facebook.com/ads/library/?id=3116718355197904 (Martin Clinic, started 2026-07-01) · Meta Ad Library; texts as captured in the ad log · 27 Dec 2026
+- [S102] WinningHunter gap-pass runs (https://winninghunter.com/; no public page per result): duplicate-creative search (Meta, US, 2+ copies), similar-shops search, store top ads (Meta) and competitor brief for myhaima.com, primalqueen.com and spnutrition-us.com, three ad transcripts, and search by landing address for joinmidi.com, thepauselife.com and trynutrivance.com · WinningHunter, tool data · 27 Dec 2026
+- [S103] https://pubmed.ncbi.nlm.nih.gov/26575111/ · PubMed (Santoro N et al., 2015; pilot trial of low-dose estradiol in 38 perimenopausal women) · 27 Dec 2026
