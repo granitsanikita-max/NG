@@ -1,103 +1,62 @@
-**Pair B · Broken nights**
-- UMP: She is in bed for the hours but the night is broken. In women who have night sweats, most of them wake her [S37].
-- UMS type: fewer breaks in the night, not more hours and not a knockout. [Product role: BLOCKED]
-- Other ways (our drafts): "Eight hours in bed is not eight hours of sleep." · "It is not how long you are in bed. It is how many times the night gets broken."
-- Changed after the fact-check: the draft's "new" part (short wakings she does not remember) is contradicted by the study and removed. What is left is true and familiar. It holds only for women with night sweats.
+| Line | URL | Status |
+|---|---|---|
+| 2017 paper title, "It is not just menopause", with the plain reading beside it | https://pmc.ncbi.nlm.nih.gov/articles/PMC5760187/ | Opened by the fact-check; verbatim |
+| "single hormone measurements provide little useful information…" (L4) | https://pubmed.ncbi.nlm.nih.gov/18039067/ | Opened by the fact-check; verbatim |
+| Chlorosis quotes (L2, analogy) | https://pubmed.ncbi.nlm.nih.gov/7616296/ | Opened by the fact-check; verbatim |
+| Geritol "tired blood" (K2) | https://static.case.law/f-supp/354/cases/0521-01.json | Opened by the fact-check; verbatim |
+| Instagram posts 66.1% / 18.3% (K8) | https://pubmed.ncbi.nlm.nih.gov/41967977/ | Opened by the fact-check; verbatim. Say who counted (1,000 posts) |
+| AARP \$13 billion (K8) | https://www.aarp.org/pri/topics/aging-experience/demographics/aarp-research-women-trends/ | Confirmed by the fact-check (its row 100); AARP's own survey, Sept 2023 |
+| Doctor-training surveys (K6) | https://pubmed.ncbi.nlm.nih.gov/30711122/ · https://pubmed.ncbi.nlm.nih.gov/37738034/ · https://pubmed.ncbi.nlm.nih.gov/42808766/ | Opened by the fact-check; say who was asked |
+| CDC tired-most-days by age and sex | https://pmc.ncbi.nlm.nih.gov/articles/PMC10651319/ | Opened by the fact-check; lower confidence (method) |
 
-**Pair C · The slow leak**
-- UMP: Repeated heavy periods may take iron out faster than food puts it back, and the usual blood count does not look at how much is stored.
-- UMS type: check the store (ferritin) with her doctor, deal with the bleeding, refill gently enough that she keeps going. [Product role: BLOCKED]
-- Other ways (our drafts): "More going out each month than coming in." · "Normal blood count. Empty store."
-- It fits a minority (about 5% reported three or more heavy episodes in six months) [S31].
+Lines with no usable URL, or whose page was not opened, are marked above and are not in this table.
 
-**How strong competitors build theirs (structure only; never copy the words or the mechanism):**
-- "Not X, it is Y": "That wall you hit every afternoon isn't your age. It's a blood-sugar swing" (Glov, 149 days) https://www.facebook.com/ads/library/?id=27324573033888982 [S7] VERBATIM.
-- "X gets the blame, but Y": "Perimenopause fatigue gets blamed on hormones. But heavier periods drain iron faster than food can replace it" (Ferritin Fish) https://www.facebook.com/ads/library/?id=1859270678411866 [S7] VERBATIM.
-- "The usual fix is the wrong form": "Please STOP Taking Magnesium Until You Read This!" (SPNutrition, 287 days) https://www.facebook.com/ads/library/?id=34303746032607028 [S7] VERBATIM.
-- "It was never many, it was one": "It was never five separate problems. It was one. The iron stopped flowing." (Haima, page "Dr. Ellen Hart", 99 days) [S11] VERBATIM.
-- "Several things, one product": Bloomin's quiz result shows "Estrogen is dropping · Cortisol is spiking · Minerals are depleted" and sells one gummy [S10] VERBATIM. Martin Clinic (178 days): "It's the perfect storm. Fatigue. Stress. Hormones out of rhythm." [S9] VERBATIM.
-- The first four swap one cause for another or fold many into one. The last two name several and still end in one product for everyone.
+**So What → do this:** there is no strong "lost and found" hook left. The true hooks that remain are the 2017 paper title ("It is not just menopause"), used only with the after-adjustment reading beside it, and L4 ("one blood test tells you little"). K2 and K8 work as honesty: "you have been sold a bottle before; here is what is different, and here is what this does not do". Do not rebuild L1 or "women rank it first" in other words. Check every history line against its URL again before it goes into an ad.
 
-### Step 5 — Checks on every pair
+---
 
-**90% familiar, 10% new**
-- A: familiar = night sweats, sleep, stress, mood, periods and hormones all matter. New = her tiredness runs through these named things, the label "perimenopause" covers several of them, and that is why one fix at a time fell short. Thinner than the draft claimed: every drain is something she already knows.
-- B: familiar = night sweats wreck sleep. New = nothing. It is a named drain, not a mechanism.
-- C: familiar = heavy periods, iron. New = the routine blood count does not check the store.
-- D: about 98% familiar. Nothing new: not a mechanism yet.
+## Corrections made during verification
 
-**Clarity test (could an 11-year-old say it back?)**
-- A: "You are not tired from one big mystery thing. You are tired from a few things that showed up around the same time, and each fix you tried only dealt with one." Pass.
-- B: "Night sweats wake you up. A night that keeps getting broken is not a full night of sleep, even if you were in bed for eight hours." Pass.
-- C: "Every heavy period takes a little iron out of you. If more goes out than comes in, you may run low, and the usual blood count doesn't look at how much you have stored." Pass.
-- F: "Your brain is the hungriest part of you, and for a few years it gets less fuel than it is used to." Needs work, and the evidence does not support it for tiredness.
+Every line below was wrong, overstated or unverified in the draft. Each shows: what the draft said → what is true → source. Nothing was dropped quietly.
 
-**Plain-words test (say the term with no help: would a stranger get it?)**
-- Pass: "broken sleep", "drained", "heavy periods", "low iron", "worn out", "night sweats".
-- Fail: "ferritin" (needs one line: the test for how much iron you have stored), "sleep architecture", "hyperarousal", "WASO", "vasomotor", "cellular energy", "adrenal fatigue".
-- "The pile-up" is our working name, not her word. Untested with her: NOT PROVEN that it lands. Searched: the quote column of all 1,353 bank rows for "pile" (1 row, "hit by a pile of bricks", P2C-0567; none uses it for causes) [S15].
+**A. Science lines that were wrong (25)**
 
-**Honesty check**
-- Does the product own the mechanism? **BLOCKED: product not chosen (owner's instruction).** The gap, stated plainly: a single product can honestly cover only part of a pile-up.
-- Is every claim sayable? A: yes, as "usually", "in a large US study", "went together with", and never as "it isn't hormones". B: yes, as "can" and "in a sleep-lab study of 34 women who had night-time hot flashes". C: only as "may" and "ask your doctor about a ferritin test"; never "your tiredness is low iron". D: weak for a non-prescription product. E: names diseases; content only. F: vague. G: no.
-- The playbook's §2B (claims rules) was removed from the page by the operator on 3 Nov 2026. This check used the rules cited in Step 3 instead [S65][S66][S67][S102][S80].
+1. **SWAN and vitality.** Draft: "Menopause status was unrelated to … vitality", used as proof that the stage does not explain her tiredness. → True: that sentence is the result *after* the researchers allowed for hot flashes, poor sleep and other things. Before that, low vitality was more likely in early perimenopause (odds 1.31), late perimenopause (1.59) and after menopause (1.50). The authors say the symptoms that come with menopause "accounted for the effect of status". So her tiredness travels with perimenopause mostly through hot flashes, broken sleep, low mood and stress. §9B belief 2 and §13 are rebuilt on this. → https://pmc.ncbi.nlm.nih.gov/articles/PMC2743857/
+2. **Heavy bleeding "raised the odds".** → True: "was associated with". The result (OR 1.62) is for women with three or more heavy episodes in six months, about 5.0% of the women. Before adjustment, any heavy bleeding had OR 1.33; after adjustment it was 1.16 (0.94–1.42), not significant. → https://pubmed.ncbi.nlm.nih.gov/40067756/ · https://menopause.org/wp-content/uploads/press-release/MENO-D-24-00371.pdf
+3. **"Periods get heavier or longer for many … 34.5%".** → True: 34.5% of women had at least three runs of 3+ days of heavy flow at some point across up to ten years of diaries. It does not show periods "get heavier". Now written as "about a third had repeated runs of heavy bleeding at some point in the transition". → https://pubmed.ncbi.nlm.nih.gov/24735184/
+4. **NIH 2005: "only hot flashes, night sweats and vaginal dryness … tiredness is not on the list".** → True: "only" was the draft's word. The same sentence adds "and there is some positive evidence of a menopausal link for sleep disturbance". Fatigue is not discussed at all, which is an absence, not a finding. → https://pubmed.ncbi.nlm.nih.gov/17308548/
+5. **"A US government panel" and "the official list".** → True: the statement calls itself "an independent report of the panel and is not a policy statement of the NIH or the Federal Government". Now "an independent panel convened by the NIH". → same URL
+6. **Thyroid pill result printed without its population (§9B belief 3).** → True: 737 adults aged 65 and over, mean age 74.4, 53.7% women. Every use now says "in adults over 65". → https://pubmed.ncbi.nlm.nih.gov/28402245/
+7. **"49.9% of those in perimenopause did not wake rested" (CDC).** → True: that CDC brief counts a woman as perimenopausal only if her periods stopped within the last year. A woman still having irregular periods is counted as premenopausal. Removed as a perimenopause figure. → https://www.cdc.gov/nchs/products/databriefs/db286.htm (page blocked; search text only)
+8. **Coslov survey: "2,406 respondents … fatigue 52%".** → True: 52% is of the 1,436 women analysed (2,406 started the survey). → https://pmc.ncbi.nlm.nih.gov/articles/PMC8549458/
+9. **"Women rank it first" (§18B L3).** → False. Fatigue was fifth: more forgetful 63%, more irritable 56%, less interest in sex 56%, hard time concentrating 54%, fatigue 52%. Nobody ranked anything. Line removed. → same URL
+10. **"Broken sleep can hide inside a normal-length night" (Matthews 2021).** → Backwards. Minutes awake in the night did not change across the transition, and the brain-activity change was in women who became *post*menopausal. The paper is evidence against "more broken sleep in perimenopause". Moved to the "against" side. → https://pubmed.ncbi.nlm.nih.gov/34081126/
+11. **"Hormone trials found no gain in vitality in older women".** → True: one large trial of one hormone pill (estrogen plus progestin) in postmenopausal women averaging 63. → https://pubmed.ncbi.nlm.nih.gov/12642637/
+12. **"In perimenopause, hormone therapy and tiredness: NOT PROVEN, no trial found."** → Wrong. A double-blind pilot in 38 perimenopausal US women found a low-dose estradiol gel lowered a fatigue score against placebo (−0.8 v +0.1; P = 0.026). Small, 50 days, on top of a hormonal IUD. Link 4, candidate D, the proof list and the One Belief are changed. → https://pubmed.ncbi.nlm.nih.gov/26575111/
+13. **Omega-3 "did not improve insomnia", used alone.** → True, but it is one arm of a pooled analysis of 546 women that also found a sleep programme (−5.2 points), exercise (−2.1) and venlafaxine (−2.3) did, with better sleep quality on escitalopram, exercise, yoga, estradiol and venlafaxine. The whole result is now given. → https://pubmed.ncbi.nlm.nih.gov/29165623/
+14. **NAD and Happy Mammoth.** Draft: NAD said the ingredient studies were not a reasonable basis, "as there was no testing on the product itself". → True: those words belong to a different finding. The seller "did not have a reasonable basis for the unqualified claims … as there was no testing on the product itself". Separately, the ingredient studies were not enough even for qualified claims. → https://bbbprograms.org/media/newsroom/decisions/happy-mammoth
+15. **"Mind-body exercise did lower fatigue (SMD −0.67; 11 trials)."** → True: the fatigue result rests on 2 trials and 181 women (Pilates in Spanish women aged about 68; tai chi in China). No US trial. Controls did nothing. Eleven trials is the whole review. → https://pmc.ncbi.nlm.nih.gov/articles/PMC11465887/
+16. **"Wakings she does not remember" (Chain B, Pair B, gap 2).** → Contradicted by the study it came from: "self-reported wakefulness correlated with hot flash-associated waking". The women noticed. Removed everywhere. Broken sleep itself stays as a drain. → https://pubmed.ncbi.nlm.nih.gov/25256933/
+17. **2025 brain study used as evidence against candidate F.** → True: the same study found a difference in one energy measure and says the complaints were "associated with altered brain mitochondria bioenergetics". It is not evidence against F and not about tiredness. Both halves are now quoted. → https://pubmed.ncbi.nlm.nih.gov/40067757/
+18. **Cortisol: "the one small signal".** → Not the only one. In the Seattle study, overnight cortisol rose in the late transition. "Adrenal fatigue" stays rejected; the doc no longer implies cortisol is unchanged. → https://pubmed.ncbi.nlm.nih.gov/16645535/ · https://pubmed.ncbi.nlm.nih.gov/19322116/
+19. **Gallup: "In a US survey of 3,845 women, 24% said they had to push…".** → True: 24% / 23% / 20% are shares of the 30% who sought care. 78% of that group said their provider raised symptoms first. → https://news.gallup.com/poll/714596/women-enter-menopause-without-clear-information.aspx
+20. **"Her most-followed doctor's site says…" / "what she says about tiredness" (Haver).** → True: the page is bylined "Written by The 'Pause Life Team", on a brand site that sells supplements. Her own words on that page are about mood: "It is real. It's likely related to hormones. You deserve a conversation with your clinician." Now "The 'Pause Life blog (staff-written)". → https://thepauselife.com/blogs/the-pause-blog/perimenopause-fatigue-exhaustion
+21. **Mosconi: "They just feel tired, like their brains are tired."** → A garbled auto-transcript about brain fog and pregnancy. Removed. → https://www.letstalkmenopause.org/podcast-episodes/menopause-and-the-female-brain
+22. **Richardson survey: "49% … negative or dissatisfying".** → True: 49% of 964 readable free-text answers; 18% were positive; 32% could not be coded. → https://pmc.ncbi.nlm.nih.gov/articles/PMC10079240/
+23. **"US focus groups" (Taylor-Swanson).** → True: one community session with nine women in Utah (six came back). → https://pmc.ncbi.nlm.nih.gov/articles/PMC11292722/
+24. **Hook L1, "the symptom that fell off the list: heavy bleeding", called the strongest hook.** → Fails at source. The Menopause Society's perimenopause page has a section on abnormal uterine bleeding and says blood flow "may be heavier or lighter". Removed as a hook. → https://menopause.org/patient-education/menopause-topics/perimenopause
+25. **Japan: "feeling tired or worn out (74% in Europe, 75% in both the US and Japan)".** → True only for postmenopausal women aged 40–65 who already had hot flashes, from paid consumer panels, in a paper with drug-company authors. Kept only to kill the "Japanese women" hook. → https://pmc.ncbi.nlm.nih.gov/articles/PMC8746897/
 
-### Step 6 — Score and pick a lead
+**B. Lines that could not be verified (10 fact-check rows; two are merged in line 32). Kept only with the label "unverified" and taken out of anything ad-ready**
 
-The scores are our judgement (INFERENCE), re-checked against the ad samples and the fact-check. Every score is shown.
+26. "12 studies of hormone swings, none measured fatigue": a count that could not be rebuilt. One search, not exhaustive. → the search string is printed under Sources
+27. CDC "48.9% of women 40–59 did not wake rested": cdc.gov refused the request. Only the stage split (postmenopausal 55.1% v premenopausal 47.0%) was seen. → https://pubmed.ncbi.nlm.nih.gov/28922102/
+28. "No antidepressant fatigue trial": one search, not exhaustive. → the search string is printed under Sources
+29. "Ferritin under 30 in 33.0% of US women 35–49": our own calculation from public files; not re-run. → https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_FERTIN.xpt
+30. "Depression in 13.8% of US women 40–59": CDC page blocked; the search extract is ambiguous. → https://www.cdc.gov/nchs/products/databriefs/db527.htm
+31. "A timed promise breaks Meta's rules": our reading; Meta's policy pages were not re-opened. → https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/
+32. Instagram follower counts for the named doctors (two fact-check rows): a third-party list (Feedspot, 24 Dec 2026), not checked on the platform. → https://influencers.feedspot.com/menopause_instagram_influencers/
+33. The Sims line "People are always looking for the magic bullet": an auto-transcript, not re-opened. → https://www.youtube.com/shorts/dbqL7gG4lTw
+34. Reddit quotes and member counts: search snippets and a third-party counter; Reddit was not opened. → thread URLs are in §12 and under Sources
 
-**A · Pile-up**
-- Proof available now: Yes, as association in cohorts (after-adjustment reading). No trial.
-- Used by a competitor: **not found as an opening in a 616-ad sample.** 0 of 650 first lines say her tiredness has more than one cause [S7] DATA. A wider pattern search of all 616 ad texts, 165 hits read by hand, found none that opens that way [S1] DATA. Earlier sample: 0 of 209 for "not one thing / not just one / more than one / combination of" [S12] DATA.
-- But lists of causes are common: 150 ads / 35 advertisers name three or more [S7] DATA.
-- Nearest lines: Primal Queen, about weight, 16 ads since 15 Nov 2026: "shifting hormones can change WHERE your body stores fat... At the same time, age-related muscle loss … Poor sleep can … leave you too exhausted to move" [S8] VERBATIM. Martin Clinic: "It's the perfect storm. Fatigue. Stress. Hormones out of rhythm." [S9] VERBATIM. Bloomin's quiz: three causes, one gummy [S10] VERBATIM.
-- The opposite is being sold: "It was never five separate problems. It was one." (Haima) [S11] VERBATIM.
-- The nearby opening "it isn't just hormones" is used by about 4 advertisers (Ferritin Fish 4 ads, GroundingWell 2, Better Life Doctor 1, thesolsone 1) [S1] DATA: "I was diagnosed with perimenopause at 44. I'm 49 now. Turns out my hormones were never the problem." (GroundingWell, page "Charlotte Miller", 107 days) https://www.facebook.com/ads/library/?id=2221430931728971 · "Blaming menopause for the weight, the exhaustion, and the brain fog? It might not be only menopause." (Better Life Doctor, 144 days) https://www.facebook.com/ads/library/?id=1030952996521542 [S7] VERBATIM
-- Sayable: Yes, with the limits above.
-- Clarity: Yes.
-- 90/10: fair. The new part is thin.
-- Sources: SWAN twice [S22][S30], Seattle [S69], SWAN 2025 on bleeding [S31], and her words (13 of 82 cause-naming discussion rows name two or more) [S15]. Two sellers say the same [S32][S33]; they are not neutral.
-- Stage fit: fits Level 3–4. It explains why single-cause mechanisms fall short. It is not a Level 5 identity lead.
-
-**B · Broken nights**
-- Proof now: mixed. Broken sleep and tiredness: yes. Night sweats breaking sleep: one small selected study for, three lab studies against.
-- Used by a competitor: yes. Sleep, 3am or night sweats in 86 of 209 ads / 37 advertisers (earlier sample) [S12] DATA; sleep quality as the cause in 23 ads / 9 advertisers of the 274-ad base [S1] DATA. "What if the 3am wake-up was not just something you had to ride out?" (drinkwildtype.com, 81 days) https://www.facebook.com/ads/library/?id=959766673152541 · "They're exhausted in a way that 10 hours of sleep doesn't touch." (SPNutrition page "Dr. May Garcia") https://www.facebook.com/ads/library/?id=1281301050783845 [S7] VERBATIM
-- Sayable: Yes, as "can". Clarity: Yes. 90/10: poor (nothing new). Sources: 1 for, 3 against.
-- Stage fit: a crowded lane with no upgrade left in it after the fact-check.
-
-**C · Slow leak**
-- Proof now: partial (repeated heavy bleeding ↔ tiredness in about 5% of women; iron step not measured).
-- Used by a competitor: yes, thinly. Iron opens as the cause in 10 ads / 3 advertisers, in practice one small advertiser (Ferritin Fish 8, Eknest 1, Goodmonk.in 1). The heavy-periods scene is in 10 ads / 3 advertisers (Ferritin Fish 6, WilderGlow 3, SPNutrition 1) [S1] DATA. "Perimenopause fatigue gets blamed on hormones. But heavier periods drain iron faster than food can replace it, and the usual iron pills are so hard on your stomach that most women quit." (Ferritin Fish) https://www.facebook.com/ads/library/?id=1859270678411866 [S7] VERBATIM. Haima uses iron deep in long copy, as "the iron stopped flowing" [S11].
-- Sayable: only "may" and "ask your doctor". Clarity: Yes. 90/10: good. Sources: 2 cohort papers + ingredient trials at 80 mg.
-- Stage fit: an upgrade on "hormones", claimed so far by one small advertiser. It fits a minority and sits close to disease claims.
-
-**D · Swing** — Proof now: for swings, no (mood only). For giving estrogen: one small trial for tiredness [S23]. Used: heavily; "It’s not in your head. It’s hormonal." (Winona homepage) https://bywinona.com/ [S1] VERBATIM. Sayable by a non-prescription product: no. Clarity: Yes. 90/10: poor. Stage fit: worn out.
-
-**E · Look-alike** — Proof now: Yes per condition; share unknown. Used: thyroid yes ("Your thyroid and hormones are deeply linked — and the thyroid side almost never gets supported." Better Life Doctor, same ad as above) [S7] VERBATIM; sleep apnea 0 of 209 [S12]. Sayable: No (diseases). Clarity: Yes. 90/10: good. Stage fit: content, not a product mechanism.
-
-**F · Brain fuel** — Proof now: No (scans only; nothing on tiredness). Used: Yes; "Going through menopause? Support muscle strength, cellular energy, and healthier aging with Mitopure®." (Timeline, 177 days) https://www.facebook.com/ads/library/?id=27693446970266633 [S12] VERBATIM. Sayable: vague. Clarity: needs work. 90/10: mostly new.
-
-**G · Cortisol** — Proof now: "adrenal fatigue" contradicted; cortisol does rise late in the transition but is not tied to tiredness. Used: Yes; "Belly fat, poor sleep, brain fog? High cortisol in perimenopause causes this." (WelleCo, 198 days) https://www.facebook.com/ads/library/?id=861093896742360 [S12] VERBATIM. Reject.
-
-| Candidate | Proof now · sayable | Taken? | Verdict |
-|---|---|---|---|
-| A pile-up | Association (cohorts) · Yes, with limits | Not found as an opening in a 616-ad sample; cause lists common | **LEAD** |
-| B broken nights | Mixed · Yes as "can" | Crowded | Named drain |
-| C slow leak | Partial · "may" only | Thinly (10 ads / 3 advertisers) | Named drain, backup |
-| D swing | One small estrogen trial · not for a non-prescription product | Heavily | Belief to build on |
-| E look-alike | Yes · No | Thyroid yes | "Ask your doctor" content |
-| F brain fuel | No · vague | Yes | Park |
-| G cortisol | Contradicted · No | Yes | Rejected |
-
-**Lead pair: A.** All three pairs and all seven candidates stay in this doc. B and C are named drains inside A; C is the backup.
-
-**What cuts against picking A (longer after the fact-check)**
-- It is the least new of the three. Every drain in it is something she already knows, and it can sound like "it's complicated".
-- Evidence is association only, and the same study shows the stage does go with low vitality before adjustment. A hostile reader can say "so it is perimenopause". The honest line is "it is perimenopause, through these things".
-- Several of its drains (hot flashes, heavy bleeding, low mood) are a clinician's to treat, and the one trial that lowered fatigue in perimenopausal women used a prescription hormone [S23]. A non-prescription product can cover only part of it. If the chosen product acts on one drain, the lead may have to move to that drain's pair with A as the frame.
-- It is not as open as the draft said. Ads that list several causes are common (150 of 650), a tiredness quiz with a three-cause result exists [S10], and the biggest advertiser in the sample sells the opposite [S11]. The gap is in the opening and the framing only, and it rests on a sample of 616 texts out of about 19,000 active ads.
-- The Level is not certain. Of 42 long-running ads that name tiredness in the first two lines (earlier 209-ad sample), 36 make a plain or bigger claim and 6 use a mechanism [S2] DATA. A plain claim may still work here.
-
-### Step 7 — Finish
-
-**Core metaphor (from her words).** How counted: text search of all 1,353 quotes, hits hand-checked [S15] DATA.
+**C. Ad and customer counts brought to the checked numbers (9)**

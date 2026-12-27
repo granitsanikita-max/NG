@@ -1,57 +1,123 @@
-## Corrections made during verification
+## How to read this doc
 
-Every line below was wrong, overstated or unverified in the draft. Each shows: what the draft said → what is true → source. Nothing was dropped quietly.
+- Every claim carries a source tag (an S-number in square brackets; the list is at the end, numbered in order of first use) and one label: VERBATIM (copied exactly from a page that was opened), SNIPPET (text a search engine returned; the page was not opened), DATA (a count or a figure), INFERENCE (a reading, not a fact). A line marked **unverified** could not be re-checked at its source; it must not go into ad copy.
+- Counts come from the data bank [S15]: 1,353 rows = 567 discussion rows (forums, groups, comments) + 786 review rows. I show them as **disc / rev**. Review rows are weak for ranking: 694 of 786 sit on the seller's own site, 148 were incentivised and only 27 are 1–3★ [S16] DATA. Nothing below is ranked on review rows alone.
+- How counted: tags in the bank's columns, tallied by script on 27 Dec 2026. One row can carry several tags.
+- Ad counts are from a sample: 650 logged rows (616 different ad texts) out of about 19,000 active ads. Never "the market" [S7] DATA.
+- Reddit rows are search snippets (SNIPPET). The earlier pass's Reddit rows are on hold and are not used.
+- US share of the discussion rows is NOT PROVEN: 65 rows are US by site (DC Urban Moms); 491 do not state a country [S13] DATA.
+- Who is speaking: the bank's gender column reads woman 872, women's community 241, woman + women's community 98, unknown 141, man 1 [S15] DATA. "She" below means the writer of a row in a women's space or a row that says so. Stage: 763 of 1,353 rows state perimenopause. In the discussion rows 166 state it and 30 imply it (stated-or-implied, any topic = 196); 66 suspect it; 262 sit in a peri/menopause venue without stating a stage [S15][S13] DATA.
+- Health wording: this doc says what studies found. Nothing here says any product treats, cures or prevents a condition, and nothing here tells anyone to skip medication.
+- Product lines are written in three parts: what can be answered at problem level, then **BLOCKED: product not chosen (owner's instruction)**, then what the evidence says a product must do or avoid.
 
-**A. Science lines that were wrong (25)**
+---
 
-1. **SWAN and vitality.** Draft: "Menopause status was unrelated to … vitality", used as proof that the stage does not explain her tiredness. → True: that sentence is the result *after* the researchers allowed for hot flashes, poor sleep and other things. Before that, low vitality was more likely in early perimenopause (odds 1.31), late perimenopause (1.59) and after menopause (1.50). The authors say the symptoms that come with menopause "accounted for the effect of status". So her tiredness travels with perimenopause mostly through hot flashes, broken sleep, low mood and stress. §9B belief 2 and §13 are rebuilt on this. → https://pmc.ncbi.nlm.nih.gov/articles/PMC2743857/
-2. **Heavy bleeding "raised the odds".** → True: "was associated with". The result (OR 1.62) is for women with three or more heavy episodes in six months, about 5.0% of the women. Before adjustment, any heavy bleeding had OR 1.33; after adjustment it was 1.16 (0.94–1.42), not significant. → https://pubmed.ncbi.nlm.nih.gov/40067756/ · https://menopause.org/wp-content/uploads/press-release/MENO-D-24-00371.pdf
-3. **"Periods get heavier or longer for many … 34.5%".** → True: 34.5% of women had at least three runs of 3+ days of heavy flow at some point across up to ten years of diaries. It does not show periods "get heavier". Now written as "about a third had repeated runs of heavy bleeding at some point in the transition". → https://pubmed.ncbi.nlm.nih.gov/24735184/
-4. **NIH 2005: "only hot flashes, night sweats and vaginal dryness … tiredness is not on the list".** → True: "only" was the draft's word. The same sentence adds "and there is some positive evidence of a menopausal link for sleep disturbance". Fatigue is not discussed at all, which is an absence, not a finding. → https://pubmed.ncbi.nlm.nih.gov/17308548/
-5. **"A US government panel" and "the official list".** → True: the statement calls itself "an independent report of the panel and is not a policy statement of the NIH or the Federal Government". Now "an independent panel convened by the NIH". → same URL
-6. **Thyroid pill result printed without its population (§9B belief 3).** → True: 737 adults aged 65 and over, mean age 74.4, 53.7% women. Every use now says "in adults over 65". → https://pubmed.ncbi.nlm.nih.gov/28402245/
-7. **"49.9% of those in perimenopause did not wake rested" (CDC).** → True: that CDC brief counts a woman as perimenopausal only if her periods stopped within the last year. A woman still having irregular periods is counted as premenopausal. Removed as a perimenopause figure. → https://www.cdc.gov/nchs/products/databriefs/db286.htm (page blocked; search text only)
-8. **Coslov survey: "2,406 respondents … fatigue 52%".** → True: 52% is of the 1,436 women analysed (2,406 started the survey). → https://pmc.ncbi.nlm.nih.gov/articles/PMC8549458/
-9. **"Women rank it first" (§18B L3).** → False. Fatigue was fifth: more forgetful 63%, more irritable 56%, less interest in sex 56%, hard time concentrating 54%, fatigue 52%. Nobody ranked anything. Line removed. → same URL
-10. **"Broken sleep can hide inside a normal-length night" (Matthews 2021).** → Backwards. Minutes awake in the night did not change across the transition, and the brain-activity change was in women who became *post*menopausal. The paper is evidence against "more broken sleep in perimenopause". Moved to the "against" side. → https://pubmed.ncbi.nlm.nih.gov/34081126/
-11. **"Hormone trials found no gain in vitality in older women".** → True: one large trial of one hormone pill (estrogen plus progestin) in postmenopausal women averaging 63. → https://pubmed.ncbi.nlm.nih.gov/12642637/
-12. **"In perimenopause, hormone therapy and tiredness: NOT PROVEN, no trial found."** → Wrong. A double-blind pilot in 38 perimenopausal US women found a low-dose estradiol gel lowered a fatigue score against placebo (−0.8 v +0.1; P = 0.026). Small, 50 days, on top of a hormonal IUD. Link 4, candidate D, the proof list and the One Belief are changed. → https://pubmed.ncbi.nlm.nih.gov/26575111/
-13. **Omega-3 "did not improve insomnia", used alone.** → True, but it is one arm of a pooled analysis of 546 women that also found a sleep programme (−5.2 points), exercise (−2.1) and venlafaxine (−2.3) did, with better sleep quality on escitalopram, exercise, yoga, estradiol and venlafaxine. The whole result is now given. → https://pubmed.ncbi.nlm.nih.gov/29165623/
-14. **NAD and Happy Mammoth.** Draft: NAD said the ingredient studies were not a reasonable basis, "as there was no testing on the product itself". → True: those words belong to a different finding. The seller "did not have a reasonable basis for the unqualified claims … as there was no testing on the product itself". Separately, the ingredient studies were not enough even for qualified claims. → https://bbbprograms.org/media/newsroom/decisions/happy-mammoth
-15. **"Mind-body exercise did lower fatigue (SMD −0.67; 11 trials)."** → True: the fatigue result rests on 2 trials and 181 women (Pilates in Spanish women aged about 68; tai chi in China). No US trial. Controls did nothing. Eleven trials is the whole review. → https://pmc.ncbi.nlm.nih.gov/articles/PMC11465887/
-16. **"Wakings she does not remember" (Chain B, Pair B, gap 2).** → Contradicted by the study it came from: "self-reported wakefulness correlated with hot flash-associated waking". The women noticed. Removed everywhere. Broken sleep itself stays as a drain. → https://pubmed.ncbi.nlm.nih.gov/25256933/
-17. **2025 brain study used as evidence against candidate F.** → True: the same study found a difference in one energy measure and says the complaints were "associated with altered brain mitochondria bioenergetics". It is not evidence against F and not about tiredness. Both halves are now quoted. → https://pubmed.ncbi.nlm.nih.gov/40067757/
-18. **Cortisol: "the one small signal".** → Not the only one. In the Seattle study, overnight cortisol rose in the late transition. "Adrenal fatigue" stays rejected; the doc no longer implies cortisol is unchanged. → https://pubmed.ncbi.nlm.nih.gov/16645535/ · https://pubmed.ncbi.nlm.nih.gov/19322116/
-19. **Gallup: "In a US survey of 3,845 women, 24% said they had to push…".** → True: 24% / 23% / 20% are shares of the 30% who sought care. 78% of that group said their provider raised symptoms first. → https://news.gallup.com/poll/714596/women-enter-menopause-without-clear-information.aspx
-20. **"Her most-followed doctor's site says…" / "what she says about tiredness" (Haver).** → True: the page is bylined "Written by The 'Pause Life Team", on a brand site that sells supplements. Her own words on that page are about mood: "It is real. It's likely related to hormones. You deserve a conversation with your clinician." Now "The 'Pause Life blog (staff-written)". → https://thepauselife.com/blogs/the-pause-blog/perimenopause-fatigue-exhaustion
-21. **Mosconi: "They just feel tired, like their brains are tired."** → A garbled auto-transcript about brain fog and pregnancy. Removed. → https://www.letstalkmenopause.org/podcast-episodes/menopause-and-the-female-brain
-22. **Richardson survey: "49% … negative or dissatisfying".** → True: 49% of 964 readable free-text answers; 18% were positive; 32% could not be coded. → https://pmc.ncbi.nlm.nih.gov/articles/PMC10079240/
-23. **"US focus groups" (Taylor-Swanson).** → True: one community session with nine women in Utah (six came back). → https://pmc.ncbi.nlm.nih.gov/articles/PMC11292722/
-24. **Hook L1, "the symptom that fell off the list: heavy bleeding", called the strongest hook.** → Fails at source. The Menopause Society's perimenopause page has a section on abnormal uterine bleeding and says blood flow "may be heavier or lighter". Removed as a hook. → https://menopause.org/patient-education/menopause-topics/perimenopause
-25. **Japan: "feeling tired or worn out (74% in Europe, 75% in both the US and Japan)".** → True only for postmenopausal women aged 40–65 who already had hot flashes, from paid consumer panels, in a paper with drug-company authors. Kept only to kill the "Japanese women" hook. → https://pmc.ncbi.nlm.nih.gov/articles/PMC8746897/
+## §6 · Consciousness level
 
-**B. Lines that could not be verified (10 fact-check rows; two are merged in line 32). Kept only with the label "unverified" and taken out of anything ad-ready**
+Awareness is how much she knows. Consciousness is how she feels about it. This section is about the second one. The emotion names come from the map [S18]; the numbers on the map are ignored.
 
-26. "12 studies of hormone swings, none measured fatigue": a count that could not be rebuilt. One search, not exhaustive. → the search string is printed under Sources
-27. CDC "48.9% of women 40–59 did not wake rested": cdc.gov refused the request. Only the stage split (postmenopausal 55.1% v premenopausal 47.0%) was seen. → https://pubmed.ncbi.nlm.nih.gov/28922102/
-28. "No antidepressant fatigue trial": one search, not exhaustive. → the search string is printed under Sources
-29. "Ferritin under 30 in 33.0% of US women 35–49": our own calculation from public files; not re-run. → https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_FERTIN.xpt
-30. "Depression in 13.8% of US women 40–59": CDC page blocked; the search extract is ambiguous. → https://www.cdc.gov/nchs/products/databriefs/db527.htm
-31. "A timed promise breaks Meta's rules": our reading; Meta's policy pages were not re-opened. → https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/
-32. Instagram follower counts for the named doctors (two fact-check rows): a third-party list (Feedspot, 24 Dec 2026), not checked on the platform. → https://influencers.feedspot.com/menopause_instagram_influencers/
-33. The Sims line "People are always looking for the magic bullet": an auto-transcript, not re-opened. → https://www.youtube.com/shorts/dbqL7gG4lTw
-34. Reddit quotes and member counts: search snippets and a third-party counter; Reddit was not opened. → thread URLs are in §12 and under Sources
+### Where she sits now
 
-**C. Ad and customer counts brought to the checked numbers (9)**
+**Lower half of the ladder: Fear, Anger and Apathy, with Desire running through all three.** INFERENCE from the counts below.
 
-35. "At least 7 advertisers open with 'it isn't (just) hormones'" → about 4 (Ferritin Fish 4 ads, GroundingWell 2, Better Life Doctor 1, thesolsone 1). → our re-count of P2A-ad-log.csv texts
-36. "Iron in the opening of 43 ads / 3 advertisers, 34 of them Haima" → withdrawn. It was a keyword artefact (Haima's product word "Hematite"). Iron opens as the cause in 10 ads / 3 advertisers (Ferritin Fish 8, Eknest 1, Goodmonk.in 1). "64 ads / 11 advertisers anywhere" is dropped because it may carry the same artefact. → the market fact-check's re-count of the ad texts behind P2A-ad-log.csv
-37. "Tiredness self-check: 0 found in ads" → wrong. Bloomin runs a quiz, "Discover the Hidden Reason You Have No Energy, Desire, or Motivation". → https://trybloomin.com/pages/quiz-v1
-38. "No ad says it has several causes" → the careful wording is "not found as an opening in a 616-ad sample". 150 ads / 35 advertisers list three or more causes, and Haima sells the opposite: "It was never five separate problems. It was one." → https://www.facebook.com/ads/library/?id=1482539117041582
-39. "Dismissed by doctors is in 113 ads / 30 advertisers" → 113 / 30 with Haima under a loose rule; 35 / 21 without Haima; 2 ads use it as an opening with tiredness. → the market fact-check's re-count of the ad texts behind P2A-ad-log.csv
-40. "The largest trigger group is a doctor visit or test that sends her away with nothing, 36 of 108" → 36 of 108 = sent away by a doctor. "Normal tests" specifically: about 10 of 108. In 9 trigger rows a test found something. → our tally of DATABANK.csv discussion rows (108 trigger moments, hand-grouped)
-41. "60% of 201 review rows say within two weeks" → 120 of 201; review-only, brand-filtered, a reported time, not a promise. → our tally of DATABANK.csv review rows
-42. "Level 4, late" → "Level 3–4, most likely 4; not 5". The strict count covers only the 209 earlier ads. → our tally of A-ad-log.csv, strict hand classification
-43. "A guarantee is on 12 of 13 seller pages" → two counts exist and both are now shown: 12 of 13 and 19 of 26. → seller pages opened 27 Dec 2026, two samples
+**How counted:** emotional_state tags on the 567 discussion rows. 210 rows carry a tag; 144 of them carry at least one lower-ladder state. Where the bank's word is not a ladder word, I grouped it and say so (grouping = INFERENCE). First number = all discussion rows; second = rows that state perimenopause. [S15] DATA
 
-**D. Smaller fixes (9)**
+| Ladder name | Bank tags grouped | Rows (all / peri stated) |
+|---|---|---|
+| Anger | anger 15, frustration 24, resentment 3 | 40 / 13 |
+| Apathy | despair 21, hopelessness 3, apathy 3, resignation 5, defeated 3 | 35 / 13 |
+| Fear | fear 31 | 31 / 13 |
+| Desire | desperation 26 (wanting a fix badly) | 26 / 7 |
+| Grief | grief 14, regret 5, sadness 1, misery 1 | 21 / 9 |
+| Shame | shame 9, self_doubt 3 | 11 / 2 |
+| Guilt | guilt 7 | 7 / 0 |
+| Pride | none tagged | 0 |
+
+- Single biggest tag: **fear 31**. Next: relief 28, desperation 26, frustration 24, confusion 21, despair 21, anger 15, grief 14 [S15] DATA.
+- Not placed on the ladder (no matching name): confusion 21, loneliness 5, overwhelm 4 [S15] DATA.
+- Already on the upper side: relief 28, hope 10, validation 8, acceptance 4 = 48 rows (22 peri stated). These are mostly women who found something that helped or who felt believed [S15] DATA.
+- Limits: 357 of 567 discussion rows have no emotion tag. Guilt has 0 rows that state perimenopause. Counts under 10 are thin.
+
+**Review rows, shown apart (brand-filtered, not for ranking):** delighted 309, grateful 126, hopeful 90, relieved 75, skeptical 58, desperate 19, disappointed 10, frustrated 6, ripped_off 2 [S15] DATA. What this adds: she often says she arrived skeptical or desperate.
+
+### Her words for each state (all [S15])
+
+- **Fear.** "I'm 45 and only 3 months in to peri and I honestly thought I was losing my mind." (P2C-0350, YouTube comment, perimenopause stated, VERBATIM)
+- **Fear.** "2 years going back & forth to my doctor feeling like I was dying. Every test would come back normal" (P2C-0195, YouTube comment, perimenopause stated, VERBATIM)
+- **Desire.** "Please help. Im in early perimenopause i can’t sleep past 2am i am exhausted and cant function at work and at home. What can i do to sleep?" (P2C-0224, YouTube comment, perimenopause stated, VERBATIM)
+- **Anger.** "doctors fobbed me off for 8 yrs!" (P2C-0301, YouTube comment, perimenopause stated, VERBATIM)
+- **Apathy.** "I'm peri and permanently exhausted have tried all sorts but nothing seems to help" (P2C-0039, Facebook group, perimenopause stated, VERBATIM)
+- **Apathy.** "Is this just my normal now?" (P2C-0054, Facebook group, stage not stated, VERBATIM)
+- **Grief.** "I am not longer the self I once knew and I am so tired all the time." (P2C-0020, Facebook group, perimenopause stated, VERBATIM)
+- **Shame.** "I feel ashamed and helpless and powerless." (P2C-0244, YouTube comment, perimenopause stated, VERBATIM)
+- **Shame.** "I thought I had become super lazy." (P2C-0089, Facebook group, stage not stated, VERBATIM)
+- **Guilt.** "I feel like I’m completely failing as a mom, Friend, and definitely failing at my job" (P2C-0122, Facebook group, stage not stated, on hormone therapy, VERBATIM)
+
+### The order she moves through them
+
+Our hand grouping of the discussion rows (order = INFERENCE; counts = DATA) [S13]:
+1. First noticing: fear, confusion. 61 rows.
+2. Brushed off or tests normal: frustration, anger. 47 rows.
+3. Trying things: desperation. 58 rows.
+4. Then it splits: relief or hope, 44 rows; or no relief (grief, guilt, resignation), 36 rows.
+
+### Where the copy moves her
+
+Courage → Neutrality → Willingness → Acceptance. The bank shows what the first steps look like when they happen (all [S15]):
+
+- **Courage (it is real, and I am not the only one).** "Oh my gosh thank you my fatigue is just as you described im well into the perimenopase and I am utterly worn out" (P2C-0242, YouTube comment, perimenopause stated, VERBATIM). "So glad to know I'm not alone in these symptoms." (P2C-0232, YouTube comment, perimenopause stated, VERBATIM)
+- **Neutrality (it has causes I can look at; no blame).** "Otherwise, I try to rest more and not beat myself up about it." (P2C-0394, DC Urban Moms, US, stage not stated, VERBATIM)
+- **Willingness (I will try one more thing, with open eyes).** "Yessss! HRT is finally starting to kick in and help and my energy is slowly coming back." (P2C-0154, Facebook group, stage not stated, VERBATIM)
+- **Acceptance.** "Now I listen to my body" (P2C-0192, YouTube comment, perimenopause stated, VERBATIM)
+
+**What cuts against a simple story**
+- Validation alone does not carry her up the ladder. "I appreciate the validation that this is real, that the exhaustion isn't all in my head.  However, just saying "Live your best midlives, everyone!" isn't going to suddenly make it so." (P2C-0244, VERBATIM) [S15]. A published US focus-group study says the same: "It just seems like people are talking about [menopause], but nobody has a solution" (27 Black women in Louisiana; peri- and postmenopause) [S19] VERBATIM.
+- In the discussion rows, the thing most often reported as working was hormone therapy (worked 20; the wider hormone family worked in 34 rows), not a supplement [S13] DATA. That any product type changes how heard, capable or like herself she feels: NOT PROVEN. Searched: PubMed, four searches on lived experience, sense of self, work and information sources in menopause (26, 36, 5 and 30 hits; none measured it) [S20].
+- Not every woman is low on the ladder: "79% viewed menopause positively" among 29 US Latina women in one focus-group study, 45% of them already past menopause [S21] VERBATIM.
+
+**So What → do this:** meet her at Fear and Anger with the plain facts first (it is real; it comes through a few things that can be named; her tests can be normal and she can still be worn out). Do not open on shame or guilt: they are real but small in the counts (11 and 7 rows). Do not stop at validation; she has had plenty of that. Move her to Courage with something she can check, not with comfort.
+
+---
+
+## §9 · Beliefs: now → needed
+
+### What she believes now (bank belief tags, disc / rev) [S15] DATA
+
+| What she believes | Count (disc / rev) | Her words |
+|---|---|---|
+| It is my hormones | hormones_cause_it 38 (11 / 27); perimenopause_is_the_cause 6 (6 / 0); its_low_estrogen 4 (4 / 0) | "Bloodwork came back normal, so I'm thinking hormone related." (P2C-0117) |
+| Doctors do not get it | doctors_dont_get_it 28 (25 / 3). Pain tags beside it: dismissed_by_doctor 55 (51 / 4), bloodwork_normal 50 (47 / 3; 12 of the 47 discussion rows are stated-or-implied perimenopause) | "I’m going through perimenopause and no doctor has been helpful." (P2C-0305) |
+| What I tried made no difference | outcome_no_difference 99 (84 / 15); burned = yes 42: 17 of 567 discussion rows (3.0%) and 25 of 786 review rows (3.2%) | "I am on hrt and limit caffeine and am on sleepy meds and still have insomnia and severe fatigue" (P2C-0150) |
+| It is iron | its_iron 18 (18 / 0) | "I thought I just had perimenopause but it turned out my fatigue and brain fog were mostly low iron." (P2C-0557) |
+| It is stress or burnout | 10 (7 / 3) | "I thought it was related to stress, & grief." (P2C-0222) |
+| It is my load (kids, work, life) | 10 (10 / 0) | "what I feel is cumulative fatigue?" (P2C-0387) |
+| Hormone therapy fixes it | hrt_fixes_it 10 (10 / 0) | "hrt changed everything." (P2C-0064) |
+| A vitamin is low | 9 (9 / 0) | "How's your vitamin D?" (P2C-0059) |
+| It is my thyroid | 8 (8 / 0) | "I’d also ask for thyroid levels to be checked." (P2C-0384) |
+| It is just age | 6 (2 / 4) | "me getting older at 47" (P2C-0173) |
+| I do not know | does_not_know_cause 5 (5 / 0) | "Not sure why I'm so tired." (P2C-0103) |
+| Blood sugar or diet 5 · poor sleep 5 · sleep apnea 4 | all discussion | "Personally I have hypothyroidism and sleep apnea which both cause fatigue." (P2C-0083) |
+
+All quotes VERBATIM from [S15]; stage and platform are in the bank row, and each row's URL is in "Customer rows quoted" at the end.
+
+**Three things the table shows**
+- **She already holds a cause, and it is usually one.** Of the 82 discussion rows that name a cause, 69 name one and 13 name two or more [S15] DATA. Together the women name many causes. One at a time, each woman tends to name one.
+- **"Nothing worked" and "something worked" are about level in the discussion rows.** Outcomes of things tried: worked 80, partly 42, no difference 84, worse 17, stopped 11, unsure 63 [S13] DATA. Review rows read worked 750, no difference 15, which is the seller's filter, not the market [S15][S16].
+- **She blames herself.** "lazy" appears in 3 quotes; 9 of 43 misconception rows first blamed stress, age, thyroid or a medicine; 9 thought it was something frightening ("dementia" is in 9 quotes) [S13] DATA. "My husband says I’m lazy or he’ll say I’m wasting the days away." (P2C-0105, VERBATIM) [S15]
+
+**Her belief "it is my hormones" is not simply wrong.** After the fact-check: in the big US cohort, low vitality in these years went with hot flashes, poor sleep, low mood and stress [S22] DATA. Hot flashes and broken sleep are part of perimenopause itself. And one small trial in perimenopausal women found a low-dose estrogen gel lowered a fatigue score against placebo [S23] VERBATIM. Copy must never tell her "it isn't your hormones".
+
+### What she must believe to buy (problem level)
+
+1. It is real and it is not laziness.
+2. It is usually not one thing. It comes with perimenopause through a few things that can be named.
+3. That is why one fix at a time was often not enough. It was not her.
+4. She can find out which of those things are hers.
+5. This product deals with her drain or drains. **BLOCKED: product not chosen (owner's instruction).**
+6. It is safe and honest enough to try.
+
+How to change each one is mapped in §9B.
+
+### Which desire the One Belief points at (surface → core)
+
+The playbook says to point the One Belief at her #1 core desire, not at the top surface one. The two leading ladders, each rung a bank row [S15]:

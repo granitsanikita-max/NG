@@ -1,0 +1,12 @@
+## Top 5 takeaways
+
+Written after the fact-check and its corrections. Each line is a finding, its number, and the decision it forces.
+
+1. **The position is locked, and the enemy is "the one-answer sale".** That is a big claim, one cause and one bottle sold to every tired woman. It is not hormones, not hormone therapy and not her doctor. We stand for: her tiredness usually comes with a few things she can name, so find which are hers, deal with each for what it is, and know what this won't fix. → Use the enemy and that truth in the first test ads now; neither needs a product. Open every page with the limit.
+2. **The position failed the Uncopyable Test, re-run on 7 patterns.** It fails on words, on format and against the insurance-covered clinic. It holds only as behaviour, and behaviour needs a product. → Never call it a moat. What protects it is doing the costly parts for real: a self-check that gives different answers and can end at "ask your doctor", the full label, and a guarantee that survives opening the box.
+3. **Her top objection is side effects (37 rows), ahead of "it did nothing" (31).** In the 67 low-star reviews read one by one, 12 say the product made her more tired. → This objection stays open until a product is chosen. Whatever is chosen must not leave her sleepy or groggy in the day, and the page has to say who should ask a doctor first.
+4. **The price crowd is \$30–41 a month, and three offer slots are open.** On the 26 offers read: subscription is shown first or pre-selected at 19, the written policy shrinks the promise at 11, none includes a way to check a cause, and none names her tiredness in the guarantee. → Hand Step 2 those three slots: a guarantee that names tiredness and survives opening, a check sold with the product, and one price that does not jump on order two. Build no offer until the product and its real cost exist.
+5. **Funnel: run the advertorial as the control and test a listicle against it first.** The playbook's Board gives the advertorial-to-offer-page stack as the default for a single hero product and the quiz stack for supplements. The women we can count split about evenly: 49.0% solution-aware, 46.7% problem-aware. A rival already runs a tiredness quiz, so the format alone is not the edge. → Build the ad and the pre-sell page now. Add the self-check as the last block. Re-run the funnel pick the moment the product is chosen.
+
+---
+

@@ -14,6 +14,9 @@ secs=re.split(r'(?m)^(?=## )',s)
 title_line=secs[0].strip(); secs=secs[1:]
 take=[x for x in secs if x.startswith('## Top 5 takeaways')]
 secs=[x for x in secs if not x.startswith('## Top 5 takeaways')]
+_back=[x for x in secs if x.startswith(('## Corrections','## Conflicts'))]
+_src=[x for x in secs if x.startswith(('## Sources','## §20'))]
+secs=[x for x in secs if x not in _back and x not in _src]+_back+_src
 def h(x): return re.sub(r'^#+\s*','',x.split('\n')[0]).strip()
 units=[]  # (label, text)
 for x in secs:

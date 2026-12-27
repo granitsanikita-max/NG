@@ -1,117 +1,61 @@
-| Metric | Variant A | Variant B | Variant C |
-|---|---|---|---|
-| Price (full order value) | needs price | needs price | needs price |
-| Landed cost × units in the order | needs COGS | needs COGS | needs COGS |
-| Processing (3% × Price) | needs price | needs price | needs price |
-| Other per-order costs | needs input | needs input | needs input |
-| Contribution margin \$ | blocked | blocked | blocked |
-| Contribution margin % | blocked | blocked | blocked |
-| Break-even ROAS · break-even CPA | blocked | blocked | blocked |
-| Kill line: target CPA and ROAS at ~20% net | blocked | blocked | blocked |
-| Scale line: target CPA and ROAS at ~30% net | blocked | blocked | blocked |
+- The biggest site for this buyer (Midi) does not sell exhaustion. It sells being listened to and insurance cover.
+- The biggest supplement page that names perimenopause (Primal Queen) lists fatigue 4th of 6 and sells "feel like yourself".
+- The pages that put tiredness first for this buyer are a one-time iron fish with unproven traffic and Primal Queen's general page. Haima's \$39.90 bracelet page lists fatigue first inside an all-symptoms story. None is a perimenopause-named monthly product.
+- All three end at the same feeling: Midi "start feeling like yourself again"; Primal Queen "I feel like myself again."; Ferritin Fish "Time to Refuel Yours." VERBATIM
+- **Against:** none of these pages shows results by message. Whether leading with exhaustion converts better than leading with identity or "hormones" is NOT PROVEN (searched: the three pages audited, the ad log, the store tools; none shows results by message).
 
-**Formulas (the playbook's, word for word in meaning):**
-
-- Contribution margin \$ = Price − (landed per unit × units in the order) − (processing % × Price) − other per-order costs (packaging etc.; 0 if none). It is the most you can pay per order and break even.
-- Contribution margin % = CM \$ ÷ Price.
-- Break-even ROAS = 1 ÷ CM% (= Price ÷ CM \$). Break-even CPA = CM \$.
-- Target CPA at n% net = CM \$ − (n × Price). Target ROAS = Price ÷ Target CPA.
-- "Price" = the full order value of that offer variant (a bundle = the whole order).
-- If CM% ≤ n, that target is impossible. The table must say so.
-- **Scale line** = the ~30% net CPA: at or under it, scale. **Kill line** = the ~20% net CPA: consistently above it, fix or kill. Break-even is shown next to both.
-
-**A lookup that needs no price or cost (INFERENCE: pure arithmetic on the formulas above; not our numbers).** Target ROAS at n% net works out to 1 ÷ (CM% − n).
-
-| If CM% turns out to be | Break-even ROAS | ROAS at the kill line (20% net) | ROAS at the scale line (30% net) |
-|---|---|---|---|
-| 50% | 2.00 | 3.33 | 5.00 |
-| 60% | 1.67 | 2.50 | 3.33 |
-| 70% | 1.43 | 2.00 | 2.50 |
-| 80% | 1.25 | 1.67 | 2.00 |
-
-At a CM% of 30% or less the scale target cannot be reached; at 20% or less the kill-line target cannot be reached either.
-
-**Inputs still needed to finish the table:** the product; the supplier link with the real price (not a first-order "welcome deal" teaser) and the full spec; landed cost per unit (product + shipping + fulfilment); planned price and offer shape (single / BOGO / bundle / subscription); any other per-order cost; processing % if it is not 3%.
-
-### 3 · What the evidence says a price must do or avoid
-
-- **It will be judged against \$20–25 on the shelf and \$30–41 on subscription.** A price above the cluster needs a reason she can see [S15][S18][S31] DATA.
-- **It sits beside a prescription that can cost the same.** Cash hormone therapy starts at \$34–54 a month [S22][S25][S26] VERBATIM. Prescriptions dispensed for menopause hormone therapy to women aged 40–74 rose 141% from July 2023 to June 2026, in a trade-press report of a JAMA research letter (the letter itself was not read) [S34] VERBATIM (report). That counts prescriptions, not women. It is context, not proof that she wants a non-prescription fix. A price cannot assume she has no medical option.
-- **Subscription by default is normal (19 of 26), and it is also where the complaints are.** Primal Queen's complaint themes include cancellation or unauthorised charges (4) and inflexibility (4) in a tool summary of its Trustpilot page [S41] DATA. Those are counts inside a small analysed set, not shares of its 1,567 reviews. Its page shows no one-time option: "3 Month AutoShip & Save — 2 Month Supply (2 bags) \$117 \$78 … Free 3rd Bag On First Order … Delivered every 3 months" [S38] VERBATIM. An earlier capture of its checkout read "First payment \$78.00, then \$117.00 every 90 days"; the fact-check did not walk the checkout, so that line is **unverified**.
-- **The one seller whose ads open on her tiredness sells once, not monthly** (Ferritin Fish \$70 "Buy once. No subscription") [S20] VERBATIM. Haima also sells once (\$39.90) [S19] VERBATIM, but its ads do not open on tiredness. Whether one-time beats subscription for this buyer is NOT PROVEN.
-- **Most of these buyers spend under \$50 a month and 42% say even that is hard** [S30] VERBATIM.
-
-**So What → do this:** Send COGS, the supplier link and the planned price as soon as a product is picked; the KPI table cannot be finished without them (reminder repeated just above the Sources list). Until then, plan the offer against a \$30–41 monthly cluster, a \$20–25 shelf price and a \$34–54 prescription floor, and do not assume a subscription-only offer is safe.
+**So What → do this:** Treat "exhaustion first, perimenopause named" as a page no large seller in this sample has built. That is a test to run, not a proven opening: whether it pays is NOT PROVEN. Do not copy Midi's single cause or Primal Queen's six-symptom spread. Expect to compete with "covered by insurance" and with a 365-day guarantee, so the offer needs its own risk reversal (Doc 4).
 
 ---
 
-## Audit first
+## §0 · Product & core problem
 
-There is no page of ours to audit. For a new product the playbook says to audit the highest-traffic competitor page a quick search turns up. §1 re-checks the choice.
+### The one line
 
-### Which page, and why
+- **What it is:** open. BLOCKED: product not chosen (owner's instruction).
+- **The ONE problem it must solve:** being tired all day, every day, in perimenopause, with tests that come back "normal" and no one tying it together (the lead's working line; the "normal tests" part rests on a small count, shown below).
+- **Who for:** US women about 38–52 who still have periods (the lead's working line; ages checked against the bank below).
+- **What the evidence says a product must do:** speak to tiredness first, not as one item in a list of six; make sense next to hormone therapy; and not claim that hormones alone are the proven cause. In the best US cohort her tiredness travels with perimenopause mostly through hot flashes, broken sleep, low mood and stress (see "against" below).
 
-Traffic tools give visits per **domain**, not per page. Page-level traffic is NOT PROVEN for every page below [S7].
+### What the one line rests on
 
-| Domain | Visits Nov 2026 (lower confidence (method)) | Built for this buyer? |
-|---|---|---|
-| forhers.com | 3.7M | No. General women's telehealth; menopause is one line |
-| blackgirlvitamins.co | 3.6M | No. General vitamin store; one perimenopause product |
-| **joinmidi.com** | **3.1M** | **Yes. Perimenopause and menopause clinic** |
-| opositiv.com | 2.1M | Partly. MENO is one product |
-| glovbeauty.com | 1.4M | No. Beauty devices and NAD |
-| **primalqueen.com** | **849.8K** | **Partly. Has a page written for perimenopause that names fatigue** |
-| ritual.com | 771.3K | Partly. One perimenopause product |
-| myalloy.com | 533.8K | Yes. Menopause clinic |
+- **Tiredness is the most-tagged pain in the bank:** exhausted_all_day is in 378 discussion rows and 231 review rows. Next are brain fog (143 discussion / 155 review), night sweats and hot flashes (68 / 211), rage or mood (49 / 178) and insomnia or 3 AM waking (111 / 37) [S9] DATA. **Read this with care:** the discussion bank was built by searching for tiredness words, so tiredness ranking first is partly how the bank was made [S9]. It shows the problem is talked about a lot. It does not show tiredness is the number one perimenopause symptom.
+- **"My tests are normal" (a smaller base than the draft said):** bloodwork_normal is in 47 discussion rows and 3 review rows; only 12 of the 47 are from women who state or imply perimenopause. dismissed_by_doctor is in 51 and 4 [S9] DATA. Of 108 trigger moments, 36 are "sent away by a doctor" (a hand grouping, INFERENCE). Inside that group, "normal tests" specifically is about 10 of 108; about 12 are "too young / in your head / just age". Against: 9 trigger rows say a test **found** something [S9] DATA.
+- **Her age:** of the 170 discussion rows that state an age, 155 are 38–54 (38–39: 10 · 40–44: 55 · 45–49: 61 · 50–54: 29). Under 38: 7. 55 and over: 8. Median stated age: 47 [S9] DATA.
+- **In her words:**
+  - "Is anyone else feeling abnormally exhausted? . All my blood tests come back normal, I’m on HRT and levels are normal now, I eat healthy, take supplements, try to get at least 7 hours of sleep, strength train 5 times a week and cardio/ 10k steps every day. I never have energy, even after working out. I’m at a loss and struggling to get through each day." — P2C-0142 [S42] VERBATIM
+  - "I'm 48, in perimenopause & self diagnosed autistic and/or adhd. I can't afford to get officially diagnosed at the moment. I have a 7 year old who's autistic & possibly adhd. Over the last 5 years or so I find myself exhausted daily. I've had my bloods checked & all came back normal. I'm just looking for tips on how to deal with the exhaustion. Thanks" — P2C-0030 [S43] VERBATIM
+  - "Dealing with serious fatigue. My eyes are so heavy all the time. Bloodwork came back normal, so I'm thinking hormone related. Any suggestions??" — P2C-0117 [S44] VERBATIM (venue is a perimenopause and menopause group; her stage is not stated)
 
-[S7] DATA. Primal Queen's figure matches a second tool (849,823, WinningHunter) [S41] DATA.
+### A need, or only a want?
 
-### Audit A — Midi home page (the highest-traffic site built for this buyer)
+**For "need":**
 
-**URL audited:** https://www.joinmidi.com/ [S36]. Word counts on the page: perimenopause 1 · menopause 10 · energy 1 · tired / fatigue / exhaust 0 · brain fog 2 · sleep 6 · hot flash 4 (our count on the page as read) DATA.
+- **It reaches her job.** cant_function_at_work is in 47 discussion rows and 7 review rows [S9] DATA. "What is everyone taking for the fatigue all day tiredness?  It doesn’t matter how much sleep I get. I’m still a zombie in the morning and thru out the day. It’s now starting to affect my job." — P2C-0072 [S45] VERBATIM. "Does anyone else feel like they barely make it through the work week, then do absolutely nothing on the weekends?  I feel like I just want to lay in bed all the time.  No energy,  no ambition,  no will power, no nothing." — P2C-0096 [S46] VERBATIM; that post showed 214 comments and 706 reactions when it was captured [S46] DATA.
+- **She has already tried to fix it.** 238 of 567 discussion rows name a fix that did not work for her tiredness. The full list is in §8 [S9] DATA.
+- **She already pays.** See the price ladder in Pre-0. US women with symptoms report spending "over \$13 billion annually on treating their menopause symptoms" (survey of 1,510 women, self-reported) [S33] VERBATIM.
+- **The crowd shows up.** The most-engaged post on the exact problem, "This fatigue on perimenopause is so hard. Does anyone else struggle", showed 441 comments and 703 reactions when it was captured [S92] DATA. **unverified:** the fact-check could not re-open the post without logging in.
+- **Work outcomes in a clinic sample:** "597 women (13.4%) reported at least one adverse work outcome due to menopause symptoms". That is all menopause symptoms, not tiredness alone; women aged 45–60, mean age 53.9, 93.0% White, 16.1% response rate [S47] VERBATIM.
 
-**What is weak for an exhausted woman in perimenopause** (all quotes [S36] VERBATIM):
+**Against "need", reported as fully:**
 
-- **Tiredness is not the hook.** The hero rotates first-person lines: "My brain won't shut up and my jeans won't zip up." · "I'm bloated, cranky, and can't tell if I need a nap or a snack." · "I'm awake and sweaty at 3 a.m. but not in a good way." · "Why am I so sweaty and upset at the dishwasher?" None of the six lines is about being exhausted.
-- **Perimenopause appears once** on the whole page. The positioning line says "women".
-- **"Over 30 menopause-related symptoms"** means no single one is owned.
-- **"Low energy" is 11th of 12** in the footer symptom list.
-- **One cause for everything:** "It’s not you. It’s your hormones."
-- **0 of 12 testimonials are about exhaustion or energy.** Small print: "*These real patients became Midi Ambassadors and may receive free products and/or swag."
-- **The proof number is self-reported and has no comparison group:** "95% of patients report peri/menopause symptom improvement after at least 2 months of Midi care.¹", from 58,709 patients who completed at least 3 visits. No figure for tiredness or energy.
-- **No dollar figure and no guarantee on the page.** Self-pay \$250 / \$150 is only on the pricing page [S28] VERBATIM.
-- **Its shop has no product named for tiredness or energy** (14 items; nearest "Daily Brain Boost" \$34.99, "Daily Cortisol Support" \$49.99).
-- **What she gets is an appointment**, not relief she can hold. Funnel: home → "Book a visit" → account registration (not entered).
+- **In the best US cohort, her tiredness travels with perimenopause mostly through hot flashes, broken sleep, low mood and stress.** SWAN, 3,302 US women aged 42–52. Before adjusting for those symptoms, low vitality was more likely in early perimenopause (odds ratio 1.31) and late perimenopause (1.59) than before it [S1] VERBATIM (full paper). After adjusting: "Menopause status was unrelated to bodily pain, vitality, role-emotional, or social functioning." [S48] VERBATIM. So the stage is linked to tiredness, and the link runs through the symptoms that come with it. This does **not** say perimenopause does not cause tiredness.
+- **Younger women report more tiredness, not less.** Very tired or exhausted most days: women 18–44 20.3%, women 45–64 15.3% [S49] VERBATIM (lower confidence (method)).
+- **Unrested mornings, by stage (unverified).** The draft said 47.0% before perimenopause and 49.9% in it, from a CDC data brief [S50] (lower confidence (method)). The fact-check could not re-open the CDC page (HTTP 403). The PubMed record of the brief confirms only 47.0% for premenopausal against 55.1% for postmenopausal women. And the brief counts a woman as "perimenopausal" only once her periods have stopped for up to a year, which is not the woman this doc is about. **unverified; do not use the 49.9%.**
+- **Fatigue was as common before cycle changes (50%) as in the transition (55%)** in the Women Living Better survey (self-selected) [S51] VERBATIM.
+- **The wish "give me my energy back" is mostly voiced in brand-hosted reviews:** energy_back is tagged in 8 discussion rows and 597 review rows [S9] DATA. In discussion she describes the problem; she seldom states the wish.
+- **Some do nothing.** The ladder starts at \$0, and 21% say they put off treatment because of money [S30] VERBATIM.
 
-**What it does well** (so we know what we are up against): her own voice in the hero; insurance as the offer ("Expert care, in-network with most major insurance providers", repeated 3 times); a large, footnoted proof number; the promise of being believed ("I’d been to a PCP, 2 gynecologists, a neurologist, and the ER — and nobody listened. Midi listened immediately."); one call to action.
+**Read:** for the woman whose work or home life is slipping, this is a need. What is **not** shown is that hormones alone are the cause. The copy can say she is in perimenopause and exhausted. It should not say hormones are the one reason, and it should never say perimenopause has nothing to do with it.
 
-**Midi's ad landing page** (https://www.joinmidi.com/lp/menopause-care; perimenopause 1, tired 0, energy 0) [S37] VERBATIM: headline "Menopause relief, covered by insurance.*" and "If you've been dismissed or told what you're going through is normal, you're not alone. Join more than 500,000 women who love and trust Midi with their care." Same pattern: insurance and being believed, no exhaustion.
+### Mass desire test (Schwartz) — scores with evidence
 
-### Audit B — Primal Queen's perimenopause page (the highest-traffic store with a page for perimenopause that names tiredness)
+| Test | Score | Evidence for | Evidence against |
+|---|---|---|---|
+| **Urgency** (how badly she wants it fixed now) | **4 of 5** | Work is at risk: 47 discussion rows [S9]. "How do one manage to keep a job if you always feel EXHAUSTED?" — P2C-0012 [S52] VERBATIM (excerpt). "i feel like i could die" — P2C-0250 [S53] VERBATIM (excerpt; full quote in §8). 441 comments on one post about this exact problem (unverified: login needed to re-read) [S92]. | It is a daily grind, not an emergency with a deadline. Her searches are questions about cause ("does perimenopause cause fatigue" +80%), not buying searches [S54] DATA. 21% put off treatment over cost [S30]. Not a 5. |
+| **Staying power** (does it nag, or fade?) | **5 of 5** | It lasts years in her words: "This has been going on for almost ten years now." — P2C-0003 [S55]; "Over the last 5 years or so I find myself exhausted daily." — P2C-0030 [S43]; "It's been like that for years." — P2C-0102 [S56]. All VERBATIM (excerpts). The transition itself lasted a median 4.37–8.57 years in SWAN, by onset quartile [S57] DATA. HRT is named as a fix that did not solve the tiredness in 89 discussion rows [S9] DATA. | Prescriptions dispensed for menopause hormone therapy rose 141% in three years (women 40–74; prescriptions, not women) [S34]. For some women it may end the problem: one small US pilot in 38 perimenopausal women found low-dose estradiol lowered a fatigue score against placebo (P = 0.026) [S103] VERBATIM (abstract). How many women that covers is NOT PROVEN. |
+| **Scope** (how many feel it) | **3 of 5** | **About 1.9–4.3 million US women, an estimate.** About 2 million US women begin the transition each year and stay in it for 4–8 years (The Menopause Society; given as "It is estimated", no reference) [S58] VERBATIM. That makes 8–16 million in perimenopause (our multiplication, not a published count). × SWAN: "feeling tired" 26.6% and "worn out" 24.2% a good bit of the time or more (N = 2,329) [S59] VERBATIM (full paper). INFERENCE for the result. 43,251,368 US women are 35–54 [S60] DATA. Self-selected surveys run higher (52% [S51]; 83–95% in an app survey, not re-opened at the fact-check: unverified [S61]) and are not the market size. | No survey counts "perimenopausal and fatigued". 8–16 million would be 25–51% of all US women aged 40–54, so the base may be high. The SWAN women were pre- or early-perimenopausal and still menstruating, enrolled about 1996–97, not a national sample, with no comparison group; the two figures are two overlapping questions, not a low and a high [S59]. "perimenopause fatigue" is about 1% of searches for "perimenopause" on the same chart [S54] DATA. On Amazon page 1 for "perimenopause fatigue", the only 2 titles with a tiredness word are books [S31] DATA. |
 
-**URL audited:** https://primalqueen.com/pages/beef-organs-for-perimenopause [S38]. The ad log has 14 ad rows landing on it [S4] DATA. Word counts: perimenopause 20 · menopause 6 · energy 24 · tired / fatigue / exhaust 7 · brain fog / focus 10 · sleep 10 · hot flash 7 (our count on the page as read) DATA.
+**Low scores?** Scope is the weak one. This is a mid-sized market, not a mass one. Urgency and staying power are strong.
 
-**What is weak** (quotes [S38] VERBATIM):
-
-- **The offer leads and the problem waits.** Top bar: "New Years Sale: Get \$93 FREE · 1st month free + \$54 in gifts · Claim \$93 Free".
-- **The headline is identity loss, not exhaustion:** "Perimenopause Doesn't Have to Feel Like Losing Yourself".
-- **Fatigue is 4th of 6 symptoms** ("Fatigue that sleep doesn't fix"). The page spreads across all six.
-- **The mechanism has no source:** "B vitamins, iron, copper, zinc, and CoQ10 are consumed more quickly during this time."
-- **The founder is not the buyer.** Her own change came "at the age of 28"; the perimenopause proof is a friend's story.
-- **A whole block is copied from the general page:** "Busy women · Female athletes · Mothers · Health-conscious queens". Perimenopause is not in it.
-- **The urgency lines disagree:** a "December has a very high risk of selling out ⚠️" warning under a "New Year sale". "4,168 purchases made today" cannot be checked.
-- **Subscription only.** The page shows "3 Month AutoShip & Save — 2 Month Supply (2 bags) \$117 \$78 … Free 3rd Bag On First Order … Delivered every 3 months" and "1 Month AutoShip & Save … Delivered Monthly \$39". No one-time option is shown. The big number is the first payment. (An earlier capture of the checkout read "First payment \$78.00, then \$117.00 every 90 days". The fact-check did not walk the checkout: **unverified**.)
-- **Two review counts on one page:** "4.6 Based on 182 Reviews" while the star rows add up to about 21,000. The footer says "*Testimonials found at primalqueen.com are unverified results".
-- **The 365-day guarantee shrinks in the small print:** "your product must be shipped back (We don’t cover return shipping). Only your most recent order qualifies for a refund (not all orders over time)."
-- **A study note on the product page is unverified.** The draft quoted a line saying the placebo group also improved and the difference was not significant [S39]. The fact-check did not find it in the page's static source. It may sit in a block that loads later. **unverified: do not use it until someone screenshots it.**
-
-**What it does well:** it names perimenopause in the headline; it has the strongest line found for this problem, "Perimenopause is natural. But feeling depleted, foggy, and exhausted every single day is not something you have to accept"; it tells a tried-everything story that includes hormone therapy ("She tried hormone therapy, supplements, everything the internet told her to try. Nothing really worked."); every gift has a dollar value; one click to checkout; reviews can be filtered by "Low Energy" and "Perimenopause".
-
-### Audit C (short) — Ferritin Fish advertorial (the closest message match; traffic NOT PROVEN)
-
-**URL audited:** https://www.ferritinfish.com/pages/perifati5rsns [S40]. It is the only page found whose headline is the exact problem: "5 Reasons Ferritin Fish Is a Game-Changer for Perimenopausal Women Running on Empty". SimilarWeb returned an empty page twice, so it cannot be called high-traffic [S7].
-
-- **Does well** [S40] VERBATIM: refuses the usual advice ("Nobody here is going to tell you to sleep more. You've tried that."); speaks to normal bloodwork ("And if you were told your bloods were “normal”, the line they were judged against just moved. Being told “it's your age” isn't an answer. It's a shrug."); gives a second cause ("tiredness that sleep doesn't touch has a second suspect. It isn't only your hormones. Very often, it's your iron.").
-- **Weak:** "Very often, it's your iron" is a claim about her body made without a test; sources are named but not linked; no reviews shown under "What Women Say Once Their Iron Is Back Up" in the captured text; no price on the advertorial; the refund wording differs between the advertorial and the product page. No medical claim on this page was checked for this doc.
-
-### Not audited, flagged
+### Pressure test of the market we were handed

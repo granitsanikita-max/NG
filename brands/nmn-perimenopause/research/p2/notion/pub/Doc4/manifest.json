@@ -1,0 +1,59 @@
+{
+ "doc": "Doc4",
+ "title_line": "# Doc 4 — Brand, Offer & Funnel\n\n**Problem:** women in perimenopause who are exhausted · **Country:** United States, English · **Product:** NOT CHOSEN (owner's instruction) · **Written:** 27 Dec 2026 · **Corrected after the fact-check:** 27 Dec 2026\n**Folder link:** (added by the lead at upload)\n\nHow to read this doc: every claim has a source tag like [S1] that matches the Sources list at the end, and a label: VERBATIM (copied from the page), SNIPPET (search-result text only), DATA (a tool's estimate or a count we made), INFERENCE (my reading). \"NOT PROVEN\" means it was looked for and not found. \"Unverified\" means our researcher read it once and the fact-check could not open it again; an unverified line must not go into an ad or a page. \"BLOCKED: product not chosen (owner's instruction)\" means the line needs the product, our price or our cost. SPINE.md, CANON.md and Doc 3 are this project's own files; they are named in the text and are not numbered sources.\n\nOrder of this doc: the playbook asks Doc 4 to open with the SAY / DON'T SAY table, so it comes straight after the takeaways. The list of corrections follows it. \"Conflicts with the spine\" is near the end, before Sources.",
+ "takeaways": "## Top 5 takeaways\n\nWritten after the fact-check and its corrections. Each line is a finding, its number, and the decision it forces.\n\n1. **The position is locked, and the enemy is \"the one-answer sale\".** That is a big claim, one cause and one bottle sold to every tired woman. It is not hormones, not hormone therapy and not her doctor. We stand for: her tiredness usually comes with a few things she can name, so find which are hers, deal with each for what it is, and know what this won't fix. → Use the enemy and that truth in the first test ads now; neither needs a product. Open every page with the limit.\n2. **The position failed the Uncopyable Test, re-run on 7 patterns.** It fails on words, on format and against the insurance-covered clinic. It holds only as behaviour, and behaviour needs a product. → Never call it a moat. What protects it is doing the costly parts for real: a self-check that gives different answers and can end at \"ask your doctor\", the full label, and a guarantee that survives opening the box.\n3. **Her top objection is side effects (37 rows), ahead of \"it did nothing\" (31).** In the 67 low-star reviews read one by one, 12 say the product made her more tired. → This objection stays open until a product is chosen. Whatever is chosen must not leave her sleepy or groggy in the day, and the page has to say who should ask a doctor first.\n4. **The price crowd is \\$30–41 a month, and three offer slots are open.** On the 26 offers read: subscription is shown first or pre-selected at 19, the written policy shrinks the promise at 11, none includes a way to check a cause, and none names her tiredness in the guarantee. → Hand Step 2 those three slots: a guarantee that names tiredness and survives opening, a check sold with the product, and one price that does not jump on order two. Build no offer until the product and its real cost exist.\n5. **Funnel: run the advertorial as the control and test a listicle against it first.** The playbook's Board gives the advertorial-to-offer-page stack as the default for a single hero product and the quiz stack for supplements. The women we can count split about evenly: 49.0% solution-aware, 46.7% problem-aware. A rival already runs a tiredness quiz, so the format alone is not the edge. → Build the ad and the pre-sell page now. Add the self-check as the last block. Re-run the funnel pick the moment the product is chosen.\n\n---\n\n",
+ "pages": [
+  {
+   "n": 1,
+   "title": "4.1 · §2B · SAY / DON'T SAY · §4 · Contrast · §4B · Brand Positioning System",
+   "chunks": [
+    "notion/pub/Doc4/page01-chunk01.md",
+    "notion/pub/Doc4/page01-chunk02.md",
+    "notion/pub/Doc4/page01-chunk03.md",
+    "notion/pub/Doc4/page01-chunk04.md",
+    "notion/pub/Doc4/page01-chunk05.md",
+    "notion/pub/Doc4/page01-chunk06.md",
+    "notion/pub/Doc4/page01-chunk07.md"
+   ],
+   "bytes": 69693,
+   "max_chunk": 12986
+  },
+  {
+   "n": 2,
+   "title": "4.2 · §15 · Competitor Offers + Price Ladder (part 1)",
+   "chunks": [
+    "notion/pub/Doc4/page02-chunk01.md",
+    "notion/pub/Doc4/page02-chunk02.md",
+    "notion/pub/Doc4/page02-chunk03.md",
+    "notion/pub/Doc4/page02-chunk04.md",
+    "notion/pub/Doc4/page02-chunk05.md",
+    "notion/pub/Doc4/page02-chunk06.md"
+   ],
+   "bytes": 68335,
+   "max_chunk": 12842
+  },
+  {
+   "n": 3,
+   "title": "4.3 · §15 · Competitor Offers + Price Ladder (part 2) · Funnel Map · Corrections made during verification ·…",
+   "chunks": [
+    "notion/pub/Doc4/page03-chunk01.md",
+    "notion/pub/Doc4/page03-chunk02.md",
+    "notion/pub/Doc4/page03-chunk03.md",
+    "notion/pub/Doc4/page03-chunk04.md"
+   ],
+   "bytes": 48076,
+   "max_chunk": 12756
+  },
+  {
+   "n": 4,
+   "title": "4.4 · Sources · §20 Verify report",
+   "chunks": [
+    "notion/pub/Doc4/page04-chunk01.md",
+    "notion/pub/Doc4/page04-chunk02.md",
+    "notion/pub/Doc4/page04-chunk03.md"
+   ],
+   "bytes": 35155,
+   "max_chunk": 12419
+  }
+ ]
+}

@@ -1,84 +1,52 @@
-- **Closed:** every single cause searched for is in use. Hormones 45 advertisers, nutrient depletion 23, magnesium 17, cortisol 15, nervous system 12, iron 11, gut 11 (a cause word anywhere in the text) [S2] DATA. A new single cause would be one more of the same.
-- **"It isn't just hormones" is used, but by few:** about 4 advertisers on a hand check (Ferritin Fish 4 ads, GroundingWell 2, Better Life Doctor 1, thesolsone 1) [S2] DATA. The draft said "at least 7". Each then names one other cause.
-- **Lists of causes are common inside ad text:** 150 ads / 35 advertisers carry three or more cause tags [S4] DATA (a loose keyword rule).
-- **What was not found:** an ad that **opens** by explaining her tiredness as several causes at once. 0 of 650 first lines. The fact-checker also searched all 616 texts with a wider pattern and read the 165 hits by hand: none [S4] DATA.
-- **The nearest rivals, named:**
-  - **Primal Queen** explains weight this way in 16 perimenopause ads since 15 Nov 2026: "shifting hormones can change WHERE your body stores fat... At the same time, age-related muscle loss … Poor sleep can … leave you too exhausted to move" (https://www.facebook.com/ads/library/?id=2096746317680299). Its joint ads say "Most joint supplements focus on just one thing… your joints rely on multiple systems at once" [S101] VERBATIM. It would take them one ad to say the same about tiredness.
-  - **Bloomin's** quiz result names three causes [S3]. Its ads say "Three things. Mineral foundation. Hormonal pathways. Mood signal." [S4] VERBATIM
-  - **Martin Clinic** (one ad, 178 days): "It's the perfect storm. Fatigue. Stress. Hormones out of rhythm." [S101] VERBATIM
-  - **Frøya:** "broken sleep, stress, hormone swings… it adds up." (https://www.facebook.com/ads/library/?id=896930522958359) [S4] VERBATIM
-- **The biggest direct advertiser sells the opposite.** Haima (3,916 active US ads): "It was never five separate problems. It was one. The iron stopped flowing." [S10][S12] VERBATIM. If Haima's growth is real, it is evidence that this buyer rewards **one** clear cause. Its revenue figure is an unverified, inconsistent tool estimate, so this cuts neither way with certainty.
-- **It matches what studies found, with limits.** In SWAN, her tiredness travels with perimenopause mostly through hot flashes, broken sleep, low mood and stress. Before those are taken into account, women in late perimenopause had higher odds of low vitality (OR 1.59); once they are, the stage itself no longer stood out [S1][S48] DATA. Heavy bleeding: any heavy bleeding, OR 1.33 before adjustment and 1.16 after (not significant); only three or more heavy episodes, about 5% of women, stays significant after adjustment (OR 1.62) [S59] DATA. The 'Pause Life's blog (staff-written; the brand sells supplements) says: "Hormonal changes may contribute, along with disrupted sleep, hot flashes and night sweats, mood changes, heavy menstrual bleeding, stress, and other health conditions." [S82] VERBATIM
-- **Against:** these are associations. No trial has shown that working on several drains at once beats working on one. "It's complicated" is what she has already been told. One product can honestly cover only part of it. And the playbook's own example of a mechanism gap is "faster / easier / better how": speed and ease are product claims, so that half is BLOCKED: product not chosen (owner's instruction).
-- **Grade: thin, and easy to close.** Not found as an opening; three sellers are one step away; the largest one argues the reverse.
-
-**3 · Avatar gap — NOT OPEN.**
-
-- **Closed:** the generic woman in perimenopause (144 ads / 54 advertisers), the mother (89 / 21), ages 40–49 (73 / 16) [S2] DATA.
-- **The working woman is a scene, not a gap:** a work scene is in 94 ads / 28 advertisers with Haima, about 40 / 21 without, and in the opening of 14 ads / 5 advertisers [S2] DATA. In the 102 creatives viewed, none shows her tired at work [S63].
-- **Thin sub-buyers (ads / advertisers):** single mother 0 / 0 · business owner 0 / 0 · works from home 2 / 1 · nurse 2 / 2 · teacher 4 / 2 · thyroid patient still tired 4 / 2 · caring for ageing parents 5 / 1 · on HRT and still tired 5 / 3 · will not or cannot take HRT 5 / 3 · "too young" / late 30s 8 / 3 · heavy periods 10 / 3 · manager or executive 11 / 3 [S2] DATA.
-- **Against:** ad counts do not show that any thin sub-buyer is a big enough group or hurts enough to buy. No narrower buyer is proposed.
-
-### Which gap is strongest, which are weak, and what is NOT PROVEN
-
-- **Strongest (it is a gap in emphasis, not one of the playbook's three):** tiredness first, with perimenopause stated, is run only by small or unsized sellers. On a strict count it is 34 ads / 16 advertisers (WelleCo 8, Ferritin Fish 7, Rumi 3, Mira 2, Happy Mammoth 2, Loose Leaf 2, ten with one each) [S2] DATA. In the 30 top ads of Haima, Primal Queen and SPNutrition, a tiredness word is in the first line of 1 [S102]. On 0 of the 12 seller pages walked is tiredness the lead promise [S100]. Of 150 clinic titles, 0 use a tired, fatigue or energy word (2 if brain fog counts) [S65].
-- **Second, and thin:** "it isn't one thing" as an opening. Not found in a 616-ad sample; nearest rivals and Haima's opposite line are named above.
-- **Weak:** the format gap (a tiredness quiz exists).
-- **Weak as a scene:** "my tests are normal". The details are in the next block.
-- **Not open:** the avatar gap.
-- **Weak as a runner-up, but less crowded than the draft said:** iron. It opens as the cause in 10 ads / 3 advertisers (Ferritin Fish 8, Eknest 1, Goodmonk.in 1). The heavy-periods scene is in 10 ads / 3 advertisers [S2] DATA. The science is the weak part: after adjustment the heavy-bleeding link holds only for the roughly 5% of women with three or more heavy episodes [S59], and the two iron trials were in women aged 18–55 in Switzerland and France, not in perimenopausal women [S11].
-
-**NOT PROVEN, in order of how much it matters:**
-
-1. **That opening on tiredness pays.** No large seller does it. That can mean an opening, or it can mean it converts worse than weight, sleep or hot flashes. Searched: the ad log, three stores' top ads, 12 walked offers, 102 creatives. None shows results by message. Only a paid test can answer it.
-2. **That she believes "several drains" more than one clear villain.** Haima's line is evidence for the villain.
-3. **That an honest self-check would pay,** or that the kind described above is open.
-4. **That the 650-ad sample stands for the market.** The searches were never paged until no new advertisers appeared (§0B).
-5. **Anything about how a product would make this "faster, easier or better".** BLOCKED: product not chosen (owner's instruction).
-
-### The "normal tests" scene, as the evidence has it
-
-- **In her words:** the largest trigger group is being **sent away by a doctor**: 36 of 108 trigger moments (a hand grouping). "Normal tests" specifically is about 10 of the 108. 9 trigger rows say a test **found** something. The normal-bloodwork tag is on 47 discussion rows, of which 12 are from women who state or imply perimenopause [S9] DATA.
-- **In ads:** the "dismissed patient" scene is in 113 ads / 30 advertisers with Haima on a loose rule, and 35 ads / 21 advertisers without Haima on a strict one. As an opening it is in 12 ads / 4 advertisers; as an opening together with tiredness, **2 ads** [S2] DATA. So it is common deep inside long copy and rare as an opening.
-- **Lines already running:** Modern Health Insider: "Something is wrong. But my bloodwork came back "normal."" (https://www.facebook.com/ads/library/?id=1385942966421693) [S4] VERBATIM. Haima's page: "Your labs say "normal", but you don't feel normal." [S19] VERBATIM. Ferritin Fish's advertorial: "And if you were told your bloods were “normal”, the line they were judged against just moved." [S40] VERBATIM
-- **What that means:** it is an entry scene, never the market, and never the enemy. The 12-row base among perimenopausal women is thin. Some women's tests do find something, so the page must tell her to get checked.
-
-### The wedge, as locked
-
-- **Market (who + the painful problem):** US women in perimenopause who are tired all day, every day.
-- **How we attack:** her tiredness comes **first**, not as one item in a list. The explanation is "more than one thing": the named drains (hot flashes, broken sleep, low mood, stress; heavy bleeding in a minority), which is why each single fix she tried fell short.
-- **Honest limit, said first:** this will not fix every kind of tired, and some kinds need a doctor.
-- **Entry scene to test, one of several:** "they told me I'm fine and I'm still exhausted." The desk crash, the 3 AM waking and the work week are other scenes.
-- **Format to test:** a self-check that gives different women different answers. A tiredness quiz already exists, so ours has to be the honest one.
-
-### The Purple Ocean Gate, run honestly
-
-**Verdict: a testable angle, not yet a passed gate.**
-
-**PAINKILLER — likely, not proven.**
-
-- For: it reaches her job (47 discussion rows say she cannot function at work); 238 of 567 discussion rows name a fix she already tried; the price ladder in Pre-0 shows what she is already asked to pay (\$20–25 on the shelf, \$30–41 a month on subscription, \$34–54 a month for a prescription) [S9][S15][S18] DATA.
-- Against: the best US cohort links her low energy to hot flashes, sleep, mood and stress more than to the stage itself [S1][S48]; age-tagged tiredness searches are flat or falling (§0B); the share of perimenopausal women who are tired is an estimate, not a count.
-- **Removed from "for":** the 141% rise in hormone-therapy dispensing. It is prescriptions, for women aged 40–74, from a trade-press report of a research letter whose body was not read [S34]. It is context, not proof that she pays for a non-prescription fix.
-- **Removed from "for":** Haima as proof that tiredness pays. Its ads do not open on tiredness, and its revenue figure is an unverified, inconsistent tool estimate [S41][S12]. Primal Queen's and SPNutrition's estimates are for whole brands that lead on other pains.
-- "No large seller leads on it" may mean "does not convert". NOT PROVEN either way.
-
-**A MARKET, not an ANGLE — passes as worded, fails if narrowed.**
-
-- The market is the large group: about 1.9–4.3 million US women, an estimate. About 2 million begin the transition each year, for 4–8 years (a Menopause Society figure; the multiplication to 8–16 million is ours, not a published count), times SWAN's 24.2–26.6% who felt worn out or tired a good bit of the time or more (2,329 women at mixed stages) [S58][S59] INFERENCE. That can carry a brand and 20 ads.
-- "My tests are normal" is **one entry scene**. On its own it would be an angle sold as a market. It stays a scene.
-
-**The two automatic fails.**
-
-- **(1) Vitamin ("a nicer [product]").** Cannot be passed yet: BLOCKED: product not chosen (owner's instruction). What the evidence says the product must do to avoid this fail: speak honestly to more than one drain, or help her find which drain is hers, and say what it does not touch. A standard multi-ingredient capsule at \$30–41 with a new story on top would read as a vitamin (INFERENCE).
-- **(2) Angle-as-market.** Passes only while the "normal tests" scene stays a scene.
-
-**"Which competitor is already running this exact angle, and where?"**
-
-- **Tiredness first + perimenopause stated:** small sellers only. WelleCo (AU / UK / EU / US), Ferritin Fish (US), Rumi, Mira, Happy Mammoth, Loose Leaf Tea Market (US) and ten with one ad each: 34 ads / 16 advertisers on the strict count [S2] DATA. Haima states perimenopause in 40 of 40 sampled ads but does not open on tiredness.
-- **A tiredness quiz:** Bloomin (US ads) [S3].
-- **"The doctor sent me away / my tests are normal":** 35 ads / 21 advertisers without Haima; 2 ads open on it together with tiredness [S2].
-- **"It isn't just hormones":** about 4 advertisers [S2].
-- **"It isn't one thing" for tiredness, as the opening:** not found in the 616-ad sample. Nearest: Primal Queen (for weight), Bloomin (quiz result), Martin Clinic, Frøya.
-- **The opposite, at scale:** Haima, "It was never five separate problems. It was one." [S10]
-- **So the honest answer:** every part of the wedge is already running somewhere. No one in the sample runs all of them together, and no large seller leads with tiredness. That is an angle worth a test. It is not a protected position: Primal Queen or Bloomin could run it next month.
+- [S52] https://www.facebook.com/groups/2079000062644112/posts/2247681195775997/ · facebook group: Perimenopause & Menopause Support for Women 40+ · bank row P2C-0012 · 27 Dec 2026
+- [S53] https://www.youtube.com/watch?v=SVLNiL9SexU&lc=Ugzw2V0bxOVLhukXm5p4AaABAg · youtube: Herstasis Health Foundation | video: My Perimenopause Story: How Anxiety and Depression Turned My Life Upside Down. · bank row P2C-0250 · 27 Dec 2026
+- [S54] https://trends.google.com/trends/explore?date=today%205-y&geo=US&q=perimenopause%20fatigue (and 8 more charts with other terms) · Google Trends, US, 5 years, read with Playwright; Google refused the fact-check's live request (429), so the figures are reproduced from the saved responses · 27 Dec 2026
+- [S55] https://www.facebook.com/groups/2115920672594471/posts/2188452235341314/ · facebook group: AuDHD Explained · bank row P2C-0003 · 27 Dec 2026
+- [S56] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1280738190601398/ · facebook group: HerSpace Perimenopause & Menopause Support Group · bank row P2C-0102 · 27 Dec 2026
+- [S57] https://pubmed.ncbi.nlm.nih.gov/27676632/ · PubMed (Paramsothy P et al., Menopause 2017; SWAN) · 27 Dec 2026
+- [S58] https://menopause.org/news/many-women-still-confused-about-perimenopause · The Menopause Society press release, 15 Jul 2026 · 27 Dec 2026
+- [S59] https://menopause.org/wp-content/uploads/press-release/MENO-D-24-00371.pdf · Harlow SD et al., Menopause 2025 (SWAN; PubMed 40067756), full paper · 27 Dec 2026
+- [S60] https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/national/asrh/nc-est2025-agesex-res.csv · US Census Bureau, Vintage 2025 estimates · 27 Dec 2026
+- [S61] https://pubmed.ncbi.nlm.nih.gov/41603602/ · PubMed (Hedges MS et al., Menopause 2026; Flo app survey with Mayo Clinic) · 27 Dec 2026
+- [S62] WinningHunter Exploding Topics search and topic detail (https://winninghunter.com/; no public page per topic) · Exploding Topics through WinningHunter; worldwide, not country-filtered · 27 Dec 2026
+- [S63] The 102 ad creatives viewed in the gap pass, each at https://www.facebook.com/ads/library/?id=\<ad id> (ids from the ad log; image and thumbnail files as served for those ads); our viewing and hand count · Meta Ad Library · 27 Dec 2026
+- [S64] WinningHunter TikTok Shop product search and product history, country US (https://winninghunter.com/; no public page per product) · TikTok Shop US, tool estimates · 27 Dec 2026
+- [S65] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=102856784719441 (By Winona; also page ids 109164875099412 and 106248924869724 for Midi Health and Alloy; 50 link titles per clinic; keyword counts) · Meta Ad Library connector · 27 Dec 2026
+- [S66] https://adstransparency.google.com/advertiser/AR05157057804577538049/creative/CR17874423738598948865?region=anywhere · Google Ads Transparency Center (found through WinningHunter search_google_ads) · 27 Dec 2026
+- [S67] https://www.mordorintelligence.com/industry-reports/united-states-menopause-market · Mordor Intelligence · 27 Dec 2026
+- [S68] https://www.sphericalinsights.com/reports/united-states-menopause-market · Spherical Insights · 27 Dec 2026
+- [S69] https://www.grandviewresearch.com/industry-analysis/us-menopause-market-report · Grand View Research (search-result text; site returned 403) · 27 Dec 2026
+- [S70] https://www.fda.gov/news-events/press-announcements/hhs-advances-womens-health-removes-misleading-fda-warnings-hormone-replacement-therapy-1 · FDA press announcement, 10 Nov 2025 · 27 Dec 2026
+- [S71] https://joinmidi.com/press-release/series-d-announcement · Midi Health press release, 3 Feb 2026 · 27 Dec 2026
+- [S72] https://www.nutraingredients.com/Article/2025/09/11/menopause-care-goes-mainstream-as-bonafide-health-launches-into-target-stores · NutraIngredients · 27 Dec 2026
+- [S73] https://nielseniq.com/global/en/insights/report/2025/hot-flashes-cold-shoulders-the-underserved-womens-health · NielsenIQ report page · 27 Dec 2026
+- [S74] https://stacker.com/stories/womens-health/women-are-building-online-communities-get-answers-about-whether-theyre · Stacker news article · 27 Dec 2026
+- [S75] https://myhaima.com/pages/lp-207-meno-7-reasons · Haima store · 27 Dec 2026
+- [S76] WinningHunter store and ad data from the earlier pass for welleco.com and primalqueen.com (https://winninghunter.com/; ad ids are given in the text, each at https://www.facebook.com/ads/library/?id=\<ad id>); not re-checked this pass · WinningHunter, tool estimates · 27 Dec 2026
+- [S77] https://primalqueen.com/pages/tiktok · Primal Queen store · 27 Dec 2026
+- [S78] https://primalqueen.com/policies/refund-policy · Primal Queen store · 27 Dec 2026
+- [S79] https://www.welleco.com/products/the-perimenopause-pack · WelleCo US store · 27 Dec 2026
+- [S80] https://spnutrition-us.com/pages/adv1 · SPNutrition store · 27 Dec 2026
+- [S81] https://thepauselife.com/products/meno-multi · The 'Pause Life store · 27 Dec 2026
+- [S82] https://thepauselife.com/blogs/the-pause-blog/perimenopause-fatigue-exhaustion · The 'Pause Life blog (brand-hosted) · 27 Dec 2026
+- [S83] https://mixhers.com/ · Mixhers site (closure notice) · 27 Dec 2026
+- [S84] https://pubmed.ncbi.nlm.nih.gov/42445976/ · PubMed (Xu Y et al., Menopause 2026; Flo Health survey) · 27 Dec 2026
+- [S85] https://www.acog.org/womens-health/faqs/the-menopause-years · ACOG patient FAQ · 27 Dec 2026
+- [S86] https://www.nia.nih.gov/health/menopause/what-menopause · NIH National Institute on Aging · 27 Dec 2026
+- [S87] https://menopause.org/patient-education/menopause-topics/perimenopause · The Menopause Society patient page · 27 Dec 2026
+- [S88] https://www.womenshealth.gov/menopause/menopause-symptoms-and-relief · US Office on Women's Health · 27 Dec 2026
+- [S89] https://app.notion.com/p/3e0d53123cd681bda4d6fbc54fd7b296 · Notion, Funnel Selection Board (last edited 2026-09-30) · 27 Dec 2026
+- [S90] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/997249168950303/ · facebook group: HerSpace Perimenopause & Menopause Support Group · bank row P2C-0039 · 27 Dec 2026
+- [S91] https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1280738190601398/ · facebook group: HerSpace Perimenopause & Menopause Support Group · bank row P2C-0101 · 27 Dec 2026
+- [S92] https://www.facebook.com/groups/2079000062644112/posts/2385998621944253/ · facebook group: Perimenopause & Menopause Support for Women 40+ · bank row P2C-0150 · 27 Dec 2026
+- [S93] https://www.dcurbanmom.com/jforum/posts/list/1263269.page#29700650 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Insomnia: what has helped? · bank row P2C-0420 · 27 Dec 2026
+- [S94] https://vajenda.substack.com/p/is-it-perimenopause-or-is-it-aging/comment/109009004 · substack comments: The Vajenda | post: Is it Perimenopause or Is It Aging? · bank row P2C-0551 · 27 Dec 2026
+- [S95] https://www.reddit.com/r/Menopause/comments/1ey7jia/im_so_so_so_so_tired_all_the_time_has_anyone_find/ · reddit: r/Menopause | thread: I'm so so so so tired. All. The. Time. Has anyone find ... · bank row P2C-0512 · 27 Dec 2026
+- [S96] https://thisisneeded.com/products/perimenopause-multivitamin · brand-hosted store review (thisisneeded.com (Okendo on-site reviews)) · bank row B2-0012 · 27 Dec 2026
+- [S97] https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0ODQ2NjA3MQ2 · brand-hosted store review (primalqueen.com (Stamped on-site reviews)) · bank row B2-0465 · 27 Dec 2026
+- [S98] https://www.target.com/p/-/A-1010847952 · brand-hosted store review (Target.com) · bank row B2-0782 · 27 Dec 2026
+- [S99] https://myhaima.com/policies/refund-policy · Haima store, refund policy · 27 Dec 2026
+- [S100] The ten other stores walked to the cart in the gap pass, without ordering: https://im8health.com/pages/menopause?view=menopause-nov3 · https://arcticgoddess.com/products/ancestral-waist-thighs-slimmer-for-mature-women (and https://arcticgoddess.com/pages/hormone-quiz) · https://froyaorganics.com/products/the-complete-system-for-mature-women-s-skin · https://shop.mindbodygreen.com/products/magnesium-rest-recovery (and https://shop.mindbodygreen.com/pages/lp-magnesium-listicle) · https://elavate.com/products/collagen · https://drinkneubrain.com/products/smart-coffee-free-starter-kit · https://brickhousenutrition.com/products/creatone-creatine-for-women · https://us.thecollagen.co/pages/hydraglow · https://megelin.com/products/megelin-wraplux-laser-led-wear-for-neck-shoulder · https://pridola.co/products/muslin-blanket · seller stores (product page, cart, checkout and policy pages) · 27 Dec 2026
+- [S101] https://www.facebook.com/ads/library/?id=2096746317680299 (Primal Queen perimenopause weight ad, started 2026-11-15), https://www.facebook.com/ads/library/?id=35690803607233778 (Primal Queen joint ad) and https://www.facebook.com/ads/library/?id=3116718355197904 (Martin Clinic, started 2026-07-01) · Meta Ad Library; texts as captured in the ad log · 27 Dec 2026
+- [S102] WinningHunter gap-pass runs (https://winninghunter.com/; no public page per result): duplicate-creative search (Meta, US, 2+ copies), similar-shops search, store top ads (Meta) and competitor brief for myhaima.com, primalqueen.com and spnutrition-us.com, three ad transcripts, and search by landing address for joinmidi.com, thepauselife.com and trynutrivance.com · WinningHunter, tool data · 27 Dec 2026
+- [S103] https://pubmed.ncbi.nlm.nih.gov/26575111/ · PubMed (Santoro N et al., 2015; pilot trial of low-dose estradiol in 38 perimenopausal women) · 27 Dec 2026

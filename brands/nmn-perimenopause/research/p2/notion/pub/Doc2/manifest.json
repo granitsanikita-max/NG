@@ -5,15 +5,14 @@
  "pages": [
   {
    "n": 1,
-   "title": "2.1 · Corrections made during verification · Conflicts with the spine · §2C · Customer data bank · §3 · Ide…",
+   "title": "2.1 · §2C · Customer data bank · §3 · Ideal customer · §3A · Sub-avatars",
    "chunks": [
     "notion/pub/Doc2/page01-chunk01.md",
     "notion/pub/Doc2/page01-chunk02.md",
-    "notion/pub/Doc2/page01-chunk03.md",
-    "notion/pub/Doc2/page01-chunk04.md"
+    "notion/pub/Doc2/page01-chunk03.md"
    ],
-   "bytes": 47034,
-   "max_chunk": 12866
+   "bytes": 34256,
+   "max_chunk": 12556
   },
   {
    "n": 2,
@@ -44,14 +43,15 @@
   },
   {
    "n": 4,
-   "title": "2.4 · §14 · Voice · §18 · Trigger events",
+   "title": "2.4 · §14 · Voice · §18 · Trigger events · Corrections made during verification · Conflicts with the spine",
    "chunks": [
     "notion/pub/Doc2/page04-chunk01.md",
     "notion/pub/Doc2/page04-chunk02.md",
-    "notion/pub/Doc2/page04-chunk03.md"
+    "notion/pub/Doc2/page04-chunk03.md",
+    "notion/pub/Doc2/page04-chunk04.md"
    ],
-   "bytes": 38900,
-   "max_chunk": 12987
+   "bytes": 51678,
+   "max_chunk": 12996
   },
   {
    "n": 5,

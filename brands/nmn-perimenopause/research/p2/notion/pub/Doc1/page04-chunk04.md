@@ -1,47 +1,57 @@
-- **Mushroom Coffee's Ranked / Neubrain** (drinkneubrain.com) — drink / food / powder; cause blamed: INFERENCE (words in ad text): gut (8); tiredness opens 0 of 8 sampled ads · US; US-only 8 of 8 · active: 1573 ads on its biggest page; oldest sampled ad 2025-05-29 (576 d)
-- **Terra Health Essentials** (terrahealthessentials.com) — supplement (capsule / gummy / softgel); cause blamed: none named in sampled ads; tiredness opens 1 of 1 sampled ads · US; US-only 0 of 1 · active: 497 ads on its biggest page; oldest sampled ad 2025-09-09 (473 d)
-- **Tanova** (trytanova.com) — cream / patch / skincare; cause blamed: none named in sampled ads; tiredness opens 1 of 1 sampled ads · US; US-only 1 of 1 · active: 432 ads on its biggest page; oldest sampled ad 2025-10-18 (434 d)
-- **NU:YU Beauty** (nuyubeauty.com) — cream / patch / skincare; cause blamed: none named in sampled ads; tiredness opens 0 of 11 sampled ads · US; US-only 11 of 11 · ad seen in the last 30 days; the tool showed 0 active ads for its page (no count, or winding down: NOT PROVEN which); oldest sampled ad 2025-11-08 (403 d)
-- **Pure Health Journal** (oak-aura.com) — device / wearable / object; cause blamed: none named in sampled ads; tiredness opens 0 of 1 sampled ads · US; US-only 1 of 1 · ad seen in the last 30 days; the tool showed 0 active ads for its page (no count, or winding down: NOT PROVEN which); oldest sampled ad 2025-11-08 (402 d)
-- **Daily Thyroid Insights / Dr. Isabella Kim, Dermatologist  / Dr. Dave Brennan, Phd** (trysculptique.com) — supplement (capsule / gummy / softgel); cause blamed: INFERENCE (words in ad text): thyroid (2), inflammation (2), gut (1); tiredness opens 2 of 4 sampled ads · US; US-only 4 of 4 · ad seen in the last 30 days; the tool showed 0 active ads for its page (no count, or winding down: NOT PROVEN which); oldest sampled ad 2025-11-11 (398 d)
-- **The VitalityDigest** (nutrissa.shop) — supplement (capsule / gummy / softgel); cause blamed: none named in sampled ads; tiredness opens 0 of 1 sampled ads · US; US-only 1 of 1 · ad seen in the last 30 days; the tool showed 0 active ads for its page (no count, or winding down: NOT PROVEN which); oldest sampled ad 2025-12-18 (363 d)
-- **Herbalist Amara Linden, PhD** (lymphoria.co) — supplement (capsule / gummy / softgel); cause blamed: none named in sampled ads; tiredness opens 1 of 1 sampled ads · US; US-only 1 of 1 · ad seen in the last 30 days; the tool showed 0 active ads for its page (no count, or winding down: NOT PROVEN which); oldest sampled ad 2026-01-09 (341 d)
-- **Samantha Ellery** (tryelvera.com) — supplement (capsule / gummy / softgel); cause blamed: INFERENCE (words in ad text): gut (1); tiredness opens 0 of 1 sampled ads · US; US-only 1 of 1 · active: 11 ads on its biggest page; oldest sampled ad 2026-01-09 (335 d)
-- **Dr. Amanda Wilson - Gastroenterologist** (sequente.com) — supplement (capsule / gummy / softgel); cause blamed: INFERENCE (words in ad text): gut (1); tiredness opens 0 of 1 sampled ads · US; US-only 1 of 1 · ad seen in the last 30 days; the tool showed 0 active ads for its page (no count, or winding down: NOT PROVEN which); oldest sampled ad 2026-01-23 (321 d)
-- **Melanie Duncan** (truvani.com) — drink / food / powder; cause blamed: INFERENCE (words in ad text): nutrient depletion (general) (1); tiredness opens 1 of 1 sampled ads · US; US-only 0 of 1 · active: 908 ads on its biggest page; oldest sampled ad 2026-03-02 (299 d)
-- **Nephrologist - Michael Hemstein** (nurivacalm.com) — supplement (capsule / gummy / softgel); cause blamed: none named in sampled ads; tiredness opens 0 of 1 sampled ads · US; US-only 0 of 1 · ad seen in the last 30 days; the tool showed 0 active ads for its page (no count, or winding down: NOT PROVEN which); oldest sampled ad 2026-02-27 (293 d)
-- **Hiquo** (hiquo.co) — device / wearable / object; cause blamed: none named in sampled ads; tiredness opens 0 of 1 sampled ads · US; US-only 0 of 1 · active: 192 ads on its biggest page; oldest sampled ad 2026-03-24 (278 d)
-- **Ancestral Supplements** (ancestralsupplements.com) — supplement (capsule / gummy / softgel); cause blamed: INFERENCE (words in ad text): hormones (estrogen/progesterone) (2), thyroid (2); tiredness opens 2 of 2 sampled ads · US; US-only 2 of 2 · active: 384 ads on its biggest page; oldest sampled ad 2026-04-16 (254 d)
-- **Susan Blackwell** (buytavio.com) — device / wearable / object; cause blamed: INFERENCE (words in ad text): liver (1); tiredness opens 1 of 1 sampled ads · US; US-only 1 of 1 · ad seen in the last 30 days; the tool showed 0 active ads for its page (no count, or winding down: NOT PROVEN which); oldest sampled ad 2026-04-08 (253 d)
-- **Vitalchemy** (tryvitalchemy.com) — supplement (capsule / gummy / softgel); cause blamed: INFERENCE (words in ad text): hormones (estrogen/progesterone) (2), cortisol/stress (2), nutrient depletion (general) (2); tiredness opens 0 of 2 sampled ads · US; US-only 0 of 2 · active: 15 ads on its biggest page; oldest sampled ad 2026-04-23 (245 d)
-- **Wild Foods** (wildfoods.co) — supplement (capsule / gummy / softgel); cause blamed: INFERENCE (words in ad text): magnesium (2), nutrient depletion (general) (2); tiredness opens 2 of 2 sampled ads · US; US-only 2 of 2 · active: 27 ads on its biggest page; oldest sampled ad 2026-04-14 (239 d)
-- **BrickHouse Nutrition** (brickhousenutrition.com) — supplement (capsule / gummy / softgel); cause blamed: none named in sampled ads; tiredness opens 0 of 1 sampled ads · US; US-only 1 of 1 · active: 1467 ads on its biggest page; oldest sampled ad 2026-05-25 (216 d)
-- **The PMOS Doctor** (aurlux.co) — cream / patch / skincare; cause blamed: none named in sampled ads; tiredness opens 0 of 1 sampled ads · US; US-only 0 of 1 · active: 97 ads on its biggest page; oldest sampled ad 2026-06-09 (199 d)
-- **GroundLuxe** (groundluxe.com) — device / wearable / object; cause blamed: INFERENCE (words in ad text): hormones (estrogen/progesterone) (1), cortisol/stress (1), nutrient depletion (general) (1); tiredness opens 1 of 1 sampled ads · US; US-only 0 of 1 · active: 178 ads on its biggest page; oldest sampled ad 2026-06-12 (197 d)
-- **Timeline Longevity** (timeline.com) — supplement (capsule / gummy / softgel); cause blamed: none named in sampled ads; tiredness opens 0 of 20 sampled ads · US; US-only 20 of 20 · active: 978 ads on its biggest page; oldest sampled ad 2026-07-02 (177 d)
-- **Needed.** (thisisneeded.com) — supplement (capsule / gummy / softgel); cause blamed: none named in sampled ads; tiredness opens 0 of 3 sampled ads · US; US-only 3 of 3 · active: 276 ads on its biggest page; oldest sampled ad 2026-08-07 (141 d)
-- **Rachel Simmons, RN** (thevitallabs.com) — supplement (capsule / gummy / softgel); cause blamed: INFERENCE (words in ad text): liver (3); tiredness opens 0 of 3 sampled ads · US; US-only 0 of 3 · active: 11 ads on its biggest page; oldest sampled ad 2026-07-25 (138 d)
-- **Hiblendr** (hiblendr.com.my) — device / wearable / object; cause blamed: none named in sampled ads; tiredness opens 6 of 6 sampled ads · US; US-only 0 of 6 · active: 218 ads on its biggest page; oldest sampled ad 2026-08-09 (123 d)
-- **Everyday Holly** (amzn.markable.ai) — affiliate list (Amazon links); cause blamed: none named in sampled ads; tiredness opens 0 of 3 sampled ads · US; US-only 3 of 3 · active: 24 ads on its biggest page; oldest sampled ad 2026-09-16 (76 d)
-- **Hugh & Grace** (hughandgrace.com) — supplement (capsule / gummy / softgel); cause blamed: none named in sampled ads; tiredness opens 0 of 1 sampled ads · US; US-only 1 of 1 · ad seen in the last 30 days; the tool showed 0 active ads for its page (no count, or winding down: NOT PROVEN which); oldest sampled ad 2026-09-21 (68 d)
-- **INIA** (theinia.com) — device / wearable / object; cause blamed: none named in sampled ads; tiredness opens 0 of 2 sampled ads · US; US-only 0 of 2 · active: 729 ads on its biggest page; oldest sampled ad 2026-10-13 (59 d)
-- **Mixhers** (mixhers.com) — drink / food / powder; cause blamed: none named in sampled ads; tiredness opens 0 of 3 sampled ads · US; US-only 3 of 3 · **abandoned: the store is closed** (its page still showed 15 ads; oldest sampled ad 2026-10-04, 56 d)
-- **Titan Nutrition Labs** (titannutritionlabs.com) — supplement (capsule / gummy / softgel); cause blamed: none named in sampled ads; tiredness opens 0 of 1 sampled ads · US; US-only 1 of 1 · active: 12 ads on its biggest page; oldest sampled ad 2026-11-16 (40 d)
-- **Lyndi Cohen - The Nude Nutritionist** (lyndicohen.com) — book / guide; cause blamed: none named in sampled ads; tiredness opens 0 of 1 sampled ads · US; US-only 0 of 1 · active: 101 ads on its biggest page; oldest sampled ad 2026-11-19 (37 d)
-- **Philsmypharmacist** (avanterahealth.com) — supplement (capsule / gummy / softgel); cause blamed: none named in sampled ads; tiredness opens 0 of 7 sampled ads · US; US-only 0 of 7 · active: 469 ads on its biggest page; oldest sampled ad 2026-12-02 (23 d)
-- **Healthful Living Community** (buysoluma.com) — supplement (capsule / gummy / softgel); cause blamed: none named in sampled ads; tiredness opens 0 of 1 sampled ads · US; US-only 1 of 1 · active: 59 ads on its biggest page; oldest sampled ad 2026-11-24 (23 d)
-- **Quick Contour** (shopbeam.com) — supplement (capsule / gummy / softgel); cause blamed: none named in sampled ads; tiredness opens 0 of 9 sampled ads · US; US-only 0 of 9 · active: 1 ads on its biggest page; oldest sampled ad 2026-11-09 (22 d)
-- **Encha Matcha** (encha.com) — drink / food / powder; cause blamed: none named in sampled ads; tiredness opens 0 of 1 sampled ads · US; US-only 1 of 1 · active: 413 ads on its biggest page; oldest sampled ad 2026-12-09 (18 d)
-- **Midi Health / Simply2Moms (paid partnership with Midi Health)** (joinmidi.com) — telehealth clinic (prescription hormones); cause blamed: VERBATIM (ad link titles): "It’s not you, it’s hormonal" / "Find The Root Cause"; tiredness opens 0 of 3 sampled ads · US; US-only 3 of 3 · active: 304 ads on its biggest page; oldest sampled ad 2026-11-17 (13 d)
-- **Laura Posada Life Style** (lauraposada.com) — supplement (capsule / gummy / softgel); cause blamed: none named in sampled ads; tiredness opens 0 of 2 sampled ads · US; US-only 2 of 2 · active: 16 ads on its biggest page; oldest sampled ad 2026-12-04 (13 d)
-- **Hollywood Life (publisher page running Joi + Blokes ad)** (joiandblokes.com) — telehealth clinic (prescription hormones); cause blamed: none named in sampled ads; tiredness opens 0 of 2 sampled ads · US; US-only 2 of 2 · active: 405 ads on its biggest page; oldest sampled ad 2026-11-21 (11 d)
-- **Lumity Life** (lumitylife.co.uk) — supplement (capsule / gummy / softgel); cause blamed: none named in sampled ads; tiredness opens 0 of 1 sampled ads · US; US-only 0 of 1 · active: 109 ads on its biggest page; oldest sampled ad 2026-12-15 (11 d)
-- **Phoenix Goods** (phoenixgoods.com) — drink / food / powder; cause blamed: INFERENCE (words in ad text): magnesium (13), nervous system/grounding (13), dehydration/electrolytes (13); tiredness opens 13 of 13 sampled ads · US; US-only 13 of 13 · active: 30 ads on its biggest page; oldest sampled ad 2026-11-27 (2 d)
+15. **Audience range.** Draft: "range 1.2–4.3 million" → about 1.9–4.3 million; the stale 1.2 is removed. The 8–16 million step is our multiplication of an unsourced "about 2 million a year", not a published count [S58][S59].
+16. **SWAN vitality.** Draft: vitality tracked symptoms, "not the stage" → true only after adjustment. Before it, late perimenopause had higher odds of low vitality (OR 1.59) [S1].
+17. **Heavy bleeding.** Draft: "OR 1.33… after adjusting for the rest" → 1.33 is unadjusted. Adjusted it is 1.16 and not significant; only three or more heavy episodes (about 5% of women) stays significant, OR 1.62 [S59].
+18. **Who said it.** Draft: "Her most-followed doctor's own site says" → The 'Pause Life blog, staff-written; the brand, not Dr. Haver [S82].
+19. **Primal Queen ad count.** Draft: 5,186 → Meta showed 4,790 active US ads [S12].
+20. **Primal Queen's other pages.** Draft: none → the store's top-ads pull lists 25 pages [S102].
+21. **Primal Queen's traffic fall.** Draft: "fell about 78% in 2026" → 78% is from its January peak; from mid-year it is about 35% [S41].
+22. **Primal Queen page wording and reviews.** Page quotes were re-read and corrected [S38][S39]; the Trustpilot figure is the tool's, shown with that caveat [S41].
+23. **Loose Leaf Tea Market.** Draft: "263 days" → "ran 19 Mar to at least 7 Dec 2026"; the same creative shows on Meta with an 8 Dec start [S12].
+24. **Meta's keyword total.** Draft: 19,534 → 18,987 at the fact-check; both are shown [S12].
+25. **Clinic titles.** Draft: "0 of 150" → 0 of 150 with a tired, fatigue or energy word; 2 of 150 if brain fog counts, which is this doc's own rule elsewhere [S65].
+26. **Tiredness as the first pain.** Draft: 77 ads / 29 advertisers only → that is a loose rule. Strict: 52 / 23; strict with perimenopause stated: 34 / 16 [S2].
+27. **Advertisers in the hand-read sample.** Draft: 59 → 59 in the hand file, 62 names in the ad log [S4].
+28. **"Hormones" counts.** Draft: 99 / 36 in §8 and 115 / 45 in §1.5 with no note → both kept, each with its base (209-ad sample; 274-ad base).
+29. **Fixes tried.** Draft: 238 rows "name a fix that already failed" → 238 rows name a fix she tried; the outcome tags are mixed (no difference 84, worked 80) [S9].
+30. **Midi traffic.** Draft: one figure in some places → both figures everywhere: 1.39M (Apr 2026) and 3.1M (Nov 2026) [S41][S7].
+31. **Google Trends "7×".** Now shown with its near-zero base (zero in 43 of 262 weeks) [S54].
+32. **Median age in the discussion bank:** 47 [S9].
 
-**Group B rows not in the table of 18** [S5]: Evernow — menopause clinic with a quiz; US site; ads NOT PROVEN. Joi + Blokes — hormone clinic and lab panels for men and women; US-filtered search; 2 ads found (started 2026-11-21). Hers (menopause) — NOT PROVEN as an advertiser to this buyer. Raena Health — "Stop Guessing. Start With Your Numbers." (test kits first); US-filtered search; run length NOT PROVEN. Kitty Blomfield — coaching (prices in AUD); appears first in Meta searches for "perimenopause exhausted"; ad started 26 Dec 2026. Sabrina Akhavan MHSc Functional Medicine — practitioner lead ads; run length NOT PROVEN. "It's Not Just Me" — quiz page "Crazy Or Right? Find Out In 60 Seconds"; seller not identified. Lyndi Cohen — "Non-Diet Menopause Guide" (book or guide); 1 ad. BedJet — bed cooling for night sweats; TikTok creator ad, 218 days, last seen 2026-03-05: **not seen since March, so possibly stopped (INFERENCE).** Provitalize — menopause weight and bloating; Google ads since 2022-08-22.
+**C · Kept only as "unverified" (not for ad copy)**
 
-**Group D names:** angle and status not re-checked this pass. NOT PROVEN.
+33. Google Trends figures: Google refused the live re-check; reproduced from saved responses [S54].
+34. CDC Data Brief 286 (the 49.9% figure): page returned 403; not used [S50].
+35. The 441-comment Facebook post: needs a login to re-read [S92].
+36. Primal Queen's checkout line ("First payment \$78.00, then \$117.00 every 90 days"): checkout not walked at the fact-check.
+37. Primal Queen's placebo-study quote: not in the page source; do not use.
+38. The 'Pause Life's 1,040-day ad: run length is the tool's first and last sighting; unverified on Meta.
+39. "Tiredness opens 20 of 200 long-running big-seller ads": an earlier tally, not re-counted.
+40. The 83–95% app-survey figure and the Spherical Insights and Grand View market sizes: not re-opened [S61][S68][S69].
 
-### What the map says
+**D · Gaps the draft admitted, now filled by the gap pass**
 
-**What is taken** [S2] DATA (base 274 ads / 80 advertisers):
+41. **Skipped tools, now run:** duplicate-creative search, similar-shops search, store top ads, competitor brief, ad transcripts, search by landing address (§1.1, §1.2, §1.4) [S102].
+42. **Creatives.** Draft: "the creatives were not viewed" → 102 viewed; see "How the ads look" in §1 [S63].
+43. **Etsy.** Draft: "not searched" → first page of three terms read (§0B) [S35].
+44. **TikTok Shop.** Product history and metrics pulled for the three closest products (§0B) [S64].
+45. **Offers.** SPNutrition's offer and 11 more sellers were walked to the cart (§1.2B, §1.3) [S14][S99][S100].
+
+**E · Sources**
+
+46. 19 source entries pointed to working files of this research and one to a temporary file that could not be re-checked. Each now gives the page URL, or says which file was counted and how. The claim that rested on the temporary file ("0 of 629 raw ad texts") is replaced by the fact-checker's count on the ad log (0 of 650 first lines).
+
+**Still open after verification:** paging each ad search until no new advertisers appear; Reddit thread counts; an AI-overview and the Mayo Clinic, Cleveland Clinic and NHS pages; Winona's and Alloy's creatives; everything that needs the product.
+
+## Corrections on record
+
+These earlier conclusions (before this pass) were wrong or weakened. They are reported, not hidden.
+
+1. "Perimenopause is nearly empty for sellers" was **wrong**. 274 ads from 80 advertisers pair tiredness with perimenopause, menopause or a midlife woman [S2] DATA.
+2. "153 of 209 ads lead with identity" was **wrong**. Under a strict rule it is 13 of 209 [S8] DATA.
+3. "The work angle is nearly unused (3 ads / 1 advertiser)" was **wrong**. A work scene is in 94 ads / 28 advertisers (about 40 / 21 without Haima), and a work word sits in the opening of 14 ads / 5 advertisers [S2] DATA.
+4. Iron as the lead product idea was **weakened**. The two trials that found less fatigue used 80 mg a day, in women aged 18–55 in Switzerland and France; neither was run in perimenopausal women [S11] VERBATIM (abstracts).
+5. The earlier audience figure of 1.2–3.2 million was **replaced** by about 1.9–4.3 million (an estimate; see §0) [S58][S59] INFERENCE.
+
+## Sources
+
+Every source used in this doc. Format: URL · platform · date read. Where a number is our own count, the entry says which file was counted and how. Tool data with no public page (WinningHunter) is named as a tool estimate. Single ad links are given in the text beside the ad they belong to (all Meta Ad Library, read 27 Dec 2026).

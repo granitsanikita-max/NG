@@ -1,91 +1,95 @@
-## Conflicts with the spine
+## How to read this doc
 
-The evidence was not bent to fit. Where the spine and the checked evidence differ, both are shown here and the checked figure is used in the section. The lead's one-version list of contested numbers (CANON) overrides the spine.
+- **Labels.** VERBATIM = the page was opened and the words copied. SNIPPET = search-result text only; confirm at the URL before it goes into live creative. DATA = a tool figure or a count (an estimate, not a census). INFERENCE = arithmetic or a reading; kept rare. **unverified** = the fact-check could not confirm it; it is kept for the record and must not be used in an ad.
+- **Source tags** [S1], [S2]… point to the numbered list at the end. Every ad link in a table row comes from the ad log [S4].
+- **The ad log is a sample, never "the market".** It has 650 rows (616 different ad texts) out of roughly 19,000 active US ads that match "perimenopause" [S4][S12] DATA. A count means "found at least this many". A zero means "none in the sample", not "none exist".
+- **Lower confidence (method).** SimilarWeb rows and the CDC pages were read through Firecrawl's default engine chain, which can switch to a stealth mode on its own: they carry the words "lower confidence (method)". Amazon and Walmart rows were read through Firecrawl's data provider. Reddit rows are search snippets only (SNIPPET); Reddit pages could not be opened from here, and the earlier pass's Reddit rows are on hold and not used.
+- **Reviews are filtered.** 694 of 786 review rows are brand-hosted, 148 are incentivised and only 27 are 1–3 star [S9] DATA. No pain is ranked on reviews alone; discussion and review counts are shown side by side.
+- **US share of the discussion bank is NOT PROVEN.** 65 of 567 rows are US by site; 491 state no country [S13] DATA.
+- **"She" means the buyer the data shows, not an assumption.** In the discussion bank 307 of 567 rows show a woman in her own words, 241 come from a women's venue with no signal in her own words, 18 are unknown and 1 is a man [S13] DATA. Gender is NOT PROVEN for 259 rows.
+- **Tool revenue and traffic figures are estimates.** No seller's sales were seen. Where two estimates for one store do not fit each other, the doc says so.
 
-1. **Is the gate passed (§2).** The spine treats the wedge as a gap to lock. The fact-check called the draft gate "partly wishful". What survives is a **testable angle, not a passed gate** (§2).
-2. **"The pile-up: 0 of 209 ads" (§2).** Checked wording: "not found as an opening in a 616-ad sample" (0 of 650 first lines). Inside the ad text, 150 ads / 35 advertisers already list three or more causes [S2] DATA. One seller, Haima, sells the opposite line [S10] VERBATIM. It is never "nobody says it".
-3. **"A self-check / quiz built on her tiredness (0 found)" (§2).** Wrong. Bloomin runs one [S3] VERBATIM.
-4. **Runner-up count (§2).** The spine says heavier periods → iron is run by "2 ads / 1 advertiser" (the earlier 209-ad sample). In this pass's base, heavy periods are a buyer scene in 10 ads / 3 advertisers, and iron opens as the cause in 10 ads / 3 advertisers, in practice one seller (Ferritin Fish) [S2] DATA. The draft's "43 ads / 3 advertisers" was a keyword artefact and is withdrawn.
-5. **"At least 7 advertisers already say it isn't just hormones" (§2, §8).** About 4 on a hand check: Ferritin Fish, GroundingWell, Better Life Doctor, thesolsone [S2] DATA.
-6. **Haima as proof that the market pays (§0).** The spine's "for" uses Haima "with 6,651 active ads on a tiredness story". Meta showed 3,916 active US ads (6,459 worldwide) on 27 Dec 2026 [S12] DATA. Its ads do not open on tiredness. Its revenue estimate does not fit its traffic estimate. It is taken out of every "tiredness pays" line.
-7. **"SWAN found vitality unrelated to menopause status" (§0).** True only after the study adjusted for hot flashes, sleep and other symptoms. Before that, late perimenopause had higher odds of low vitality (odds ratio 1.59) [S1] VERBATIM. §0 uses the careful wording.
-8. **"Top trigger group: 36 of 108" (§2).** 36 of 108 is "sent away by a doctor". "Normal tests" specifically is about 10 of 108, and 9 trigger rows say a test found something [S9] DATA.
-9. **"Her most-followed doctor says the same" (§2).** The line is from The 'Pause Life blog, which is staff-written. It is the brand's blog, not Dr. Haver speaking [S82].
-10. **Awareness (§5).** The spine's "problem-aware 290, solution-aware 253, product-aware 24" is the count as tagged. Under this doc's own rule it is 265 / 278 / 24. Either way: split about evenly between problem-aware and solution-aware [S9] DATA.
-11. **Level (§8).** The spine says "Level 4 (late)". Checked wording: Level 3–4, most likely 4; not 5.
-12. **Midi's traffic.** Two figures exist: 1.39M visits (Apr 2026, WinningHunter estimate) [S41] DATA and 3.1M (Nov 2026, SimilarWeb estimate; lower confidence (method)) [S7] DATA. Both are shown wherever Midi's size is used.
-13. **Burned-buyer share (§8).** Earlier bank: 30 of 432 review rows (6.9%) and 5 of 208 forum rows (2.4%) [S8] DATA. Current bank: 17 of 567 discussion rows (3.0%) and 25 of 786 review rows (3.2%) [S9] DATA. The current bank is the one used. Neither is high.
-14. **How many ads were strictly classified (§8).** The playbook asks for every §1 ad. The strict hand classification covers 209 of the 650 rows (59 advertisers in the hand file; 62 names in the ad log after re-tagging). 137 of those 209 came from searches worded around NAD or NMN. Haima and SPNutrition are outside it [S8][S4] DATA. This is a gap, stated in §8.
-15. **Small number differences between files.** SPNutrition's oldest ad is 287 days in the seller long-list and 294 days in the ad log; Primal Queen's is 392 and 394 [S5][S4] DATA. This doc uses the ad-log figures (294 and 394). Both are the tool's first sighting to last sighting, not days to today.
-16. **"Who still have periods" (§0 one line).** The age band 38–52 fits the ages stated in the discussion bank (see §0). "Still has periods" is the medical meaning of perimenopause; the evidence for this doc does not count it row by row. Doc 2 holds the buyer detail.
+---
 
-## Corrections made during verification
+## Pre-0 · Economics & KPIs
 
-After the draft was written, three checks were run on it: a fact-check of 62 claims (34 confirmed, 20 corrected, 8 could not be verified), a line-by-line audit against the playbook, and a gap pass that ran the tools the draft had skipped. Every change they caused is listed here: what the draft said → what is true → source. Nothing was removed quietly.
+### What the request gives
 
-**A · Changes that alter a decision**
+| Input the playbook asks for | Status |
+|---|---|
+| Target country + language | **United States, English** (owner's instruction) |
+| Current product page / store URL | None given |
+| Supplier product link (real price + spec) | BLOCKED: product not chosen (owner's instruction) |
+| Landed cost per unit | BLOCKED: product not chosen (owner's instruction) |
+| Planned selling price + offer shape | BLOCKED: product not chosen (owner's instruction) |
+| Processing % | 3% (the playbook's default) |
 
-1. **The gate.** Draft: "PAINKILLER — passes" and the wedge was treated as a gap to lock → the fact-check called the pass "partly wishful". True: a testable angle, not a passed gate. That opening on tiredness pays is NOT PROVEN (§2).
-2. **Format gap.** Draft: a tiredness quiz or self-check, "0 found" → wrong. Bloomin runs one: "Discover the Hidden Reason You Have No Energy, Desire, or Motivation", 10 questions, a three-cause result, one gummy [S3]. Methodiq Health has 84 ads titled "Take the Quiz"; topic unread [S12].
-3. **"It isn't one thing".** Draft: "0 of 209 ads… 0 of 629 raw ad texts", "unclaimed in ads" → "not found as an opening in a 616-ad sample" (0 of 650 first lines). 150 ads / 35 advertisers list three or more causes inside the text. Nearest rivals are named (Primal Queen, Bloomin, Martin Clinic, Frøya), and Haima sells the opposite line [S4][S10][S101]. The draft's "nearest line" (WelleCo) was not the nearest.
-4. **Iron as an opening cause.** Draft: "iron itself already opens 43 ads from 3 advertisers" → a keyword artefact ("Hematite" in Haima's link titles). True: 10 ads / 3 advertisers, in practice Ferritin Fish [S2]. The "anywhere in the text" count (64 ads / 11 advertisers) was re-counted without "hematite": 63 / 11, Haima 40.
-5. **Heavy-periods scene.** Draft: 4 ads / 2 advertisers → 10 ads / 3 advertisers [S2].
-6. **"It isn't just hormones".** Draft: "at least 7 advertisers" → about 4 [S2].
-7. **The "dismissed patient" scene.** Draft: 113 ads / 30 advertisers → that is a loose rule and includes Haima. Strict and without Haima: 35 ads / 21 advertisers; as an opening with tiredness: 2 ads [S2].
-8. **The "normal tests" trigger.** Draft: "my tests are normal" is "the largest trigger group (36 of 108)" → 36 of 108 is "sent away by a doctor". "Normal tests" is about 10 of 108; 9 trigger rows say a test found something; 12 of the 47 normal-bloodwork rows are from women who state or imply perimenopause [S9].
-9. **Haima's size and message.** Draft: "6,651 active ads on a tiredness story"; "Dr. Ellen Hart" page 235 ads → Meta showed 3,916 active US ads (6,459 worldwide) and 75 on the "Dr." page [S12]. Its ads do not open on tiredness (strict count 0 of 40). Its revenue estimate does not fit its traffic estimate: "unverified, inconsistent tool estimate". It is out of every "tiredness pays" line.
-10. **Hormone-therapy dispensing +141%.** Draft: used as proof that "she already pays" in the gate → it is prescriptions, ages 40–74, from a trade-press report of a research letter whose body was not read [S34]. Now context only; removed from the gate's "for".
-11. **Awareness.** Draft: "problem-aware (51%…)" → that was the count as tagged. Under the doc's own rule: solution-aware 49.0%, problem-aware 46.7% (567 rows). Wording now: "split about evenly" [S9].
-12. **Funnel type.** Draft: the advertorial stack "fits" her stage, as if the Board said so → the Board has no such line. The pick is re-derived from the Board's own words, a listicle pre-sell is weighed, and the match is labelled INFERENCE [S89].
-13. **Sophistication.** Draft: "Level 4 (late)" → "Level 3–4, most likely 4; not 5". The base is now disclosed: 209 of 650 ads, 137 of them from NAD/NMN-worded searches, Haima and SPNutrition outside [S8][S4].
-14. **Work scene.** Draft: 94 ads / 28 advertisers; "tiredness in the opening plus a work scene in 13 ads / 8 advertisers" → 94 / 28 with Haima, about 40 / 21 without, 14 ads / 5 advertisers with a work word in the opening [S2].
+The target region is known, so the run does not stop. Costs are missing, which the playbook allows: flag it and keep going. No price or cost of ours is invented anywhere in this doc.
 
-**B · Numbers and wording corrected**
+### 1 · What can be answered now: the price ladder she already pays
 
-15. **Audience range.** Draft: "range 1.2–4.3 million" → about 1.9–4.3 million; the stale 1.2 is removed. The 8–16 million step is our multiplication of an unsourced "about 2 million a year", not a published count [S58][S59].
-16. **SWAN vitality.** Draft: vitality tracked symptoms, "not the stage" → true only after adjustment. Before it, late perimenopause had higher odds of low vitality (OR 1.59) [S1].
-17. **Heavy bleeding.** Draft: "OR 1.33… after adjusting for the rest" → 1.33 is unadjusted. Adjusted it is 1.16 and not significant; only three or more heavy episodes (about 5% of women) stays significant, OR 1.62 [S59].
-18. **Who said it.** Draft: "Her most-followed doctor's own site says" → The 'Pause Life blog, staff-written; the brand, not Dr. Haver [S82].
-19. **Primal Queen ad count.** Draft: 5,186 → Meta showed 4,790 active US ads [S12].
-20. **Primal Queen's other pages.** Draft: none → the store's top-ads pull lists 25 pages [S102].
-21. **Primal Queen's traffic fall.** Draft: "fell about 78% in 2026" → 78% is from its January peak; from mid-year it is about 35% [S41].
-22. **Primal Queen page wording and reviews.** Page quotes were re-read and corrected [S38][S39]; the Trustpilot figure is the tool's, shown with that caveat [S41].
-23. **Loose Leaf Tea Market.** Draft: "263 days" → "ran 19 Mar to at least 7 Dec 2026"; the same creative shows on Meta with an 8 Dec start [S12].
-24. **Meta's keyword total.** Draft: 19,534 → 18,987 at the fact-check; both are shown [S12].
-25. **Clinic titles.** Draft: "0 of 150" → 0 of 150 with a tired, fatigue or energy word; 2 of 150 if brain fog counts, which is this doc's own rule elsewhere [S65].
-26. **Tiredness as the first pain.** Draft: 77 ads / 29 advertisers only → that is a loose rule. Strict: 52 / 23; strict with perimenopause stated: 34 / 16 [S2].
-27. **Advertisers in the hand-read sample.** Draft: 59 → 59 in the hand file, 62 names in the ad log [S4].
-28. **"Hormones" counts.** Draft: 99 / 36 in §8 and 115 / 45 in §1.5 with no note → both kept, each with its base (209-ad sample; 274-ad base).
-29. **Fixes tried.** Draft: 238 rows "name a fix that already failed" → 238 rows name a fix she tried; the outcome tags are mixed (no difference 84, worked 80) [S9].
-30. **Midi traffic.** Draft: one figure in some places → both figures everywhere: 1.39M (Apr 2026) and 3.1M (Nov 2026) [S41][S7].
-31. **Google Trends "7×".** Now shown with its near-zero base (zero in 43 of 262 weeks) [S54].
-32. **Median age in the discussion bank:** 47 [S9].
+What a US woman in perimenopause who is exhausted pays today for each kind of fix, lowest to highest. Read 27 Dec 2026; most stores had a New Year sale banner. The source for each row is in its last column.
 
-**C · Kept only as "unverified" (not for ad copy)**
+| Kind of fix | She pays per month | Example and exact price | Source |
+|---|---|---|---|
+| 0. Do nothing / push through | \$0 | — | INFERENCE (not a purchase; listed so the ladder starts at the real floor) |
+| 1. One nutrient from Amazon or the drugstore (iron, magnesium, ashwagandha, B12) (names neither) | about \$1–8 | Nature Made Iron 65 mg, 180 tablets \$7.78 (\$0.04/count, 59,925 ratings, "50K+ bought in past month"); Nature's Bounty Magnesium Glycinate 120 ct \$15.97 ("80K+ bought"); Nature Made Magnesium Glycinate 60 caps \$13.68; Double Wood Ashwagandha 120 caps \$9.95; Nutricost Ashwagandha 120 caps \$14.95 ("20K+ bought"). B12 prices did not load on the page I got. | [S15] VERBATIM; monthly figure INFERENCE (bottle price ÷ months at one a day) |
+| 2. At-home "am I in menopause" urine strips (names perimenopause or menopause) | \$7.49–37.99 one time | Diagnox 2-pack \$7.94 (819 ratings, "900+ bought"); Estroven Stage Indicator 5 ct \$24.49 (site \$26.48); Proov Empower Perimenopause Test Kit \$37.99 | [S15][S16] VERBATIM |
+| 3. A book (names perimenopause or menopause) | \$13–22 one time | "The New Menopause" \$18.19 (list \$28.00, 4,964 ratings); "The New Perimenopause" \$13.27 (list \$32.00, 799 ratings) | [S15] VERBATIM |
+| 4. No-name perimenopause gummies/capsules on Amazon (names perimenopause) | \$9.99–15 | Lowest listing on the page \$9.99; old Wile ASIN now a generic at \$14.99; Nature's Way Alive! Perimenopause 30 ct \$14.60 (list \$22.99) | [S15] VERBATIM |
+| 5. Drugstore menopause brands (names perimenopause or menopause) | \$17–25 (up to \$35) | Estroven Stress Relief & Energy Boost \$18.99, \$17.09 on subscription (own site); Estroven Perimenopause & Pre-Menopause 30 ct \$18.99 (4,566 ratings, "3K+ bought"); Estroven Complete \$19.97 (19,985 ratings, "20K+ bought"); Amberen Perimenopause 30-day \$21.81 ("1K+ bought"), CVS 60 ct \$29.49; One A Day Women's Menopause Multivitamin 50 ct \$19.97 ("6K+ bought"); OLLY Balanced Perimenopause 30 ct \$21.49 ("2K+ bought"); Estroven Complete + Ashwagandha \$34.99 | [S15][S16][S17] VERBATIM |
+| 6. Perimenopause-named brands sold on Amazon (names perimenopause) | \$23.68–37.99 | Health & Her Perimenopause 9-in-1 \$23.68 (3,477 ratings, "1K+ bought"; CVS \$29.49); Ritual Perimenopause Health \$30.09 (list \$42.98, "Overall Pick", "1K+ bought"); SOLARAY Perimenopause \$30; Semaine Peri/Meno Essentials \$33.97; Needed Perimenopause 30 servings \$37.99 ("500+ bought") | [S15] VERBATIM |
+| 7. Generic organ / energy products on Amazon (names neither) | \$9.95–58.95 | Beef organ for women: \$9.95 to \$58.95; Ancestral Supplements 180 ct \$36.00 (13,900 ratings, "7K+ bought"); OLLY Daily Energy 60 ct \$13.99 ("4K+ bought") | [S15] VERBATIM |
+| 8. DTC capsule brands, subscription price (names perimenopause or menopause) | \$30–54 | BGV Peri Meno-Chill \$30.35; Needed \$32.29 (3-month plan); Better Body inergyPLUS \$33.07 → \$36.75; Ritual \$39 after a \$23.40 first order; Primal Queen \$39 (first 3 months \$78); MenoLabs \$39.99; Bonafide Thermella \$40; 'Pause Life MenoMulti \$40.50; O Positiv MENO \$34.99–41.99; Thorne \$46.80–52; Perelel \$48.55 for 3 months; MyPause \$53.10 | [S18] VERBATIM |
+| 9. One-time object (no pill, no refill) (names perimenopause) | \$39.90–70 once | Haima hematite bracelet \$39.90 (compare-at \$67.00); Ferritin Fish "Fish pair + 1L jug \$70 \$120 Buy once. No subscription" | [S19][S20] VERBATIM |
+| 10. DTC drink powders and "protocols" (mixed) | \$51.99–119 | Beam Glow \$51.99 after \$37.44 first box; Happy Aging \$52.67 (3-month) / \$79 (monthly) / \$99 once; Happy Mammoth \$59.49–69.99; Timeline \$74–89; Elix Trio \$87.30 per 28 days; NNABI \$99 after \$59.40 first; WelleCo Perimenopause Pack \$101.15 / \$119 | [S18] VERBATIM |
+| 11. Stacks and bundles (names perimenopause or menopause) | \$107–228 | Needed Perimenopause Supplement Plan \$107 / 4 weeks (\$80.25 first); Midi "Menopause Survival Kit" \$125.97, "The Brain Fog Bundle" \$166.46; Perelel Perimenopause Duo \$116.35; Pique protocol \$228 / 4 weeks | [S18] VERBATIM |
+| 12. Paid course (names menopause only) | \$99 once | 'Pause Life "Pause Strong Online Program" \$99 | [S21] VERBATIM |
+| 13. Lab or hormone test (names perimenopause) | \$99–249 once | Joi Complete Hormone Panel "Starting at \$99\$284"; Mira Ultra4 Kit for Perimenopause \$186.75 (was \$249.00); Everlywell Perimenopause Test \$249 ("As low as \$22 / month") | [S22][S23][S24] VERBATIM |
+| 14. Telehealth hormone therapy, cash (names perimenopause or menopause) | about \$39–150 per month, plus a visit fee at some | Winona: free visit; Progesterone \$39/month, Estrogen Tablets \$54/month, Estrogen Body Cream \$89/month, Estrogen Patch \$149/month. Alloy: "One time \$49 doctor fee"; Estradiol Pill "Starting at \$39.99 /month", gel \$69.99/month, patch \$100/month. Joi: Estrogen "Starting at \$49/mo", Progesterone "Starting at \$34/mo", Testosterone "\$238 for your first 90 days, then \$297 billed and shipped quarterly". Evernow: membership \$49 / \$43 / \$35 a month (1 / 3 / 12-month plans), or \$150 per visit; medicine cost NOT PROVEN. | [S25][S26][S22][S27] VERBATIM |
+| 15. Telehealth through insurance (names perimenopause or menopause) | her copay, or \$250 first visit and \$150 each follow-up self-pay; medicines extra | Midi: "Self-pay \$250" / "Self-pay \$150"; "in-network with most major insurance providers" | [S28] VERBATIM; "medicines extra" is SNIPPET [S29] |
 
-33. Google Trends figures: Google refused the live re-check; reproduced from saved responses [S54].
-34. CDC Data Brief 286 (the 49.9% figure): page returned 403; not used [S50].
-35. The 441-comment Facebook post: needs a login to re-read [S92].
-36. Primal Queen's checkout line ("First payment \$78.00, then \$117.00 every 90 days"): checkout not walked at the fact-check.
-37. Primal Queen's placebo-study quote: not in the page source; do not use.
-38. The 'Pause Life's 1,040-day ad: run length is the tool's first and last sighting; unverified on Meta.
-39. "Tiredness opens 20 of 200 long-running big-seller ads": an earlier tally, not re-counted.
-40. The 83–95% app-survey figure and the Spherical Insights and Grand View market sizes: not re-opened [S61][S68][S69].
+**Arithmetic on the rows above (INFERENCE).** A woman on Winona taking an estrogen patch plus progesterone pays \$149 + \$39 = \$188 a month; on tablets plus progesterone, \$54 + \$39 = \$93; on Alloy's pill, \$39.99 a month after \$49 once. Whether a given woman is prescribed two medicines is a clinical matter and is NOT PROVEN here [S25][S26].
 
-**D · Gaps the draft admitted, now filled by the gap pass**
+**Where the crowd is** (from the rows above):
 
-41. **Skipped tools, now run:** duplicate-creative search, similar-shops search, store top ads, competitor brief, ad transcripts, search by landing address (§1.1, §1.2, §1.4) [S102].
-42. **Creatives.** Draft: "the creatives were not viewed" → 102 viewed; see "How the ads look" in §1 [S63].
-43. **Etsy.** Draft: "not searched" → first page of three terms read (§0B) [S35].
-44. **TikTok Shop.** Product history and metrics pulled for the three closest products (§0B) [S64].
-45. **Offers.** SPNutrition's offer and 11 more sellers were walked to the cart (§1.2B, §1.3) [S14][S99][S100].
+- **Floor that names her:** \$9.99–14.99 for a no-name "perimenopause" bottle on Amazon. VERBATIM
+- **Known-brand floor:** \$17.09–21.81 (Estroven, Amberen). VERBATIM
+- **DTC cluster:** 9 of the 12 DTC capsule brands in row 8 sit between \$30 and \$41 a month on subscription (BGV, Needed, inergyPLUS, O Positiv on subscription, Ritual, Primal Queen, MenoLabs, Bonafide, 'Pause Life). INFERENCE (count from the listed prices)
+- **A first-order discount is normal:** Primal Queen \$78 for 3 bags then \$117; Ritual \$23.40 then \$39; Beam \$37.44 then \$51.99; NNABI \$59.40 then \$99; Needed Plan \$80.25 then \$107; Perelel \$48.55 for 3 months then 15% off \$69.35. VERBATIM
+- **Ceiling for a non-prescription product:** \$228 every 4 weeks (Pique). VERBATIM
+- **The prescription route overlaps the supplement range:** the cheapest cash hormone prescriptions (\$34–54 a month: Joi progesterone, Winona progesterone and estrogen tablets, Alloy pill) cost the same as a DTC capsule subscription (\$30–54). Prices VERBATIM; the comparison is INFERENCE.
 
-**E · Sources**
+**What she says she spends** (surveys, not our numbers):
 
-46. 19 source entries pointed to working files of this research and one to a temporary file that could not be re-checked. Each now gives the page URL, or says which file was counted and how. The claim that rested on the temporary file ("0 of 629 raw ad texts") is replaced by the fact-checker's count on the ad log (0 of 650 first lines).
+- Among supplement users, "23% between \$50 and \$100 and another 5% spending over \$100", so about 72% spend under \$50 a month. [S30] VERBATIM (republication); the 72% is INFERENCE
+- "42% found [OTC treatments and supplements] at least somewhat difficult to afford"; "Nearly 1 in 5 women (21%) have put off or avoided menopause treatment due to financial concerns". [S30] VERBATIM (republication)
+- The shelf price she sees for "perimenopause fatigue": median \$21.49 on Amazon page 1 and \$21.99 on Walmart. [S31][S32] DATA
+- Average yearly spend per perimenopausal woman: NOT PROVEN. AARP gives a national total only ("over \$13 billion annually"); GoodRx gives bands, not a mean [S33][S30].
 
-**Still open after verification:** paging each ad search until no new advertisers appear; Reddit thread counts; an AI-overview and the Mayo Clinic, Cleveland Clinic and NHS pages; Winona's and Alloy's creatives; everything that needs the product.
+**Not found on the pages read (a sample of 26 offers and 5 clinics, not the market)** [S18] DATA:
 
-## Corrections on record
+- 0 of 26 product offers put a test and a product at one price.
+- 0 of the 5 priced clinics show an all-in monthly price (visit + medicine + labs) on the page read.
+- Among monthly products at \$17–54 that name perimenopause in the title, 0 lead with exhaustion. The pages that put tiredness first for this buyer are Ferritin Fish's (a one-time object, \$70) and Primal Queen's general page ("For Low Energy, Hormonal Chaos…", \$39 a month, perimenopause named once). Haima's \$39.90 page lists "Fatigue" first in an all-symptoms block, but the product is titled "Your Natural Menopause Solution" [S19] VERBATIM.
+- In 12 more sellers walked on 27 Dec 2026 (§1.2B), tiredness is the lead promise on 0 of 12 pages [S14][S19][S100] DATA.
 
-These earlier conclusions (before this pass) were wrong or weakened. They are reported, not hidden.
+**Not priced (NOT PROVEN):** Walmart, Target and Walgreens shelf prices (pages loaded without product prices); vitamin B12 on Amazon; Hers, Gennev and Elektra; generic pharmacy cash prices for estradiol and progesterone; coffee, energy drinks, sleep aids, in-person doctor visits, coaching and apps.
+
+### 2 · The KPI table
+
+**BLOCKED: product not chosen (owner's instruction).** The table needs a selling price and a landed cost. Neither exists yet. The frame is below, ready to fill. Metrics are rows; offer variants are columns (max 4).
+
+| Metric | Variant A | Variant B | Variant C |
+|---|---|---|---|
+| Price (full order value) | needs price | needs price | needs price |
+| Landed cost × units in the order | needs COGS | needs COGS | needs COGS |
+| Processing (3% × Price) | needs price | needs price | needs price |
+| Other per-order costs | needs input | needs input | needs input |
+| Contribution margin \$ | blocked | blocked | blocked |
+| Contribution margin % | blocked | blocked | blocked |
+| Break-even ROAS · break-even CPA | blocked | blocked | blocked |
+| Kill line: target CPA and ROAS at ~20% net | blocked | blocked | blocked |
+| Scale line: target CPA and ROAS at ~30% net | blocked | blocked | blocked |
+
+**Formulas (the playbook's, word for word in meaning):**

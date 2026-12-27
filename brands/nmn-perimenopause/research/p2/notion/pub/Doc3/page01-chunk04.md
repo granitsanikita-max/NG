@@ -1,46 +1,74 @@
-### 2. "I believe that it is usually not one thing. It comes with perimenopause through a few things I can name."
-- **Now:** "Bloodwork came back normal, so I'm thinking hormone related." (P2C-0117, VERBATIM) [S15]. Counts: hormones_cause_it 38 (11 / 27); 69 of 82 cause-naming discussion rows name a single cause [S15] DATA.
-- **The gap:** she holds one cause at a time. A few women already see more: 13 of the 82 name two or more. "I thought it was mostly the stress and bad sleep habits, and I'm sure it's that to a large degree" (P2C-0343, YouTube comment, suspects perimenopause, VERBATIM) [S15]
-- **Proof (HAVE NOW):** SWAN, 3,302 US women. Low vitality was more likely in early and late perimenopause (odds 1.31 and 1.59) until hot flashes, poor sleep and the other measured things were allowed for; then the link to the stage itself faded (1.10 and 1.18, both no longer clear of 1). The authors: the symptoms that come with menopause "accounted for the effect of status" [S22] VERBATIM (full text). SWAN again, 3,289 women, title "It is not just menopause": hot flashes "tended to cluster with sleep disturbances and fatigue" [S30] VERBATIM. Full quotes in §13.
-- **Plain reading (INFERENCE):** her tiredness travels with perimenopause mostly through hot flashes, broken sleep, low mood and stress. In a minority, heavy bleeding is in the mix too [S31].
-- **Also saying "more than one cause", but sellers, not neutral sources:** The 'Pause Life blog (staff-written; a brand that sells supplements) [S32] VERBATIM; Midi Health (a seller of care) [S33] VERBATIM.
-- **Against:** these are associations. That fixing several drains together beats fixing one is NOT PROVEN: our evidence table of 42 tested single fixes holds no trial of a combined approach against a single one, and no search for such a trial was run. About 4 advertisers already say "it isn't just hormones" [S1] DATA. And the belief must never be said as "a study found it isn't menopause" or "it isn't hormones": the cohort ties it to things that come with menopause, and one small trial found estrogen lowered fatigue [S23].
+**§2 (the gap)**
+- The market did not change. Nothing in the objections points to a different buyer or a different problem. No re-run of §0–§11 is needed on this evidence.
+- The objections support the draft wedge and sharpen it. The top two worries are "it will make me worse" (37) and "it will not work" (31). Both are answered better by "it is more than one thing; find which is yours" than by one more cause. After the fact-check, "more than one thing" means the named drains in §13 (hot flashes, broken sleep, low mood, stress; heavy bleeding in a minority). It never means "it isn't your hormones".
+- **CHANGED · the format gap is not empty.** The draft said a tiredness self-check was "0 found in ads". That is wrong. Bloomin runs a quiz, "Discover the Hidden Reason You Have No Energy, Desire, or Motivation"; its result shows three causes ("Estrogen is dropping · Cortisol is spiking · Minerals are depleted") and then sells one gummy [S10] VERBATIM. Another advertiser, Methodiq Health, has 84 active US ads titled "Take the Quiz" that show up under a "perimenopause fatigue" search; its site refused the request, so the quiz topic is unread [S14] DATA. A self-check still answers "for someone like me", "too many choices" and "is it something else" in one move. But it is a format to do better, not an open one. Not found in the 616-ad sample: a check whose answer differs from woman to woman and that sends some of them to a doctor (INFERENCE; NOT PROVEN that it is open).
+- Change from the draft (kept): add **honesty about limits** as part of the wedge. "Will not fix every kind of tired" is the flaw to raise first.
+- **CHANGED · the iron caution is reversed.** The draft said iron as a single cause was louder than the spine's "2 ads" (64 ads / 11 advertisers; Haima 34 opening ads). Those counts were a keyword artefact and are withdrawn. Iron opens as the cause in 10 ads / 3 advertisers, in practice one small advertiser (Ferritin Fish 8) [S1] DATA. The spine's "thin" was nearer the truth.
 
-### 3. "I believe that what I tried did not fail because of me. One fix at a time was not enough for me."
-- **Now:** "I prioritize sleep, eat healthy, workout daily, take supplements and I’m tired all the time." (P2C-0101, Facebook group, VERBATIM) [S15]. Counts: outcome_no_difference 99 (84 / 15); burned = yes 42 (17 of 567 discussion rows, 25 of 786 review rows); tried hormone therapy, no difference 27; blood tests 21; exercise 17; diet 14; more sleep 11 [S15][S13] DATA.
-- **The gap:** she reads each failure as her own. "Maybe its just me... nothing ever works." (B2-0012, Needed on-site review, 3★, VERBATIM) [S15]
-- **Proof (HAVE NOW):** the fix-by-fix table in §13 Step 2. Three lines from it, each with its population: one large trial of one hormone pill (estrogen plus progestin) in postmenopausal women averaging 63 found no gain in vitality [S34] VERBATIM; sleep tips alone moved an insomnia score 1.12 points against 7.70 for a structured programme, in postmenopausal women with insomnia [S35] DATA; in adults over 65 (mean age 74), a thyroid pill for a borderline result changed a tiredness score by 0.4 points [S36] DATA.
-- **Against:** many things did work for many women: 80 "worked" outcomes in the discussion rows; hormone therapy worked for 20 and partly for 19 of 89 who tried it [S13] DATA. In perimenopausal women, one small trial found low-dose estrogen lowered fatigue [S23] VERBATIM. The belief is "one fix was not enough for me", not "nothing works", and never "hormone therapy does not work".
+**§4 (contrast)** What the category does the same way, and the opposite the objections ask for:
+- Big promise → say the limit first. ("making huge claims", B2-0694.)
+- Hidden blends ("Nearly half (45%) contained proprietary blends" [S40] VERBATIM) → every dose on the label.
+- A borrowed face: a page named after a person or a "Dr." in 108 ads / 31 advertisers [S1] DATA → name studies, not people.
+- "Natural, no hormones" (97 ads / 23 advertisers) and a guarantee (66 ads / 26 advertisers) [S1] → keep both, but they are not contrast. Everyone has them.
+- **CHANGED · "one cause per ad" was too strong.** Lists of causes are common: 150 ads / 35 advertisers name three or more [S7] DATA. What was not found as an opening in a 616-ad sample is "your tiredness has more than one cause" (0 of 650 first lines) [S7] DATA. Ads that do list causes still end in one product for everyone (Bloomin: three causes, one gummy [S10]) or fold them into one (Haima: "It was never five separate problems. It was one." [S11] VERBATIM). The opposite the objections ask for: several named drains, a way to see which are hers, and a plain line on which of them this product does not touch.
 
-### 4. "I believe that I can find out which of these are mine."
-- **Now:** "Not sure why I'm so tired." (P2C-0103, Facebook group, VERBATIM) [S15]. Counts: 36 of 108 trigger moments are being sent away by a doctor; "normal tests" specifically is about 10 of the 108, and in 9 trigger rows a test did find something [S13] DATA. does_not_know_cause 5; overwhelmed_by_options 2 [S15] DATA.
-- **The gap:** she has no way to sort it. "It's like a guessing game of 'is something really wrong', every day" (P2C-0025, Facebook group, perimenopause stated, VERBATIM) [S15]
-- **Proof (HAVE NOW):** each named drain has a sign she can notice or a check she can ask for: night sweats that wake her [S37][S38]; repeated heavy periods [S31]; and a list of things to rule out that a brand blog prints: "Anemia or low iron stores / Thyroid disease / Diabetes or prediabetes / Vitamin B12 or vitamin D deficiency / Depression or anxiety / Sleep apnea / Certain medications" [S32] VERBATIM (The 'Pause Life blog, staff-written; not a doctor's own list).
-- **CAN CREATE:** a self-check built on her tiredness. It is not a new format: Bloomin already runs a quiz, "Discover the Hidden Reason You Have No Energy, Desire, or Motivation", that shows three causes and then sells one gummy [S10] VERBATIM.
-- **Against:** a self-check cannot diagnose anything, and it must not tell her which condition she has. Its honest output is "things to ask your doctor about". Several of the look-alikes need a doctor and a test.
+**§4B (enemy, stand for, guardrails)**
+- **Enemy found in the low-star reviews and objections:** the one-answer sale. A big claim, one cause, one bottle, and then "did absolutely nothing" (B2-0694) or "more sleepy than before" (B2-0765). It is a pattern, not a named company.
+- **CHANGED (the numbers; the advice stands) · do not use "dismissed by doctors" as the enemy.** It is real in the bank (dismissed_by_doctor 55, 51 / 4). In ads the scene is in 113 ads / 30 advertisers with Haima under a loose rule, and 35 ads / 21 advertisers without Haima; as an opening together with tiredness it is in 2 ads [S1] DATA. So it is common deep inside long copy and rare as an opening. The reason to leave doctors alone is unchanged: her own doctor is also one of the people she trusts (§12), and among the US women who sought care in Gallup's survey, "Most of these women (78%) say their healthcare provider proactively addressed their symptoms" [S46] VERBATIM.
+- **Stand for:** telling her what this does not cover, and sending her to get checked when the signs point elsewhere.
+- **Guardrail that bites:** a brand that sells one product and attacks one-answer selling is a hypocrite unless the product, the page and the self-check all admit the limit. Any supplement seller also sits inside the "menopause gold rush" it might want to attack (§18B, K8).
+- **NEW guardrail:** the stand against one-answer selling must not turn into a stand against hormones or hormone therapy. In the bank it helped many women (worked 20, partly 19 of 89) [S13] DATA, and one small trial in perimenopausal women found low-dose estrogen lowered fatigue [S23] VERBATIM.
+- **Uncopyable test (INFERENCE):** a seller with a wide range or a hormone-balance promise cannot say "this fixes one part and here is who should not buy" without undercutting its own range.
 
-### 5. "I believe that this product deals with my drain or drains in a way the things I tried did not."
-- **Now:** "Does anyone have a supplement they take for energy? I am so fatigued." (P2C-0138, Facebook group, VERBATIM) [S15]. Counts: one_simple_thing 17 (5 / 12); energy_back 605 (8 / 597) [S15] DATA.
-- **BLOCKED: product not chosen (owner's instruction).**
-- **What the evidence says the product must be:** something with human evidence for the drain it claims; honest that it does not cover every drain; one simple daily step (§17).
-
-### 6. "I believe that this is safe and honest enough to try, and I lose little if it does not suit me."
-- **Now:** "Only noticed feeling extremely groggy and headachey after taking it. Won't continue." (B2-0177, WelleCo on-site review, 1★, perimenopause stated, VERBATIM) [S15]. Counts: side_effects 37 (19 / 18); no_effect 31 (8 / 23); hype_or_influencer_scam 4 (2 / 2); review mood skeptical 58 [S15] DATA.
-- **The gap:** she expects to be let down again. "I was driven to try this product after seeing incessantly their ads on Instagram making huge claims." (B2-0694, Trustpilot, 3★, Australia, VERBATIM) [S15]
-- **Proof:** named public studies with their size and who paid (HAVE NOW); a full label, a plain guarantee, a list of who should check with a doctor first (CAN CREATE); reviews and any result for our product (DON'T HAVE). Detail in §11.
-
-**So What → do this:** every ad and page walks beliefs 1 → 4 before the offer shows up. Belief 2 is always said as "more than one thing, and here they are", never as "it isn't your hormones". Beliefs 5 and 6 cannot be finished until the product is chosen; choose a product that can make belief 5 true.
+**So What → do this:** lead every page with the limit. Build the label, the guarantee, the "ask your doctor first" list and the self-check before launch (all CAN CREATE), knowing a tiredness quiz already exists and ours has to be the honest one. Choose a product that does not make her sleepy and whose main claim has a human study behind it. Leave rows 1, 2, 3, 6 and 8 flagged OPEN until then.
 
 ---
 
-## §11 · Objections → answers
+## §12 · Authority figure
 
-Every worry she does not get an answer to, she answers herself, and then she leaves.
+Who she trusts, from her own words first. Then the well-known names, because her words do not name them.
 
-**What this section can and cannot do.** There is no product, so there is no price, no pill, no label and no review of ours. Each row below gives the worry in her words, its count, and the proof that exists today at problem level. Product proof is marked **BLOCKED: product not chosen (owner's instruction)**, followed by what the product must bring. The table has the two columns the playbook asks for; the rank number sits inside the first one.
+**About the reach figures in this section.** Every follower count below is from a third-party list (Feedspot, marked updated 24 Dec 2026) [S47] DATA. None was checked on the platform itself, and the list's page refused the fact-check's request. Treat every count as **third-party and unverified**. Reach is not trust.
 
-**How counted:** objection tags in the bank: 139 tags on 114 rows [S15] DATA. Shown as all (disc / rev). Two cautions: most discussion objections are about hormone therapy, not about a product you buy online; and review rows hold only 27 low-star reviews [S16] DATA.
+### What the bank says (types of people, not famous names)
 
-**Proof tags:** HAVE NOW · CAN CREATE before launch · DON'T HAVE. A worry whose only answer is DON'T HAVE is flagged **OPEN**.
+**How counted:** authority tags, 111 rows carry one (55 discussion, 56 review) [S15] DATA.
 
-### Ranked table (highest count first)
+| Who | Rows (disc / rev) | What it shows |
+|---|---|---|
+| A doctor or other clinician, **distrusted** | 32 (32 / 0): distrusts_doctors 19, distrusts_gyno 4, others 1–2 each | She was sent away or not heard |
+| A doctor or other clinician, **trusted** | 33 (19 / 14): her_doctor 8, obgyn 6, pharmacist_or_nurse 3, doctor 3, others 1–2 each | When a clinician listens, she trusts them |
+| Other women like her | 25 (3 / 22): friend 11, reviews 10, family, mums' community, Reddit peers | A friend's word or other buyers' reviews moved her |
+| A social-media ad | 16 (0 / 16) | How she found a product. Not trust |
+| A celebrity founder (Elle Macpherson) | 11 (0 / 11), all WelleCo's own reviews | One brand only |
+
+- **Named famous doctors in her quotes: Haver 0, Gunter 0, Newson 0, Mosconi 0** (text search of all 1,353 quotes) [S15] DATA. So "top 3–5 by count" cannot be a list of famous names. NOT PROVEN from her words that she trusts any of them. Searched: the quote column of all 1,353 bank rows for each surname.
+- A hand count of the discussion rows agrees on the split: 55 rows talk about trust; distrust 35, trust 27 (some rows hold both) [S13] DATA.
+
+### The five to work with
+
+**1. Other women going through it (fellow sufferers)**
+- **Type:** community. **Reach (unverified):** r/Menopause 237,399 members (text in a search snippet); r/Perimenopause 122,279 (a third-party counter). Reddit was not opened [S48] SNIPPET. The 567 discussion rows all come from such spaces [S15].
+- **Trust quote:** "I have found my people." (P2C-0419, DC Urban Moms, US, VERBATIM) https://www.dcurbanmom.com/jforum/posts/list/1224868.page#28420711 [S15]
+- **What peers tell each other:** look for another cause. "My iron turned out to be low, did your Doctor do any labs?" (Reddit, SNIPPET, unverified) https://www.reddit.com/r/Perimenopause/comments/1oeitzs/low_motivationexhaustion/ [S49]
+- **Borrow it:** use real, sourced words from women like her, with stage and age shown. Never write a fake comment or review. Never post in these groups as a seller. Reddit lines are search snippets: open and confirm each one before any use in creative.
+
+**2. Her own doctor or nurse, when they listen**
+- **Type:** doctor. **Reach:** personal. Bank: trusted in 33 rows, distrusted in 32 [S15] DATA. Published: health-care providers were rated trustworthy by 75.3% of 223 raters (226 self-selected women aged 45–65; country not stated; the authors warn the figures should not be generalized) [S41] DATA.
+- **Trust quote:** "I was extremely fatigued , my doctor started me with testosterone only a small dosage once a week , along with my birth control patch and it helped me tremendously" (P2C-0159, Facebook group, VERBATIM) https://www.facebook.com/groups/2079000062644112/posts/2184668365410614/ [S15]
+- **The other side:** "I’m going through perimenopause and no doctor has been helpful." (P2C-0305, YouTube comment, perimenopause stated, VERBATIM) [S15]
+- **How common the brush-off is, with its base:** in Gallup's US web survey of 3,845 women (14–22 July 2026, with Pivotal), 30% of women 35 and over had sought or received care for symptoms. Of that 30%: 24% said they had to push to get care, 23% saw several providers and 20% could not get care. In the same group, "Most of these women (78%) say their healthcare provider proactively addressed their symptoms" [S46] VERBATIM. So the brush-off is real for a minority of the women who sought care, not for a quarter of all women.
+- **Borrow it:** give her a short list to take to her own doctor. That puts the page on the doctor's side. Never claim "doctor recommended".
+
+**3. Dr. Mary Claire Haver**
+- **Type:** doctor (OB-GYN) and creator; sells her own supplements ('Pause Life). **Reach (third-party, unverified):** 3.6M Instagram followers [S47] DATA.
+- **Trust quote:** "Regardless her social media presence & information saved me from the Big Hell and I'm grateful for that." (Reddit, SNIPPET, unverified) https://www.reddit.com/r/Perimenopause/comments/1kjn30a/dr_mary_claire_haver/ [S49]. "Regardless" shows a reservation. And: "My red flag with Dr Haver was the wording of her defence is selling supplements." (Reddit, SNIPPET, unverified) https://www.reddit.com/r/Menopause/comments/1binbvi/theres_so_many_experts_out_there_with_differing/ [S49]
+- **What her brand's blog says about tiredness (not her own words):** "Hormonal changes may contribute, along with disrupted sleep, hot flashes and night sweats, mood changes, heavy menstrual bleeding, stress, and other health conditions." and "Hormones may be part of the picture, but persistent fatigue shouldn't automatically be attributed to perimenopause." [S32] VERBATIM. The page is bylined "Written by The 'Pause Life Team" (published 1 Sept 2026, updated 22 Dec 2026), on a site that sells her supplements. Attribute these lines to The 'Pause Life blog, never to Dr. Haver personally.
+- **Her own words on that page are about mood, not tiredness:** "It is real. It's likely related to hormones. You deserve a conversation with your clinician." [S32] VERBATIM
+- **Borrow it:** nothing by name. Never use her name, face or words as support. A podcast listing already describes ads showing "Dr. Mary Claire Haver and Dr. Kelly Casperson selling supplements they never actually endorsed" [S50] SNIPPET.
+
+**4. Dr. Jen Gunter**
+- **Type:** doctor (OB-GYN) and writer. **Reach (third-party, unverified):** 476K Instagram followers [S47] DATA. 17 bank rows are comments on her newsletter [S15] DATA.
+- **Trust quote:** "I follow both Drs Gunter and Haver." (Reddit, SNIPPET, unverified) https://www.reddit.com/r/Menopause/comments/1binbvi/theres_so_many_experts_out_there_with_differing/ [S49]
+- **What she says:** "It's not a big leap to think that some or a lot of this fatigue experienced by women with heavy or prolonged periods could be related to iron deficiency." with the caveat "the cause of the fatigue can't be known for sure." [S51] VERBATIM. On sellers: "What is wrong is for a medical provider, coach, or person with a supplement store to misrepresent supplements as being "science-backed," "doctor-approved," or "expert-recommended" when quality studies supporting effectiveness and safety are lacking." [S52] VERBATIM
+- **Borrow it:** pass her test. Cite the SWAN paper she writes about [S31], with its limits. Never use "science-backed" or "doctor-approved" without the study beside it. Never use her name, face or words as support.

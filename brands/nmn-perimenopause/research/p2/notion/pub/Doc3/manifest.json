@@ -5,30 +5,33 @@
  "pages": [
   {
    "n": 1,
-   "title": "3.1 · Corrections made during verification · Conflicts with the spine · How to read this doc · §6 · Conscio…",
+   "title": "3.1 · How to read this doc · §6 · Consciousness level · §9 · Beliefs: now → needed · §9B · The Belief Chain…",
    "chunks": [
     "notion/pub/Doc3/page01-chunk01.md",
     "notion/pub/Doc3/page01-chunk02.md",
     "notion/pub/Doc3/page01-chunk03.md",
     "notion/pub/Doc3/page01-chunk04.md",
-    "notion/pub/Doc3/page01-chunk05.md",
-    "notion/pub/Doc3/page01-chunk06.md"
+    "notion/pub/Doc3/page01-chunk05.md"
    ],
-   "bytes": 61884,
-   "max_chunk": 12964
+   "bytes": 52998,
+   "max_chunk": 12890
   },
   {
    "n": 2,
-   "title": "3.2 · §12 · Authority figure",
+   "title": "3.2 · §13 · Unique mechanism",
    "chunks": [
-    "notion/pub/Doc3/page02-chunk01.md"
+    "notion/pub/Doc3/page02-chunk01.md",
+    "notion/pub/Doc3/page02-chunk02.md",
+    "notion/pub/Doc3/page02-chunk03.md",
+    "notion/pub/Doc3/page02-chunk04.md",
+    "notion/pub/Doc3/page02-chunk05.md"
    ],
-   "bytes": 9433,
-   "max_chunk": 9433
+   "bytes": 61021,
+   "max_chunk": 12770
   },
   {
    "n": 3,
-   "title": "3.3 · §13 · Unique mechanism",
+   "title": "3.3 · §13B · Discovery Story · §16 · Psychological solution · §17 · Features → benefits · §18B · Curiosity …",
    "chunks": [
     "notion/pub/Doc3/page03-chunk01.md",
     "notion/pub/Doc3/page03-chunk02.md",
@@ -36,30 +39,18 @@
     "notion/pub/Doc3/page03-chunk04.md",
     "notion/pub/Doc3/page03-chunk05.md"
    ],
-   "bytes": 61021,
-   "max_chunk": 12770
+   "bytes": 58229,
+   "max_chunk": 12947
   },
   {
    "n": 4,
-   "title": "3.4 · §13B · Discovery Story · §16 · Psychological solution · §17 · Features → benefits · §18B · Curiosity …",
+   "title": "3.4 · Sources",
    "chunks": [
     "notion/pub/Doc3/page04-chunk01.md",
     "notion/pub/Doc3/page04-chunk02.md",
     "notion/pub/Doc3/page04-chunk03.md",
-    "notion/pub/Doc3/page04-chunk04.md"
-   ],
-   "bytes": 39908,
-   "max_chunk": 12947
-  },
-  {
-   "n": 5,
-   "title": "3.5 · Sources",
-   "chunks": [
-    "notion/pub/Doc3/page05-chunk01.md",
-    "notion/pub/Doc3/page05-chunk02.md",
-    "notion/pub/Doc3/page05-chunk03.md",
-    "notion/pub/Doc3/page05-chunk04.md",
-    "notion/pub/Doc3/page05-chunk05.md"
+    "notion/pub/Doc3/page04-chunk04.md",
+    "notion/pub/Doc3/page04-chunk05.md"
    ],
    "bytes": 49768,
    "max_chunk": 12797

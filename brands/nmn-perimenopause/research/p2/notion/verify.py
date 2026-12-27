@@ -7,7 +7,11 @@ try:
 except Exception: pass
 m=re.search(r'<content>(.*)</content>',raw,re.S); page=m.group(1) if m else raw
 src=''.join(open(f).read()+'\n' for f in sys.argv[2:])
-tok=lambda t: re.findall(r'\w+',re.sub(r'<[^>\n]{0,80}>',' ',t.replace('\\','')),re.U)
+def tok(t):
+    t=t.replace('\\','')
+    t=re.sub(r'\[(https?://[^\]\s]+)\]\(https?://[^)\s]+\)',r'\1',t)
+    t=re.sub(r'<[^>\n]{0,80}>',' ',t)
+    return re.findall(r'\w+',t,re.U)
 a=tok(src); b=tok(page)
 sm=difflib.SequenceMatcher(None,a,b,autojunk=False)
 print(f'source words {len(a)} · page words {len(b)} · match {sm.ratio():.4f}')

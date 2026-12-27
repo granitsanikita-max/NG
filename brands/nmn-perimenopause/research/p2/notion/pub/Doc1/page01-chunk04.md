@@ -1,65 +1,125 @@
-The most-advertised landing page in the ad log is Haima's product page, https://myhaima.com/products/haima-bracelet (35 ad rows) [S4] DATA. Its store is far smaller by the traffic tool (102,848 monthly visits) [S41] DATA, so it is not the highest-traffic page. Its problem block opens "Fatigue. Brain fog. Mood swings. Constant cravings. Your labs say "normal", but you don't feel normal." [S19] VERBATIM. The product is titled "Your Natural Menopause Solution": an all-symptoms page that includes tiredness, not a tiredness page. Its offer is in §1.
+- **For:**
+  - In the sample, 274 ads from 80 advertisers already pair tiredness with this buyer [S2] DATA. That shows sellers spend around the problem. It does not show the spend pays.
+  - She talks about it a lot and has tried to fix it: exhausted_all_day is in 378 discussion rows, and 238 of 567 name a fix that failed [S9] DATA.
+  - She already pays for fixes: the price ladder in Pre-0, and a menopause category of about USD 5.5–6.4 billion (§0B).
+  - The most-engaged post captured is on the exact problem (441 comments; unverified, login needed to re-read) [S92].
+- **Against:**
+  - **"Opening on tiredness pays" is NOT PROVEN.** In the 30 top ads of the three biggest stores checked (Haima, Primal Queen, SPNutrition), a tiredness word is in the first line of 1 (SPNutrition) [S102] DATA. The big sellers open on weight, sleep, mood and skin [S6] DATA.
+  - **The big revenue estimates are not tiredness money.** Primal Queen's estimated USD 3.2–5.2 million a month is the whole brand (organ capsules, creatine bites, joints, colostrum), with 48.79% of visits from the US; its perimenopause ads began on 15 Nov 2026 and lead on weight [S41][S4] DATA. SPNutrition's estimated USD 9.0–15.5 million is a sleep-led magnesium gummy that names neither perimenopause nor menopause on its page [S41][S14] DATA.
+  - **Haima proves nothing either way.** Meta showed 3,916 active US ads (6,459 worldwide) on 27 Dec 2026, not 6,651 [S12] DATA. Its ads do not open on tiredness (§1.2). Its revenue estimate (USD 650,000–1,300,000 in November) does not fit its traffic estimate (102,848 visits at a \$39.90 product would need about 6–32% of all visits to buy): **unverified, inconsistent tool estimate** [S41] DATA.
+  - In SWAN her tiredness travels with perimenopause mostly through hot flashes, broken sleep, low mood and stress, not through the stage alone [S1][S48].
+  - Searches have been cooling since mid-2026 (§0B).
+  - Hormone-therapy prescriptions are up 141% (women 40–74; context only) [S34].
+  - The share of perimenopausal women who are fatigued is NOT PROVEN as a count.
+- **Verdict:** a real, much-discussed problem that sellers already spend around; mid-sized; crowded among small sellers; no large seller in the sample leads on it. Whether it pays to open on it is NOT PROVEN. INFERENCE.
 
-### What the audits show together
-
-- The biggest site for this buyer (Midi) does not sell exhaustion. It sells being listened to and insurance cover.
-- The biggest supplement page that names perimenopause (Primal Queen) lists fatigue 4th of 6 and sells "feel like yourself".
-- The pages that put tiredness first for this buyer are a one-time iron fish with unproven traffic and Primal Queen's general page. Haima's \$39.90 bracelet page lists fatigue first inside an all-symptoms story. None is a perimenopause-named monthly product.
-- All three end at the same feeling: Midi "start feeling like yourself again"; Primal Queen "I feel like myself again."; Ferritin Fish "Time to Refuel Yours." VERBATIM
-- **Against:** none of these pages shows results by message. Whether leading with exhaustion converts better than leading with identity or "hormones" is NOT PROVEN (searched: the three pages audited, the ad log, the store tools; none shows results by message).
-
-**So What → do this:** Treat "exhaustion first, perimenopause named" as a page no large seller in this sample has built. That is a test to run, not a proven opening: whether it pays is NOT PROVEN. Do not copy Midi's single cause or Primal Queen's six-symptom spread. Expect to compete with "covered by insurance" and with a 365-day guarantee, so the offer needs its own risk reversal (Doc 4).
+**So What → do this:** Keep the one line as a working line, with the product left open. Sell to the tiredness itself. Use the "sent away by a doctor" moment with care: "normal tests" specifically is about 10 of 108 trigger moments. Never say hormones alone cause the tiredness, and never say perimenopause does not. Plan for a mid-sized market: about 1.9–4.3 million women (an estimate), not tens of millions. Treat "tiredness first" as the thing the first test must prove.
 
 ---
 
-## §0 · Product & core problem
+## §0B · Demand & Seasonality
 
-### The one line
+All figures US, read 27 Dec 2026, unless marked.
 
-- **What it is:** open. BLOCKED: product not chosen (owner's instruction).
-- **The ONE problem it must solve:** being tired all day, every day, in perimenopause, with tests that come back "normal" and no one tying it together (the lead's working line; the "normal tests" part rests on a small count, shown below).
-- **Who for:** US women about 38–52 who still have periods (the lead's working line; ages checked against the bank below).
-- **What the evidence says a product must do:** speak to tiredness first, not as one item in a list of six; make sense next to hormone therapy; and not claim that hormones alone are the proven cause. In the best US cohort her tiredness travels with perimenopause mostly through hot flashes, broken sleep, low mood and stress (see "against" below).
+### Search trend (Google Trends, 5 years, US)
 
-### What the one line rests on
+Read with a headless browser: 9 charts, no fallback needed. Trends is an **index** (0–100 inside one chart), not a count. Yearly figure = mean of the weekly index [S54] DATA. **Check status:** the fact-check's own request to Google Trends was refused (HTTP 429), so the charts are **unverified live**; every figure below was re-computed from the saved Google responses and reproduces exactly.
 
-- **Tiredness is the most-tagged pain in the bank:** exhausted_all_day is in 378 discussion rows and 231 review rows. Next are brain fog (143 discussion / 155 review), night sweats and hot flashes (68 / 211), rage or mood (49 / 178) and insomnia or 3 AM waking (111 / 37) [S9] DATA. **Read this with care:** the discussion bank was built by searching for tiredness words, so tiredness ranking first is partly how the bank was made [S9]. It shows the problem is talked about a lot. It does not show tiredness is the number one perimenopause symptom.
-- **"My tests are normal" (a smaller base than the draft said):** bloodwork_normal is in 47 discussion rows and 3 review rows; only 12 of the 47 are from women who state or imply perimenopause. dismissed_by_doctor is in 51 and 4 [S9] DATA. Of 108 trigger moments, 36 are "sent away by a doctor" (a hand grouping, INFERENCE). Inside that group, "normal tests" specifically is about 10 of 108; about 12 are "too young / in your head / just age". Against: 9 trigger rows say a test **found** something [S9] DATA.
-- **Her age:** of the 170 discussion rows that state an age, 155 are 38–54 (38–39: 10 · 40–44: 55 · 45–49: 61 · 50–54: 29). Under 38: 7. 55 and over: 8. Median stated age: 47 [S9] DATA.
-- **In her words:**
-  - "Is anyone else feeling abnormally exhausted? . All my blood tests come back normal, I’m on HRT and levels are normal now, I eat healthy, take supplements, try to get at least 7 hours of sleep, strength train 5 times a week and cardio/ 10k steps every day. I never have energy, even after working out. I’m at a loss and struggling to get through each day." — P2C-0142 [S42] VERBATIM
-  - "I'm 48, in perimenopause & self diagnosed autistic and/or adhd. I can't afford to get officially diagnosed at the moment. I have a 7 year old who's autistic & possibly adhd. Over the last 5 years or so I find myself exhausted daily. I've had my bloods checked & all came back normal. I'm just looking for tips on how to deal with the exhaustion. Thanks" — P2C-0030 [S43] VERBATIM
-  - "Dealing with serious fatigue. My eyes are so heavy all the time. Bloodwork came back normal, so I'm thinking hormone related. Any suggestions??" — P2C-0117 [S44] VERBATIM (venue is a perimenopause and menopause group; her stage is not stated)
+**The problem in her words:**
 
-### A need, or only a want?
-
-**For "need":**
-
-- **It reaches her job.** cant_function_at_work is in 47 discussion rows and 7 review rows [S9] DATA. "What is everyone taking for the fatigue all day tiredness?  It doesn’t matter how much sleep I get. I’m still a zombie in the morning and thru out the day. It’s now starting to affect my job." — P2C-0072 [S45] VERBATIM. "Does anyone else feel like they barely make it through the work week, then do absolutely nothing on the weekends?  I feel like I just want to lay in bed all the time.  No energy,  no ambition,  no will power, no nothing." — P2C-0096 [S46] VERBATIM; that post showed 214 comments and 706 reactions when it was captured [S46] DATA.
-- **She has already tried to fix it.** 238 of 567 discussion rows name a fix that did not work for her tiredness. The full list is in §8 [S9] DATA.
-- **She already pays.** See the price ladder in Pre-0. US women with symptoms report spending "over \$13 billion annually on treating their menopause symptoms" (survey of 1,510 women, self-reported) [S33] VERBATIM.
-- **The crowd shows up.** The most-engaged post on the exact problem, "This fatigue on perimenopause is so hard. Does anyone else struggle", showed 441 comments and 703 reactions when it was captured [S92] DATA. **unverified:** the fact-check could not re-open the post without logging in.
-- **Work outcomes in a clinic sample:** "597 women (13.4%) reported at least one adverse work outcome due to menopause symptoms". That is all menopause symptoms, not tiredness alone; women aged 45–60, mean age 53.9, 93.0% White, 16.1% response rate [S47] VERBATIM.
-
-**Against "need", reported as fully:**
-
-- **In the best US cohort, her tiredness travels with perimenopause mostly through hot flashes, broken sleep, low mood and stress.** SWAN, 3,302 US women aged 42–52. Before adjusting for those symptoms, low vitality was more likely in early perimenopause (odds ratio 1.31) and late perimenopause (1.59) than before it [S1] VERBATIM (full paper). After adjusting: "Menopause status was unrelated to bodily pain, vitality, role-emotional, or social functioning." [S48] VERBATIM. So the stage is linked to tiredness, and the link runs through the symptoms that come with it. This does **not** say perimenopause does not cause tiredness.
-- **Younger women report more tiredness, not less.** Very tired or exhausted most days: women 18–44 20.3%, women 45–64 15.3% [S49] VERBATIM (lower confidence (method)).
-- **Unrested mornings, by stage (unverified).** The draft said 47.0% before perimenopause and 49.9% in it, from a CDC data brief [S50] (lower confidence (method)). The fact-check could not re-open the CDC page (HTTP 403). The PubMed record of the brief confirms only 47.0% for premenopausal against 55.1% for postmenopausal women. And the brief counts a woman as "perimenopausal" only once her periods have stopped for up to a year, which is not the woman this doc is about. **unverified; do not use the 49.9%.**
-- **Fatigue was as common before cycle changes (50%) as in the transition (55%)** in the Women Living Better survey (self-selected) [S51] VERBATIM.
-- **The wish "give me my energy back" is mostly voiced in brand-hosted reviews:** energy_back is tagged in 8 discussion rows and 597 review rows [S9] DATA. In discussion she describes the problem; she seldom states the wish.
-- **Some do nothing.** The ladder starts at \$0, and 21% say they put off treatment because of money [S30] VERBATIM.
-
-**Read:** for the woman whose work or home life is slipping, this is a need. What is **not** shown is that hormones alone are the cause. The copy can say she is in perimenopause and exhausted. It should not say hormones are the one reason, and it should never say perimenopause has nothing to do with it.
-
-### Mass desire test (Schwartz) — scores with evidence
-
-| Test | Score | Evidence for | Evidence against |
+| Term | Yearly index 2022 → 2026 | 2026 vs 2025 | Read |
 |---|---|---|---|
-| **Urgency** (how badly she wants it fixed now) | **4 of 5** | Work is at risk: 47 discussion rows [S9]. "How do one manage to keep a job if you always feel EXHAUSTED?" — P2C-0012 [S52] VERBATIM (excerpt). "i feel like i could die" — P2C-0250 [S53] VERBATIM (excerpt; full quote in §8). 441 comments on one post about this exact problem (unverified: login needed to re-read) [S92]. | It is a daily grind, not an emergency with a deadline. Her searches are questions about cause ("does perimenopause cause fatigue" +80%), not buying searches [S54] DATA. 21% put off treatment over cost [S30]. Not a 5. |
-| **Staying power** (does it nag, or fade?) | **5 of 5** | It lasts years in her words: "This has been going on for almost ten years now." — P2C-0003 [S55]; "Over the last 5 years or so I find myself exhausted daily." — P2C-0030 [S43]; "It's been like that for years." — P2C-0102 [S56]. All VERBATIM (excerpts). The transition itself lasted a median 4.37–8.57 years in SWAN, by onset quartile [S57] DATA. HRT is named as a fix that did not solve the tiredness in 89 discussion rows [S9] DATA. | Prescriptions dispensed for menopause hormone therapy rose 141% in three years (women 40–74; prescriptions, not women) [S34]. For some women it may end the problem: one small US pilot in 38 perimenopausal women found low-dose estradiol lowered a fatigue score against placebo (P = 0.026) [S103] VERBATIM (abstract). How many women that covers is NOT PROVEN. |
-| **Scope** (how many feel it) | **3 of 5** | **About 1.9–4.3 million US women, an estimate.** About 2 million US women begin the transition each year and stay in it for 4–8 years (The Menopause Society; given as "It is estimated", no reference) [S58] VERBATIM. That makes 8–16 million in perimenopause (our multiplication, not a published count). × SWAN: "feeling tired" 26.6% and "worn out" 24.2% a good bit of the time or more (N = 2,329) [S59] VERBATIM (full paper). INFERENCE for the result. 43,251,368 US women are 35–54 [S60] DATA. Self-selected surveys run higher (52% [S51]; 83–95% in an app survey, not re-opened at the fact-check: unverified [S61]) and are not the market size. | No survey counts "perimenopausal and fatigued". 8–16 million would be 25–51% of all US women aged 40–54, so the base may be high. The SWAN women were pre- or early-perimenopausal and still menstruating, enrolled about 1996–97, not a national sample, with no comparison group; the two figures are two overlapping questions, not a low and a high [S59]. "perimenopause fatigue" is about 1% of searches for "perimenopause" on the same chart [S54] DATA. On Amazon page 1 for "perimenopause fatigue", the only 2 titles with a tiredness word are books [S31] DATA. |
+| perimenopause fatigue | 7.5 · 17.1 · 25.0 · 40.0 · 51.2 | +28% | The live phrase. About 7× its 2022 level, but from a near-zero base: it is zero in 43 of 262 weeks |
+| perimenopause brain fog | – · – · 4.2 · 21.9 · 35.0 | +60% | Newer, rising faster |
+| perimenopause tired | – · – · – · 13.7 · 20.6 | +50% | Small |
+| perimenopause exhaustion | 0 · 0.2 · 0.8 · 1.8 · 1.2 | – | Near zero: 248 of 262 weeks at zero |
+| menopause fatigue | 26.0 · 31.4 · 30.9 · 35.4 · 45.3 | +28% | Passed by "perimenopause fatigue" in 2025 on the same chart (37.5 vs 35.4; 48.1 vs 45.3 in 2026) |
+| perimenopause (head term) | 20.9 · 31.3 · 46.9 · 73.0 · 85.4 | +17% | "perimenopause fatigue" is about 1% of it on the same chart (0.8 vs 85.4) |
+| tired all the time (any adult) | 63.0 · 65.7 · 64.1 · 67.2 · 87.1 | +30% | Large and general |
+| why am I so tired (any adult) | 57.8 · 62.7 · 62.0 · 58.7 · 61.7 | +5% | Large and flat |
 
-**Low scores?** Scope is the weak one. This is a mid-sized market, not a mass one. Urgency and staying power are strong.
+- **She types "fatigue", not "exhaustion".** Age-tagged searches ("why am I so tired in my 40s") are zero in all 262 weeks [S54] DATA.
+- **Her searches are questions about cause:** "does perimenopause cause fatigue" (+80%), "can perimenopause cause fatigue", "is fatigue a symptom of perimenopause". Fatigue is **not** in the top 25 related searches for "perimenopause" [S54] DATA.
 
-### Pressure test of the market we were handed
+**The product:** BLOCKED: product not chosen (owner's instruction). In its place, the kinds of fix she searches for:
+
+| Term | Yearly index 2022 → 2026 | 2026 vs 2025 | Read |
+|---|---|---|---|
+| HRT | 27.4 · 32.9 · 40.5 · 54.8 · 72.8 | +33% | Includes other meanings of "HRT" |
+| hrt for perimenopause | 0.2 · 1.5 · 13.0 · 32.8 · 46.3 | +41% | New term, still growing |
+| perimenopause treatment | 13.2 · 18.9 · 28.9 · 48.8 · 62.1 | +27% | Growing |
+| perimenopause test | 17.8 · 26.0 · 43.3 · 62.0 · 67.5 | +9% | "Am I in it?" As big as supplements on the same chart |
+| perimenopause supplements | 15.6 · 25.8 · 39.9 · 64.3 · 63.5 | −1% | First flat year after four of growth |
+| best supplements for perimenopause | 0.1 · 1.5 · 3.8 · 11.4 · 11.8 | +4% | Flat |
+
+Rising brand searches under "perimenopause supplements": happy mammoth, primal queen, hormone harmony (all "Breakout"). Under "HRT": winona hrt ("Breakout") [S54] DATA.
+
+**The cooling (year-on-year change by month, 2026)** [S54] DATA. December includes one partial week.
+
+- perimenopause fatigue: Jul +28% · Aug +22% · Sep −4% · Oct +7% · Nov −18% · Dec −36%
+- perimenopause supplements: Jul −9% · Aug −29% · Sep −18% · Oct −22% · Nov −36% · Dec −45%
+- perimenopause treatment: Jul +30% · Aug +6% · Sep +5% · Oct −26% · Nov −27% · Dec −37%
+- hrt for perimenopause: Jul +32% · Aug +44% · Sep +24% · Oct +29% · Nov −27% · Dec −27%
+- perimenopause (head term): Oct −1% · Nov −7% · Dec −6%
+- tired all the time (any adult): Oct +35% · Dec +38%
+
+A second source agrees on direction, but it is **worldwide, not country-filtered**: Exploding Topics shows "Perimenopause" at 823,000 monthly volume, 3 months −25%, 12 months −12%; for "perimenopause fatigue" it returned "No topic found." [S62] DATA. Why searches fell is NOT PROVEN (seasonal low, a partial last week, attention moving to prescriptions and AI answers replacing search are all untested).
+
+**Peak months** [S54] DATA:
+
+- "perimenopause fatigue", 2026 by month: 37.2 · 50.2 · 60.0 · 66.2 · **75.4** (May) · 70.8 · 68.5 · 51.0 · 42.0 · 40.8 · 27.4 · 22.8.
+- Seasonal index, mean of 2022–26 (not de-trended): Jan 0.60 · Feb 0.60 · Mar 1.20 · Apr 1.07 · May 1.18 · Jun 1.23 · **Jul 1.48** · Aug 1.15 · Sep 1.12 · Oct 1.02 · Nov 0.65 · Dec 0.69.
+- The flat general term "why am I so tired" gives the cleaner read: highest in June–July (1.11, 1.10), lowest in November–December (0.86, 0.88).
+- December → January: up in 4 of 4 years for "perimenopause fatigue" and 5 of 5 for "perimenopause" and "perimenopause supplements".
+- October (World Menopause Month) shows no spike: index 1.02–1.05.
+
+### Marketplace demand
+
+**Amazon US, page 1 of search (48 cards per query)** [S31]. Card fields as returned by the tool; counts are INFERENCE. "Floor units" = the sum of the lower bound of each "bought in past month" badge on page 1 (a December read).
+
+| Query | Results · floor units a month | Median price | Titles with fatigue / tired / exhaust |
+|---|---|---|---|
+| perimenopause fatigue | 690 · 74,100 | \$21.49 | **2 (both books)** |
+| perimenopause energy | 980 · 144,300 | \$24.97 | 0 |
+| perimenopause brain fog | 234 · 85,000 | \$24.99 | 0 |
+| perimenopause supplement | over 1,000 · 76,000 | \$24.95 | 0 |
+| menopause fatigue supplement | 906 · 101,100 | \$21.49 | 0 |
+| energy supplement for women over 40 | over 1,000 · 350,450 | \$19.99 | 0 |
+| iron supplement for women | over 4,000 · 418,300 | \$16.99 | 1 |
+| magnesium glycinate | over 8,000 · 1,034,000 | \$19.99 | 0 |
+
+Top listings for "perimenopause fatigue", with review counts and badges [S31] DATA: Estroven Complete \$19.97, 19,985 ratings, "20K+" bought, Best Seller · Amberen Menopause \$24.97, 24,092 ratings, "3K+" · Estroven Stress Relief & Energy Boost \$18.19, 6,184 ratings, "6K+" · Estroven Perimenopause & Pre-Menopause \$18.99, 4,566 ratings, "3K+" · Health & Her Perimenopause \$23.68, 3,477 ratings, "1K+" · Amberen Perimenopause \$21.81, 1,333 ratings, "1K+" · OLLY Balanced Perimenopause \$21.49, 499 ratings, "2K+" · Ritual Perimenopause Health \$30.09, 68 ratings, "1K+", Overall Pick · THORNE Perimenopause Complete \$52.00, 80 ratings, "1K+" · Stonehenge Menopause Support \$57.95, 382 ratings, "800+" · Nature's Way Alive! Perimenopause \$14.60, 26 ratings, "400+" · Needed Perimenopause \$47.99 / \$37.99, 35 ratings.
+
+- **Tired women buy in the generic aisles in far larger numbers:** page-1 floor volume for "perimenopause fatigue" (74,100) is 5.6× smaller than "iron supplement for women" (418,300) and 14× smaller than "magnesium glycinate" (1,034,000). Those pages are not perimenopause-only buyers [S31] INFERENCE.
+- Amazon's badges are rounded figures for the listing, not for perimenopausal buyers. Sales beyond page 1 are NOT PROVEN (searched: page 1 of eight queries only) [S31].
+
+**Walmart.com** [S32] DATA: "perimenopause fatigue" returns 91 items; 12 of 40 slots are sponsored; 0 titles use a tiredness word; median price \$21.99. Top item: Estroven Complete \$19.97, 4,817 reviews. Walmart shows no monthly-bought badge.
+
+**TikTok Shop US** (tool estimates; the 30 days include Black Friday and Cyber Monday) [S64] DATA. Title searches, run in two passes:
+
+- **"perimenopause":** 5 products, none an energy or fatigue supplement: a vaginal moisturiser (NeuEve Silver, \$84.50, \$9.67K in 30 days, 92 sold), three armpit-odour masks and a humour handbook.
+- **"menopause":** 10 products. The largest: UPSA FEM Urovital bladder support \$57.06 (\$71.01K in 30 days, 1,167 sold) · Kellie's Menopause Bundle \$139.95 (\$33.54K, 233 sold) · Gynable Uro Collagen \$75.37 (\$27.09K) · Advanced Progesto-Life cream \$34.95 (\$23.34K) · DIAGNOX FSH test kit \$12.95 (\$13.80K).
+- **"perimenopause energy" and "menopause fatigue":** 0 products. "fatigue": 4, all off-topic.
+- **No TikTok Shop product title pairs energy, fatigue, tired or exhaust with perimenopause or menopause.**
+- The money sits under other words: HerAuré 20-in-1 Magnesium Complex (found under "brain fog") \$159.18k and 4,151 units in 30 days; iTREE Hormone Balance tea \$71.63k and 2,887 units.
+- **History of the three closest products** (7 / 30 / 90 / 180 days): Kellie's Menopause Bundle \$2,239 · \$33,536 · \$128,921 · \$294,477; lifetime \$372,407 and 2,661 sold; 7 creators; top video 210,400 views; 90-day trend −26.4%. Advanced Progesto-Life cream \$2,062 · \$23,338 · \$74,003 · \$162,835; lifetime \$1,767,422 and 50,570 sold; 14 creators, 18 videos. Zenzsual "Bye Bye Menopause" \$203 · \$1,081 · \$2,894 · \$5,168; lifetime \$23,166; 0 creators.
+- **Limit:** title search only. A tiredness product that does not use these words in its title would be missed. No product matched the problem by title, so the three history pulls are the nearest substitutes.
+
+**Etsy** (public search page, first page only, three terms; read through Firecrawl because no Etsy tool exists here) [S35] DATA:
+
+| Search term | Listings on page 1 (paid) | Median price |
+|---|---|---|
+| perimenopause fatigue | 51 (22) | \$19.78 |
+| perimenopause energy | 47 (19) | \$22.49 |
+| perimenopause tired | 56 (21) | \$22.69 |
+
+- Across the 154 first-page listings, 9 titles carry a tiredness or energy word: 7 are humour merchandise (a poster, shirts, mugs, a hat), 1 is a remedy (a fatigue patch, \$16.04, 5 sales) and 1 is an "energy flow" bracelet (\$21.78).
+- For "perimenopause fatigue": apparel 25 · gifts 14 · remedies 10 · other 2; prices \$6.87–\$160.
+- Best seller that names it: "Perimenopause Fatigue Poster… Battery Low Print", \$10.69 (5.0 from 51 reviews, 354 sales). The remedy that ranks: Moonflow Balance tincture, \$22 (5.0 from 32 reviews, 147 sales).
+- 62 of 154 are paid placements, so Etsy sellers do pay to be found on these words. They sell gifts and apparel.
+- **Read:** on Etsy her tiredness is a joke on a T-shirt, not a product claim. INFERENCE.
+- **Limits:** first page only, one day, Etsy personalises results, the category split is an approximate sort of titles, and review counts are known for 3 listings only.
+
+### Ad demand
+
+**How many advertisers are running this problem now** [S6][S2] DATA:

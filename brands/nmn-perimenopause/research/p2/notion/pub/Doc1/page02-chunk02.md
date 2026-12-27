@@ -1,24 +1,84 @@
-- Any ad that states perimenopause and uses a tiredness word anywhere: The 'Pause Life, 460 days (it lists "chronic fatigue" among misdiagnoses; not a tiredness pitch); Megelin, 399 days; Nourial's page "Dr. Sarah Mitchell", 397 days (mood-led); Modern Health Insider, 386 days (hair-led).
-- **Opening on her tiredness and stating perimenopause:** Loose Leaf Tea Market, **ran 19 Mar to at least 7 Dec 2026** (the tool's first and last sighting) — "Exhausted. Weight changing. Brain fog. Not sleeping. My mom went through all of it during perimenopause. She made this tea to fix it." (https://www.facebook.com/ads/library/?id=1275826411180389) VERBATIM. On 27 Dec Meta showed the same link titles under new ad ids that started 8–12 Dec, so the old ad was probably relaunched and is not running now; the page had 362 active US ads [S12] DATA. WelleCo, started 2026-06-04, 198 days (an Australian seller). No tiredness-first, perimenopause-stated ad was found with a longer first-to-last sighting. A long run is not proof of profit.
-- Google: the long-running menopause ads name other pains (O Positiv MENO, first shown 2022-05-05, 1,674 days: "…MENO Support For Hot Flash & Mood Swings") [S66] VERBATIM. TikTok: 5 "perimenopause" ads in the tool, none on tiredness; coverage is thin.
+| Seller (site) | Active ads | Longest-running ad found | Region |
+|---|---|---|---|
+| The Pause Life by Dr. Mary Claire Haver (thepauselife.com) | 851 | 2024-02-14 · 1040 d (tool sightings 2024-02-14 to 2026-12-20; unverified on Meta, which needs a login for single ads) · [ad](https://www.facebook.com/ads/library/?id=7562285540462854) | US; US-only 0 of 27 |
+| Nordic Wellness Secrets / Frøya Organics (froyaorganics.com) | 10293 | 2025-08-07 · 505 d · [ad](https://www.facebook.com/ads/library/?id=649682678175244) | US; US-only 0 of 2 |
+| Elavate (elavate.com) | 2574 | 2025-10-15 · 438 d · [ad](https://www.facebook.com/ads/library/?id=1921546572121612) | US; US-only 0 of 2 |
+| Megelin (megelin.com) | 1882 | 2025-10-29 · 399 d · [ad](https://www.facebook.com/ads/library/?id=2562786777438577) | US; US-only 0 of 1 |
+| GroundingWell / Greg Becker / Charlotte Miller (groundingwell.com) | 729 | 2025-11-22 · 398 d · [ad](https://www.facebook.com/ads/library/?id=1292839272889375) | US; US-only 0 of 26 |
+| Dr. Sarah Mitchell (nourial.com) | 0 | 2025-10-30 · 397 d · [ad](https://www.facebook.com/ads/library/?id=1337098244559836) | US; US-only 1 of 1 |
+| Primal Queen (primalqueen.com) | 5186 (tool). Meta: 4,790 active US ads on 27 Dec 2026 | 2025-11-03 · 392 d · [ad](https://www.facebook.com/ads/library/?id=622253347550107) | US; US-only 0 of 48 |
+| Modern Health Insider (trynutrivance.com) | 29 | 2025-12-04 · 386 d · [ad](https://www.facebook.com/ads/library/?id=1360508905872562) | US; US-only 10 of 10 |
+| O Positiv / MENO Vitamins / URO (opositiv.com) | 523 | 2025-12-20 · 352 d · [ad](https://www.facebook.com/ads/library/?id=4081465435399441) | US; US-only 22 of 22 |
+| Reset Digestion (restartyourdigestion.com) | 91 | 2026-01-26 · 334 d · [ad](https://www.facebook.com/ads/library/?id=854989600708565) | US; US-only 2 of 2 |
+| The Better Menopause / Dr Sabrina Ong (thebettermenopause.com) | 27 | 2026-02-20 · 308 d · [ad](https://www.facebook.com/ads/library/?id=903717065901785) | US; US-only 0 of 2 |
+| WelleCo / Elle Macpherson / Tracy Campoli (welleco.com) | 190 | 2026-02-21 · 295 d · [ad](https://www.facebook.com/ads/library/?id=26107201025579338) | US; US-only 3 of 41 |
+| Everly / Dr. Anastasia Chamberlen / Dr. Lisa Downing (shopeverly.shop) | 356 | 2026-02-10 · 295 d · [ad](https://www.facebook.com/ads/library/?id=831500859943549) | US; US-only 3 of 4 |
+| SPNutrition / Dr. May Garcia / Deborah Rustad (spnutrition-us.com) | 3378 | 2026-03-07 · 287 d · [ad](https://www.facebook.com/ads/library/?id=34303746032607028) | US; US-only 0 of 37 |
+| SlenderFlora (slenderflora.com) | 27 | 2026-02-26 · 279 d · [ad](https://www.facebook.com/ads/library/?id=919517860720438) | US; US-only 1 of 1 |
+| Loose Leaf Tea Market (looseleafteamarket.com) | 395 (tool). Meta: 362 active US ads | ran 2026-03-19 to at least 2026-12-07 (263 d between sightings; relaunched under new ad ids 8–12 Dec) · [ad](https://www.facebook.com/ads/library/?id=1275826411180389) | US; US-only 0 of 2 |
+| Women's Health Blog (trynaturesroots.com) | 0 | 2026-04-04 · 256 d · [ad](https://www.facebook.com/ads/library/?id=1660559408416553) | US; US-only 1 of 1 |
+| Better Digestion Daily / Swollen Legs Relief (jevawell.com) | 66 | 2026-04-02 · 255 d · [ad](https://www.facebook.com/ads/library/?id=1312681457430982) | US; US-only 0 of 2 |
+| Happy Mammoth (happymammoth.com) | 437 | 2026-04-17 · 253 d · [ad](https://www.facebook.com/ads/library/?id=25723530817320400) | US; US-only 0 of 22 |
+| Bohobed (shayla.co) | 1187 | 2026-04-25 · 244 d · [ad](https://www.facebook.com/ads/library/?id=1447179123210461) | US; US-only 0 of 1 |
+| Arctic Goddess (arcticgoddess.com) | 1571 | 2026-04-13 · 242 d · [ad](https://www.facebook.com/ads/library/?id=5290881491137868) | US; US-only 2 of 2 |
+| Dennis Crawford's Neuropathy Blog / Dr. Andrew Lenny (avalaine.com) | 18 | 2026-05-12 · 228 d · [ad](https://www.facebook.com/ads/library/?id=1600460854433744) | US; US-only 0 of 4 |
+| Health Insider (thesolsone.com) | 282 | 2026-05-11 · 228 d · [ad](https://www.facebook.com/ads/library/?id=26440108465659706) | US; US-only 0 of 3 |
+| The Collagen Co. (thecollagen.co) | 1872 | 2026-04-23 · 227 d · [ad](https://www.facebook.com/ads/library/?id=2133952634058586) | US; US-only 0 of 4 |
+| Diane Hansen (orvialabs.co) | 204 | 2026-05-27 · 213 d · [ad](https://www.facebook.com/ads/library/?id=995854773377155) | US; US-only 0 of 4 |
+| Mira Fertility (miracare.com) | 1670 | 2026-05-27 · 211 d · [ad](https://www.facebook.com/ads/library/?id=2205998616902642) | US; US-only 0 of 6 |
+| WilderGlow Wild Yam Cream / Kelly's Menopause Blog / Menopause Support Group (wilderglow.com) | 208 | 2026-06-01 · 208 d · [ad](https://www.facebook.com/ads/library/?id=821487317027631) | US; US-only 0 of 22 |
+| Real Mushrooms (realmushrooms.com) | 1012 | 2026-06-04 · 205 d · [ad](https://www.facebook.com/ads/library/?id=999905409208996) | US; US-only 0 of 1 |
+| MyPause Health (mypause.com) | 78 | 2026-06-01 · 187 d · [ad](https://www.facebook.com/ads/library/?id=2083807039232267) | US; US-only 0 of 4 |
+| Radiancy (thebbco.com) | 314 | 2026-06-01 · 183 d · [ad](https://www.facebook.com/ads/library/?id=1009366775381503) | US; US-only 0 of 1 |
+| PlusOne (walmart.com) | 111 | 2026-06-03 · 181 d · [ad](https://www.facebook.com/ads/library/?id=1517915560121156) | US; US-only 4 of 4 |
+| Martin Clinic (martinclinic.com) | 873 | 2026-07-01 · 178 d · [ad](https://www.facebook.com/ads/library/?id=3116718355197904) | US; US-only 0 of 1 |
+| Tricia Jenner (rumicosmetiques.com) | 120 | 2026-07-02 · 177 d · [ad](https://www.facebook.com/ads/library/?id=828685620177247) | US; US-only 0 of 5 |
+| IM8 Health (im8health.com) | 1384 | 2026-06-22 · 175 d · [ad](https://www.facebook.com/ads/library/?id=1737424370623839) | US; US-only 0 of 1 |
+| Organic Burst (organicburst.com) | 197 | 2026-07-03 · 175 d · [ad](https://www.facebook.com/ads/library/?id=1274082428187120) | US; US-only 0 of 1 |
+| Annelies Dekkers / MyNumy Wellness / Bronze Feminine Hub (mynumy.com) | 902 | 2026-06-20 · 170 d · [ad](https://www.facebook.com/ads/library/?id=1619403612492276) | US; US-only 0 of 3 |
+| mindbodygreen (mindbodygreen.com) | 2687 | 2026-07-10 · 170 d · [ad](https://www.facebook.com/ads/library/?id=37043789651902991) | US; US-only 3 of 3 |
+| Men's Skincare Tips (tryoros.com) | 231 | 2026-07-13 · 166 d · [ad](https://www.facebook.com/ads/library/?id=918491274384234) | US; US-only 2 of 5 |
+| Dr. Amanda Graham Trichologist / Glov Beauty / Beauty After 40 (glovbeauty.com) | 6442 | 2026-07-18 · 161 d · [ad](https://www.facebook.com/ads/library/?id=992143547150617) | US; US-only 0 of 9 |
+| Down To Ground (downtoground.co) | 665 | 2026-07-26 · 153 d · [ad](https://www.facebook.com/ads/library/?id=977305768228545) | US; US-only 0 of 1 |
+| Haima / Dr. Ellen Hart Perimenopause & Hormone Health (myhaima.com) | 6651 (tool, all countries). Meta: 3,916 active US ads, 6,459 worldwide, on 27 Dec 2026 | 2026-07-28 · 151 d · [ad](https://www.facebook.com/ads/library/?id=1573757774395642) | US; US-only 35 of 40 |
+| Caroline Moore / Blood Sugar Balance Community (metabolae.com) | 1100 | 2026-08-01 · 148 d · [ad](https://www.facebook.com/ads/library/?id=1650063023797241) | US; US-only 0 of 9 |
+| Dr. Amie Hornaman (betterlifedoctor.com) | 28 | 2026-07-23 · 144 d · [ad](https://www.facebook.com/ads/library/?id=1030952996521542) | US; US-only 1 of 1 |
+| Rachel Whitmore (sf-zero.com) | 118 | 2026-08-03 · 131 d · [ad](https://www.facebook.com/ads/library/?id=1288253249884131) | US; US-only 0 of 1 |
+| Health & Her (healthandher.com) | 83 | 2026-08-22 · 126 d · [ad](https://www.facebook.com/ads/library/?id=1679147469791391) | US; US-only 0 of 2 |
+| The Purest Co. / The Purest Co (thepurest.co) | 696 | 2026-08-27 · 118 d · [ad](https://www.facebook.com/ads/library/?id=2131898207439466) | US; US-only 0 of 3 |
+| Happy Healthy You (happyhealthyyou.com.au) | 50 | 2026-09-07 · 109 d · [ad](https://www.facebook.com/ads/library/?id=2334355514001636) | US; US-only 0 of 6 |
+| Living with joint pain - Community (thenovabottle.com) | 281 | 2026-09-12 · 103 d · [ad](https://www.facebook.com/ads/library/?id=1417274761460349) | US; US-only 0 of 1 |
+| Heart & Soil (heartandsoil.co) | 735 | 2026-09-15 · 102 d · [ad](https://www.facebook.com/ads/library/?id=1009073248816474) | US; US-only 0 of 2 |
+| Melissa Hartley (truesafety.co) | 154 | 2026-09-19 · 98 d · [ad](https://www.facebook.com/ads/library/?id=2295430874570649) | US; US-only 2 of 2 |
+| Melissa Hayes (trygoodgrove.com) | 214 | 2026-09-19 · 98 d · [ad](https://www.facebook.com/ads/library/?id=1016421694293144) | US; US-only 1 of 1 |
+| Triquetra Health (triquetrahealth.com) | 711 | 2026-09-04 · 96 d · [ad](https://www.facebook.com/ads/library/?id=1525616852260832) | US; US-only 1 of 1 |
+| SnoozeBand (snoozeband.co.uk) | 1166 | 2026-10-04 · 82 d · [ad](https://www.facebook.com/ads/library/?id=1827067488332612) | US; US-only 0 of 1 |
+| Wildtype (drinkwildtype.com) | 88 | 2026-09-18 · 81 d · [ad](https://www.facebook.com/ads/library/?id=959766673152541) | US; US-only 1 of 1 |
+| Ritual (ritual.com) | 309 | 2026-10-13 · 73 d · [ad](https://www.facebook.com/ads/library/?id=1964835917825080) | US; US-only 1 of 1 |
+| Pridola's Design (pridola.co) | 2300 | 2026-09-21 · 71 d · [ad](https://www.facebook.com/ads/library/?id=1622869312842225) | US; US-only 0 of 3 |
+| Biohack Her Energy (happyaging.com) | 8 | 2026-10-16 · 70 d · [ad](https://www.facebook.com/ads/library/?id=1461884705803911) | US; US-only 4 of 4 |
+| Susan Harper / Katherine Hale (balanthy.com) | 172 | 2026-10-24 · 62 d · [ad](https://www.facebook.com/ads/library/?id=1400106278523300) | US; US-only 0 of 2 |
+| Pique (piquelife.com) | 183 | 2026-10-21 · 60 d · [ad](https://www.facebook.com/ads/library/?id=1106771185073850) | US; US-only 1 of 1 |
+| Emma Livy / Sarah Mitchell / Everyday Women’s Health (trybloomin.com) | 87 | 2026-10-08 · 54 d · [ad](https://www.facebook.com/ads/library/?id=1774165166855886) | US; US-only 1 of 9 |
+| Vahdam USA (vahdam.com) | 134 | 2026-11-03 · 53 d · [ad](https://www.facebook.com/ads/library/?id=1623528472025248) | US; US-only 0 of 2 |
+| Good Monk (goodmonk.in) | 213 | 2026-10-28 · 47 d · [ad](https://www.facebook.com/ads/library/?id=1435969968699887) | US; US-only 0 of 2 |
+| Exoh (exohwellness.com) | 18 | 2026-11-09 · 41 d · [ad](https://www.facebook.com/ads/library/?id=1050166734754636) | US; US-only 0 of 1 |
+| Make Time Wellness, Inc. (maketimewellness.com) | 38 | 2026-11-17 · 39 d · [ad](https://www.facebook.com/ads/library/?id=4218284481638807) | US; US-only 1 of 1 |
+| Eu Yan Sang Global (euyansang.com) | 62 | 2026-11-16 · 38 d · [ad](https://www.facebook.com/ads/library/?id=1708327044638134) | US; US-only 0 of 1 |
+| Ferritin Fish (ferritinfish.com) | 108 | 2026-11-13 · 28 d · [ad](https://www.facebook.com/ads/library/?id=2365433960662598) | US; US-only 13 of 13 |
+| Raena Health (raena.com) | 14 | 2026-11-19 · 23 d · [ad](https://www.facebook.com/ads/library/?id=1791830122046992) | US; US-only 1 of 1 |
+| RingConn (ringconn.com) | 312 | 2026-11-21 · 22 d · [ad](https://www.facebook.com/ads/library/?id=2436878740472996) | US; US-only 0 of 1 |
+| Nuropod (nuropod.com) | 195 | 2026-11-27 · 10 d · [ad](https://www.facebook.com/ads/library/?id=1095261856895823) | US; US-only 0 of 1 |
+| Dr. Ethan Collins, MD (drinkloadedrush.com) | 8 | 2026-11-26 · 6 d · [ad](https://www.facebook.com/ads/library/?id=2157748418214187) | US; US-only 2 of 2 |
+| My Derma Dream (mydermadream.com) | 151 | 2026-12-22 · 3 d · [ad](https://www.facebook.com/ads/library/?id=1766586781467797) | US; US-only 0 of 8 |
+| Well Rested Club (well-gummies.com) | 44 | 2026-11-26 · 3 d · [ad](https://www.facebook.com/ads/library/?id=1212708541421537) | US; US-only 0 of 3 |
+| Natural Wellness Review (zionsorganics.com) | 0 | 2026-11-28 · 3 d · [ad](https://www.facebook.com/ads/library/?id=2646018489200282) | US; US-only 1 of 1 |
+| KORI Jewels (korijewels.com) | 9 | 2026-12-13 · 2 d · [ad](https://www.facebook.com/ads/library/?id=1472077721134024) | US; US-only 1 of 1 |
+| METAbiotics (shopmetabiotics.com) | 101 | 2026-12-07 · 2 d · [ad](https://www.facebook.com/ads/library/?id=1199557902497078) | US; US-only 1 of 1 |
+| Cannanda (cannanda.com) | 93 | 2026-12-24 · 2 d · [ad](https://www.facebook.com/ads/library/?id=2592634894555290) | US; US-only 0 of 1 |
+| Eknest shop (eknest.com) | 48 | 2026-12-24 · 1 d · [ad](https://www.facebook.com/ads/library/?id=1834647491137221) | US; US-only 0 of 1 |
+| Ryleigh Brown (cinabella.com) | 4 | 2026-11-29 · 0 d · [ad](https://www.facebook.com/ads/library/?id=2586860625145842) | US; US-only 1 of 1 |
 
-### Is there money here? (market and money signals)
+**Group B — hormone clinics, test kits, coaching, apps, books (15 rows)**
 
-- **Market reports:** "USD 6.15 billion in 2025 to USD 6.41 billion in 2026 and reach USD 8.03 billion by 2031, growing at a CAGR of 4.61%"; "dietary supplements & OTC support products led with 84.87% share in 2025" [S67] VERBATIM. Spherical Insights: "USD 5545.6 Million in 2024" [S68] VERBATIM. Grand View Research: \$5.56B in 2024 [S69] SNIPPET. The Spherical Insights and Grand View figures were not re-opened at the fact-check. **No report found sizes perimenopause apart from menopause, and none sizes fatigue as a segment** (searched: the three report pages named here).
-- **Prescription side:** "Monthly dispensing of menopause hormone therapy (MHT) to female patients aged 40 to 74 years in the United States grew from 2.0 million to 4.9 million between July 2023 and June 2026, a 141% increase" [S34] VERBATIM (trade-press report of a JAMA research letter; the letter's body was not read). These are prescriptions dispensed, not women (28 → 67 per 1,000 women aged 40–74), for any menopause reason; a third of the rise (+33%) came after the November 2025 warning change. It is context. It is not proof of demand for a non-prescription fix for tiredness. The FDA announcement of 10 Nov 2025 is titled "HHS Advances Women's Health, Removes Misleading FDA Warnings on Hormone Replacement Therapy" [S70] VERBATIM.
-- **Venture:** Midi "raised \$100 million in a Series D financing round… The round values the company at over \$1 billion" (3 Feb 2026) [S71] VERBATIM.
-- **Retail:** Bonafide is "now available in more than 1,800 Target stores across the U.S." [S72] VERBATIM. "54% of women aged 35–49 are actively seeking supplements to ease symptoms associated with menopause" (sample and method not stated) [S73] VERBATIM. Neither retail line was re-opened at the fact-check.
-- **Community:** "the subreddit r/perimenopause nearly quadrupled from Jan. 1 to June 30, 2025, compared to the same period in 2024" [S74] VERBATIM (news article citing a report; not re-opened at the fact-check).
-
-### Verdict
-
-- **Growing, stable or declining?** Growing on the five-year view ("perimenopause fatigue" is about 7× 2022 and +28% in 2026, from a near-zero base: about 1% of searches for "perimenopause"). **Declining year-on-year since autumn 2026**, with supplement searches down since July. Do not plan on 2025's growth rate continuing [S54] DATA.
-- **Where the momentum is:** on the prescription and telehealth side. Supplement-seeking searches went flat, then fell [S54][S34].
-- **Peak months:** March to July (2026 peak in May; five-year index highest in July).
-- **Worst months:** November and December, for every term, growing or flat.
-- **Launch-timing call:** today, 27 Dec, is the seasonal floor. Prepare in January and February (the step up from December is reliable but modest). Be fully live for March to July. Do not judge a test on November–December numbers. Read the trend again in January before scaling.
-- **NOT PROVEN:** absolute US search volume; monthly sales by season; ad costs by month (searched: Google Trends, Exploding Topics, Amazon and Walmart page 1, TikTok Shop and Etsy title searches; none gives these).
-
-**So What → do this:** There is money around this buyer (a \$5.5–6.4B menopause category, 80 advertisers in our sample, 941 clinic ads), but the tiredness slice has no published size, its searches are a small and cooling share, and on TikTok Shop and Etsy nobody sells a fix for it by name. Write to the phrase "perimenopause fatigue" and its question forms, not "exhaustion". Aim the launch at March–July and re-check the January trend first.
-
----
+Not in the WinningHunter ad sample, or only partly. Clinic counts are Meta's own US active-ad counts.

@@ -5,7 +5,7 @@
  "pages": [
   {
    "n": 1,
-   "title": "1.1 · Conflicts with the spine · Corrections made during verification · Corrections on record · How to read…",
+   "title": "1.1 · How to read this doc · Pre-0 · Economics & KPIs · Audit first · §0 · Product & core problem · §0B · D…",
    "chunks": [
     "notion/pub/Doc1/page01-chunk01.md",
     "notion/pub/Doc1/page01-chunk02.md",
@@ -13,22 +13,27 @@
     "notion/pub/Doc1/page01-chunk04.md",
     "notion/pub/Doc1/page01-chunk05.md"
    ],
-   "bytes": 52738,
-   "max_chunk": 12860
+   "bytes": 56637,
+   "max_chunk": 12740
   },
   {
    "n": 2,
-   "title": "1.2 · §0B · Demand & Seasonality",
+   "title": "1.2 · §1 · Competitor scan (part 1)",
    "chunks": [
     "notion/pub/Doc1/page02-chunk01.md",
-    "notion/pub/Doc1/page02-chunk02.md"
+    "notion/pub/Doc1/page02-chunk02.md",
+    "notion/pub/Doc1/page02-chunk03.md",
+    "notion/pub/Doc1/page02-chunk04.md",
+    "notion/pub/Doc1/page02-chunk05.md",
+    "notion/pub/Doc1/page02-chunk06.md",
+    "notion/pub/Doc1/page02-chunk07.md"
    ],
-   "bytes": 17607,
-   "max_chunk": 12691
+   "bytes": 68651,
+   "max_chunk": 12902
   },
   {
    "n": 3,
-   "title": "1.3 · §1 · Competitor scan (part 1)",
+   "title": "1.3 · §1 · Competitor scan (part 2) · §2 · Your gap (Purple Ocean)",
    "chunks": [
     "notion/pub/Doc1/page03-chunk01.md",
     "notion/pub/Doc1/page03-chunk02.md",
@@ -38,35 +43,21 @@
     "notion/pub/Doc1/page03-chunk06.md",
     "notion/pub/Doc1/page03-chunk07.md"
    ],
-   "bytes": 68651,
-   "max_chunk": 12902
+   "bytes": 64310,
+   "max_chunk": 12505
   },
   {
    "n": 4,
-   "title": "1.4 · §1 · Competitor scan (part 2) · §2 · Your gap (Purple Ocean)",
+   "title": "1.4 · §5 · Awareness level · §7 · Funnel level · §8 · Sophistication stage · Reminder · Conflicts with the …",
    "chunks": [
     "notion/pub/Doc1/page04-chunk01.md",
     "notion/pub/Doc1/page04-chunk02.md",
     "notion/pub/Doc1/page04-chunk03.md",
     "notion/pub/Doc1/page04-chunk04.md",
     "notion/pub/Doc1/page04-chunk05.md",
-    "notion/pub/Doc1/page04-chunk06.md",
-    "notion/pub/Doc1/page04-chunk07.md"
+    "notion/pub/Doc1/page04-chunk06.md"
    ],
-   "bytes": 64310,
-   "max_chunk": 12505
-  },
-  {
-   "n": 5,
-   "title": "1.5 · §5 · Awareness level · §7 · Funnel level · §8 · Sophistication stage · Reminder · Sources",
-   "chunks": [
-    "notion/pub/Doc1/page05-chunk01.md",
-    "notion/pub/Doc1/page05-chunk02.md",
-    "notion/pub/Doc1/page05-chunk03.md",
-    "notion/pub/Doc1/page05-chunk04.md",
-    "notion/pub/Doc1/page05-chunk05.md"
-   ],
-   "bytes": 51792,
+   "bytes": 65502,
    "max_chunk": 12937
   }
  ]

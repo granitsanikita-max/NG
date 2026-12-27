@@ -1,73 +1,86 @@
-**Chain B · Broken nights (a named drain inside A; holds only for women with night sweats).**
-1. Trigger: hot flashes at night. In a sleep lab, 34 women who each had at least one recorded night-time hot flash averaged 3.5 a night. "Perimenopausal" in this study means the transition or early postmenopause; San Francisco Bay area.
-2. What happens: "A total of 69.4% of hot flashes were associated with an awakening. Hot flash-associated time awake per night was, on average, 16.6 minutes" and that was 27.2% of all time awake [S37] VERBATIM.
-3. It is not hidden. In the same study "self-reported wakefulness correlated with hot flash-associated waking" [S37] VERBATIM. The women noticed. The draft's "wakings she does not remember" is contradicted by this sentence and is removed.
-4. Visible: tired after a full night in bed. "Im sleeping 15+ hours and still cant keep my eyes open" (P2C-0093, Facebook group, VERBATIM) [S15]
-5. Why fixes missed (INFERENCE): sleep aids and earlier bedtimes add hours; they do not stop the night sweats.
-- **Against:** three lab studies point the other way and one small, selected study supports it. "physiologically measured VMS and VMS reported during the night were largely unrelated to sleep characteristics" (52 women) [S84] VERBATIM. "Menopause is not associated with diminished sleep quality measured by polysomnography" (589 women) [S85] VERBATIM. Minutes awake did not change across the transition (159 women) [S75] VERBATIM. The same sleep paper warns to rule out sleep disorders first [S85].
-- **Verdict:** a real drain for the woman who has night sweats, and one she already knows about. It is not a hidden process, so it cannot carry the "new" part of a mechanism.
+**L3 · Where tiredness sat on the old lists.** PARTLY DOCUMENTED. Weak as a hook.
+- The 1950s index has 11 items; "weakness" is one of them, and bleeding is not [S105] DATA https://pubmed.ncbi.nlm.nih.gov/25268407/. The index came from "clinical experience in New York in the 1950s" https://pubmed.ncbi.nlm.nih.gov/9643513/ [S104] VERBATIM. A third-party summary reads "weakness and fatigue" (SNIPPET, **unverified**; not for copy) https://www.medicalalgorithms.com/the-blatt-kupperman-menopausal-index. The page the draft cited for the list (NCBI Bookshelf) refused the fact-check's request [S121].
+- 2005: an independent panel convened by the NIH named hot flashes, night sweats and vaginal dryness as "clearly tied to the menopausal transition", with "some positive evidence of a menopausal link for sleep disturbance" https://pubmed.ncbi.nlm.nih.gov/17308548/ [S70] VERBATIM. It does not discuss fatigue. It is not a government list.
+- Removed: "Women rank it first". False. In the survey the draft cited, fatigue was fifth of the listed symptoms (more forgetful 63%, more irritable 56%, less interest in sex 56%, hard time concentrating 54%, fatigue 52% of 1,436 women analysed); it was first only "In the pain and fatigue category", and nobody ranked anything https://pmc.ncbi.nlm.nih.gov/articles/PMC8549458/ [S27] VERBATIM.
+- Limits: the original 1950s paper was not opened. "Forgotten" and "left off" are readings; the panel's silence on fatigue is an absence, not a finding. Never "the official list" or "a government panel".
 
-**Chain C · The slow leak (a named drain inside A; a minority).**
-1. Trigger: repeated heavy bleeding. About a third of women had repeated runs of it at some point in the transition [S71]; in any six months, 5.0% reported three or more heavy episodes [S51] VERBATIM (a doctor's write-up of the study; secondary).
-2. Hidden (INFERENCE for the iron step): heavy cycles take iron out; a routine blood count looks for anaemia, not for stores [S73] DATA. US women: ferritin under 15 in 17.3% (non-pregnant, ages 20–45) [S86] DATA; 27.4% iron deficient (non-pregnant, ages 18–49) [S87] DATA. Neither is a perimenopause figure and both skew younger. Unverified, not to be printed: "ferritin under 30 in 33.0% of women 35–49", our own calculation from public survey files (n = 976), not re-run [S88].
-3. Visible: bone-tired, told "your bloods are normal". "My last chk up my ferritin was ~20, so doc said all normal- despite me saying im so tired." (P2C-0563, Substack comment, post-menopause, VERBATIM) [S15]
-4. Why fixes missed (INFERENCE): nobody linked the periods to the tiredness.
-- **For:** three or more heavy episodes in six months was associated with feeling tired (OR 1.62 after adjustment) [S31] VERBATIM. After treatment for heavy bleeding in 236 Finnish women, "Serum ferritin took 5 years to reach normal levels" [S89] VERBATIM (not a perimenopause sample). Her words: "I got an iron infusion and slowly all the energy is coming back." (P2C-0035, Facebook group, perimenopause stated, VERBATIM) [S15]
-- **Against:** SWAN did not measure iron. For any heavy bleeding the link was not significant after adjustment (1.16, 0.94–1.42) [S26] DATA. The "worn out" result crossed 1 (OR 1.44, 0.98 to 2.13) [S31] VERBATIM. The doctor who wrote it up says "the cause of the fatigue can't be known for sure." [S51] VERBATIM. It does not fit women whose periods got lighter or stopped. "we do not know the prevalence of iron deficiency in perimenopausal women and if management has a positive impact on symptoms." [S42] VERBATIM. It sits close to disease claims. Bank: iron made no difference for 6 of 18 who tried it [S13] DATA.
+**L4 · "One blood test tells you little" has been in print since 2007.** FACT.
+- "single hormone measurements provide little useful information, with the clinical history being the most appropriate method of assessing menopausal status." https://pubmed.ncbi.nlm.nih.gov/18039067/ [S74] VERBATIM
+- Limit: this cuts against hormone-testing products too.
 
-### The other candidates (kept, not led with)
+**L5 · Ancient wisdom or a lost traditional remedy.** **None found.** NOT PROVEN.
+- A historian notes that "women often medicated themselves at menopause, turning perhaps to Lydia Pinkham's vegetable tonic or the more modern Change-O-Life elixir." https://pubmed.ncbi.nlm.nih.gov/12215307/ [S122] VERBATIM (read by our researcher; not re-opened in the fact-check). That is not evidence it worked.
+- Searched: PubMed, a title search for (menopause OR climacteric OR perimenopause) with (history OR historical) limited to history-of-medicine records (16 hits, titles screened); "Pinkham". No folk-remedy web search was run [S20].
 
-**D · The swing, not the drop.** Hormones jump up and down; the jumping wears her out.
-- For: estradiol swings went with low mood in 50 perimenopausal women [S90] VERBATIM (mood, not tiredness). Hormone therapy halved new depressive symptoms in one trial, in the early transition only (17.3% v 32.3%) [S91] DATA. And for tiredness itself, the 38-woman pilot found low-dose estradiol lowered a fatigue score [S23] VERBATIM. That is about giving estrogen, not about swings.
-- Against: no study of swings against tiredness was found (one search; **unverified** as a count). "Severity of sleep symptoms and depressed mood were not correlated with E(1)G, FSH, or T." (41 women) [S92] VERBATIM. Only prescription hormones are shown to act here, so a non-prescription product cannot claim it.
-- Taken: hormones are the most-used cause in ads. 115 ads / 45 advertisers in the 274-ad base [S1] DATA; 99 ads / 36 advertisers in the earlier 209-ad sample [S2] DATA. Two samples, two bases.
-- Verdict: fails as a lead claim for a non-prescription product. But her belief "it is my hormones" has some trial support for tiredness and must not be argued with (§9).
+Count for this type after the fact-check: **two usable candidates with URLs (L2 as analogy, L4)**, one weak (L3) and one failed (L1). The playbook asks for more; the honest count is two, because the searches above found no others.
 
-**E · The look-alike.** Some things look just like perimenopause tiredness and are not.
-- For: "Symptoms and signs of sleep abnormalities in midlife women should not be attributed primarily to menopause before ruling out underlying sleep disorders." [S85] VERBATIM. "Fatigue was much more common in women (75 %) than in men (46 %) with OSA" (a heart-health registry, mean age 55.9; sleep apnea judged by questionnaire) [S93] VERBATIM. Her words: "I attributed my being tired and sluggish all the time to perimenopause. Until I saw the Dr and learned I had type 2 diabetes" (P2C-0037, Facebook group, VERBATIM) [S15]. Misconception rows: in 11 of 43 the tiredness was first put down to perimenopause and turned out to be something else [S13] DATA.
-- Unverified, not to be printed: "depression in 13.8% of US women 40–59" [S94]. The CDC page was blocked and the search extract is ambiguous.
-- Against: moderate-to-severe sleep apnea is found in 3% of women 30–49 (a modelled estimate from one cohort) [S95] VERBATIM. What share of tired perimenopausal women have a look-alike: NOT PROVEN (searched: the cause studies cited in this section; none reports it). None of these can be fixed or claimed by a non-prescription product, and a self-check must not tell her she has one.
-- Taken: thyroid in 59 ads / 10 advertisers of the 274-ad base, 40 of them one seller listing tests [S1] DATA; sleep apnea 0 of 209 in the earlier sample [S12] DATA.
-- Verdict: trust content and "things to ask your doctor about", not a product mechanism.
+### Type 2 · Corruption, "Fall from Eden", common enemy
 
-**F · The brain fuel dip.**
-- For: brain scans show "substantial differences in brain structure, connectivity, and energy metabolism across MT stages" [S53] VERBATIM (scans and thinking tests; no tiredness measure). A 2025 study by the same group, of 156 women at risk of Alzheimer's, found "no overall differences" on most brain-energy measures between women with memory complaints and controls, but a difference on one, and concludes the complaints were "associated with altered brain mitochondria bioenergetics" [S96] VERBATIM. It is about memory complaints, not tiredness, so it counts neither for nor against.
-- Against: no study links the scans to felt tiredness; no product trial. The "30% drop" figure seen online is NOT VERIFIED and must not be printed (seen only in search snippets; the imaging papers' abstracts do not give it).
-- Taken: cellular energy in 15 ads / 10 advertisers of the 274-ad base [S1] DATA; one seller ran 20 of 28 such ads in the earlier sample [S12] DATA.
-- Verdict: weak. What would have to happen instead is unknown.
+**K1 · 2002: a study of women with a mean age of 63, and the collapse of hormone prescribing.** FACT. Background only.
+- The trial: "16608 postmenopausal women aged 50-79 years" https://pubmed.ncbi.nlm.nih.gov/12117397/ [S123] VERBATIM
+- After: "prescriptions from January-June 2003 declined by 66% for Prempro and 33% for Premarin." https://pubmed.ncbi.nlm.nih.gov/14709575/ [S124] VERBATIM
+- Long run, in postmenopausal women: use fell "from 26.9% (95% CI, 22.6%-31.7%) in 1999 to 4.7% (95% CI, 3.4%-6.5%) in 2020." https://pubmed.ncbi.nlm.nih.gov/39331372/ [S125] VERBATIM
+- The investigators, 2020: "(mean age, 63 y)" https://pubmed.ncbi.nlm.nih.gov/32345788/ [S111] VERBATIM
+- 10 Nov 2025: an FDA press release said the agency was "initiating removal" of the broad boxed warnings. It keeps the boxed warning about endometrial cancer for systemic estrogen-alone products https://www.fda.gov/news-events/press-announcements/hhs-advances-womens-health-removes-misleading-fda-warnings-hormone-replacement-therapy [S112] VERBATIM
+- **Limits, and they are large:** none of these figures is about perimenopausal women. The same trial found the hormone pill had "no significant effects on general health, vitality, mental health" in postmenopausal women averaging 63 https://pubmed.ncbi.nlm.nih.gov/12642637/ [S34] VERBATIM. The hero of this story is a prescription. The FDA release is a political document as well as a scientific one. Never use it as proof that hormones are safe.
 
-**G · Cortisol or "adrenal fatigue". REJECTED for tiredness.**
-- Against: "No scientific proof exists to support adrenal fatigue as a true medical condition." [S56] VERBATIM. "there is no substantiation that "adrenal fatigue" is an actual medical condition" (review of 58 studies) [S97] VERBATIM. "Cortisol and testosterone were unrelated to symptom severity class membership." [S98] VERBATIM (the classes were built on hot flashes, sleep, mood, thinking and pain; not a direct test against tiredness).
-- What is true about cortisol, so the doc does not overstate: in the Seattle study, overnight urinary cortisol rose in the late transition (91 women; 132 women). Women whose cortisol rose had worse hot flashes but did not differ in mood, sleep, thinking or stress [S99][S100] DATA. In 30 perimenopausal women, estradiol rises went with higher cortisol among those with past or current depression [S101] DATA. None of these is a tiredness result. Never write "cortisol does not change in perimenopause".
-- Taken: cortisol or stress in 63 ads / 15 advertisers of the 274-ad base [S1] DATA.
-- Verdict: fails the honesty check as a cause of her tiredness. Its only use is as a thing she was told that has nothing behind it.
+**K2 · "Tired blood" (Geritol), 1950s–1973.** FACT (court record).
+- The makers used "the advertising term "tired blood"". The order required ads to say that "in the great majority of persons who experience such symptoms, these symptoms are not caused by a deficiency". "Total penalties assessed against J. B. Williams equal \$456,000." United States v. J. B. Williams Co., 354 F. Supp. 521 (S.D.N.Y.), decided 22 Jan 1973. Read at https://static.case.law/f-supp/354/cases/0521-01.json [S102] VERBATIM (the Justia copy is bot-blocked).
+- Limit: this is a warning to the seller before it is a story for the buyer.
 
-### Step 3 — Map the solution
+**K3 · Pep pills in the morning, tranquillisers at night, 1940s–1971.** PARTLY DOCUMENTED.
+- "the first, mainly iatrogenic amphetamine epidemic in the United States from the 1940s through the 1960s" https://pmc.ncbi.nlm.nih.gov/articles/PMC2377281/ [S126] VERBATIM
+- British prescribing data (Newcastle, England, 1960): "The largest age group among the medical users were those aged 36 to 45 years, and 85% of all amphetamine patients were women." (same URL) [S126] VERBATIM. British, not US.
+- "sales of pharmaceutical sedatives reached a peak of nearly ten billion doses (over fifteen doses per person) in 1969" https://pmc.ncbi.nlm.nih.gov/articles/PMC5679069/ [S127] VERBATIM
+- LEGEND / NOT VERIFIED: "Mother's Little Helper" as the nickname for Valium. No adequate source was opened. Do not print.
+- Limit: an energy product invites "this decade's pep pill".
 
-**BLOCKED: product not chosen (owner's instruction).** Which link the product acts on, each spec, ingredient and dose with its proof, and what the product does not do cannot be written without a product.
+**K4 · 1966: "Feminine Forever" and the selling of a deficiency.** PARTLY DOCUMENTED.
+- "In 1966 Robert Wilson published a best-selling book, Feminine Forever, in which he maintained that menopause was an estrogen-deficiency disease" https://pubmed.ncbi.nlm.nih.gov/12649555/ [S128] VERBATIM
+- 1997, a founder of the field: "Once neglected, now recognized by multiple groups as the entry to a 'market'. The result is a new level of confusion and even exploitation" https://pubmed.ncbi.nlm.nih.gov/9089556/ [S129] VERBATIM
+- That the drug maker paid for the book: PARTLY DOCUMENTED (Wikipedia and a paywalled press snippet) https://en.wikipedia.org/wiki/Robert_A._Wilson_(gynecologist) [S130]. Not for ad copy.
 
-**What the evidence says a product must do, given A:**
-1. **Either act on more than one drain, or help her see which drain is hers.** One of the two. A single-drain product is honest only if it says which drain and who it is for.
-2. **Have human evidence for the drain it claims**, in women as close to her as possible, at the dose in the product. (Iron's fatigue evidence is at 80 mg a day, not at low doses [S3][S4] DATA.)
-3. **Not make her sleepy or foggy.** The top worry in the bank (37 rows) [S15] DATA.
-4. **Be one simple daily step.**
-5. **Say which drains it does not touch.** Hot flashes, heavy bleeding and low mood belong to a clinician. For hot flashes and for tiredness itself, a prescription treatment has trial evidence in perimenopause [S23]; a non-prescription product does not.
+**K5 · 1977: a recommendation to keep women who could become pregnant out of early drug trials.** FACT, narrower than the draft's header.
+- "In 1977, a Food and Drug Administration policy recommended excluding women of childbearing potential from Phase I and early Phase II drug trials." "In 1993, Congress wrote the NIH inclusion policy into Federal law" https://orwh.od.nih.gov/toolkit/recruitment/history [S107] VERBATIM
+- The limits of the fact: it was a recommendation; it covered early-phase drug trials; it covered women who could become pregnant (a woman of 45 with periods was inside it, a postmenopausal woman was not). The same page dates an NIH policy urging inclusion to 1986 [S107] DATA. So "women were left out from 1977 to 1993" is too broad.
+- LEGEND: "women were banned from all trials until 1993". Do not print.
+- Share of NIH money spent on menopause: NOT PROVEN. Searched: PubMed, `(menopause[ti] OR perimenopause[ti]) AND (funding[tiab] OR "National Institutes of Health"[tiab]) AND (research gap*[tiab] OR underfunded[tiab] OR "research priorities"[ti] OR portfolio[tiab])` (2 hits, neither with a figure) [S20]. The "8.8 percent" women's-health figure is search-result text from a page that refused the request: SNIPPET, **unverified**, not for copy [S131].
 
-**What it must not do or say:**
-- Never "one product closes every drain". The pile-up is honest only as "several things"; it must not be bent into "so one product fixes all of them".
-- Never cause words. Say "in a study of…", "went together with", "can", "may".
-- Never "a study found your tiredness isn't menopause" or "it isn't your hormones". The study found the link runs through hot flashes and poor sleep, which are part of menopause, and one trial found estrogen lowered fatigue [S22][S23].
-- No disease claims: anaemia, thyroid disease, sleep apnea, depression. FDA's rule accepts "occasional" tiredness as an ordinary-life claim and treats a disease symptom differently, so "persistent", "chronic" or "all-day" exhaustion must not be described as what a supplement fixes [S65][S66].
-- A claim about a nutrient has to be limited to people who are low in it. This is the rule the Geritol "tired blood" case set [S102][S67].
-- Never "adrenal fatigue", "magic bullet", or a hidden blend.
-- Never steer her away from a test, a doctor or a prescribed treatment. Heavy bleeding in particular needs a clinician. ACOG lists "bleeding that is heavier or lasts for more days than usual" as not normal and says "you should still talk with your obstetrician–gynecologist (ob-gyn) about bleeding changes." [S103] VERBATIM (read by our researcher; not re-opened in the fact-check).
-- A self-check must not tell her which condition she has. That is diagnosing. Its output is "things to ask your doctor about".
-- No timed promise and no "you" plus a health condition in ads. This is our reading of Meta's rules and is **unverified**: the policy pages were not re-opened [S17].
-- Lines that fail at source and must not be used (each is explained in §13B and §18B): "the symptom that fell off the list", "the official list", "a government panel", "women rank fatigue first", "proven in 11 trials", "wakings you don't remember". Also: no named doctor as support, no 2002 hormone story as proof that hormones are safe, no survey percentage without who ran it.
+**K6 · Doctors are not taught this.** FACT, with counter-evidence.
+- "only 12 of 177 (6.8%) reported feeling adequately prepared to manage women experiencing menopause." (183 US residents, 2017; 26.0% response) https://pubmed.ncbi.nlm.nih.gov/30711122/ [S108] VERBATIM
+- "Only 31.3% reported having a menopause curriculum in their residency program." (99 of 145 US OB-GYN programme directors) https://pubmed.ncbi.nlm.nih.gov/37738034/ [S109] VERBATIM
+- **Counter:** "The majority (94%) reported either a dedicated menopause curriculum or menopause education integrated within a broader women's health curriculum" (279 US family medicine directors; 44.7% response) https://pubmed.ncbi.nlm.nih.gov/42808766/ [S110] VERBATIM
+- The three surveys do not agree, and all had low or partial response. Say who was asked.
+- LEGEND / NOT VERIFIED: "doctors get one hour of menopause training". Do not print.
+- How used it is: the dismissed-patient scene is in 113 ads / 30 advertisers with Haima under a loose rule, 35 / 21 without Haima, and in 2 ads as an opening with tiredness [S1] DATA.
 
-### Step 4 — Three UMP → UMS pairs (all from this market's research)
+**K7 · The renaming pattern: nerves, hysteria, melancholia, "it's your age".** FACT (historians); the through-line is INFERENCE.
+- "nerves, as a female complaint, takes hold of the popular and medical imagination during periods of dramatic social change which threaten women's traditional family roles" https://pubmed.ncbi.nlm.nih.gov/2670866/ [S132] VERBATIM
+- Today's echo: "Given antidepressant even though I told them I wasn't anxious or depressed." (one woman's free-text answer in an online survey that was 85% White and 81% college-educated) https://pmc.ncbi.nlm.nih.gov/articles/PMC10079240/ [S77] VERBATIM
+- Limit: none of these historians writes about perimenopause tiredness. Mood is a real driver of tiredness (§13), so this must not become "it's never your mood".
 
-**Pair A (lead) · The pile-up**
-- UMP: Perimenopause tiredness is usually not one mystery cause. It comes through a few things that arrive in the same years: night sweats, broken sleep, low mood, stress and, for some women, repeated heavy periods. Each fix she tried dealt with one.
-- UMS type: see which of those are hers and deal with each for what it is. [Product role: BLOCKED]
-- Other ways to say the cause (our drafts, kept for testing): "You were handed one answer at a time for a problem with several parts." · "A few things, same few years." · "Your tests can be normal and you can still be drained, because no single test looks at all of it."
+**K8 · Today's version: the menopause "gold rush".** FACT.
+- Of 1,000 Instagram menopause posts: "661 (66.1%) promoted branded menopause supplements. Only 18.3% were authored by credentialed clinicians"; "average monthly cost was \$43.49" https://pubmed.ncbi.nlm.nih.gov/41967977/ [S40] VERBATIM
+- "Women workers spend over \$13 billion annually managing menopause symptoms. This includes over \$10 billion on nonmedical treatments" (AARP's own survey, Sept 2023) https://www.aarp.org/pri/topics/aging-experience/demographics/aarp-research-women-trends/ [S133] VERBATIM
+- "The Menopause Gold Rush Is Failing Women" (Bloomberg Businessweek headline; search-returned text, page not opened: SNIPPET, **unverified**, not for copy) https://www.bloomberg.com/news/features/2026-07-23/global-18-7-billion-market-fails-to-address-menopause-symptoms-treatment [S134]
+- Limit: any supplement seller is inside this enemy. Usable only by a brand that can show it is the exception.
+
+Count for this type: eight candidates with URLs (K1–K8).
+
+### Did this pain used to not exist? Is there a group or era without it?
+
+- **An era when perimenopausal women were not tired: none found.** NOT PROVEN. Searched: PubMed, `(perimenopause[ti]) AND (definition[ti] OR nomenclature[ti] OR terminology[ti] OR "staging"[ti] OR STRAW[ti])` (2 hits) and the history title search above (16 hits) [S20].
+- **Japan: FALSE for tiredness.** In postmenopausal women aged 40–65 who already had hot flashes, from paid consumer panels, in a paper with drug-company (Astellas) authors: "feeling tired or worn out (74% in Europe, 75% in both the US and Japan)" https://pmc.ncbi.nlm.nih.gov/articles/PMC8746897/ [S113] VERBATIM. It is not a perimenopause figure and not a population rate; it is used here only to kill the hook. Hot flashes are lower in Japan (22.1%) https://pubmed.ncbi.nlm.nih.gov/15879913/ [S135] DATA; tiredness is not. Do not use a "Japanese women" hook.
+- **Men the same age:** very tired or exhausted most days, men 18–44 11.0% vs women 20.3% (CDC, national survey, 2022) https://pmc.ncbi.nlm.nih.gov/articles/PMC10651319/ [S25] DATA. A contrast, not a group without the problem.
+- **Her own later life. The only sourced "it lifts" fact:** women 18–44 20.3% → 45–64 15.3% → 65+ 11.5% (same CDC table) [S25] DATA. Her question in the bank: "Does it end once I am fully in menopause?" (P2C-0419, DC Urban Moms, US, VERBATIM) [S15]. The CDC figures compare age groups at one time; they do not follow the same women. Not a promise that it ends.
+- **What outside force made it worse?** Documented forces: the 2002 scare (K1), the early-trial recommendation (K5), thin training (K6), one-cause selling (K8). None is shown to have caused the tiredness itself. They explain why she was left without answers (INFERENCE).
+
+### What not to use
+- Any LEGEND or FAILS AT SOURCE line above: "the symptom that fell off the list", "women rank fatigue first", "the official list", "a government panel".
+- Any line marked unverified or SNIPPET.
+- Any story whose hero is prescription hormone therapy, in front of a non-prescription product.
+- Chlorosis as if it were perimenopause history.
+- "Adrenal fatigue" as a rediscovered cause.
+- A survey percentage without who ran it and who was asked.
+
+### URL re-check of every line that could go into ad copy (27 Dec 2026)

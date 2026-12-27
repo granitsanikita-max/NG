@@ -1,68 +1,72 @@
-- **Pain** (40 tags): exhausted_all_day (609) · brain_fog (298) · night_sweats_hot_flashes (279) · rage_or_mood (227) · insomnia_or_3am_wake (148) · joint_or_muscle_aches (82) · heavy_or_irregular_periods (82) · weight_gain (75) · anxiety (75) · dismissed_by_doctor (55)
-- **Desire** (15 tags; review counts are reported outcomes, see §10): energy_back (605) · think_clearly (206) · sleep_through (181) · feel_like_myself (79) · natural_not_hormones (57) · one_simple_thing (17) · get_through_workday (15) · exercise_again (9) · stop_needing_caffeine (5) · know_it_ends (5)
-- **Need** (4 tags): non_hormonal_option (52) · time_to_judge (22) · energy_to_function (19) · protect_brain_heart_and_bones (1)
-- **Objection** (26 tags): side_effects (37) · no_effect (31) · price (19) · takes_too_long (8) · too_many_pills (6) · afraid_of_hormones (5) · taste_smell_texture (4) · hype_or_influencer_scam (4) · pill_size_or_hard_to_swallow (3) · refuses_hrt (3)
-- **Tried / failed solution** (72 tags; the column logs everything she says she tried, not only what failed): hrt (90) · menopause_blend (46) · exercise (27) · blood_tests (27) · diet_change (24) · progesterone (23) · iron (19) · birth_control (16) · estrogen (14) · more_sleep (12)
-- **Trigger, discussion** (108 rows, each a free-text moment; grouped by me, INFERENCE): sent away by a doctor, with nothing (36; "normal tests" specifically is about 10 of these) · her job (23) · a test finally finds something (9) · an ordinary task she can't do (9) · kids or husband see it (9) · a health scare (7) · she learns the word "perimenopause" (6) · a cycle or sleep marker (4) · mind goes blank mid-sentence (3) · other (2). Of the 108, 37 are stated-perimenopause rows.
-- **Trigger, reviews** (tagged): ran_out_and_noticed (19) · friend_recommended (17) · saw_ad (16) · after_hysterectomy (13) · turned_40_45_50 (9) · doctor_recommended (4) · cannot_take_hrt (2)
-- **Misconception** (43 discussion rows, 37 different tags, most used once): misattributed_to_peri (6) · thought_it_was_chronic_fatigue (2) · doctors_put_post_viral_fatigue_down_to_perimenopause (1) · thought_it_was_just_getting_older (1) — grouped in §10
-- **Belief about the cause** (26 tags): hormones_cause_it (38) · doctors_dont_get_it (28) · its_iron (18) · its_stress_or_burnout (10) · its_kids_work_life_load (10) · hrt_fixes_it (10) · its_vitamin_deficiency (9) · its_thyroid (8) · its_just_age (6) · perimenopause_is_the_cause (6)
-- **Outcome she reports** (same column): outcome_worked (830) · outcome_no_difference (99) · outcome_unsure (79) · outcome_partly_worked (42) · outcome_worse (25) · outcome_stopped (18)
-- **Emotional state**: delighted (309) · grateful (126) · hopeful (90) · relieved (75) · skeptical (58) · fear (31) · relief (28) · desperation (26) · frustration (24) · confusion (21)
-- **Awareness stage**, all 1,353 rows: product (696) · problem (290) · solution (253) · most (114). **Discussion rows only (567): problem 290 · solution 253 · product 24**, split about evenly between problem-aware and solution-aware. Review rows are buyers, so they are product-aware by design (672 of 786). No row can be "unaware": every row is a woman already posting about the problem.
-- **Burned / skeptical**: 42 rows. Discussion 17 of 567 (3.0%) · reviews 25 of 786 (3.2%).
-- **Authority she names**: distrusts_doctors (19) · social_media_ad (16) · friend (11) · elle_macpherson (11) · reviews (10) · her_doctor (8) · obgyn (6) · distrusts_gyno (4) · pharmacist_or_nurse (3) · doctor (3)
-- **Buyer group**: perimenopause_stated (763) · peri_meno_community_unstated (262) · peri_product_buyer (119) · suspects_peri (99) · works_kids_not_stated (59) · athlete_or_gym (40) · menopause_or_post (39) · peri_implied (37) · anemia_low_ferritin (36) · perimenopause_implied (30)
-- **Product type reviewed or named**: menopause_supplement (452) · organ_supplement (204) · greens_or_multi (119) · iron_b12 (17) · hrt (13) · sleep_aid (4) · adaptogen (4) · telehealth_hrt (4) · magnesium (3) · creatine (3)
+- **2–4am.** She is awake. “The lack of sleep is killing me. I’ve been up since 2....” (P2C-0360, forum, venue-only) [S16] VERBATIM
+- **7am.** She wakes up tired anyway. “...I woke at 7am to get the kids off to school and by 845am was ready to go back to bed and sleep....” (P2C-0120, Facebook group, venue-only) [S17] VERBATIM
+- **9am–noon.** She acts fine at work. “...having to pretend I’m fine all day at work...” (P2C-0014, Facebook group, stated) [S18] VERBATIM
+- **1–3pm.** The wall. “...Like I have to lay down in the middle of the day and take a nap or I won’t make it through the rest of the day....” (P2C-0070, Facebook group, venue-only) [S19] VERBATIM
+- **Dinner.** Her kids notice. “...Have a child in middle school who is wondering why I am so tired starting at around dinner time on and it's not ordinary tired but sheer exhaustion....” (P2C-0382, forum, venue-only) [S20] VERBATIM
+- **Weekend.** Nothing left. “Does anyone else feel like they barely make it through the work week, then do absolutely nothing on the weekends?...” (P2C-0096, Facebook group, venue-only) [S21] VERBATIM
 
-**Save it.** The full bank is the file DATABANK.csv (one row per snippet, one column per tag). Uploading it as the Google Sheet is the lead's delivery step after §20; it is not done in this doc.
+### Worldview (written as one of them)
 
-**So What → do this:** Decide what matters from her own discussion rows: the 105 (stated perimenopause + tiredness, discussion), widened to the 126 and the 196 when a count is thin. The 319 is mostly reviews (214, of which 186 are on the brand's own site), so use it for wording and for "what a happy buyer says", never for ranking. Any claim about how often something fails must come from discussion, never from brand-hosted reviews. Do not call the bank American: no discussion row says US in her own words.
+Each line is followed by the post it comes from, or is marked INFERENCE. Of the 11 posts quoted, 4 are from women who say they are in perimenopause; the others are venue-only, suspects, implied or post-menopause rows, as labelled on each. Apart from being brushed off by a doctor (21 stated rows), every line here is thin. Treat the worldview as a sketch to test, not a finding.
 
-## §3 · Ideal customer (ICP)
+- **Work.** "I don't get to stop. The job still has to get done." “...I'm forced to push through because I can't not work...” (P2C-0547, Reddit, search snippet, venue-only) [S22] SNIPPET
+- **Family.** "It all lands on me." “...It’s me me me constantly!!...” (P2C-0051, Facebook group, venue-only) [S23] VERBATIM
+- **Who I was.** "I used to be the one with energy. I did everything right." “I am 46 years old and used to have 150% energy. Now I’ll try and get through the day with 50 to 60% energy at the highest peak....” (P2C-0237, YouTube comment, suspects) [S24] VERBATIM
+- **Doctors.** "I roll my eyes at 'your labs are normal' and 'you're too young'. I pay, and I leave with nothing." “...expecting a co-pay for their lack of knowledge in the field of perimenopause...” (P2C-0176, YouTube comment, implied) [S25] VERBATIM `doctors_dont_get_it` is the top belief tag: 25 discussion rows, 10 of them stated (thin) [S2]. Outside check: in a US probability poll (3,845 women, 14–22 July 2026), 30% of women 35 and over had sought or received treatment for menopause symptoms. Of that 30%, 24% said they had to push to be taken seriously or to receive treatment, and 78% said their provider raised their symptoms without being asked [S26]. So "one in four" is one in four of those who sought care, not of all women.
+- **Who "gets it".** "Other women going through it. Not people who haven't." “...We need support groups ladies!” (P2C-0181, YouTube comment, stated) [S27] VERBATIM “...the only help I have found with all of this is on YouTube...” (P2C-0206, YouTube comment, stated) [S28] VERBATIM
+- **Hype.** "I'm tired of miracle cures and ads." “It's really insane the HRT miracle cure bandwagon. It's expensive, exhausting, experimental, and marketing is really deceptive....” (P2C-0551, substack comments: The Vajenda | post: Is it Perimenopause or Is It Aging?, post-meno) [S29] VERBATIM Outside check: in one online survey of 226 women aged 45–65 with menopause symptoms, 47.1% of the 206 who rated social media and influencers called them "extremely untrustworthy", and 75.3% of the 223 who rated healthcare providers called them trustworthy or extremely trustworthy [S30]. Limits: self-selected, recruited through forums, social media and support groups; perimenopausal and postmenopausal women were not separated; country not stated; the author says the figures should not be generalised. Both figures were confirmed in the paper's full text on 27 Dec 2026.
+- **Lazy.** "I am not lazy. Don't call me that." “...My husband says I’m lazy or he’ll say I’m wasting the day...” (P2C-0105, Facebook group, venue-only) [S31] VERBATIM
+- **Money (economic).** "Prices are up and I can't keep paying for things that don't work." “...I didnt have the money or time for my kids because I was utterly exhausted...” (P2C-0540, Reddit, search snippet, venue-only) [S32] SNIPPET Money words: 11 discussion rows, 4 stated (thin) [S2].
+- **Women's health (social / political).** "If men had this, it would be fixed by now." “...If this was a mans issue there would be much more attention and options...” (P2C-0203, YouTube comment, stated) [S33] VERBATIM This is 1 row. Party politics: NOT PROVEN (searched all 1,353 rows for party names, "liberal", "conservative", "politic", "vote", "election": 0 rows).
+- **Faith (religious).** Present but small: the words God, pray… or bless… are in 9 discussion rows (6 stated, thin) and 13 review rows [S2]. “God bless you for talking about this!!...” (P2C-0312, YouTube comment, stated) [S34] VERBATIM Do not assume she is religious; do not write as if she is not.
+- **"Natural".** Wanted more by buyers than by posters: the whole word "natural" or "naturally" is in 2 discussion rows (0 stated) and 38 review rows [S2]. It is a buyer preference seen on brand-hosted review pages, not a proven belief of the group.
 
-### One real person
+**Her view of life, love and family (INFERENCE from the lines above, which are thin):** She is the one everyone leans on, at work and at home, and she is proud of that. She is scared that the tiredness is turning her into someone who lets them down. She trusts women who have been through it more than anyone selling her something.
 
-**The rule for this portrait.** It claims only what at least 15 discussion rows support, counting only women who say in their own words that they are in perimenopause. There are 166 such discussion rows; 105 of them also describe tiredness. Reviews are not used. The number in brackets after each trait is that row count [S2] DATA.
+**So What → do this:** Write to a woman of about 47 who says she is in perimenopause, is tired all day, foggy and sleeping badly, has been brushed off by a doctor and has already tried something. Those are the traits with 15 or more of her own rows behind them. Treat "mother", "tests are normal", "can't do her job" and "tired no matter how she sleeps" as scenes to test in ads, not as facts about her: each is thin. Sound like a woman in the group, not a clinic and not an influencer. Do not state her income, job type, faith, race or politics in copy; the data does not support any of them.
 
-**Her.** She is a woman who says she is in perimenopause (166) and is tired all day, every day (101). Where she gives her age, the middle of the group is 47 (83 rows give an age; 45–49 is the biggest band with 33 rows, then 40–44 with 25). The tiredness does not come alone. She has brain fog (64). She can't sleep, or she is awake at 2–4am (50). She has night sweats or hot flashes (34), rage or mood swings (31), heavy or irregular periods (28), anxiety (26), aches (24), a low, flat mood (21) and weight gain (18). A doctor has brushed her off (21). She has already tried something (65; 37 of the 105 who describe tiredness), most often a hormone (38; hormone therapy itself 27). She says she has a job (18). When she posts she is still naming the problem (91) or already weighing fixes (71). Almost nobody has a product in mind (4).
+## §3A · Sub-avatars (the scale targets)
 
-**Seen, but thin.** Each of these is in real posts, and several make strong scenes (§18). None reaches 15 stated-perimenopause discussion rows, so none is a proven trait of this buyer. First number = stated-perimenopause discussion rows; second = all 567 discussion rows [S2] DATA.
+§3 is who to launch to. These are the OTHER real groups in the bank, ranked by discussion rows (review counts beside them). Groups overlap; one woman can sit in two. No personas were invented: each group is a buyer-group tag in the bank [S2]. Beside each group is how many of its discussion rows are from women who say they are in perimenopause; under 15 is marked thin.
 
-- Can't do her job the way she used to: 14 · 47
-- Believes doctors don't get it: 10 · 25
-- No motivation: 9 · 27
-- Told her tests are "normal": 8 · 47
-- Wakes up tired even after a full night ("no matter how she sleeps"): 7 · 41
-- "Not myself": 7 · 22
-- Says she is a mother: 6 · 28
-- Needs naps: 5 · 19
-- Nothing left for kids or partner: 3 · 14
-- Burned by a product that did not work: 3 · 17
-- Afternoon crash: 2 · 15
-- Tried more sleep and it made no difference: 1 · 11
-- Leaning on caffeine: 0 · 3
-- Says in her own words that she is in the US: 0 · 0 (the 65 US tags are all set by the site)
+### 1. She suspects perimenopause but nobody has confirmed it — 66 discussion · 33 reviews
 
-"Still has periods" is what the word perimenopause means; she names heavy or irregular periods in 28 stated rows. The spine's draft ICP ("tired all day no matter how she sleeps", "has already tried things", "tests normal", "usually a mother") is narrowed here: the first clause and the last two are thin, and "has tried things" holds for 37 of 105 (35%), not for all. What follows is field by field, with the count behind each.
+- **Who:** by definition none of the 66 says she is in perimenopause. Younger on average (ages given run 31–52, most 37–46). Often told "too young". 50 of the 66 carry a tiredness tag. Top pains: tired all day 44 · heavy or irregular periods 22 · brain fog 20 · night sweats 17.
+- **#1 pain in her words:** “...But the exhaustion I feel right now has made me lose almost everything.  I can’t get up for work each day anymore....” (P2C-0265, YouTube comment, suspects) [S35] VERBATIM
+- **Where she gathers:** YouTube comments under "signs of perimenopause" videos (47 of 66 rows), then Facebook groups (9). Outside check: 34% of 7,640 US women 35+ were unsure of their stage, 42% at ages 40–44 [S36]. Note: the authors work at Flo Health; this is the period-app company's own survey.
+- **Opening angle:** "Is it perimenopause, or is it just me?" A self-check, not a diagnosis. INFERENCE.
 
-### Required fields
+### 2. Low iron, low ferritin or anemia — 31 discussion · 6 reviews
 
-| Field | What the data shows | Behind it (discussion-row counts first) | Label |
-|---|---|---|---|
-| Age range | 40s core, median 47; ages given run 30–58 | Stated-perimenopause discussion rows that give an age: **83**, median 47 (under 38: 1 · 38–39: 2 · 40–44: 25 · 45–49: 33 · 50–54: 19 · 55+: 3). Stated-or-implied discussion rows: 90, median 47. All discussion rows with an age: 171, median 45. All 1,353 rows: 295 carry an age, median 45 (under 38: 17 · 38–39: 13 · 40–44: 109 · 45–49: 92 · 50–54: 51 · 55+: 11); the review rows pull it younger. Only 73 of the 295 are US-tagged [S2] | DATA |
-| Age, outside check | Sites she visits skew 35–54 | 0 bank rows (tool estimate). joinmidi.com largest band 45–54 (24.16%), then 35–44 (20.07%) [S8]; primalqueen.com largest band 35–44 (23.10%) [S9] | DATA, lower confidence (method) |
-| Gender | Woman | All 166 stated-perimenopause discussion rows carry a woman signal; 307 of 567 discussion rows do; 970 of 1,353 rows in all [S2]. 15 of 16 competitor sites are 68–83% female [S10] (lower confidence (method)) | DATA |
-| Life stage | Says she is in perimenopause; periods often changed; symptoms for years | Stated perimenopause: 166 discussion rows (763 with reviews). Heavy or irregular periods: 66 discussion rows, 28 of them stated (16 reviews). A "for N years" phrase: 35 discussion rows, 15 of them stated (31 reviews); pattern: "for", an optional "about / over / almost / roughly / nearly / at least / the last / the past", a number or number word, then "years" or "yrs" [S2] | DATA |
-| Household | Mother: **thin** in the bank; partner: **thin**; caring for a parent: 0 rows | Says she is a mother (buyer-group tag): 28 discussion rows, **6 of them stated (thin)**; reviews 22, of which 21 are on the brand's own site. Kid words (kid, child, son, daughter, teen, toddler): 25 discussion rows, 3 stated (thin); reviews 20. Husband or partner words: 11 discussion rows, 2 stated (thin); reviews 21. Single or divorced: 0 discussion · 2 reviews. Caring for a parent: 0 · 0 [S2]. Population: about 85% of US women 45–50 have had a child [S11]; 54% of adults in their 40s have a parent 65+ and a child they support [S12]. So "usually a mother" stands on Census, not on the bank | Population DATA; bank thin; her own household = INFERENCE |
-| Income band | NOT PROVEN from the bank. Population figure: middle income | No row states income (0 of 567 discussion; 0 of 1,353). Money words (\$ amount, expensive, afford, cost, money, price, insurance): 11 discussion rows, 4 stated (thin); reviews 32 [S2]. Median household income, householder 45–54: \$116,800 in 2024 [S13] (confirmed in the Census PDF, 27 Dec 2026). In a GoodRx survey (YouGov, 22–28 Feb 2025, 1,500 women who were in perimenopause or menopause, or aged 45–54; 196 had been told by a doctor they were in perimenopause), 23% of supplement users spend \$50–100 a month and 5% over \$100 (so about 72% under \$50, INFERENCE), and 42% found over-the-counter treatments and supplements at least somewhat hard to afford [S14] | INFERENCE |
-| Job type | Says she has a job: 70 discussion rows, 18 stated. Type NOT PROVEN | Job stated (buyer-group tag): 70 discussion rows, 18 of them stated, 23 stated or implied; reviews 8. A work word (work…, job, career, office, boss, colleague, coworker, employ…): 109 discussion rows, 31 stated; reviews 129. By text, discussion · reviews, all thin: nurse 3 · 4, office / desk / computer 7 · 1, shift 5 · 14, full time 4 · 4, works from home 1 · 3, homemaker 0 · 0, teacher 0 · 0 [S2]. 75.3% of US women 40–54 are employed [S1]: **unverified** (bls.gov returned HTTP 403 on re-check) | "Has a job" DATA; job type NOT PROVEN |
-| Country | US is the target. US share of the bank NOT PROVEN | Discussion rows: 65 tagged US (all one US forum, tagged by site; 9 of them stated perimenopause), **0 say US in her own words**, 11 tagged another country, 491 none. All rows: 348 US · 69 another country · 936 none [S2]. joinmidi.com visits 87.08% US [S8] (lower confidence (method)) | DATA + NOT PROVEN |
-| Urban / rural | NOT PROVEN | 0 discussion rows, 0 review rows. Searched the bank for rural, small town, city, suburb [S2]. Google Trends gives interest by state only [S15] | NOT PROVEN |
-| Education, race | NOT PROVEN | 0 discussion rows state either. One Facebook group for Black women supplies 1 row [S2] | NOT PROVEN |
+- **Who:** 13 of the 31 also state or imply perimenopause (9 stated: thin). Heavy or irregular periods in 14 of 31. Top pains: tired all day 25 · brain fog 9 · brushed off by a doctor 7.
+- **#1 pain in her words:** “...I have described it as sleep walking through my life...” (P2C-0554, substack comments: The Vajenda | post: Menopause, Iron, and Cognition, venue-only) [S37] VERBATIM
+- **Where she gathers:** comment threads on The Vajenda (Substack), 12 of 31 rows; then YouTube and Facebook groups.
+- **Opening angle:** "Heavier periods and wiped out? Ask what your ferritin number is." In SWAN, women with any heavy bleeding had higher odds of feeling tired before adjustment (unadjusted odds ratio 1.33). After adjustment that link was not significant (adjusted odds ratio 1.16). Only three or more heavy episodes stayed significant (adjusted odds ratio 1.62), and that is about 5% of women [S38]. That is a link found in a study, not proof of cause, and iron was not measured. INFERENCE for the angle.
 
-### A typical day when the problem hits
+### 3. Mothers with kids at home — 28 discussion · 22 reviews
 
-Times of day she names, discussion · reviews, with stated-perimenopause discussion rows in brackets [S2] DATA: morning, "wake up", "woke" 51 · 80 [16]; "by 2pm", "by 3pm", "by noon", midday, afternoon 10 · 25 [4, thin]; "after work", evening, dinner, couch 18 · 17 [8, thin]; 1am–4am 11 · 8 [5, thin]; weekend 6 · 4 [1, thin]. Only the morning has 15 stated rows behind it.
+- **Who:** only 6 of the 28 say they are in perimenopause (thin), and 21 of the 22 review rows are on the brand's own site. Ages given are mostly 39–49. 25 of 28 carry a tiredness tag. Top pains: tired all day 23 · nothing left for kids or partner 9 · brain fog 7 · afternoon crash 5.
+- **#1 pain in her words:** “...the same schedule is eating me alive now...” (P2C-0396, forum, venue-only) [S39] VERBATIM
+- **Where she gathers:** HerSpace Facebook group, DC Urban Moms forum, r/Perimenopause (snippets).
+- **Opening angle:** "Nothing left by dinner." INFERENCE.
 
-The order below is INFERENCE. Each step is one real post, not a count. Five of the six posts are venue-only rows (she posted in a perimenopause group or thread but did not state her stage); only the 9am post (P2C-0014) is from a woman who says she is in perimenopause. Read it as a sketch of the day, not as a proven routine.
+### 4. Past menopause and still tired — 24 discussion · 15 reviews
+
+- **Who:** none of the 24 is a perimenopause row, by definition. Ages given 54–66. 20 of 24 carry a tiredness tag. Top pains: tired all day 20 · brain fog 6.
+- **#1 pain in her words:** “...I feel like I got hit by a train...” (P2C-0201, YouTube comment, post-meno) [S40] VERBATIM
+- **Where she gathers:** r/Menopause (snippets), The Vajenda comments, DC Urban Moms, YouTube comments.
+- **Size outside the bank:** 21,303,968 US women are 55–64 [S41]; 55.1% of post-menopausal women 40–59 said they wake unrested 4+ days a week, against 47.0% of pre-menopausal women (2015 survey data) [S42] (lower confidence (method): cdc.gov refused the page on re-check; confirmed through the brief's PubMed abstract).
+- **Opening angle:** "It didn't stop when my periods did." INFERENCE. Note: this group is outside the spine's problem statement (still has periods).
+
+### 5. ADHD or AuDHD plus perimenopause — 20 discussion · 1 review
+
+- **Who:** 13 of 20 also state or imply perimenopause (11 stated: thin). Top pains: tired all day 14 · brain fog 13 · can't sleep 7 · rage or mood 6.
+- **#1 pain in her words:** “Im 45, almost 46 and the catastrophic brain fog of perimenopause and adhd has only just started.” (P2C-0480, Reddit, search snippet, stated) [S43] SNIPPET
+- **Where she gathers:** comments on the ADHD Love YouTube channel (8 of 20 rows; the bank does not record which country the channel or its commenters are in); "Unmasking AuDHD" Facebook group.
+- **Opening angle:** "My ADHD meds stopped working — then I learned about perimenopause." “...thinking about ADHD medication was suddenly not working...” (P2C-0283, YouTube comment, stated) [S44] VERBATIM INFERENCE for the angle.
+
+### Smaller groups seen (discussion · reviews)
+
+Has a job stated 70 · 8 (18 of the 70 are stated-perimenopause rows; treated as part of the main customer in §3. The spine treats "working woman" as an angle. It is not new to her feed: in a sample of 650 logged ads, out of roughly 19,000 matching ads, the work scene appears in 94 ads from 28 advertisers, or about 40 ads from 21 advertisers once one very heavy advertiser, Haima, is left out; 14 ads from 5 advertisers open on it [S370]) · athlete or gym-goer 19 · 21 (5 stated: thin) · under 38 or 38–40: 18 · 0 · thyroid condition 15 · 6 (5 stated: thin) · long COVID, chronic fatigue, fibromyalgia or MS 10 · 0 · surgical or medical menopause 8 · 0 · on a GLP-1 drug 4 · 2 · cannot take hormone therapy 3 · 0 · over 60: 3 · 0 [S2] DATA. **Gift-buyers, partners, daughters: NOT PROVEN** — 1 row from a man in 1,353; searched the gender and buyer-group columns.
+
+**So What → do this:** Launch to §3. First scale target is the woman who suspects perimenopause (largest, youngest, and the one a self-check speaks to). Second is heavy periods plus tiredness; in the one study cited, the link held only for repeated heavy bleeding, so do not promise that iron is her answer. Keep the post-menopause group for later; she is outside the problem as written. Every group here is thin among women who state perimenopause, so treat each as a test, not a known segment.

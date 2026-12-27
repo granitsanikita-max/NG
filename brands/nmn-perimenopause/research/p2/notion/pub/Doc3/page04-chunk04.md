@@ -1,16 +1,62 @@
-| Line | URL | Status |
-|---|---|---|
-| 2017 paper title, "It is not just menopause", with the plain reading beside it | https://pmc.ncbi.nlm.nih.gov/articles/PMC5760187/ | Opened by the fact-check; verbatim |
-| "single hormone measurements provide little useful information…" (L4) | https://pubmed.ncbi.nlm.nih.gov/18039067/ | Opened by the fact-check; verbatim |
-| Chlorosis quotes (L2, analogy) | https://pubmed.ncbi.nlm.nih.gov/7616296/ | Opened by the fact-check; verbatim |
-| Geritol "tired blood" (K2) | https://static.case.law/f-supp/354/cases/0521-01.json | Opened by the fact-check; verbatim |
-| Instagram posts 66.1% / 18.3% (K8) | https://pubmed.ncbi.nlm.nih.gov/41967977/ | Opened by the fact-check; verbatim. Say who counted (1,000 posts) |
-| AARP \$13 billion (K8) | https://www.aarp.org/pri/topics/aging-experience/demographics/aarp-research-women-trends/ | Confirmed by the fact-check (its row 100); AARP's own survey, Sept 2023 |
-| Doctor-training surveys (K6) | https://pubmed.ncbi.nlm.nih.gov/30711122/ · https://pubmed.ncbi.nlm.nih.gov/37738034/ · https://pubmed.ncbi.nlm.nih.gov/42808766/ | Opened by the fact-check; say who was asked |
-| CDC tired-most-days by age and sex | https://pmc.ncbi.nlm.nih.gov/articles/PMC10651319/ | Opened by the fact-check; lower confidence (method) |
-
-Lines with no usable URL, or whose page was not opened, are marked above and are not in this table.
-
-**So What → do this:** there is no strong "lost and found" hook left. The true hooks that remain are the 2017 paper title ("It is not just menopause"), used only with the after-adjustment reading beside it, and L4 ("one blood test tells you little"). K2 and K8 work as honesty: "you have been sold a bottle before; here is what is different, and here is what this does not do". Do not rebuild L1 or "women rank it first" in other words. Check every history line against its URL again before it goes into an ad.
-
----
+- B2-0012 · https://thisisneeded.com/products/perimenopause-multivitamin · thisisneeded.com (Okendo on-site reviews) · 2026-12-01 · VERBATIM
+- B2-0177 · https://www.welleco.com/products/the-goddess-elixir · welleco.com (Okendo on-site reviews) · 2025-05-15 · VERBATIM
+- B2-0231 · https://www.welleco.com/products/the-goddess-elixir · welleco.com (Okendo on-site reviews) · 2024-03-05 · VERBATIM
+- B2-0317 · https://perelelhealth.com/products/peri-support-pack · perelelhealth.com (Okendo on-site reviews) · 2025-11-04 · VERBATIM
+- B2-0351 · https://perelelhealth.com/products/peri-support-pack · perelelhealth.com (Okendo on-site reviews) · 2025-05-14 · VERBATIM
+- B2-0414 · https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE1MzE0Mjg3MA2 · primalqueen.com (Stamped on-site reviews) · 2025-09-30 · VERBATIM
+- B2-0506 · https://stamped.io/go/d3xOb25lfDMwNjM1NnxyfDE0NTE1MzQ5Mw2 · primalqueen.com (Stamped on-site reviews) · 2025-03-08 · VERBATIM
+- B2-0588 · https://estroven.com/products/pre-menopause-relief-body-cycle-changes · estroven.com (Bazaarvoice on-site reviews) · 2023-05-19 · VERBATIM
+- B2-0694 · https://www.trustpilot.com/reviews/65ac731fc8ec387c6cbb1514 · Trustpilot · 2024-01-21 · VERBATIM
+- B2-0719 · https://www.trustpilot.com/reviews/69679aecf65ef75b86e59123 · Trustpilot · 2026-01-14 · VERBATIM
+- B2-0765 · https://www.target.com/p/-/A-94919465 · Target.com · 2026-10-23 · VERBATIM
+- P2C-0012 · https://www.facebook.com/groups/2079000062644112/posts/2247681195775997/ · facebook group: Perimenopause & Menopause Support for Women 40+ · 2026-08-14 · VERBATIM
+- P2C-0017 · https://www.facebook.com/groups/2079000062644112/posts/2206540079890109/ · facebook group: Perimenopause & Menopause Support for Women 40+ · 2026-07-01 · VERBATIM
+- P2C-0020 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1385654423443107/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2026-06-26 · VERBATIM
+- P2C-0022 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1036990881642798/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2025-04-15 · VERBATIM
+- P2C-0025 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1519819073359974/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2026-11-20 · VERBATIM
+- P2C-0034 · https://www.facebook.com/groups/2079000062644112/posts/2384427852101330/ · facebook group: Perimenopause & Menopause Support for Women 40+ · 2026-12-24 · VERBATIM
+- P2C-0035 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1324144899594060/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2026-04-15 · VERBATIM
+- P2C-0037 · https://www.facebook.com/groups/2079000062644112/posts/2251554142055369/ · facebook group: Perimenopause & Menopause Support for Women 40+ · 2026-08-23 · VERBATIM
+- P2C-0039 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/997249168950303/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2025-02-18 · VERBATIM
+- P2C-0054 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1366354612039755/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2026-06-03 · VERBATIM
+- P2C-0059 · https://www.facebook.com/groups/2079000062644112/posts/2268535710357212/ · facebook group: Perimenopause & Menopause Support for Women 40+ · 2026-09-05 · VERBATIM
+- P2C-0062 · https://www.facebook.com/groups/2079000062644112/posts/2191901388020645/ · facebook group: Perimenopause & Menopause Support for Women 40+ · 2026-06-15 · VERBATIM
+- P2C-0064 · https://www.facebook.com/groups/2079000062644112/posts/2185189695358481/ · facebook group: Perimenopause & Menopause Support for Women 40+ · 2026-06-10 · VERBATIM
+- P2C-0072 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1474900254518523/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2026-10-06 · VERBATIM
+- P2C-0079 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1036990881642798/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2025-04-15 · VERBATIM
+- P2C-0083 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1390736372934912/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2026-07-02 · VERBATIM
+- P2C-0089 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/991290109546209/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2025-02-11 · VERBATIM
+- P2C-0093 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1194283385913546/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2025-11-04 · VERBATIM
+- P2C-0101 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1280738190601398/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2026-02-21 · VERBATIM
+- P2C-0103 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1317860260222524/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2026-04-07 · VERBATIM
+- P2C-0105 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1095195189155700/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2025-07-04 · VERBATIM
+- P2C-0117 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1100153231993229/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2025-07-10 · VERBATIM
+- P2C-0122 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1523954142946467/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2026-11-25 · VERBATIM
+- P2C-0127 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1144229484252270/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2025-09-07 · VERBATIM
+- P2C-0138 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1417911393550743/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2026-08-03 · VERBATIM
+- P2C-0139 · https://www.facebook.com/groups/2079000062644112/posts/2255183581692425/ · facebook group: Perimenopause & Menopause Support for Women 40+ · 2026-08-22 · VERBATIM
+- P2C-0147 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1106900867985132/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2025-07-20 · VERBATIM
+- P2C-0150 · https://www.facebook.com/groups/2079000062644112/posts/2385998621944253/ · facebook group: Perimenopause & Menopause Support for Women 40+ · 2026-12-24 · VERBATIM
+- P2C-0154 · https://www.facebook.com/groups/herspaceperimenopauseandmenopausesupport/posts/1368457201829496/ · facebook group: HerSpace Perimenopause & Menopause Support Group · 2026-06-06 · VERBATIM
+- P2C-0159 · https://www.facebook.com/groups/2079000062644112/posts/2184668365410614/ · facebook group: Perimenopause & Menopause Support for Women 40+ · 2026-06-08 · VERBATIM
+- P2C-0164 · https://www.facebook.com/groups/perimenopausesupportgroup/posts/27955754347390678/ · facebook group: Perimenopause support group · 2026-08-02 · VERBATIM
+- P2C-0173 · https://www.youtube.com/watch?v=Ifd6_BzLTh8&lc=UgyvWhSQhk9oADsOZH14AaABAg · youtube: Sister's Keeper | video: Nobody Warns Women About THIS. My Story: 45 Menopause Symptoms #mentalhealth #LifeAfter45 · ~2024 (page showed '2 years ago' on 2026-12-27) · VERBATIM
+- P2C-0176 · https://www.youtube.com/watch?v=Ifd6_BzLTh8&lc=UgxI7hLP2fhNNY2r7v14AaABAg · youtube: Sister's Keeper | video: Nobody Warns Women About THIS. My Story: 45 Menopause Symptoms #mentalhealth #LifeAfter45 · ~2024 (page showed '2 years ago' on 2026-12-27) · VERBATIM
+- P2C-0192 · https://www.youtube.com/watch?v=KQxiYU1y2AI&lc=UgxqW8Nn_mQS8p17aIJ4AaABAg · youtube: Kari Anne Wright | video: Perimenopausal and feel like you're dying? You're not alone! The true impact of menopause. · ~2024 (page showed '2 years ago' on 2026-12-27) · VERBATIM
+- P2C-0195 · https://www.youtube.com/watch?v=KQxiYU1y2AI&lc=Ugz2G1WW34G4qhPibIJ4AaABAg · youtube: Kari Anne Wright | video: Perimenopausal and feel like you're dying? You're not alone! The true impact of menopause. · ~2022 (page showed '4 years ago' on 2026-12-27) · VERBATIM
+- P2C-0196 · https://www.youtube.com/watch?v=KQxiYU1y2AI&lc=Ugwv1fPCVcXJzxFw89l4AaABAg · youtube: Kari Anne Wright | video: Perimenopausal and feel like you're dying? You're not alone! The true impact of menopause. · ~2024 (page showed '2 years ago (edited)' on 2026-12-27) · VERBATIM
+- P2C-0222 · https://www.youtube.com/watch?v=_GARgwujfUM&lc=UgwMFKwopCVbNaxn_Zt4AaABAg · youtube: Barron MD | video: 10 Signs of PERIMENOPAUSE In Women Over 40 – Doctor Explains · ~2026-07 (page showed '5 months ago' on 2026-12-27) · VERBATIM
+- P2C-0224 · https://www.youtube.com/watch?v=_GARgwujfUM&lc=UgxgO8P_BZ_gFPf7UrJ4AaABAg · youtube: Barron MD | video: 10 Signs of PERIMENOPAUSE In Women Over 40 – Doctor Explains · ~2026-07 (page showed '5 months ago' on 2026-12-27) · VERBATIM
+- P2C-0232 · https://www.youtube.com/watch?v=iuGCRxJ1jgc&lc=Ugx5lG-OLsNNkjhwuGR4AaABAg · youtube: Kari Anne Wright | video: Crashing fatigue in menopause. Perimenopause/menopause fatigue. · ~2023 (page showed '3 years ago' on 2026-12-27) · VERBATIM
+- P2C-0242 · https://www.youtube.com/watch?v=zefi3N2Wy6Y&lc=UgyAsFccGJs6Qug-n-J4AaABAg · youtube: Kari Anne Wright | video: Overwhelming fatigue in midlife. Perimenopause fatigue. Perimenopause symptoms. · ~2022 (page showed '4 years ago' on 2026-12-27) · VERBATIM
+- P2C-0244 · https://www.youtube.com/watch?v=zefi3N2Wy6Y&lc=UgyZw6B0IuvEoaR8jU94AaABAg · youtube: Kari Anne Wright | video: Overwhelming fatigue in midlife. Perimenopause fatigue. Perimenopause symptoms. · ~2024 (page showed '2 years ago' on 2026-12-27) · VERBATIM
+- P2C-0257 · https://www.youtube.com/watch?v=24V352fnFog&lc=UgxH4AK9gNdyqCGwG4J4AaABAg · youtube: Dr. Susan Hardwick-Smith | video: All About Perimenopause: Signs, Symptoms & Treatment | Empowering Midlife Wellness · ~2023 (page showed '3 years ago' on 2026-12-27) · VERBATIM
+- P2C-0275 · https://www.youtube.com/watch?v=5BtE73erUnk&lc=UgyO6IhTxvgjTFRxS914AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · ~2024 (page showed '2 years ago' on 2026-12-27) · VERBATIM
+- P2C-0280 · https://www.youtube.com/watch?v=5BtE73erUnk&lc=Ugwas9PND6yDQviZQyh4AaABAg · youtube: Jenn Pike, Functional Diagnostic Nutritionist  | video: 11 Signs of Perimenopause In Women Over 40 · ~2023 (page showed '3 years ago' on 2026-12-27) · VERBATIM
+- P2C-0301 · https://www.youtube.com/watch?v=REouxerpE2M&lc=UgzzkI0QQ1ikSIjallN4AaABAg · youtube: Rena Hedeman | video: 32 Perimenopause Symptoms (+ 5 Remedies) Women Over 40 Must Know! · ~2023 (page showed '3 years ago' on 2026-12-27) · VERBATIM
+- P2C-0305 · https://www.youtube.com/watch?v=ReH0Ep21HQU&lc=Ugz8NH1J46dQyluKSJ54AaABAg · youtube: Dr. Shereene Idriss | video: HRT & Perimenopause in Your 40s: When to Start, What to Take & What Matters | Dr. Idriss · ~2026-08 (page showed '4 months ago' on 2026-12-27) · VERBATIM
+- P2C-0343 · https://www.youtube.com/watch?v=9_YZhDSnK7I&lc=UgxtKyV97PGdWui621B4AaABAg · youtube: ADHD Love  | video: PERIMENOPAUSE DIARIES: My first symptoms, HRT journey, and what I wish I knew sooner · ~2026-05 (page showed '7 months ago' on 2026-12-27) · VERBATIM
+- P2C-0350 · https://www.youtube.com/watch?v=nC1CUs7Hc5A&lc=Ugz8gwKJZX2mssb8hwZ4AaABAg · youtube: Marlena Stell | video: I wasn't dying- It was perimenopause (WATCH THIS) · ~2026-06 (page showed '6 months ago' on 2026-12-27) · VERBATIM
+- P2C-0367 · https://www.dcurbanmom.com/jforum/posts/list/1224868.page#28443926 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: I feel tired all the time · 2024-09-29 · VERBATIM
+- P2C-0380 · https://www.dcurbanmom.com/jforum/posts/list/1310310.page#31499690 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: Tests are good, am I in perimenopause? · 2026-01-18 · VERBATIM
+- P2C-0384 · https://www.dcurbanmom.com/jforum/posts/list/1318657.page#31851300 · dcurbanmom.com | Perimenopause, Menopause, and Beyond | thread: What's your energy like? Is this normal? · 2026-03-19 · VERBATIM

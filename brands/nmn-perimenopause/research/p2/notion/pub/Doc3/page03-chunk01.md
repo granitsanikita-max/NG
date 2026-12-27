@@ -1,116 +1,92 @@
-## §13 · Unique mechanism (UMP → UMS)
+## §13B · Discovery Story
 
-**What this section is.** Research, not copy. It finds and documents the reason her tiredness exists and why what she tried fell short. The market is crowded: Level 3–4, most likely 4; not 5 [S2] INFERENCE on DATA. So this section matters more than most. It becomes the spine of the ad and the advertisorial later.
+**What can be written now.** The true history of the mechanism: who found what, when, and what happened to it. This is the spine of the advertorial. **The product half of the story (how the product came to be, what is in it) is BLOCKED: product not chosen (owner's instruction).**
 
-**Status.** The problem half (UMP) is researched below and was **rebuilt after the fact-check** (27 Dec 2026). The solution half (UMS) is **BLOCKED: product not chosen (owner's instruction)**; what a product must do is written out instead.
+**Built from (named, from §18B):** the **2017 SWAN paper "It is not just menopause"** and the 2009 and 2025 papers from the same study. SWAN is one US study paid for by the National Institutes of Health, and it can be named.
 
-**What the fact-check changed in this section (short form; the full list is at the top of the doc).**
-- The big US study does not say her tiredness is unrelated to perimenopause. It says the link runs through hot flashes, broken sleep, low mood and stress.
-- "Wakings she does not remember" is contradicted by its own source and is gone.
-- Hormone therapy has some evidence for tiredness in perimenopause (one small pilot trial).
-- Mind-body exercise lowering fatigue rests on 2 small trials, not 11.
-- A tiredness quiz already exists in ads, and so do ads that list several causes.
+**Changed after the fact-check.** The draft also built this story on hook L1, "heavy bleeding fell off the symptom list". That hook fails at source (the Menopause Society's perimenopause page lists abnormal bleeding today), so it is out of the story. The old sentences about bleeding stay only as history in §18B. No separate history search was run for this section; every fact below has its page URL.
 
-**Ad counts come from samples, never "the market".**
-- The newer log: 650 rows (616 different ad texts) out of about 19,000 active ads. In it, 274 ads / 80 advertisers pair tiredness with perimenopause, menopause or a midlife woman [S7][S1] DATA.
-- The earlier sample: 209 ads / 59 advertisers (62 names after re-tagging). The strict lead-type count that the Level rests on covers only these 209. 137 of the 209 came from searches worded around NAD/NMN, and Haima and SPNutrition are outside it [S2][S12] DATA.
-- Each number below says which sample. No video was watched; only ad text was read.
+**Rules kept:** no invented founder, no invented expert, no invented event. Nobody "discovered" the pile-up in one moment. The honest shape is "what a long US study found when it looked at everything at once".
 
-**Seven candidates were researched: A to G.** A leads. B and C sit inside A as named drains. D, E and F are documented as supporting or weak. G is rejected.
+### The story in beats (each fact sourced)
 
-### What a mechanism is: the four questions
+**Beat 1 · The struggle before. For a long time, tiredness had no clear place.**
+- FACT. The first scoring list for menopause came from "clinical experience in New York in the 1950s" [S104] VERBATIM. https://pubmed.ncbi.nlm.nih.gov/9643513/ It had 11 items: hot flashes, paraesthesia, insomnia, nervousness, melancholia, vertigo, weakness, joint and muscle pain, headache, palpitations, formication [S105] DATA. https://pubmed.ncbi.nlm.nih.gov/25268407/ "Weakness" was the nearest thing to tiredness. (The 1950s original was not opened.)
+- FACT. In 2005 an independent panel convened by the NIH said hot flashes, night sweats and vaginal dryness are "clearly tied to the menopausal transition", "and there is some positive evidence of a menopausal link for sleep disturbance" [S70] VERBATIM. https://pubmed.ncbi.nlm.nih.gov/17308548/ The statement does not discuss fatigue.
+- HONEST LIMIT. That is an absence, not a finding. The panel did not say tiredness is unrelated. It was not a government list either: the statement calls itself "an independent report of the panel and is not a policy statement of the NIH or the Federal Government" [S70] VERBATIM. "Forgotten" would be a reading (INFERENCE), and "left off the official list" is not usable.
 
-**1. Why does her problem exist (the hidden root cause)?**
-- In the largest US study that measured it (SWAN, 3,302 women), low vitality was more likely in early perimenopause (odds 1.31, 1.12–1.54) and late perimenopause (1.59, 1.24–2.05) than before it [S22] VERBATIM (full text).
-- When the researchers allowed for hot flashes, poor sleep and the other things they measured, the link to the stage itself faded: early perimenopause 1.10 (0.92–1.30), late perimenopause 1.18 (0.89–1.56) [S22] VERBATIM. The authors: "symptoms that often co-occur with menopause (VMS, vaginal dryness, urine leakage, and poor sleep) accounted for the effect of status (when excluding HT users) on role-emotional, bodily pain, and vitality." [S22] VERBATIM (VMS = hot flashes and night sweats; HT = hormone therapy)
-- The things vitality did go with: "vasomotor symptoms, urine leakage, poor sleep, arthritis, depressed mood, perceived stress, and stressful life events" [S22] VERBATIM.
-- In a minority there is one more: women who reported three or more heavy bleeding episodes in six months (about 5.0% of the women) were more likely to feel tired, OR 1.62 after allowing for sleep, mood and stress [S31] VERBATIM.
-- **Plain reading (INFERENCE):** her tiredness travels with perimenopause mostly through hot flashes, broken sleep, low mood and stress. For some women, repeated heavy bleeding is in the mix. Working name: **the pile-up**. It is a reading of cohort studies, not a proven chain of cause. It does **not** say "perimenopause does not cause tiredness" or "it isn't hormones".
+**Beat 2 · Her side of the same years.**
+- "2 years going back & forth to my doctor feeling like I was dying. Every test would come back normal" (P2C-0195, YouTube comment, perimenopause stated, VERBATIM) [S15]
+- "Each time I went to see a doctor, they found nothing wrong with me and I finally just decided to suffer in silence." (P2C-0196, YouTube comment, suspects perimenopause, VERBATIM) [S15]
+- Count behind the beat: 36 of 108 trigger moments in the discussion rows are being sent away by a doctor. "Normal tests" specifically is about 10 of the 108, and in 9 trigger rows a test did find something [S13] DATA.
 
-**2. Why did everything she tried fail?**
-Each thing she tried was aimed at one of these. If two or three are open, closing one may not feel like enough (INFERENCE). It is not "nothing works": some single fixes lowered fatigue in trials (Step 2, Link 4).
+**Beat 3 · The study. One group of American women, followed for years.**
+- FACT. "A total of 3302 women were enrolled in 1996/1997 and followed approximately annually thereafter" [S30] VERBATIM (full text). The study is called SWAN, the Study of Women's Health Across the Nation. https://pmc.ncbi.nlm.nih.gov/articles/PMC5760187/
+- FACT. The researchers did not ask about hot flashes alone. They asked about 58 symptoms, at the start and at 7 follow-up visits over 16 years, in 3,289 of those women [S30] DATA.
 
-**3. What needs to happen instead?**
-Find which of the named drains are hers, and deal with each for what it is. Some belong to a clinician (hot flashes, heavy bleeding, low mood). That doing several together beats doing one is NOT PROVEN: our evidence table of 42 tested single fixes holds no trial of a combined approach against a single one, and no search for such a trial was run.
+**Beat 4 · The turning point. Two papers, read together.**
+- FACT (2009). Low vitality was more likely in early and late perimenopause (odds 1.31 and 1.59). When hot flashes, poor sleep and the other measured things were allowed for, the link to the stage itself faded (1.10 and 1.18). The authors: "symptoms that often co-occur with menopause (VMS, vaginal dryness, urine leakage, and poor sleep) accounted for the effect of status (when excluding HT users) on role-emotional, bodily pain, and vitality." [S22] VERBATIM (full text) https://pmc.ncbi.nlm.nih.gov/articles/PMC2743857/
+- FACT (2017). The paper is titled "It is not just menopause: symptom clustering in the Study of Women's Health Across the Nation" [S30] VERBATIM.
+- FACT. Symptoms came in groups that "tended to be stable over time". "The probability of moving between classes did not differ substantially by menopausal stage." Hot flashes and night sweats "tended to cluster with sleep disturbances and fatigue" [S30] VERBATIM.
+- FACT. "one-quarter of midlife women were highly or moderately symptomatic across all domains in the pre-menopause" [S30] VERBATIM. Before the change had even started.
+- What it means in plain words (INFERENCE): her tiredness travels with perimenopause mostly through hot flashes, broken sleep, low mood and stress. It comes as part of a bundle.
+- HONEST LIMIT. The title is the paper's own. It does **not** mean "it isn't menopause". Use it only together with the reading above.
 
-**4. How does this product make that happen?**
-**BLOCKED: product not chosen (owner's instruction).** What a product must do is in Step 3.
+**Beat 5 · One more piece, for some women (2025).**
+- FACT. The same study looked at periods and tiredness together: "reporting three or more episodes of HMB in the prior 6 months was positively associated with feeling tired (odds ratio [OR] = 1.62, 95% CI = 1.11 to 2.38)" [S31] VERBATIM. https://pubmed.ncbi.nlm.nih.gov/40067756/ (HMB = heavy menstrual bleeding.)
+- FACT. That group was small: 5.0% of the women reported three or more heavy episodes in six months [S51] VERBATIM (a doctor's write-up of the study).
+- FACT. About a third of women had repeated runs of heavy bleeding at some point in the transition: 3+ days of heavy flow, at least three times, was recorded in diaries "by 34.5% (95% CI 30.2-39.2) of women" over up to ten years [S71] VERBATIM. https://pubmed.ncbi.nlm.nih.gov/24735184/
+- HONEST LIMIT. The study did not measure iron. For any heavy bleeding the link was not significant after adjustment (1.16, 0.94–1.42) [S26] DATA. The "worn out" result was not clear-cut. It shows two things going together, not one causing the other [S31].
 
-### What it is NOT
+**Beat 6 · Where it leaves her today.**
+- FACT. On the day it was read (27 Dec 2026), the Menopause Society's patient page on perimenopause had 0 uses of fatigue, tired, exhaust or energy [S106] DATA. https://menopause.org/patient-education/menopause-topics/perimenopause One page, one day, our fact-checker's count. The same page does have a section on abnormal uterine bleeding. Do not turn this into "the experts ignore tiredness".
+- FACT. Ads mostly hand her one cause at a time. In the 274-ad base: hormones in 115 ads / 45 advertisers, cortisol or stress in 63 / 15, thyroid in 59 / 10 [S1] DATA. Iron opens as the cause in 10 ads / 3 advertisers [S1] DATA. Ads that list several causes exist too (150 of 650 logged ads / 35 advertisers) [S7] DATA, and the biggest advertiser in the sample tells her "It was never five separate problems. It was one." [S11] VERBATIM
+- Her words when the pieces are finally put together: "I thought I just had perimenopause but it turned out my fatigue and brain fog were mostly low iron." (P2C-0557, Substack comment, suspects perimenopause, VERBATIM) [S15] · "I'm in peri, I have thyroid disease, as well as a few other diseases and I'm anemic and have low vitamin D" (P2C-0416, DC Urban Moms, US, perimenopause stated, VERBATIM) [S15]
+- And when they are not: "It's very lonely and scary to feel this exhausted all the time." (P2C-0244, YouTube comment, perimenopause stated, VERBATIM) [S15]
 
-A mechanism is not a feature, an ingredient list, a benefit, an outcome, a product name, a slogan, or science words on their own. In this market those look like:
-- Ingredient as mechanism: "Going through menopause? Support muscle strength, cellular energy, and healthier aging with Mitopure®." (Timeline, 177 days) https://www.facebook.com/ads/library/?id=27693446970266633 [S12] VERBATIM. An ingredient is evidence for a mechanism. It is not one.
-- Benefit as mechanism: "more energy", "feel like yourself again" (29 ads / 14 advertisers in the 274-ad base) [S1] DATA.
-- Slogan as mechanism: "hormone balance".
-- Science words alone: "adrenal fatigue", which the Endocrine Society says has "No scientific proof" behind it [S56] VERBATIM.
+**Beat 7 · The product.** **BLOCKED: product not chosen (owner's instruction).** The story must stop at "see which of these are yours" until there is a product. What the product part must do: connect to one named drain or to the finding-out step; never claim the study tested the product.
 
-**Ingredients are still researched, because they are the proof.** Six non-prescription ingredients, ranked on human evidence for felt tiredness. Each study is linked.
+### Legend versus fact (for anything near this story)
 
-| Ingredient | Best human evidence | What cuts against it |
+| Line that could slip into copy | Status | Source |
 |---|---|---|
-| Iron | Tired women who were not anaemic. Switzerland, 144 women aged 18–55, 80 mg a day, 4 weeks: fatigue −29% v −13% on placebo; only women with ferritin of 50 or under improved [S3] VERBATIM. France, 198 women aged 18–53 with ferritin under 50, 80 mg a day, 12 weeks: −47.7% v −28.8% [S4] DATA. Pooled: SMD −0.38 from 4 trials, 714 people [S57] VERBATIM | Proof is at 80 mg a day. The US upper limit is said to be 45 mg; that figure is **unverified** today (the NIH page refused the request) [S58]. Two placebo trials found nothing: 154 female blood donors (P = 0.697) [S5] VERBATIM and 405 donors (p = 0.819) [S6] VERBATIM. No trial in perimenopausal women [S42]. Only fits women still bleeding |
-| Vitamin D | 100 perimenopausal women in India with fatigue and low vitamin D: lower fatigue than placebo at 6 months [S44] DATA | The abstract gives no numbers; women with low levels only. A US trial in 34,157 postmenopausal women (mean age 64) found no difference in energy or fatigue [S45] VERBATIM |
-| Ashwagandha | 120 overweight adults aged 40–75, both sexes, Australia: fatigue scale −45.8% v −31.5% on placebo [S59] DATA | A secondary outcome; the main outcome (stress) failed (p = 0.867). Paid for by the extract's maker |
-| Creatine | 51 US perimenopausal women doing resistance training [S60] DATA | The abstract reports no fatigue benefit |
-| Magnesium | 155 poor sleepers aged 18–65, Germany: insomnia score slightly better [S61] DATA | Fatigue scale: no difference (p = 0.391). A review of 12 trials: "Current evidence does not support oral magnesium as a routine treatment for insomnia." [S62] VERBATIM |
-| Vitamin B12 | None for tiredness without a deficiency: a review of 16 trials found "only one study reported effects on idiopathic fatigue, and therefore, no analysis was possible" [S63] VERBATIM | "vitamin B12 supplementation appears to have no beneficial effect on performance in the absence of a nutritional deficit" (NIH fact sheet as recorded by our researcher; the page refused the fact-check's request: **unverified**) [S64] |
+| "A 16-year US study of 3,289 women found tiredness clusters with other symptoms" | FACT | [S30] https://pmc.ncbi.nlm.nih.gov/articles/PMC5760187/ |
+| "In a US study of 2,329 women, repeated heavy periods went together with feeling tired" | FACT, with the limits: about 5% of women; iron not measured | [S31] https://pubmed.ncbi.nlm.nih.gov/40067756/ |
+| "A study found your tiredness isn't menopause" / "it isn't your hormones" | MISLEADING. The link runs through hot flashes and poor sleep, which are part of menopause; one small trial found estrogen lowered fatigue | [S22][S23] |
+| "The symptom that fell off the list" / "doctors dropped heavy bleeding from the list" | FAILS AT SOURCE. Abnormal bleeding is on the Menopause Society's perimenopause page today | [S106] https://menopause.org/patient-education/menopause-topics/perimenopause |
+| "Tiredness was removed from the official list" / "a government panel left it off" | FAILS AT SOURCE. Not a government list; the statement does not discuss fatigue | [S70] https://pubmed.ncbi.nlm.nih.gov/17308548/ |
+| "Women rank fatigue first" | FALSE. Fifth of the listed symptoms in that survey; nobody ranked anything | [S27] https://pmc.ncbi.nlm.nih.gov/articles/PMC8549458/ |
+| "Hot flashes wake you with wakings you don't remember" | CONTRADICTED. The women's own reports matched the recorded wakings | [S37] https://pubmed.ncbi.nlm.nih.gov/25256933/ |
+| "Exercise is proven to cut fatigue in 11 trials" | OVERSTATED. 2 trials, 181 women, none in the US | [S83] https://pmc.ncbi.nlm.nih.gov/articles/PMC11465887/ |
+| "Women were banned from all medical trials until 1993" | LEGEND. The documented fact is narrower (§18B, K5) | [S107] https://orwh.od.nih.gov/toolkit/recruitment/history |
+| "Doctors get one hour of menopause training" | NOT VERIFIED. Seen only in search snippets; the surveys in §18B K6 do not say it | [S108][S109][S110] |
+| "The 2002 study was wrong and hormones are safe" | OVERSTATED. The trial's own authors say the findings were misapplied to younger women; the FDA keeps one boxed warning (§18B, K1) | [S111][S112] |
+| "Japanese women do not get this" | FALSE for tiredness (in postmenopausal women with hot flashes, a drug-company panel) | [S113] https://pmc.ncbi.nlm.nih.gov/articles/PMC8746897/ |
+| "Brain energy drops 30%" | NOT VERIFIED. Seen only in search snippets. Do not print | [S53] |
+| "Adrenal fatigue" | Not a recognised condition | [S56] https://www.endocrine.org/patient-engagement/endocrine-library/adrenal-fatigue |
 
-So What for this block: no non-prescription ingredient has a clean, repeated tiredness result in perimenopausal women. Whatever is chosen, the claim has to be narrow.
+### What cuts against this story
+- It is less dramatic than a scandal story, and after the fact-check it has lost its one "lost and found" beat (L1).
+- It leads to "look at more than one thing", not to a product.
+- SWAN is an observational study. A story that says "science proved" goes too far.
+- Read carelessly, the story says "it's not menopause". Read correctly, it says "it is perimenopause, through these named things". The copy has to hold the second reading.
 
-### UMP vs UMS
+**So What → do this:** tell it as "what a long American study found when it stopped looking at one symptom at a time". Name the study and the paper title, and always give the plain reading next to the title. Use the 2002 hormone scare only as background (§18B, K1). Add the product beat only after the product is chosen, and never say the study tested it.
 
-**UMP (mechanism of the problem) = the pile-up.** It takes the blame off her. She did not fail to try hard enough. She tried one thing at a time against a problem that, in the studies, runs through several things at once. Each thing she tried dealt with one of them or with a symptom.
+---
 
-**UMS (mechanism of the solution).** It has to feel like the only sensible next step after the UMP. If the UMP says "several named drains are open", the UMS acts on those drains.
-- **How this product does it** (the spec, ingredient, dose, process or design that lets us claim it, and what separates it from look-alikes and cheaper copies): **BLOCKED: product not chosen (owner's instruction).**
-- **What can be fixed now is the type of UMS**, one per pair (Step 4).
+## §16 · Psychological solution
 
-### Step 1 — Gather the raw material
+The logical fix is the product. Underneath it is an emotional fix: what she gets to feel. With no product, this section is the part that can be fully answered now.
 
-**Started with what was already here:** the bank's failed-solution, misconception and belief tags [S15], and the earlier competitor work [S12].
+Each line below is a reading (INFERENCE) tied to counts and quotes.
 
-**Then dedicated research was run for this step** (the playbook says the earlier material is almost never enough):
-- **Her side:** 567 discussion rows and 786 review rows, including the 1–3★ reviews [S15][S13][S16].
-- **Science side:** cohort studies, trials and official pages on causes and on what has been tested. Each one is cited where it is used below.
-- **Competitor side:** which causes ads already use [S2][S1].
-- **Product side:** ingredient trials (table above) and US claim rules [S65][S66][S67]. Spec data for our product: **BLOCKED: product not chosen (owner's instruction).**
-- All of it was then mapped into seven candidates. Gaps that could not be closed are logged at the end of this section.
+**1. To be believed.**
+- Bank: dismissed_by_doctor 55 (51 / 4); doctors_dont_get_it 28 (25 / 3); validation 8 (discussion) [S15] DATA.
+- "I appreciate the validation that this is real, that the exhaustion isn't all in my head." (P2C-0244, VERBATIM) [S15]
+- Published: in a US-led online survey, 1,024 women had seen a clinician about symptoms and 964 left a readable free-text answer. Of those 964, "49% shared that experiences were interpreted as negative or dissatisfying"; 18% were positive and 32% could not be coded. One answer: "I was brushed off, told that I am getting older." [S77] VERBATIM (85% White, 81% college-educated; self-selected). https://pmc.ncbi.nlm.nih.gov/articles/PMC10079240/
 
-**Captured, unfiltered:**
-
-**(a) Everything she tried that did not work, and her own reason why.** Things tried, from the bank's failed-solution tags, all (disc / rev) [S15] DATA; outcomes from a hand table of the discussion rows [S13] DATA.
-
-| Tried | Rows (disc / rev) | Outcome in discussion rows |
-|---|---|---|
-| Hormone therapy | 90 (89 / 1) | worked 20 · partly 19 · no difference 27 · worse 2 · stopped 6 · unsure 17 (89 rows) |
-| Menopause blend | 46 (1 / 45) | review rows; seller-filtered |
-| Exercise | 27 (27 / 0) | worked 3 · partly 4 · no difference 17 |
-| Blood tests | 27 (27 / 0) | found something 4 · found nothing 21 |
-| Diet change | 24 (24 / 0) | worked 3 · partly 3 · no difference 14 |
-| Progesterone | 23 (23 / 0) | worked 8 · no difference 2 · worse 10 |
-| Iron | 19 (18 / 1) | worked 6 · partly 3 · no difference 6 |
-| Birth control | 16 (16 / 0) | worked 2 · partly 3 · no difference 2 · worse 3 |
-| Estrogen | 14 (14 / 0) | worked 9 · partly 1 · no difference 2 |
-| More sleep | 12 (12 / 0) | no difference 11 |
-| Vitamin D | 12 (12 / 0) | worked 5 · no difference 5 |
-| Coffee, energy drinks | 11 (11 / 0) | worked 1 · partly 1 · no difference 6 · worse 1 |
-| Magnesium | 11 (11 / 0) | worked 5 · partly 2 · no difference 2 |
-| Antidepressant | 10 (9 / 1) | worked 0 · no difference 4 · unsure 4 (of 9) |
-| B vitamins 9 · thyroid medicine 9 · unnamed supplements 9 | all discussion | B vitamins: worked 3, no difference 3 · thyroid medicine: worked 2, partly 3 · unnamed supplements: no difference 8 |
-
-Her own reasons, where she gives one (all VERBATIM [S15]):
-- She mostly has none: "Not sure why I'm so tired." (P2C-0103) · "Maybe its just me... nothing ever works." (B2-0012)
-- The test was too thin: "Blood draws are only a one day snapshot in time" (P2C-0380, DC Urban Moms, US)
-- The fix made it worse: "The progesterone makes my brain fog horrible." (P2C-0257, YouTube comment, perimenopause stated)
-- Sleep hours were never the issue: "I sleep but my sleep quality is absolutely rubbish and I don't get enough deep sleep" (P2C-0039, Facebook group, perimenopause stated)
-- She cannot tell what is doing what: "So many pills you take and you have no clue if they are “working” or not" (B2-0317, Perelel on-site review, 5★)
-
-**(b) Everything that worked only for a while, and why it came back.** Thin. One discussion row: "that helped for years. I felt like it wasnt working anymore" (P2C-0147, Facebook group) [S15]. In review rows, 19 carry the trigger tag ran_out_and_noticed (0 / 19): she stopped and felt worse, e.g. "I do notice how much worse I am when I don’t take them." (B2-0231, WelleCo on-site review, 4★) [S15]; seller-filtered. Her reason why it came back: NOT PROVEN, she does not give one. Searched: wears_off tag, quote text for "stopped working", "wore off". Logged as a gap.
-
-**(c) Everything she blames herself for.** shame 9, guilt 7, self_doubt 3 (discussion rows); "lazy" in 3 quotes [S15][S13] DATA.
-- "I thought I had become super lazy." (P2C-0089)
-- "am I just lazy and blaming perimenopause?" (P2C-0461, Reddit, SNIPPET)
-- "I feel like I am the worst mum ever." (P2C-0127, Facebook group)
-- "I feel like I’m completely failing as a mom, Friend, and definitely failing at my job" (P2C-0122, Facebook group)
-
-**(d) What she believes causes it, right and wrong.** Full counts are in §9. Checked against the science:
+**2. To know she is not going mad, and not alone.**
+- Bank: fear 31; loneliness 5 (discussion); "dementia" in 9 quotes [S15][S13] DATA.
+- "Are we having some sort of group hallucination because most women I've spoken to going through perimenopause have mentioned extreme fatigue - its not in our heads!" (P2C-0022, Facebook group, VERBATIM) [S15]
+- Published: "the doctor said that I was fine. Yet I felt "crazy."" [S114] VERBATIM (one community session with nine women in Utah, six of whom came back for a second; the authors edited quotes for brevity).
