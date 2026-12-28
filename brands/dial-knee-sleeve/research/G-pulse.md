@@ -6,14 +6,13 @@ Read 28 Dec 2026. Rows are in G-pulse.csv (P-0001 to P-0101). Every quote is a s
 
 1. **Nobody on Reddit or X was found describing their own use of a dial knee sleeve.** NOT PROVEN. The Amazon reviews in the data bank remain the only user evidence for that product.
 2. **The nearest thing is Stoko: tights with cables that dials tighten around the knee.** Reddit has real users of these, mostly skiers, and they are split. This is new to the research set.
-3. **No hunter was found buying a knee sleeve or a dial support.** Hunters with bad knees are real; the purchase is still NOT PROVEN.
+3. **This sweep found no hunter buying a knee sleeve, and none asking for a dial.** Hunters who wear sleeves and braces are already in the data bank from hunting forums (for example C-0014, C-0440, C-0443). A hunter wanting a dial is still NOT PROVEN.
 
 ## Method and counts
 
-- 44 Firecrawl searches (43 different queries): 38 aimed at Reddit, 6 at X. 5 came back empty. 78 credits.
-- Searched: Tredvik, PeakFlex and Reecov by name; "dial knee sleeve", "BOA", "ratchet", "click and twist"; Stoko; KBrace; unloader braces; then hunting, elk, bowhunting, turkey and waterfowl.
-- **Vuoravo, Chipaki and "Dialed Knee" were not searched by name.** Only the general dial searches could have caught them.
-- 272 different snippets returned, 101 kept from 63 Reddit threads. X gave 0 usable customer posts, only brand pages, sports news and noise.
+- 48 Firecrawl searches (47 different queries): 38 aimed at Reddit, 6 at X, 4 at both. 6 came back empty. 84 credits.
+- Searched by name: Tredvik, PeakFlex, Reecov, Vuoravo, Chipaki and Dialed. None gave a user's account. Also searched: "dial knee sleeve", "BOA", "ratchet", "click and twist"; Stoko; KBrace; unloader braces; then hunting, elk, bowhunting, turkey and waterfowl.
+- The first 44 searches returned 272 different snippets; 101 were kept from 63 Reddit threads. The last 4, the brand-name checks, added no rows. X gave 0 usable customer posts, only brand pages, sports news and noise.
 - 10 of the 63 threads were already in DATABANK.csv, but with different wording. No kept row repeats a bank quote.
 - The skill's Notion publishing and product-research save steps were skipped because they were not in the task.
 
@@ -58,7 +57,7 @@ Read 28 Dec 2026. Rows are in G-pulse.csv (P-0001 to P-0101). Every quote is a s
 - **Objections by rows:** weak_support 9, uncomfortable 7, no_effect 6, slides_down 5, falls_apart 4, fit_pulls_down 4, bulky 3, weakens_muscle 3. The rest have 2 or fewer. These totals include the tights.
 - **Hikers often answer "poles", not "brace":** "Forget straps/braces/tape. Poles are what you need." (P-0072, https://www.reddit.com/r/hiking/comments/1bu7co5/knee_support_advice/)
 - **A soft sleeve still has a downhill job for some:** "its just enough to save my knee on the downhills." (P-0077, https://www.reddit.com/r/hiking/comments/y33htx/knee_brace_suggestions/)
-- **Slipping is the open question:** "Is there such a thing as a knee brace/sleeve that does not slip down?" (P-0080, https://www.reddit.com/r/Pickleball/comments/19cde2r/)
+- **Slipping is the open question:** "Is there such a thing as a knee brace/sleeve that does not slip down?" (P-0080, https://www.reddit.com/r/Pickleball/comments/19cde2r/is_there_such_a_thing_as_a_knee_bracesleeve_that/)
 - **Unloader braces** get strong praise for pain relief, with comfort, bulk and heat as the cost (P-0060 to P-0065).
 
 ## What changes, what is confirmed
@@ -66,9 +65,10 @@ Read 28 Dec 2026. Rows are in G-pulse.csv (P-0001 to P-0101). Every quote is a s
 | Point | Verdict |
 |---|---|
 | No Reddit or X account of a dial knee sleeve | Confirmed again |
-| "Nobody asks for or values adjusting on the move" | Weakened. A few tights users value it, one names it outright |
-| Hunters buying a sleeve or dial support | Still NOT PROVEN |
-| Hunters believe braces weaken the knee | Supported by one thread only. "Sleeve, not brace" is safer wording for them (INFERENCE) |
+| Whether anyone values a dial (C-notes.md: NOT PROVEN) | Partly answered. One user of dial-tightened tights praises adjusting through the day (P-0002). Others dislike the dials. Not shown for a sleeve |
+| Hunters using sleeves | Nothing new here; the forum evidence in the bank stands |
+| Hunters wanting a dial | Still NOT PROVEN |
+| Hunters believe braces weaken the knee | Two replies in one thread say so; one reply there disagrees. "Sleeve, not brace" is safer wording for them (INFERENCE) |
 | Skiers as a buyer group | New lead. They already discuss and buy dial-tightened knee support. Size and sleeve interest not tested |
 | Facebook ads can sell dial support to golfers | One case: "I saw these Stoko shorts advertised on Facebook and after himming and hawing a while I decided to pull the trigger" (P-0044, https://www.reddit.com/r/golf/comments/1s6xbb1/question/). Shorts, not a knee sleeve |
 
