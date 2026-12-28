@@ -184,6 +184,7 @@ Until 3 and 4 exist, **this is a good angle in a brand's jacket.** Say so.
 | Brand name | Owner | After a trademark and domain check |
 | Real hunter as face and tester | Owner | Before any "hunter" wording beyond "for hunters" |
 | Guarantee terms | Owner | After the real cost is known |
+| Our own film | Owner | Needs a sleeve in hand. The owner does not order samples, so either that changes or we use supplier video only |
 | "Not done yet" next to a knee product | Attorney | With the patent and FDA questions |
 
 **So What → do this:** go ahead with the hunter identity as a draft. Treat it as a test of a group, not a moat. If the test passes, spend the first profit on real hunters and real film, because that is the only part rivals cannot copy in a day.
@@ -307,7 +308,7 @@ Until 3 and 4 exist, **this is a good angle in a brand's jacket.** Say so.
 - Price: 1 for $59.99 (was $99.99) · 2 for $69.99 (was $199.98), $35.00 each · 4 for $89.99 (was $399.96), $22.50 each
 - Upsells: order bump $49.99 · free size exchange
 - Guarantee: 90 days, worn is fine, no packaging needed · buyer pays return
-- Delivery: 4–8 business days, the fastest range among the dial sellers
+- Delivery: 4–8 business days
 - Discount: crossed-out prices
 - Cart: walked, $69.99
 - **Gap:** buyer pays the return. [S26][S55]
@@ -371,10 +372,11 @@ Until 3 and 4 exist, **this is a good angle in a brand's jacket.** Say so.
 ### Part B · Other knee sellers (10)
 
 **20. OneCompress** (bamboo sleeve)
-- Price: 1 for $44 (was $80) · 2 for $69 (was $160), $34.50 each · 3 for $89 (was $240), $29.67 each
+- Price: 1 for $44 (was $80) · 2 for $69 (was $160), $34.50 each · $89 tier labelled "4 Pack" (was $320), $22.25 each. *The lane notes call this tier 3 for $89; the saved page says 4*
 - Gifts and upsells: mystery gift with the 2-pack and over $75 · HSA/FSA · AfterSell (INFERENCE: post-purchase offer)
 - Guarantee: 60 days, "Less knee pain in 4 weeks or it's free" · buyer pays return
 - Delivery: free over $95 · from Missouri, 2–5 business days
+- Cross-sell: bamboo foot sleeves $39 (was $75)
 - Discount: "Low stock" · pop-up app
 - Cart: walked
 - **Gap:** buyer pays return. **Its delivery speed beats every dial seller.** We cannot copy its pain promise. [S37][S38]
@@ -502,7 +504,7 @@ Until 3 and 4 exist, **this is a good angle in a brand's jacket.** Say so.
 
 EaseFinds and Anaconda pair prices are our arithmetic from the stated discount.
 
-- **Table stakes:** two sleeves for $69.99 or less (17 of 19 dial pages), a crossed-out price, and a money-back promise of 60 days or more (15 of 19). Free US shipping is common but was not counted.
+- **Table stakes:** two sleeves for $69.99 or less (17 of 19 dial pages), a crossed-out price, and a money-back promise of 60 days or more (14 of 19). Free US shipping is common but was not counted.
 - **Best-in-class:** Luvarelle's 90-day refund with nothing to send back. Next: Relevo's worn returns with a prepaid label, Dialed's 6-month dial warranty, OneCompress's 2–5 day delivery.
 - **Nobody offers (on the 19 dial pages read):** a dial warranty of a year or more, or anything built for hunting. This is not proof that nobody does it, or that buyers want it. *Correction to the lane notes: a left-plus-right default does exist, at Vuoravo.*
 
@@ -524,7 +526,7 @@ Sources: [S52][S56][S57][S58][S59][S63]
 
 - **Floor:** about $16 on TikTok Shop, $25 on Amazon. **Ceiling:** $59.99 for a dial, $99.95 for a hunter-facing support.
 - **The hard fact:** Amazon's main dial listing is about $36, 4.0 stars, 1,715 ratings. We ask $14 more for one, with no reviews. Brand and offer must earn that $14.
-- **Hunters push back on price too.** Many name $15–30 supports. One set the bar at "cheaper than CBD snake oil" (C-0011) VERBATIM.
+- **Hunters push back on price too.** Many name $15–30 supports. **Against that:** one hunter who bought the $60 Incrediwear sleeve joked it was "cheaper than CBD snake oil" (C-0011) VERBATIM. So some pay more.
 
 ### Our offer for the test (from the spine)
 - **1 sleeve: $49.99.**
@@ -821,5 +823,7 @@ All read 28 Dec 2026 unless noted. Labels: VERBATIM = read on the page · SNIPPE
 - **[S80]** Loose vs tight studies · PubMed · https://pubmed.ncbi.nlm.nih.gov/11779753/ · https://pubmed.ncbi.nlm.nih.gov/29191237/ · https://pubmed.ncbi.nlm.nih.gov/29931372/
 - **[S81]** HuntTalk threads · forum · https://www.hunttalk.com/threads/how-old-is-too-old-to-hunt.322448/ · https://www.hunttalk.com/threads/darn-knees.301039/ · https://www.hunttalk.com/threads/knee-braces-compression-sleeves-bands-anyone-using-one-or-a-pair-tell-me-about-them.297412/
 - **[S82]** Dialed Knee story page · store · https://www.dialedknee.com/pages/adv-2-5-reasons
+
+Numbers S67, S68 and S78 are not used.
 
 Quotes marked B- or C- are rows in the data bank; each row holds the exact link.
