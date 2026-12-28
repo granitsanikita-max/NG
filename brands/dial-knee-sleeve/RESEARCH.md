@@ -1,10 +1,3 @@
-# RESEARCH — <brand name>
-> Owned by: DEEP research & offer research. Reads: brain/, PRODUCT.md
-
-- **Market:** <size, maturity, seasonality>
-- **Target audience (deep):** <demographics, psychographics, where they hang out>
-- **Core pains / desires:** <ranked, in the customer's own words>
-- **Objections:** <why they wouldn't buy — and the counter>
-- **Competitor offers:** <what rivals sell, price, guarantee, bonuses, angles>
-- **Offer intelligence:** <what offer shapes work in this market — raw material for Offer Design>
-- **Proof / mechanisms:** <studies, ingredients, how/why it works>
+# RESEARCH — dial knee sleeve
+Full Step 1 set: research/docs/Doc1.md to Doc4.md. Corrected facts: research/CANON.md. Quotes: research/DATABANK.csv.
+Google Drive: https://drive.google.com/drive/folders/1DcetRSYnXGsgdxevmy0xVFZ9OhsTs3T9

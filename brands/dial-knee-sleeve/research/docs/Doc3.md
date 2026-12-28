@@ -3,8 +3,14 @@ Dial-tightened knee sleeve · launch buyer: US hunters 45+ with an already hurt 
 
 Sections: 6 · 9 · 9B · 11 · 12 · 13 · 13B · 16 · 17 · 18B
 
+Drive folder: {{FOLDER}}
+
 ## Top 5 takeaways
-(written by the lead after the fact-check)
+1. **There is no unowned mechanism.** Our first idea, the size-chart line, is used by at least five sellers, and a 44-person brace trial goes against it. → Open every ad on the hunter and use the dial as the demo.
+2. **Sell fit and comfort only.** We found no human study of any dial-tightened soft sleeve. → Never promise less pain, protection on the way down, or a sleeve that stays up.
+3. **Six worries have no answer yet:** releasing the dial, breaking, digging in, noise, reaching it under pants, and sliding down. → Do not write answers until the supplier's video and size chart arrive.
+4. **"Snug it for the pack-out" has some support. "Let it off in the stand" is a guess.** No hunter in the bank says a sleeve bothers them there. → Do not build an ad on the second half alone.
+5. **The true story is one sentence long.** A 1918 US patent (1,258,052) describes elastic knee caps "adjustably connected by a lacing". → Use it as a short curiosity. Do not stretch it into a discovery legend.
 
 ## Corrections made during verification
 The first draft got its lead idea wrong. It said nobody owned the line "your right squeeze isn't on the size chart", and that a study backed it. Rivals already run it, and the closest test on a real knee brace goes against it. Everything built on it was rewritten.
@@ -251,7 +257,7 @@ Counts: [S31] DATA
 - **§4 angle: replaced.** The size-chart line is dead: taken and not supported. "Change it as the day changes" is taken too. The angle is now who it is for: a knee sleeve only for hunters. The dial is the demo.
 - **§4 real gap: moved.** Not "a dial", and not "a dial that lets go", because Vuoravo already shows its release [S106] DATA. The gap is the hunter. Showing the release stays a must-have.
 - **§4B enemy: narrowed.** The one-squeeze sleeve and the words "just quit". Not the size chart, since we need a chart as well.
-- **§4B what we stand for:** "You decide when you're done. Not a chart, not a calendar."
+- **§4B what we stand for:** "You decide when you're done. Not the calendar, not anybody else."
 - **§4B promise: cut.** Remove any hint of staying up.
 
 **So What → do this:** get four uncut supplier clips before any ad: release, 1,000 turns or as many as they will do, walking noise, and the dial worked under pants. Each failed clip removes a line above.
@@ -546,7 +552,7 @@ These are real people talking about other products. Use them to shape the story.
 
 ## §16 · Psychological solution
 
-**The product changes the squeeze. What the buyer is really buying is this: "I'm still in it, on my own legs, and I decide."** In the brand's words: "You decide when you're done. Not a chart, not a calendar."
+**The product changes the squeeze. What the buyer is really buying is this: "I'm still in it, on my own legs, and I decide."** In the brand's words: "You decide when you're done. Not the calendar, not anybody else."
 
 | Underneath | Their words | The emotional fix |
 |---|---|---|

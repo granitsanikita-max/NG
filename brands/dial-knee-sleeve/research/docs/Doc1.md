@@ -1,12 +1,16 @@
 # Doc 1 · Market & Competition: dial-tightened knee sleeve, US hunters 45+
 
-Drive folder: (link added by the lead at delivery)
+Drive folder: {{FOLDER}}
 Written and fact-checked 28 Dec 2026. US market, English, Meta ads.
 How solid is it? VERBATIM = page opened. SNIPPET = search text only. DATA = a tool's estimate or our own count. INFERENCE = our reasoning. "Unverified" = we could not re-check it. Where a line has only a source number, the label and the read date sit in the Sources list. Counts from our bank describe the bank, not the public.
 Two ad counts appear: 1,347 ads were logged, and 1,201 of those sell something worn on the knee. This doc uses the 1,201 unless it says otherwise. The log keeps headlines and first lines only, so claims made lower down in an ad are undercounted.
 
 ## Top 5 takeaways
-(written by the lead after the fact-check)
+1. **Hunters are open, but not proven.** No knee sleeve or brace ad we found opens on hunters, but only 1 of 8,664 pooled knee-support reviews names hunting. → Run one US$300 test. Do not build a brand yet.
+2. **Every way of selling the dial is taken.** At least five dial sellers use the size-chart line, several use "tight to move, loose to sit", and Chipaki runs "Made for the way down". → The difference has to be who it is for. The dial is only the demo.
+3. **More ads does not mean more buyers.** 596 of the 634 dial ads we logged started since 1 October, yet PeakFlex's estimated sales fell from September to November, and the top TikTok Shop dial listing made about $49,400 in 90 days but only $8,460 in the last 30. → Move small and cap the spend.
+4. **We cannot win on price.** The most common price for two is $39.99, Reecov sells two for $49.99, and Relaxrich sells one for $29.99. → Test two for $69.99, and do not lock it until the supplier's real US cost is in.
+5. **Two other buyers are bigger than hunters.** Bigger bodies 45+ have better proof of buying, but OneCompress already sells to them. About 13.1M men 45+ fish and we saw no ad for them, but only 4 of 8,664 reviews mention fishing. → If hunters fail, one of these is next. Nikita decides which.
 
 ---
 
@@ -404,6 +408,11 @@ Tool estimates [S26] DATA, from search results only. The per-product history was
 
 ---
 
+**Late check, TikTok Shop history (WinningHunter estimates, read 28 Dec 2026, DATA).** Two top dial listings were opened.
+- "Dial-Adjust", $20.99, listing 1732422766461817423: 4,234 sold in its lifetime; about $49,368 in 90 days, $8,460 in 30 days, $168 in the last 7. It is fading. Rated 4.3 from 431 reviews.
+- Listing 1732821862017045377, $20.79: 311 sold by 15 December, 681 by 28 December, with gaps in the data. It is rising, at about $20.
+- **So what:** dial sleeves do sell on TikTok Shop at about $20. This does not show demand at $49.99.
+
 ## §1 · Competitor scan
 
 Real demand exists for ordinary knee supports. Big stores are spending on them right now. All 144 stores are listed in the Appendix. Figures below are tool estimates for November 2026 [S2] DATA. "n/e" means too small to estimate.
@@ -725,7 +734,7 @@ Review counts come from the full sets, where Incrediwear is 64% of the pool. For
 
 **Switch rule result: none of the 15 other groups we checked passes all three parts of the rule.** So we do not switch. This covers the groups we checked, not every group there is.
 
-**One group to know about: anglers.** We did not score them alone. There are about 13.1M men aged 45+ who fish, so about 3.4M with knee pain on the same borrowed rate [S48] INFERENCE. No knee sleeve ad aimed at them was found in about 80 rows [S1]. They are bigger than hunters on paper. But proof of buying is just as thin: 4 of 8,664 reviews. They fail on "more proven".
+**One group to know about: anglers.** We did not score them alone. There are about 13.1M men aged 45+ who fish, so about 3.4M with knee pain on the same borrowed rate [S48] INFERENCE. No knee sleeve ad aimed at them was found in about 80 rows [S1]. They are bigger than hunters on paper. Proof of buying is just as thin: 4 of 8,664 reviews. On the owner's wording ("either the TAM is bigger, or it is more proven", and no one targeting) they are **eligible**. We did not switch, because two fresh searches mostly returned kneeling pads for wading, and we found no store selling anglers a knee support the way Kenetrek does for hunters. **Owner's decision.**
 
 ### Backup buyer: bigger bodies 45+
 **Test second, and only if the supplier's sizes go big enough.**

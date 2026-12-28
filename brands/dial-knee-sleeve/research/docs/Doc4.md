@@ -2,11 +2,15 @@
 
 Dial-tightened knee sleeve · US hunters 45+ with a hurt or worn knee · written and corrected 28 Dec 2026
 
-Drive folder link: (added by the lead at upload)
+Drive folder link: {{FOLDER}}
 
 ## Top 5 takeaways
 
-(written by the lead after the fact-check)
+1. **The brand is a store only for hunters: "You decide when you're done."** It is easy to copy as an ad (Dialed could do it in days) and harder as a whole store. → Never run a golfer or grandparent ad under this name.
+2. **Three ads test three reasons:** keeping the season, the pack-out, and being told to quit. Support in the bank is close and small (15, 16 and 17 of 203 rows). → Change only the reason. Keep the page, price and format the same.
+3. **US$300 can judge the idea, not pick the best ad.** → 0–3 orders: stop. 4–11: fix one thing and retest once. 12 or more: test bigger before scaling.
+4. **Returns are a real opening.** 10 of the 13 extra sellers we checked refuse worn sleeves. Some dial sellers do accept them, so it is not unique. → Accept worn returns, if the real cost allows it.
+5. **Four answers come before any ad:** real US cost, the patent question, FDA registration, and an uncut dial video. At about US$18.20 landed per sleeve, do not run. → Message the supplier first.
 
 ## SAY / DON'T SAY
 
@@ -197,7 +201,7 @@ The voice that says take up golf, hunt from the truck, act your age.
 - Dial sleeves fail on them too: wrong size 14 of 176, slides or rolls 20 of 176, dial faults 36 of 176. [S6] We cannot say we beat them.
 
 ### What we stand FOR
-**You decide when you're done. Not a chart, not a calendar.**
+**You decide when you're done. Not the calendar, not anybody else.**
 
 It is about the hunt, not the knee. The rest of the category sells fear of getting old. This store says the last season is your call. A buyer who puts the sleeve on is saying "not this year".
 
@@ -1085,7 +1089,77 @@ INFERENCE: Poisson sums on the best-case margins.
 
 ## §20 · Verify report
 
-(written by the lead after the fact-check)
+**Result: checked, with gaps. 324 of 350 lines on the Step 1 page are fully done, 18 are partly done and 8 are blocked.** The gaps are listed below. The research supports one small test, not a brand build.
+
+### A · Every tool the page names
+
+✅ ran · 🔁 substitute · ➖ not needed · ❌ could not
+
+| Tool | Result | Note |
+|---|---|---|
+| research-doc | ✅ | Live page read at the start and again before delivery. No changes |
+| Audit first | ✅ | Tredvik and OneCompress |
+| product-pulse | ✅ | 48 searches, 101 Reddit lines, 0 usable X posts |
+| agent-reach | 🔁 | Its command line is not installed. Firecrawl, web search and direct page reads used |
+| Firecrawl search and scrape | ✅ | |
+| playwright-skill | 🔁 | We used our own Playwright scripts for the store walks and Ad Library. Not used for TikTok or YouTube comments |
+| browser-use | ✅ | Google Trends |
+| Amazon trick | ✅ | 50 listings, 433 rows. Many starred reviews are from amazon.ca |
+| Forum tactics | 🔁 | Busiest threads found by search and post counts, not by reply-sorted lists. Old Reddit not opened |
+| SimilarWeb | ❌ | Empty page, then refused. Traffic from Winning Hunter. No visitor age or sex data |
+| Winning Hunter: Facebook ads, shops, store details, top ads | ✅ | |
+| Winning Hunter: most-copied ads | ✅ partly | Tredvik and PeakFlex, not Reecov |
+| Winning Hunter: similar shops, competitor brief | ✅ | Mostly returned copycats |
+| Winning Hunter: TikTok ads, TikTok products, Google ads | ✅ | First TikTok ad search gave 0 rows, a later one gave 19 |
+| Winning Hunter: exploding topics | ✅ | Backup only, not split by country |
+| Facebook Ad Library | ✅ partly | Two US searches in a browser. No second region |
+| Facebook connector | ➖ | EU and UK only |
+| Google Trends | ✅ partly | Knee words loaded. Dial words had too little volume |
+| Amazon and Etsy pages | ✅ | Three Amazon searches hit a bot check and were left |
+| Store product feeds, jq | ✅ | |
+| Notion connector | ✅ | Funnel Selection Board and Offer Build, opened 27 Dec |
+| Google Drive and Sheets | ✅ | This folder |
+
+### B · Fact-check
+
+Three checkers were told to prove the drafts wrong. They tested **166 claims: 92 confirmed, 60 corrected, 14 could not be checked.**
+
+| Checker | Claims | Confirmed | Corrected | Could not check |
+|---|---|---|---|---|
+| Market and money | 48 | 26 | 14 | 8 |
+| Science, patents, rules | 58 | 37 | 19 | 2 |
+| Customer, offers, brand | 60 | 29 | 27 | 4 |
+
+**The corrections that changed a decision**
+1. The lead message ("Your right squeeze isn't on the size chart") was called open. At least five dial sellers use it, and the closest trial goes against it. Dropped.
+2. "Demand is growing" became "ads are growing, demand is not shown".
+3. Bigger bodies were undersold. They are now the backup buyer.
+4. Anglers had not been scored on their own. They are eligible under the owner's rule, so they are listed as the owner's decision.
+5. The US$300 test had five result bands. That is too fine for so few orders. It now has three.
+6. The Under Armour patent covers more than first written.
+
+Every correction is listed near the top of its own doc. The corrected docs were not sent through a second full fact-check.
+
+### C · Completeness
+
+An auditor checked all 350 lines against the drafts. The writers then fixed what could be fixed. **Not fully done:**
+- **Money:** no real landed cost, delivery time, cm size chart, material or dial maker. AliExpress and CJ blocked us. Every profit figure is a best case.
+- **SimilarWeb:** no visitor age, sex or range for any rival.
+- **Voices:** no TikTok or X comments, and only 24 YouTube comments.
+- **Forums:** no reply-sorted lists.
+- **Ad Library:** no second region.
+- **Rival details:** some small sellers have no traffic, return address, upsell app or US delivery time.
+- **Alternatives:** five fixes hunters use have no horror story in the bank.
+- **Raw review sets:** the 8,664 pooled reviews and 176 dial reviews were counted but not saved, so those counts cannot be re-run.
+- **Tags:** one checker found a tag error in about 27% of the review rows sampled. Treat close ranks as ties.
+
+**Sources mined:** store reviews, Amazon 1 to 5 star, forums, Reddit, Trustpilot, YouTube, Facebook, competitor pages, Meta, Google and TikTok ads, TikTok Shop.
+
+### D · Before anything goes live
+- Confirm every quote marked SNIPPET at its link before using it in an ad.
+- Names are not trademark-cleared. Patents need a US patent attorney before scaling. These docs are research, not legal advice.
+- Answer the four supplier gates first.
+
 
 ## Sources
 

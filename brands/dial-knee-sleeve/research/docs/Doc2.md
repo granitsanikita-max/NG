@@ -4,9 +4,15 @@
 
 Verdict on the whole idea: conditional. One capped US$300 test, only after the supplier checks pass. This doc says who the buyer is; it does not prove they want a dial.
 
+Drive folder: {{FOLDER}}
+
 ## Top 5 takeaways
 
-(written by the lead after the fact-check)
+1. **Hunters want to keep hunting.** Across the whole bank, comfort is named most. In hunter talk, wanting to keep doing it leads (15 of 203 rows). → Lead with staying in the game, not comfort.
+2. **Nobody asked for a dial.** 0 of 203 hunter rows ask for one, and 48 Reddit and X searches found no one describing a dial knee sleeve they had used. → The first ad has to show why a dial is worth having.
+3. **Downhill is the knee pain hunters name most (22 of 203 rows), then carrying weight (15).** → Use both as scenes. Do not make downhill the headline, because Chipaki already owns it.
+4. **The dial itself is the product risk.** 36 of 176 Amazon dial-sleeve reviews (20%) fault the dial, and 13 say it will not release. → Get an uncut release video from the supplier, and show the release in the ad, on the page and in the box.
+5. **We know the feeling better than the person.** 146 of the 203 hunter rows come from one forum. Sex, job, household and where they live are not proven. → Write to the hunt, not to an invented man.
 
 ## Corrections made during verification
 
