@@ -50,3 +50,9 @@ Out: pets, fashion. Revenue = tool estimates (USD). Store, advertorial, listicle
 
 ## Leads not verified
 LittleBear kids pillow, NuraCalm, Healora skin-fold rash, VertiClear, Brida.
+
+---
+## 28 Dec 2026: Nikita is returning to the dial knee sleeve
+- AU: TGA guidance says devices must be in the ARTG before import/supply, and only an Australian sponsor can apply. Knee orthoses are listed there. Whether this sleeve counts depends on claims; not confirmed.
+- US: an insurer policy page (healthybluenc) says knee braces are FDA Class 1, exempt from premarket notification. Registration/listing duties not checked.
+- Patent: lacing-reel patents exist (e.g. US11903451B2, US10772388B2). Not read against this product; NOT cleared.

@@ -27,6 +27,6 @@ ad-creation → live → scaling
 
 | electric-flosser | deep-research | PARKED | Step 1 done. Verdict: don't sell this CJ unit. Reopen only if Doc 1 section 2 conditions are met. | 2026-12-26 | deep-research |
 
-| nmn-perimenopause | deep-research → offer | DELIVERED (not self-approved) | Step 1 on the PROBLEM (US women in perimenopause who are exhausted) is in Notion: 4 docs + quote bank + verify report. 5 of 13 gate boxes open (4 need a product). Next: positioning session; confirm product (Nikita: magnesium glycinate, Supliful), COGS, price; re-run product-blocked lines. | 2026-12-27 | deep-research |
+| nmn-perimenopause | parked | PARKED | Rested Lioness (magnesium glycinate). Parked by Nikita 28 Dec: no supplements. Research, name, page plan and look options are saved. Nikita is going back to the dial knee sleeve (scratch/product-hunt-round7-2026-12-27). | 2026-12-28 | deep-research |
 
 <!-- Add new brands below. -->

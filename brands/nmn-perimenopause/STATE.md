@@ -54,3 +54,6 @@
 - Look PROPOSED, not locked: brand-assets/brand-board-v1.png. Night #231714, Lioness gold #C99A5B, Linen #F3E9D9, Ember #A8462A (buttons only). Fonts: Cormorant + DM Sans.
 - Waiting on: Supliful exact cost; Nikita's OK on the look.
 - 2026-12-28: Nikita asked for other looks. Four options in brand-assets/variants-v2.png: A espresso/gold sleeping lioness (recommended), B blush/oxblood face, C navy/moon, D amber poster stretch. Not locked; waiting on Nikita's pick.
+
+## PARKED 2026-12-28 (Nikita: coach says supplements are shiny object syndrome)
+- Research, name, page plan and four looks are saved. No look locked. Do not re-pitch.
