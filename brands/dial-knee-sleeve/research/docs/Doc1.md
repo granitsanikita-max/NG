@@ -1,54 +1,116 @@
 # Doc 1 · Market & Competition: dial-tightened knee sleeve, US hunters 45+
 
 Drive folder: (link added by the lead at delivery)
-Written 28 Dec 2026. US market, English, Meta ads. Tool numbers were read 28 Dec 2026 unless a line says otherwise.
-How solid is it? VERBATIM = page opened. SNIPPET = search text only. DATA = a tool's estimate or our own count. INFERENCE = our reasoning. Where a line has only a source number, the label sits in the Sources list. Counts from our bank describe the bank, not the public.
+Written and fact-checked 28 Dec 2026. US market, English, Meta ads.
+How solid is it? VERBATIM = page opened. SNIPPET = search text only. DATA = a tool's estimate or our own count. INFERENCE = our reasoning. "Unverified" = we could not re-check it. Where a line has only a source number, the label and the read date sit in the Sources list. Counts from our bank describe the bank, not the public.
+Two ad counts appear: 1,347 ads were logged, and 1,201 of those sell something worn on the knee. This doc uses the 1,201 unless it says otherwise. The log keeps headlines and first lines only, so claims made lower down in an ad are undercounted.
 
 ## Top 5 takeaways
 (written by the lead after the fact-check)
-
-## Conflicts with the spine
-1. **Downhill is a hunter pain too.** The spine gives hikers "pain going downhill" and hunters "the season, heavy pack-outs, uneven ground". In the bank, downhill is the most-named hunter pain: 22 of 203 discussion rows, ahead of carrying a load (15) [S20]. The split still helps for picking an angle, because downhill ads are taken. It is not true that hunters do not name it.
-2. **A dial sleeve HAS been sold to bigger bodies.** The spine says "no dial-sleeve ad seen". Our ad log holds 11 ads from affirma.shop, 8 to 10 Nov 2026, such as "Tried multiple knee braces, but none of them fit your bigger legs?" (ad 1122059300432996) [S1]. The store now sells something else. EaseFinds also matched the "bigger body" text rule once, but its ad does not clearly speak to that group.
-3. **Our "change it as the day changes" idea is already in ads.** Vuoravo: "Tight When You Move. Loose When You Sit." (ad 1051248637264573, 22 to 27 Dec). Reecov: "The sleeve that feels right at breakfast can feel completely wrong by dinner." (ad 1699276478350554, 2 to 26 Dec, 25 days) [S1]. The spine names Vuoravo only. The "size chart" wording itself was not found in any logged headline or first line.
-4. **The bank does not show a market at maximum distrust.** The ad rule puts 35% of all knee ads at level 5, but only 33 of 1,628 bank rows carry a "burned" tag. See §8.
 
 ---
 
 # VERDICT BOX
 
-> **CONDITIONAL. Worth one small capped test (US$300). Not a brand build yet.**
+> **CONDITIONAL. Run one small test, capped at US$300, and only after the supplier checks pass. This is not a brand build.**
 >
-> **Proven:** people buy knee supports, all year, in large numbers.
-> **NOT PROVEN:** that hunters buy a DIAL sleeve from an online store.
+> **Who we test:** US hunters, 45 and older, whose knee is already hurt or worn.
+>
+> **What we know:** people buy ordinary knee supports all year. Most cost under US$36.
+>
+> **What we do not know:** whether hunters will buy one with a dial, online, at US$49.99. More shops advertise dial sleeves, but we did not find proof that more people want them.
+>
+> **The one opening:** WHO it is for. We found no knee sleeve or brace ad that opens on hunters. Everything else is taken: the dial, the way down, "tight to move, loose to sit" and the size-chart line.
+>
+> **Backup buyer:** bigger bodies, 45 and older. A larger group with better proof of buying, but other shops already sell to them.
+>
+> **How to read the test:** 0 to 3 orders, stop. 4 to 11, unclear: fix it and test once more. 12 or more, promising: test bigger before scaling.
+>
+> **First job:** get the supplier's real cost, a size chart in cm, and uncut video of the dial letting go.
 
-### The buyer we test first
-**US hunters, 45+, whose knee is already hurt or worn, and who will not miss a season.**
+The proof is below, for and against.
 
-**Evidence for**
-- No knee sleeve or brace ad naming hunters was found in about 220 ad rows read with hunting words [S1] DATA.
-- There are 7,024,193 US hunters aged 45+, and 5.84M of them hunt big game [S14] VERBATIM.
-- They are the biggest forum group in our bank: 203 discussion rows [S20]. We searched for hunters on purpose, so this shows the talk exists, not how common it is.
-- HuntTalk has knee posts in all 12 months [S15].
-- A hunting boot store, Kenetrek, sells a knee support at US$99.95 [S13] VERBATIM. 10 of its 48 reviews name hunting, all 5 star. 6 of those 10 people got loyalty points for the review [S20].
+### Evidence for hunters
+- **No knee sleeve or brace ad found that opens on hunters.** About 16 fresh hunting-word searches and the ads in our log showed none [S1][S36] DATA. The near misses are named in §2.
+- **The group is real.** There are 7,024,193 US hunters aged 45+ [S14] VERBATIM. 5.84M people aged 45+ hunt big game [S37] VERBATIM.
+- **They talk about their knees.** They are the biggest forum group in our bank: 203 discussion rows [S20]. We searched for hunters on purpose, so this shows the talk exists, not how common it is. 146 of the 203 rows come from one forum, HuntTalk.
+- HuntTalk had knee posts in all 12 months. October, in season, was the lowest [S15]. Unverified: the raw posts were not saved.
+- **One hunting store sells them a support.** Kenetrek asks US$99.95 [S13] VERBATIM. 10 of its 48 reviews name hunting, all 5 star. 6 of those 10 people got loyalty points for the review [S20].
 - One real voice: "But today I have enough motion that I am postponing surgery until after hunting season." (C-0033) [S15] VERBATIM.
 
-**Evidence against (give it equal weight)**
-- Only **1 of 8,664** pooled knee-support reviews names hunting as something the reviewer does [S21] DATA.
-- Big-game hunters hunt about **12 days a year** [S14]. That is a weak reason to buy now for some.
-- **Nobody has measured knee pain in hunters.** Borrowing the rate for all men 45+ gives about 1.4M hunting men 45+ with knee pain [S14][S16] INFERENCE. That is far smaller than the arthritis or older-women pools.
-- Hunters talk about braces less than hikers do: 71 of 323 hunter knee posts mention a brace or sleeve (22%), against 83 of 195 for hikers (43%) [S20].
+### Evidence against hunters (give it equal weight)
+- Only **1 of 8,664** pooled knee-support reviews names hunting as something the reviewer does [S21] DATA. Unverified: the full set was not saved, so the total cannot be re-counted.
+- **None of the 203 hunter rows asks for a dial** [S20]. A later search of Reddit and X found no hunter buying a knee sleeve or a dial support [S53] SNIPPET.
+- Big-game hunters hunt about **12 days a year** on average [S14]. For those aged 45+ the middle hunter does **8 days**, and 39% do 5 or fewer [S38] (our calculation). That is a weak reason to buy for some.
+- **We found no study of knee pain in hunters.** Borrowing the rate for all men 45+ gives about 1.5M hunting men 45+ with knee pain. Adding women gives about 1.9M [S38][S16] INFERENCE. That counts any knee ache in the past 30 days, so it overstates "hurt or worn".
+- Hunters talk about braces less than hikers do: 71 of 323 hunter knee posts mention a brace or sleeve (22%), against 83 of 195 for hikers (43%) [S20]. Unverified: the raw posts were not saved.
 - Price talk is low. One hunter ordered "the Copper Fits, for 19.99 for 2" [S15]. Other posters across the bank name US$15, $24 and $30 supports [S20].
 - "Nobody targets them" may mean "it does not sell".
-- The buyer's sex is not proven from their own words. FWS says 77% of all US hunters are men [S14]; that is about hunters, not about our buyers.
+- The buyer's sex is not proven from their own words. FWS says 77% of all US hunters are men [S14]. That is about hunters, not about our buyers.
+
+### Evidence against the dial, at our price
+- **Almost nobody searches for it.** "Dial knee sleeve" had too little search volume to show in 45 of 53 weeks [S39] DATA.
+- **The longest-running dial seller shrank.** PeakFlex's estimated sales fell from $550K-950K in September to $320K-590K in November, even with Black Friday [S2] DATA.
+- On TikTok Shop, dial items at about $20 sold 354 to 411 a month. At $51.99 they sold 31 to 38 [S26] DATA, unverified.
+- A dial brace sells for $29.99 on a store [S45] and about $36 on Amazon [S9].
 
 ### Gates before any ad runs
 1. **Supplier.** Real cost for 1 and 2 sleeves to a US address, with duty, delivery days, a size chart in cm, and logo. Status: NOT PROVEN. AliExpress showed a captcha [S10].
-2. **Patent.** Is the strip under the lace stretch or non-stretch? This is the one part that decides whether two Under Armour patents may fit: US12778228B2 claim 8 (granted 3 Nov 2026) and US11388943B2 claim 9 [S17][S18]. Also: who makes the dial? BOA's US10772388B2 is a possible match that needs the dial opened [S19]. Ask a US patent attorney before scaling. This is a research note, not legal advice.
+2. **Patent.** Is the strip under the lace stretch or non-stretch? If it does not stretch, two Under Armour patents may fit. US12778228B2 claim 8 (granted 3 Nov 2026) needs only **one** elastic panel plus the non-elastic strip, a cord and an adjuster. We estimate it runs to June 2030 [S17]. US11388943B2 claim 9 needs two elastic panels. We estimate April 2031 [S18]. Also: who makes the dial? BOA's US10772388B2 cannot be checked without opening a dial [S19]. Ask a US patent attorney before scaling. This is a research note, not legal advice.
 3. **FDA.** If the sleeve is sold for medical purposes, the factory must be registered and the product listed or it cannot be imported [S22]. Status of our factory: NOT PROVEN.
-4. **The dial itself.** Uncut supplier videos of: how it releases, how loud it is, and whether a hand can reach it under pants. 36 of 176 Amazon dial reviews (20%) fault the dial, and 13 of those could not loosen it [S20].
+4. **The dial itself.** Uncut supplier videos of: how it releases, how loud it is, and whether a hand can reach it under pants. 36 of 176 Amazon dial reviews (20%) fault the dial, and 13 of those could not loosen it [S20]. This was a hand count and the full set was not saved, so it is unverified. The bank itself holds 17 "won't release" rows from all shops.
 
 **So What → do this:** pass the four gates, then run one US$300 test. Do not build a full brand on hunters until strangers have bought.
+
+---
+
+## Corrections made during verification
+
+Three separate checkers tried to break this doc. These lines in the draft were wrong, too strong or out of date. They are fixed everywhere below.
+
+**These change a decision**
+| # | The draft said | What is true | Source |
+|---|---|---|---|
+| 1 | "No logged ad line says the size chart picks the squeeze", so that line was open | **Taken.** Eloria, Reecov, Kelvoi and Vydrah run it in ads. Vuoravo runs "no size-chart guessing". Our log missed it because it keeps first lines only | [S40] |
+| 2 | The line "your right squeeze isn't on the size chart" could back up the pitch | **Not supported.** In the trial closest to our product, the size-chart size eased pain and one size up did no better | [S31] |
+| 3 | "Tight to move, loose to sit": Vuoravo, and close to it, Reecov | KneeVant and Dialed Knee use it too. Reecov, Chipaki and Vuoravo also tell people when to turn the dial | [S41][S42] |
+| 4 | The mechanism gap was "partly open" | **No open mechanism was found.** The only gap found is who it is for | [S40][S41] |
+| 5 | Dial demand was "growing fast in ads" | More ads, demand not shown. PeakFlex fell from September to November. Dial searches barely register | [S2][S39] |
+| 6 | "People buy knee supports", with no price limit | True for ordinary supports, mostly under $36. Not shown for a $49.99 dial sleeve | [S9] |
+| 7 | "No knee sleeve or brace ad **naming** hunters" | Too wide. Some thermal sleeves list hunting among their uses. True version: none found that **opens** on hunters | [S43] |
+| 8 | The nearest hunter ads were pads, a leg warmer and a pill | It missed the closest one: Nested's Kneequilizer tree pad ads | [S44] |
+| 9 | "No group is bigger, more proven AND untargeted" | Say "none of the 15 other groups we checked passes all three parts of the rule" | §2 |
+| 10 | Bigger bodies: longest ad 27 days, a one-line runner-up | Patella Plus ran up to 127 days in 2026 (now gone). OneCompress has size-16+ ads running 224 days. It is now the named backup buyer | [S46][S47] |
+| 11 | Lowest store price for one dial support: $39 | **$29.99**, a dial brace at Relaxrich | [S45] |
+| 12 | Scale at $26.11, kill at $33.11, as working rules | Best cases only. Shipping and handling are $0 in that math | §Pre-0 |
+| 13 | Three rivals accept or let you keep a worn sleeve: SnuglyFlex, Relevo, Chipaki | Also Luvarelle (90 days, keep it), Holdwell and Reecov | [S49] |
+
+**Numbers and facts**
+| # | The draft said | What is true | Source |
+|---|---|---|---|
+| 14 | Hunters 45+: about 5.4M men | About 5.9M men | [S38] |
+| 15 | About 1.4M hunting men 45+ with knee pain | About 1.5M men, or 1.9M of both sexes. Still a borrowed rate | [S38][S16] |
+| 16 | 5.84M big-game hunters, cited to the 2022 survey | Right number, wrong source. It is in the separate big-game report | [S37] |
+| 17 | "About 12 days a year", alone | That is the average. The middle hunter aged 45+ does 8 | [S38] |
+| 18 | About 18M US men 45+ with knee pain | The survey files give 16.5M | [S16] |
+| 19 | "Nobody has measured knee pain in hunters" | "We found no study" | [S36] |
+| 20 | Tredvik Trustpilot: 3.5 from 61 | 3.5 from 106 | [S6] |
+| 21 | Tredvik's longest ad: 73 days | Longest knee ad: 94 days | [S50] |
+| 22 | Reecov store "opened Dec 2024"; 154 visits | The shop was made then under another name. Its dial sleeve dates from 26 Oct 2026. Visits: the tool now shows 0, so treat as unknown | [S59] |
+| 23 | The Amazon knee sleeve page adds up to 145,400 | It adds to 146,400 and is not a market size. Sizes and colors are counted separately | [S9] |
+| 24 | Dial search volume: "that page never loaded" | It loads now. Almost no volume | [S39] |
+| 25 | Under Armour: "two patents may fit" with no detail | Claim 8 needs only one elastic panel, so it is wider. The second patent runs to about April 2031 | [S17][S18] |
+| 26 | Two papers against the loose-bandage study | They are one trial | [S31][S32] |
+| 27 | Amazon single $24.59-$37.99 | $24.59-$39.99 typical, one at $72.19 | [S9] |
+| 28 | Affirma: 11 ads | 12 in the log. 11 name bigger legs in the opening | [S1] |
+| 29 | TikTok ads: 0 rows | 19 rows for "knee sleeve". No dial sleeve in the 10 read | [S51] |
+| 30 | Outdoor men 45+: 13.1M-20.2M | 13.1M-20.7M once the hunter count is fixed | [S38][S48] |
+| 31 | Gardeners were not scored | Already taken by Vence, Olanera and Vayrin (a dial sleeve) | [S52] |
+| 32 | OneCompress page "not audited" | Audited. See "Second page audited" | [S54] |
+| 33 | Pickleball: Tenvic, Tighties, CTi | Add Simpliq, a brace built for that sport | [S55] |
+| 34 | Food service failed because it was "smaller" | It is about hunter-sized. The sound reason is that buying is not proven | §2 |
+
+**Kept from the draft's list of conflicts with the brief:** downhill is the most-named hunter pain, 22 of 203 discussion rows, ahead of carrying a load, 15 [S20]. Read by hand, about 18 and 10 to 11 of those rows describe pain; the order holds. And the bank does not show buyers at maximum distrust (§8).
 
 ---
 
@@ -64,14 +126,16 @@ How solid is it? VERBATIM = page opened. SNIPPET = search text only. DATA = a to
 | Full spec list | Pull-on knit tube, one dial, one cord, fabric loops (from photos) | Sizes in cm, material, dial maker: NOT PROVEN |
 | Similar dial listings | US$12.27 to $14.33 | SNIPPET [S11] |
 | Exchange rate | 1 AUD = 0.65 USD (15 Dec 2026) | SNIPPET [S12] |
-| US duty | 12.5% best case, 27% likely | INFERENCE from official rates [S23][S24][S25] |
+| US duty | 12.5% best case, 27% likely | INFERENCE from official rates [S23][S24][S25]. Every rate was re-checked. Which customs code fits a sleeve with a dial is still open. Broker or postal fees are extra |
 | Shipping, handling fee, packaging | $0 used | **MISSING.** Any real cost makes every column worse |
-| Selling price | 1 for $49.99 · 2 for $69.99 (pre-selected) | Lead's decision |
+| Selling price | 1 for $49.99 · 2 for $69.99 (pre-selected) | DRAFT until the real landed cost is known |
 | Processing | 3% | Playbook default |
 
 We could not ask the owner during this run, so we used what the request already gave. The target country was given. Costs were not.
 
 ### KPI tables
+**Every CPA line below is a best case.** Shipping and handling are $0. Each $5 of real shipping per order takes $5 off every margin and CPA line.
+
 Column 4 is only there to show why we do not copy Tredvik's price.
 
 #### LOW cost: $6.87 per sleeve
@@ -135,9 +199,17 @@ Column 4 is only there to show why we do not copy Tredvik's price.
 ### What US$300 can and cannot tell us
 - At the middle cost, two-sleeve orders break even at a CPA of $47.10. So the whole test needs about **6.4 two-sleeve orders** to pay for itself ($300 ÷ $47.10).
 - Each $100 ad needs about 2 orders to break even.
-- One order more or less swings the result. The test can show "nobody buys" or "worth a second look". It cannot prove a winner.
+- One order more or less swings the result. The test judges the idea, not which ad wins. It cannot prove a winner.
 
-**So What → do this:** sell 1 for $49.99 and 2 for $69.99. At the middle cost, scale two-packs at a CPA of **$26.11 or less** and kill steadily above **$33.11**. Never match 2 for $39.99: at the high cost it leaves $2.39 before ads. Get the real landed cost first.
+| Orders at $300 | What it means | What to do |
+|---|---|---|
+| **0 to 3** | This version did not work | Stop |
+| **4 to 11** | Unclear | Fix it and test once more |
+| **12 or more** | Promising | Test bigger before scaling |
+
+Judge on margin dollars too, because a single earns less than a pair. January is off-season for hunting. The next peak is spring turkey.
+
+**So What → do this:** get the real landed cost first. Then test 1 for $49.99 and 2 for $69.99. **$26.11 (scale) and $33.11 (kill) are best cases** for a two-pack at the middle cost. Redo both once real shipping is in. Do not match 2 for $39.99: at the high cost it leaves $2.39 before ads.
 
 ---
 
@@ -150,9 +222,11 @@ Column 4 is only there to show why we do not copy Tredvik's price.
 **How it was read:** phone view, full scroll, cart to checkout. Nothing typed, nothing ordered.
 
 ### What is weak, worst first
-1. **The guarantee fights itself.** The page says "simply return or exchange them at no cost to you." The policy says "We cannot refund items that have been used or worn" and "Return postage: paid by you" [S3][S4] VERBATIM. In the 30 Trustpilot reviews read, 11 complain about refunds [S6].
-2. **Reviews do not add up.** The page shows 4.8 from 487. Trustpilot shows 3.5 from 61 [S3][S6]. 482 of the 487 are marked as imported [S20]. We treat them as no evidence.
-3. **Recycled praise.** Quotes from "Caroline S.", "Sarah K." and "David T." show up almost word for word at Reecov, KneeVant and Veylor under other names.
+Points 2 to 14 were read on the Tredvik pages in [S3] and [S5] unless a line says otherwise. VERBATIM for quoted words.
+
+1. **The guarantee fights itself.** The page says "simply return or exchange them at no cost to you." The policy says "We cannot refund items that have been used or worn" and "Return postage: paid by you" [S3][S4] VERBATIM. In an older set of 30 Trustpilot reviews, 11 complain about refunds [S6].
+2. **Reviews do not add up.** The page shows 4.8 from 487. Trustpilot shows 3.5 from 106 [S3][S6]. 482 of the 487 are marked as imported [S20]. We treat them as no evidence.
+3. **Recycled praise.** Quotes from "Caroline S.", "Sarah K." and "David T." show up almost word for word at Reecov, KneeVant and Veylor under other names [S29].
 4. **Health claims with no source.** "Based On Clinical Research" has no link.
 5. **Numbers disagree:** "487+ reviews", "482 reviews", "7,950+ Verified Buyers", "10,000 Happy Knees".
 6. **Bad default order:** white, size S (110-130 lb), left and left.
@@ -162,7 +236,7 @@ Column 4 is only there to show why we do not copy Tredvik's price.
 10. **A full-screen "Pick a card" popup** covers the product on a phone.
 11. **Rough wording:** "PULL BANDAGE OVER KNEE", "Tredvik Knee Seeve".
 12. **No proof the dial holds.** No video on any of the three pages.
-13. **It speaks to nobody in particular.** No hobby, job or age.
+13. **It speaks to nobody in particular.** The visible page names no hobby, job or age. Its ads do: golfers and workers.
 14. **Heavy page:** 307 images, about 9.5 seconds to load in one test on our network.
 
 ### What it does well
@@ -171,32 +245,58 @@ Column 4 is only there to show why we do not copy Tredvik's price.
 - A comparison table, a short FAQ, sizes to 4XL, duty paid by the seller.
 - A story page that reads like one person's list of failed fixes: "Six failures. One winner."
 
-### Re-check after §1
-OneCompress gets more visits than Tredvik (893,368) [S2] but sells a bamboo sleeve with no dial. Tredvik is still the busiest dial seller, so it stays the page to beat. **A full audit of the OneCompress page was not done.** That is a gap in this run.
+### Second page audited: OneCompress
+**Page:** [OneCompress bamboo knee sleeve](https://www.onecompress.com/products/bambookneesleeve) [S54] VERBATIM. Phone view, full scroll, cart to checkout.
+**Why:** it gets more visits than Tredvik, 893,368 in November [S2] DATA. It sells a bamboo sleeve with no dial. 28 of its 86 logged ads land on this page, the most of any single page.
 
-**So What → do this:** on our page, use a guarantee that covers a worn sleeve and says who pays the post, a delivery date by the button, a tape-measure size guide, one left and one right as the default, a real video of the dial, and only reviews we can prove.
+**What is weak, worst first**
+1. **Big health claims with no study link:** "Minimize bone-on-bone grinding and cartilage deterioration", "Relief in Minutes".
+2. **Press logos that include its own ad pages.** "Pure Living Digest" sits on its own site and says "THIS IS AN ADVERTISEMENT AND NOT AN ACTUAL NEWS ARTICLE".
+3. **Fear on the way in.** That page calls meniscus tears "the fastest path to losing everything that makes life worth living". Do not copy this.
+4. **Three review counts on one page:** "19,000+", "30,000+" and "(36,777)".
+5. **The sale line oversells.** It says "Up to 73% OFF". The single is 45% off.
+6. **The cart shows a wrong number:** "Spend $931.00 more to reach free shipping!" on a $69 cart. The real mark is $95.
+7. **The "Most Popular" two-pack ($69) misses both rewards.** Free shipping starts at $95, and the "FREE Mystery Gift" needs $6 more.
+8. **Returns disagree.** The FAQ says "No questions asked." The policy says the customer pays the return post. The policy does not say if worn is fine.
+9. **Exchanges disagree.** The FAQ promises another size "right away". The policy says it typically replaces only faulty items.
+10. **Delivery times disagree:** 2 to 5 business days on the page, 3 to 7 in the policy, plus 1 to 5 to send it.
+11. **Size S is the default for both sleeves.**
+12. **A full-screen card pop-up** covers the first phone screen.
+13. **The price is far down,** about 9 to 10 phone screens.
+14. **No video was found** on the page.
+
+**What it does well**
+- Outside reviews are strong: Trustpilot 4.7 from 5,237.
+- **Tape-measure sizing,** thigh 4 inches above the kneecap, S to 4XL. Far clearer than body weight.
+- Phone help with stated hours, and US stock.
+- One tidy choice box: $44 for one, $69 for two, $89 for four.
+- It loads faster than Tredvik: about 4.0 seconds against 9.5, one try each.
+
+**Result:** Tredvik stays the dial page to beat. OneCompress is the service bar to beat.
+
+**So What → do this:** on our page, use a guarantee that covers a worn sleeve and says who pays the post, a delivery date by the button, a tape-measure size guide, phone help and easy size swaps, one left and one right as the default, a real video of the dial letting go, one review count everywhere, and only reviews we can prove.
 
 ---
 
 ## §0 · Product & core problem
 
-**One line:** a pull-on knee sleeve with a dial, so hunters with a bad knee can set the squeeze on their own leg and change it during the day, instead of living with the one squeeze a size chart picked.
+**One line:** a pull-on knee sleeve with a dial, so hunters with a bad knee can change the squeeze during the day without taking the sleeve off. A plain sleeve has one squeeze from the truck to the pack-out and back to the stand.
 
-**Is it a need or a want?** The knee problem is a need. The dial is not proven to be one. People in the bank delay surgery, take injections and give up hunts because of their knees. "62 here and I can say that due to the situation I have here plus tearing up my other knee that my hunting days are over." (C-0133) [S15] VERBATIM. But no one in 582 discussion rows gave a first-hand account of a dial sleeve [S20].
+**Is it a need or a want?** The knee problem is a need. The dial is not proven to be one. People in the bank delay surgery, take injections and give up hunts because of their knees. "62 here and I can say that due to the situation I have here plus tearing up my other knee that my hunting days are over." (C-0133) [S15] VERBATIM. But no one in 582 discussion rows gave a first-hand account of a dial sleeve [S20]. A later search of Reddit and X found none either [S53] SNIPPET.
 
 ### Mass desire test
 Scores are our judgement (INFERENCE). The evidence is not.
 
 | Test | Score | Evidence for | Evidence against |
 |---|---|---|---|
-| **Urgency** | 3 / 5 | The season is a hard deadline: "Am I crazy to think that I could put off surgery until after the season and get by with a brace ..." (C-0020) [S15] | About 12 big-game days a year [S14]. Some just push on: 19 of 214 hunter rows are tagged "toughs it out" [S20] |
+| **Urgency** | 3 / 5 | The season is a hard deadline: "Am I crazy to think that I could put off surgery until after the season and get by with a brace ..." (C-0020) [S15] | About 12 big-game days a year on average; the middle hunter aged 45+ does 8 [S14][S38]. Some just push on: 19 of 214 hunter rows are tagged "toughs it out" [S20] |
 | **Staying power** | 5 / 5 | In men 45+, 24.4% report knee pain with joint symptoms lasting 3 months or more [S16]. "Knee pain" searches never fall below about 88% of their average month [S7] | Measured in all men, not hunters |
-| **Scope: knee pain** | 5 / 5 | About 18M US men 45+ with knee pain, at a 26.3% rate [S16] INFERENCE | The question counts mild pain too. Data is from 2016-18 |
-| **Scope: hunters 45+** | 2 / 5 | 7.02M hunters 45+ [S14] | About 1.4M hunting men with knee pain, on a borrowed rate |
+| **Scope: knee pain** | 5 / 5 | 16.5M US men 45+ with knee pain in the 2016-18 survey files, a 26.3% rate [S16] DATA | The question counts mild pain too. The data is 8 to 10 years old |
+| **Scope: hunters 45+** | 2 / 5 | 7.02M hunters 45+ [S14] | About 1.5M hunting men with knee pain, 1.9M with women, on a borrowed rate [S38][S16] INFERENCE |
 
 **Plain reading:** a strong problem and a small group. If hunters do not buy, the problem is still there for a wider group.
 
-**So What → do this:** sell the fix for the knee that threatens the season. Treat the dial as the reason it works, not the thing they want.
+**So What → do this:** sell the fix for the knee that threatens the season. Treat the dial as the demo, not the thing they want. Do not say it works on pain: no dial sleeve has been tested.
 
 ---
 
@@ -231,8 +331,8 @@ Google Trends, US, 5 years, weekly [S7] DATA. The scale is 0 to 100. 100 is the 
 | Dec | 87 | 85 | 88 |
 
 - The April and May sleeve numbers are pushed up by the 2026 spike.
-- Search volume for DIAL words: NOT PROVEN. That Trends page never loaded.
-- Hunting words peak at other times: elk in September and October, deer in November, turkey in April. This comes from an earlier run and was not re-checked.
+- **Dial words barely register** [S39] DATA. "Dial knee brace" and "dial knee sleeve" had too little volume to show in 45 of 53 weeks. "Knee brace with dial" was blank in 49 of 53. When they show, they sit at about 1, against 70 to 80 for "knee sleeve". The demand is being made by ads.
+- Hunting words peak at other times: elk in September and October, deer in November, turkey in April [S58]. Earlier run, not re-checked.
 - The backup tool (exploding topics, not country-filtered) showed two brand names rising, Cambivo and Bodyprox, and no knee sleeve topic [S8].
 
 ### Amazon US
@@ -263,10 +363,10 @@ Badges as shown on the search pages, 28 Dec 2026 [S9] VERBATIM. "-" means not ca
 | B0FS76FQR1, 2-pack | $71.98 | 122 · 4.0 | - |
 | B0GYJHCRXW | $72.19 | 13 · 4.1 | - |
 
-The dial page adds up to at least 2,650 units a month. The knee sleeve page adds up to about 145,400. **Dial is a small slice of Amazon.** A buyer who checks Amazon will find a dial sleeve for about $36.
+The dial page adds up to at least 2,650 units a month. About 1,900 of those are versions of ONE knob brace at $35.99. **Dial is a small slice of Amazon, and most of it is one product.** The ordinary knee sleeve page adds up to 146,400 over 47 listings, but do not use that as a market size: sizes and colors are counted separately, badges are floors, and lifting sleeves are mixed in. A buyer who checks Amazon will find a dial brace for about $36.
 
 ### TikTok Shop US, last 30 days
-Tool estimates [S26] DATA.
+Tool estimates [S26] DATA, from search results only. The per-product history was not opened and the figures were not pulled a second time, so treat them as unverified. The tool gives item numbers, not public links.
 
 | Dial product | Price | 30-day units · sales | Lifetime units |
 |---|---|---|---|
@@ -285,35 +385,38 @@ Tool estimates [S26] DATA.
 **Etsy, "knee sleeve", page 1:** wool warmers, lifting sleeves and surgery gifts. No dial sleeve seen [S27].
 
 ### Ad demand
-- **144 stores** advertise something worn on the knee to the US. **49 of them** sell a dial product [S1] DATA.
+- **At least 144 stores** advertise something worn on the knee to the US. **At least 49 of them** sell a dial product [S1] DATA. These are minimums: each main word was read 5 pages deep, then stopped.
 - Words searched: dial knee, knee sleeve, knee brace, knee support, knee pain (5 pages each), plus buyer-group words (1 page each). Repeats were removed by script.
 - 596 of the 634 dial ads started on or after 1 Oct 2026. The sample leans to recent ads, which makes the wave look a bit newer than it is.
-- Longest runs, all knee supports: jumplete.com 919 days, anacondafightwear 660, griqos 462, jumplete.ca 422, anacondaperformance 411, goldbjj 339, livowish 328, OneCompress 298.
-- Longest runs, dial: PeakFlex 147 days, mixxali 87 (now gone), Tredvik 73, varitino 68, meainthile 66.
+- Longest runs, all knee supports: jumplete.com 919 days, anacondafightwear 660, griqos 462, jumplete.ca 422, anacondaperformance 411, goldbjj 339, livowish 328, OneCompress 298 [S1].
+- Longest runs, dial: PeakFlex 147 days, Tredvik 94 [S50], mixxali 87 (now gone), varitino 68, meainthile 66.
 - These are the least possible lengths, inside the rows we read. A long run shows someone kept paying. It does not prove profit.
-- The Facebook Ad Library was not used for US ads. WinningHunter stood in for it.
+- **Meta's own ad library** was tried for two searches [S36]. "Hunting knee" returned no ads, but it may have loaded only in part. "Knee sleeve hunters" returned about 36,000 loose matches; none of the first 24 was for a knee product. It gave no usable count of knee advertisers, so WinningHunter supplied the counts.
+- Other countries were not logged for this doc. The counts are US only.
 
 ### Verdict
-- **Knee support demand: stable and large, slightly up.**
-- **Dial sleeve demand: growing fast in ads, small on marketplaces, and very new.** Whether it lasts past Black Friday is NOT PROVEN.
+- **Ordinary knee support demand: stable and large, slightly up.** Mostly under $36.
+- **Dial sleeve demand: NOT SHOWN.** The number of ads grew fast. Demand did not clearly grow with it. PeakFlex, the longest-running dial seller, fell from an estimated $550K-950K in September to $320K-590K in November, and from 94,802 visits in October to 89,006 in November [S2] DATA. Tredvik rose, but it is one shop about 3 months old.
 - **Peak months:** March to June, top in April.
 - **Launch timing:** January to February catches the yearly climb. It misses the fall hunting season. Only spring turkey lines up. So a weak test in January would not fully prove that hunters will never buy.
 
-**So What → do this:** test in January or February on the "worn knee, next season" problem, not on "opening day". If it earns a second look, test again in August.
+**So What → do this:** test in January or February on the "worn knee, next season" problem, not on "opening day". January is off-season, so a weak result is partly the calendar. If it earns a second look, retest for spring turkey, then in August.
 
 ---
 
 ## §1 · Competitor scan
 
-Real demand exists. Big stores are spending on knee supports right now. All 144 stores are listed in the Appendix. Figures below are tool estimates for November 2026 [S2] DATA. "n/e" means too small to estimate.
+Real demand exists for ordinary knee supports. Big stores are spending on them right now. All 144 stores are listed in the Appendix. Figures below are tool estimates for November 2026 [S2] DATA. "n/e" means too small to estimate.
+
+**Be careful with the sales estimates.** They do not add up. At $39.99 an order, Tredvik's figure would need 11 to 19% of all visitors to buy. PeakFlex has the same problem (5 to 9%), and so does OneCompress (7 to 12%), using order sizes we assumed. Either the visits or the sales are wrong. Do not rest "proven" on them.
 
 ### Long list: dial sellers with store data
 | Store | Visits · US share | Active ads · longest run | Store opened |
 |---|---|---|---|
-| tredvik.com | 597,789 · 81% | 2,080 · 73 d | 15 Sep 2026 |
+| tredvik.com | 597,789 · 81% | 2,080 · 94 d | 15 Sep 2026 |
 | trypeakflex.com | 89,006 · 33% | 508 · 147 d | 20 Apr 2026 |
 | get-sora.com | 15,464 · 100% | 0 · 49 d | Apr 2026 |
-| reecov.com | 154 (looks far too low) | 180 · 36 d | Dec 2024 |
+| reecov.com | unknown (the tool shows 0) | 180 · 36 d | Dec 2024 under another name; dial sleeve added 26 Oct 2026 |
 | getnuvya | n/e | 65 · no rows found | Jun 2026 |
 | myoaklife.com | n/e | 15 · - | Nov 2026 |
 | luvarelle.co | n/e | 15 · 2 d | - |
@@ -339,12 +442,15 @@ Ad counts move between tool screens. One screen shows 2,080 active ads for Tredv
 | neenca.com | 21,516 · 87% | - | $150K-270K |
 | reabtec.com | 18,958 · 100% | 923 · 54 d | $100K-160K |
 | tryrelevo.com | 4,531 | - · 266 d | - |
+| goldbjj.com | 77,904 · 71% | - · 339 d | - |
+| kenetrek.com (whole boot store) | 38,206 · 99.8% | - | $260K-420K |
+| jumplete.com | 15,209 · 83% | - · 919 d | - |
 
 Tredvik's own estimate for the same 30 days is $2.7M to $4.6M, and PeakFlex's is $320K to $590K. All include Black Friday.
-The "find similar shops" tool gave only copycats, so the list was grown by ad search. SimilarWeb returned an empty page. Blank means not found.
+The "find similar shops" tool gave only copycats, so the list was grown by ad search. SimilarWeb returned an empty page, then refused three later tries. Blank means not found. Kenetrek's figures are for the whole store; its knee support sales are NOT PROVEN.
 
 ### Direct competitor 1 · Tredvik
-- **Shop signals:** 597,789 visits. Open about 3.5 months. 2,080 active ads. Longest ad 73 days. Most copied ad: 5 copies, "Is your knee deciding what you can and can't do anymore?" (1690867469250357). Google: 90 US ads. Its ads run from Tredvik USA, Tredvik Shop and Tredvik. No outside creator page was seen.
+- **Shop signals:** 597,789 visits. Open about 3.5 months. 2,080 active ads. Longest knee ad 94 days [S50]. Most copied ad: 5 copies, "Is your knee deciding what you can and can't do anymore?" (1690867469250357). Google: 90 US ads [S57]. Its ads run from Tredvik USA, Tredvik Shop and Tredvik. No outside creator page was seen.
 - **Pain it leads with:** other sleeves failed; torn meniscus; stairs.
 - **Mechanism:** dial, laces, side stabilizers, gel ring.
 - **Buyer:** it rotates. Golfers, people with 40 years at work, grandparents.
@@ -352,10 +458,12 @@ The "find similar shops" tool gave only copycats, so the list was grown by ad se
 - **Repeats:** "read this before you buy another knee sleeve", family moments, buy 1 get 1.
 - **Funnel:** 47 of 71 ads go to a story page. Its one job is to list failed fixes until the dial looks like the answer. Then product page, then cart.
 - **Offer:** 1 or 2 sleeves for $39.99. 99-day guarantee.
-- **Weak spot, our opening:** worn sleeves are refused. Trustpilot is 3.5.
+- **Weak spot, our opening:** worn sleeves are refused [S4]. Trustpilot is 3.5 from 106 [S6].
+- **Sources for this block:** [S1][S2][S3][S5].
 
 | Ad | Dates seen · days | Format · leads with | First line |
 |---|---|---|---|
+| [1661216012040747](https://www.facebook.com/ads/library/?id=1661216012040747) (7 more ads use the same text, running 53 to 94 days) | 2026-09-26 to 2026-12-26 · 94 d | image · plain claim (our reading) | Is your knee deciding what you can and can't do anymore? |
 | [1665527928490151](https://www.facebook.com/ads/library/?id=1665527928490151) | 2026-10-15 to 2026-12-26 · 73 d | image · better mechanism | Please don't buy this knee sleeve. |
 | [871192389384722](https://www.facebook.com/ads/library/?id=871192389384722) | 2026-11-04 to 2026-12-26 · 53 d | image · identity | Bad knees? Read this. My son took the baby out of my arms at the top of the church steps. |
 | [1905751213923741](https://www.facebook.com/ads/library/?id=1905751213923741) | 2026-11-04 to 2026-12-26 · 53 d | image · identity | There's a Saturday golf group at my club where the youngest player is 66. |
@@ -368,7 +476,7 @@ The "find similar shops" tool gave only copycats, so the list was grown by ad se
 | [1142557348232631](https://www.facebook.com/ads/library/?id=1142557348232631) | 2026-11-10 to 2026-12-26 · 47 d | image · better mechanism | So I'd bought a new knee sleeve six times in the last 18 months until I found what the brace aisle should have told me from the start. |
 
 ### Direct competitor 2 · PeakFlex
-- **Shop signals:** 89,006 visits, only 33% from the US and 27% from France. Open about 8 months. 508 active ads. Longest ad 147 days. Most copied ad: 9 copies, "Are knee pain or unstable joints making every step a struggle?" (28702983019323905). Google: 26 ads.
+- **Shop signals:** 89,006 visits, only 33% from the US and 27% from France. Open about 8 months. 508 active ads. Longest ad 147 days. Most copied ad: 9 copies, "Are knee pain or unstable joints making every step a struggle?" (28702983019323905). Google: 23 to 26 ads [S57].
 - **Other pages sending ads to it:** Knee Pain Support Group (40 of 121 logged ads), Beschwerdelos (5), Knee Pain Magazine (4), Melissa Jane Hayes (2), The Mobility Insider (1).
 - **Pain it leads with:** bone-on-bone, fear of surgery.
 - **Mechanism:** a dial that "locks the joint".
@@ -377,9 +485,11 @@ The "find similar shops" tool gave only copycats, so the list was grown by ad se
 - **Repeats:** "Knee pain or osteoarthritis?" sits on 100 of 121 ads.
 - **Funnel:** 98 of 121 go straight to the product page. 20 go to a knee replacement story page, whose job is to raise worry about surgery first.
 - **Offer:** 1 for $59.99, 2 for $69.99, 4 for $89.99. 90 days. Free size exchange.
+- **Sales are falling:** estimated $550K-950K in September, $320K-590K in November [S2] DATA.
+- **Sources for this block:** [S1][S2][S29][S49].
 - **Weak spot, our opening:** the buyer pays return post. One buyer says they were told to post it "to someplace like Romania, or accept a 40% refund" (B-0202) [S28] SNIPPET.
 
-Only 8 different first lines were found in its 121 logged ads, so the table has 8 rows, not 10.
+Only 8 different first lines were found in its 121 logged ads, so the table has 8 rows, not 10. A second tool view found the same first line on 9 of its 10 top ads.
 
 | Ad | Dates seen · days | Format · leads with | First line |
 |---|---|---|---|
@@ -394,15 +504,16 @@ Only 8 different first lines were found in its 121 logged ads, so the table has 
 
 ### Direct competitor 3 · Reecov
 - **Why third:** some smaller dial stores have a longer single ad (varitino 68 days, meainthile 66). Reecov has far more active ads, 180, and 103 in our log.
-- **Shop signals:** traffic unknown (the tool's 154 visits does not fit 180 ads). Store opened Dec 2024. Longest ad 36 days. Most copied ad: 2 copies. No other pages seen. Google: 0.
+- **Shop signals:** traffic unknown (the tool shows 0 visits, which does not fit 180 ads). The shop dates from Dec 2024 under another name; its dial sleeve was added 26 Oct 2026 [S59]. Longest ad 36 days. Most copied ad: 2 copies, read from the copies column in our log, because the separate most-copied search was not run for Reecov. No other pages seen. Google: 0.
 - **Pain it leads with:** sleeves that slide down.
-- **Mechanism:** same as Tredvik, in nearly the same words. It also says fixed tension fails.
+- **Mechanism:** same as Tredvik, in nearly the same words. It also says fixed tension fails, and that a size chart is a guess [S40].
 - **Buyer:** led by the offer. Trades and shift workers in November. Hikers in October, then stopped.
 - **Format:** 66 videos and 37 images. Text over video, holiday sale images.
 - **Repeats:** "Buy 1, get 1 free".
 - **Funnel:** 59 of 103 go to the product page. 17 go to a "12-hour shifts" list page, whose job is to match the reader's work day.
 - **Offer:** 1 or 2 sleeves for $49.99. Two more in the cart for $49.99.
-- **Weak spot, our opening:** the page says 99 days, the policy says 90. **Warning: its two-sleeve price is our one-sleeve price.**
+- **Sources for this block:** [S1][S2][S40][S49][S59].
+- **Weak spot:** the page says 99 days, the policy says 90. But its policy does allow a real trial: "You can wear and wash your product before you decide" [S49]. **Warning: its two-sleeve price is our one-sleeve price.**
 
 | Ad | Dates seen · days | Format · leads with | First line |
 |---|---|---|---|
@@ -419,87 +530,148 @@ Only 8 different first lines were found in its 121 logged ads, so the table has 
 
 *How to read the ad tables:* "leads with" comes from an automatic text rule (see §8). It misses words spoken in videos. Copies with the same first line were merged. First lines ending in "..." are cut for length.
 
+### Google and TikTok ads for the three
+**Tredvik on Google:** 90 found. Ten longest, all from 2026 [S57] DATA. The tool gives no ad text for most, so what they lead with is unknown.
+| Ad | Dates seen · days | Format |
+|---|---|---|
+| [CR11225501939879903233](https://adstransparency.google.com/advertiser/AR08565205793807269889/creative/CR11225501939879903233) | 10 Oct to 28 Dec · 79 d | image, search |
+| [CR14845781413285855233](https://adstransparency.google.com/advertiser/AR08565205793807269889/creative/CR14845781413285855233) | 11 Oct to 28 Dec · 78 d | image, search |
+| [CR08819044545753776129](https://adstransparency.google.com/advertiser/AR08565205793807269889/creative/CR08819044545753776129) | 12 Oct to 28 Dec · 76 d | image, search |
+| [CR09068655950369390593](https://adstransparency.google.com/advertiser/AR08565205793807269889/creative/CR09068655950369390593) | 11 Oct to 24 Dec · 73 d | video, YouTube |
+| [CR14104212222519541761](https://adstransparency.google.com/advertiser/AR08565205793807269889/creative/CR14104212222519541761) | 20 Oct to 27 Dec · 68 d | image, search |
+| [CR17789307906382888961](https://adstransparency.google.com/advertiser/AR08565205793807269889/creative/CR17789307906382888961) | 18 Oct to 25 Dec · 67 d | image, search |
+| [CR05114207130613710849](https://adstransparency.google.com/advertiser/AR08565205793807269889/creative/CR05114207130613710849) | 20 Oct to 25 Dec · 66 d | image, display |
+| [CR06099506988054478849](https://adstransparency.google.com/advertiser/AR08565205793807269889/creative/CR06099506988054478849) | 20 Oct to 23 Dec · 64 d | image, display |
+| [CR15160842896812277761](https://adstransparency.google.com/advertiser/AR08565205793807269889/creative/CR15160842896812277761) | 22 Oct to 25 Dec · 63 d | image, display |
+| [CR17305012067010347009](https://adstransparency.google.com/advertiser/AR08565205793807269889/creative/CR17305012067010347009) | 24 Oct to 25 Dec · 61 d | video, YouTube |
+
+**PeakFlex on Google:** 23 found, the first 10 read [S57] DATA. Six of those were 3 to 4 day tests from October.
+| Ad | Dates seen · days | Format |
+|---|---|---|
+| [CR07414164728961826817](https://adstransparency.google.com/advertiser/AR02668461437248077825/creative/CR07414164728961826817) | 18 Oct to 27 Dec · 70 d | image, search |
+| [CR00323387853155336193](https://adstransparency.google.com/advertiser/AR02668461437248077825/creative/CR00323387853155336193) | 18 Oct to 27 Dec · 70 d | image, search |
+| [CR01904676064286736385](https://adstransparency.google.com/advertiser/AR02668461437248077825/creative/CR01904676064286736385) | 30 Oct to 1 Dec · 31 d | display, ended |
+| [CR05355009522945490945](https://adstransparency.google.com/advertiser/AR02668461437248077825/creative/CR05355009522945490945) | 30 Oct to 9 Nov · 10 d | "Gripping the Stair Rail Every Morning?", ended |
+
+**Reecov on Google:** 0 found.
+**TikTok:** "knee sleeve", US, gave 19 rows and we read the 10 most liked [S51] DATA. 7 are Koprez, last seen February to March 2026. None is a dial sleeve and none names hunters.
+
 ### Three indirect competitors (we searched the PAIN)
 | Rival fix | Who | Its story | What to borrow |
 |---|---|---|---|
 | Knit sleeve with a body story | [Koprez](https://offers.koprez.com/10-reasons-sc), 498,609 visits | "Your knee pain isn't from aging, it's from starving cartilage" | Name a hidden cause. Do not borrow the claim: we have no proof for it |
-| Pill | [Alnura](https://tryalnura.com/products/tc), tart cherry, 21 to 24 Nov | "I stood at the foot of my own stand because my knee wouldn't take the ladder" | The only knee-pain ad found that speaks as a hunter. It ran about 4 days in our rows |
+| Pill | [Alnura](https://tryalnura.com/products/tc), tart cherry, 21 to 24 Nov | "I stood at the foot of my own stand because my knee wouldn't take the ladder" | The only knee-pain ad found that speaks as a hunter. It ran about 4 days in our rows [S1] |
 | Trekking poles | [Hiker Hunger](https://hikerhunger.com), $89.99-124.99, 131 days | Takes load off going downhill | Show the exact moment. Hunters in our bank name poles in 22 rows [S20] |
 
 ### Every offer, in one ladder
 | Place | One sleeve | Two sleeves | Note |
 |---|---|---|---|
 | TikTok Shop | $15.60-$20.99; Kuangmi $51.99 | - | [S26] |
-| Amazon | $24.59-$37.99 typical | $33.99-$71.98 | [S9] |
+| **Relaxrich, a general store** | **$29.99, the lowest store price found** | about $57 with its 5% off (our sum, cart not walked for two) | 14-day returns [S45] |
+| Amazon | $24.59-$39.99 typical, one at $72.19 | $33.99-$71.98 | [S9] |
 | 19 dial stores read | $39-$59.99 | $39.99-$89.98 | 17 of 19 sell two for $69.99 or less [S29] |
 | Kenetrek, to hunters, no dial | $99.95 | - | [S13] |
 
-**Guarantees among rivals.** Accept a worn sleeve: SnuglyFlex, and Relevo (no dial) with a prepaid label. Chipaki refunds and lets the buyer keep it, for 30 days. Tredvik, Dialed Knee, Veylor and EverSteady refuse worn sleeves in their policy [S29]. So a "worn is fine" promise is good but not new.
+**What this means for our price.** The lowest store price found for one dial support is **$29.99**, for a dial brace, not $39. Our $49.99 single costs $20 more than that. For a pair, $39.99 is the commonest price (6 of the 19), and Reecov, Kinlevo, Holdwell and KneeVant sell two for $49.99 (KneeVant's page says until 31 December) [S29][S42]. Our $69.99 pair sits at the top of the common range, not the middle.
+
+**Guarantees among rivals** [S49]. These accept a worn sleeve or let the buyer keep it: SnuglyFlex, Relevo (no dial) with a prepaid label, Holdwell, Reecov, Luvarelle (90 days, keep it) and Chipaki (30 days, keep it). Tredvik, Dialed Knee, Veylor and EverSteady refuse worn sleeves in their policy. So a "worn is fine" promise is good but not unique.
 
 ### TAKEN map, main sellers
 | Seller | Angle it owns | Market | State |
 |---|---|---|---|
 | Tredvik (dial) | Personal stories: torn meniscus, golf, 40 years at work; buy 1 get 1 | US 81% | Active |
 | PeakFlex (dial) | Bone-on-bone and surgery fear | US 33%, France 27% | Active |
-| Reecov (dial) | Buy 1 get 1, tradespeople | US | Active |
+| Reecov (dial) | Buy 1 get 1, tradespeople; "not to a size chart"; when to turn the dial | US | Active |
 | Dialed Knee (dial) | "Stops overnight" recovery; sport and work; "guys" over fifty | US + 5 countries | Active, small |
 | **Chipaki (dial)** | **Going downhill** | US only | **Active, back 26 Dec** |
-| Vuoravo (dial) | "Tight When You Move. Loose When You Sit." | US ads | Active, first seen in Dec |
-| OneCompress (bamboo) | Arthritis, swelling, older women's stories; veterans since 23 Dec | US 88% | Active |
+| Vuoravo (dial) | "Tight When You Move. Loose When You Sit."; "no size-chart guessing" | US ads | Active, first seen in Dec |
+| OneCompress (bamboo) | Arthritis, swelling, older women's stories; bigger bodies (size 16+); veterans since 23 Dec | US 88% | Active |
 | Koprez (knit) | "Starving cartilage" | US 62% | Active |
 | Anaconda | Jiu-jitsu, lifting | US 76% | Active |
 | Vorynn (dial) | Downhill | US | Gone |
 | Theravyn (dial) | Skiers | US | Gone |
 | Affirma (dial) | Bigger legs | US | Gone |
+| Patella Plus (no dial seen) | Bigger bodies | US | Gone |
+| Eloria (dial) | "A Size Chart Is A Guess" | US | Last seen 2 Nov |
+| Kelvoi, Vydrah (dial) | The size chart is a guess | US ads | Last seen 4 Nov and 27 Oct |
 
-The full 144-store map is in the Appendix.
+The full 144-store map is in the Appendix. Patella Plus, Eloria, Kelvoi and Vydrah were found later and are not in it [S40][S46].
 
-**So What → do this:** beat Tredvik on the worn-sleeve guarantee and on showing the dial release. Do not fight on price, "bone-on-bone" or "buy 1 get 1".
+**So What → do this:** beat Tredvik on the worn-sleeve guarantee and on showing the dial release. Both are must-haves, not a difference: other rivals already do them. Do not fight on price, "bone-on-bone" or "buy 1 get 1".
 
 ---
 
-## §2 · Our gap (Purple Ocean) · DRAFT, locked after §11
+## §2 · Our gap (Purple Ocean) · LOCKED 28 Dec 2026
+
+**Locked:** the buyer and the opening below. **Open: name, proof, unit.** The brand name is not cleared, no hunter has bought, and nobody has seen our sleeve work.
 
 ### Read this first
-**"No ad found" is not proof of an open market.** We read the first pages of one ad tool, for one country, over a few months. We did not read every ad. An empty space can also mean others tried and lost, or that nobody there buys.
+**"No ad found" is not proof of an open market.** We read the first pages of one ad tool, for one country, over a few months. Two searches in Meta's own ad library also showed no hunter knee sleeve, but one may have loaded only in part [S36]. An empty space can also mean others tried and lost, or that nobody there buys.
+
+### The gap, in one line
+**WHO it is for. A whole store only for hunters with a bad knee.** That is the only opening we found. The product, the dial and every way of explaining it are taken.
+
+### What changed at the lock
+- **Market: no change.** The top worries in the bank (it slides, wrong size, no effect) belong to the same market.
+- **Dropped: "your right squeeze isn't on the size chart."** It is taken, and the best trial does not support it.
+- **Dropped as a lead: "change it as the day changes."** It is taken. It stays as the demo.
+- **Added as a must-have: show the dial letting go.** It is not a gap. Vuoravo already does it.
+- **Cut: any hint that the sleeve stays up.** 20 of 176 dial reviews (11%) say it slides or rolls [S20], unverified hand count.
+
+### The near misses, by name
+None of these is a knee sleeve or brace ad that opens on hunters. Each is close.
+| Who | What they do | How close |
+|---|---|---|
+| **Nested Treestand Systems** | "SADDLE HUNTERS: Your knees shouldn't be the reason you climb down early." 5 ads, 16 Sep to 16 Nov 2026 [S44] | **Closest message.** The product is a foam tree PAD, the Kneequilizer, $49.99 |
+| **Kenetrek** | Sells hunters a knee support at $99.95: "Don't let a sore, swollen knee keep you out of the woods" [S13] | **Closest product.** In its own store. Its 20 ads shown do not mention knees [S36] |
+| Thermal sleeves: cresomall, megamaree, taveriax | About 9 ads in Dec 2026 list hunting among the uses [S43] | A warmer for many people. Hunters are one word in a list |
+| Heartgiftfors | A velvet leg warmer that lists "hunting, fishing" [S1] | Same |
+| Tethrd (254 days) and ShiftZero | Hunting knee PADS for kneeling [S1] | Right buyer, different job |
+| Alnura | A hunter's story: "I stood at the foot of my own stand because my knee wouldn't take the ladder" [S1] | Right buyer and pain. The product is a pill |
+| Track & Triggers | A hunting shop that stocks camo lifting sleeves, $54.98 [S56] | A shop listing, not an ad |
 
 ### Gaps that are already TAKEN
-- **Going downhill:** Chipaki is live now ("Made for the way down.", 26 to 28 Dec). Vorynn ran it 15 to 19 Oct and closed. Reecov ran it 17 Oct to 3 Nov and stopped [S1].
 - **"The dial" as news:** 49 stores in our log advertised one.
-- **Tight to move, loose to sit:** Vuoravo, and close to it, Reecov.
+- **The size chart is a guess:** Eloria ("Set on the leg, not picked off a chart"), Reecov ("a knee sleeve you dial to your knee. Not to a size chart."), Kelvoi, Vydrah and Vuoravo [S40].
+- **Tight to move, loose to sit:** Vuoravo, Reecov, KneeVant ("Firm when you walk, loose when you sit.") and Dialed Knee [S41][S42].
+- **When to turn the dial:** Reecov ("Turn the dial to tighten it before the stairs, turn it back at your desk."), Chipaki and Vuoravo [S41].
+- **One fixed squeeze is the problem:** at least 11 of the 19 dial stores read [S29].
+- **Going downhill:** Chipaki is live now ("Made for the way down.", 26 to 28 Dec). Vorynn ran it 15 to 19 Oct and closed. Reecov ran it 17 Oct to 3 Nov and stopped [S1].
 - **Other sleeves failed or slid down:** 97 of 634 dial ads open on it.
 - **Bone-on-bone, surgery fear:** PeakFlex.
 - **Trades and long shifts:** Reecov, Tredvik, Dialed Knee, Koprez, EverSteady.
 - **Golfers:** Tredvik and Dialed Knee, both dial sellers.
 - **Seniors, grandparents, arthritis:** OneCompress, griqos, Homeszy, PeakFlex.
 - **Veterans:** OneCompress since 23 Dec, and Neurogena.
+- **Gardeners:** Vence, Olanera, and Vayrin, a dial sleeve [S52].
 
 ### The three gaps, checked in order
 **1 · Creative format: not ours to win now.**
 - For: no video on the three Tredvik pages. None of the 48 creatives viewed tests the dial under real load outdoors.
 - Against: 298 of 634 dial ads (47%) are already video. Reecov and Chipaki already show trails. And we have no product in hand, so we have no film of our own.
 
-**2 · Mechanism: partly open.**
-- For: no logged ad line says the size chart picks the squeeze, or that tighter is not always better.
-- Against: almost every dial seller claims dial, laces, gel pad and stabilizers. Vuoravo and Reecov already say one squeeze is not enough. The human evidence is mixed: in one trial of 68 people a looser bandage eased pain and the standard one did not, while two other papers found tight and loose about the same [S30][S31][S32]. None of them tested a dial.
-- Use it as a support, not as the wedge. Speak about fit and comfort only.
+**2 · Mechanism: closed.**
+- For: nothing we can use. We did not find a seller telling hunters when to turn the dial, but that is the buyer gap again, not a new "how".
+- Against: almost every dial seller claims dial, laces, gel pad and stabilizers. The size chart, one fixed squeeze, and tight-then-loose are all in ads now (see above).
+- The science does not rescue it. In 44 people with knee arthritis, a real knee brace in the **size-chart size** eased pain against no brace. One size up was no better [S31]. An older test of 68 people found a looser bandage eased pain and the standard one did not, but that was a physio's bandage worn for 20 minutes, not a sleeve [S30]. No test of a dial sleeve was found.
+- So the dial is a **demo**, not a unique mechanism: "Snug it for the pack-out. Let it off in the stand." Speak about fit and comfort only.
 
-**3 · Buyer: open in the rows we read. This is the pick.**
-- For: no sleeve or brace ad naming hunters in the opening, in about 220 rows. The nearest are kneeling PADS (Tethrd, 254 days; ShiftZero), a velvet leg warmer that lists "hunting, fishing" among its uses (Heartgiftfors), and the tart cherry pill.
-- Against: 1 hunter in 8,664 reviews. No price proof for a dial. Dialed Knee already speaks to "guys" over fifty and is one ad away from this buyer [S33]. The idea is easy to copy as an ad.
+**3 · Buyer: the only opening found. This is the pick.**
+- For: no knee sleeve or brace ad found that opens on hunters. The near misses are pads, warmers, a pill and one store support.
+- Against: 1 hunter in 8,664 reviews (unverified). No price proof for a dial. Dialed Knee already speaks to "guys" over fifty and is one ad away from this buyer [S33]. The idea is easy to copy as an ad. It is harder to copy as a whole store.
 
 ### Buyer bake-off
-All "with pain" numbers are people × rate, so every one is INFERENCE. "Own rate" was measured in that group. "Borrowed" was not. Rates come from CDC survey files for 2016-18, worked out by us [S16].
+All "with pain" numbers are people × rate, so every one is INFERENCE. "Own rate" was measured in that group. "Borrowed" was not. Rates come from CDC survey files for 2016-18, worked out by us and re-run by a second checker [S16]. People counts are in [S14], [S37], [S38] and [S48].
 
 **Block A · How big?**
 | Group | US people | Knee-pain rate | With pain |
 |---|---|---|---|
-| **Hunters 45+ (our test)** | 7.02M, about 5.4M men | 26.3%, borrowed | about 1.4M men |
-| Outdoor men 45+ (anglers, hunters, farmers) | 13.1M-20.2M, hikers extra | 26.3%, borrowed | 3.4M-5.3M |
+| **Hunters 45+ (our test)** | 7.02M, about 5.9M men | 26.3% men, 31.4% women, borrowed | about 1.5M men, 1.9M both sexes |
+| Outdoor men 45+ (anglers, hunters, farmers) | 13.1M-20.7M, hikers extra | 26.3%, borrowed | 3.4M-5.4M |
 | Women 50+ | 65.0M | 33.1%, own | 21.5M |
 | Adults 55+ with arthritis | 40.4M | 51.1%, own | 20.6M |
-| Bigger bodies, BMI 35+, 45+ | 16.0M | 48.1%, own | 7.7M |
-| Facing knee replacement | People waiting: NOT PROVEN | Everyone | over 7M with advanced knee arthritis |
+| **Bigger bodies, BMI 35+, 45+ (backup)** | 16.0M | 48.1%, own | **7.7M** |
+| Facing knee replacement | People waiting: NOT PROVEN | Everyone | over 7M with advanced knee arthritis, SNIPPET |
 | Veterans 45+ | about 12.7M | 31.3%, own | 4.0M |
 | Golfers 50+ | about 12.5M | 30.4%, borrowed | 3.8M |
 | Trades 45+ | 10.2M | 31.4%, own | 3.2M |
@@ -512,27 +684,28 @@ All "with pain" numbers are people × rate, so every one is INFERENCE. "Own rate
 | Horse riders | NOT PROVEN | NOT PROVEN | NOT PROVEN |
 
 **Block B · Do they buy, and who already sells to them?**
-| Group | Proof they buy | Who targets them | Beats hunters on the switch rule? |
+"Passes" means bigger than hunters, more proven, AND not already targeted.
+| Group | Proof they buy | Who targets them | Passes the switch rule? |
 |---|---|---|---|
-| **Hunters 45+** | Thin: Kenetrek at $99.95, 48 reviews | No sleeve ad found | - |
-| Outdoor men 45+ | Thin | Hikers taken; Dialed Knee close | Wider, but three different knee problems |
+| **Hunters 45+** | Thin: Kenetrek at $99.95, 48 reviews | No sleeve ad found that opens on them | - |
+| Outdoor men 45+ | Thin | Hikers taken; Dialed Knee close | No: wider, but not more proven, and three different knee problems |
 | Women 50+ | Indirect | OneCompress, Homeszy, Cellumove | No: taken |
 | 55+ with arthritis | Strongest: 5K+ a month items; Incrediwear $60 | PeakFlex, OneCompress, Veylor, Koprez, Incrediwear | No: taken |
-| Bigger bodies 45+ | Some: a $32 plus-size item, 3,113 lifetime units on TikTok Shop | BambuCompress, OneCompress, Cellumove; Affirma sold a dial in Nov, now gone | No: taken. **Closest miss** |
-| Facing knee replacement | One clinic: 28% of 89 fitted patients wore an unloader brace regularly | OneCompress, Relevo, Koprez | No: taken |
-| Veterans 45+ | None found | OneCompress since 23 Dec; Neurogena | No: buying not proven |
+| **Bigger bodies 45+** | **Better than hunters:** Patella Plus ads up to 127 days; OneCompress size-16+ ads, 224 days; a $32 plus-size item, 3,113 lifetime units on TikTok Shop [S26] | OneCompress, BambuCompress, Cellumove, BraceAbility. Affirma sold a dial on 8 to 10 Nov, now gone | **No, on one part only:** already targeted. **Backup buyer** |
+| Facing knee replacement | One clinic: 28% of 89 fitted patients wore an unloader brace regularly [S48] SNIPPET | OneCompress, Relevo, Koprez | No: taken |
+| Veterans 45+ | None found | OneCompress since 23 Dec; Neurogena | No: buying not proven, and taken |
 | Golfers 50+ | None by group | Tredvik, Dialed Knee, both dial | No: taken |
 | Trades 45+ | Mostly knee PADS | Reecov, Tredvik, Dialed Knee, Koprez | No: taken |
-| Pickleball 55+ | 293 of 8,664 reviews name a racket sport | Tenvic, Tighties, CTi; no dial seller seen | No: sleeve sellers are there |
-| Food service 45+ | None found | None in 20 rows | No: smaller than the wide group, unproven |
+| Pickleball 55+ | 293 of 8,664 reviews name a racket sport | Tenvic, Tighties, CTi, Simpliq; no dial seller seen | No: sleeve and brace sellers are there |
+| Food service 45+ | None found | None in 20 rows | No: about hunter-sized, buying not proven |
 | Healthcare support 45+ | None by group | Patelvi, Rodista, Tredvik | No: taken |
-| Farmers and ranchers 45+ | Tractor Supply stocks sleeves | None in 60 to 100 rows | No: smaller |
+| Farmers and ranchers 45+ | Tractor Supply stocks sleeves, SNIPPET, no link saved, unverified | None in 60 to 100 rows | No: smaller |
 | Hikers | 232 of 8,664 reviews | Chipaki, ReabTec, Stoko | No: taken |
 | Caregivers | None found | Koprez and Tredvik "dad" stories | Cannot be judged |
 | Horse riders | 17 of 8,664 reviews | Stoko | Cannot be judged |
 
 **Block C · How often do they show up?**
-| Group | Store reviews (of 8,664) | Forum and social rows (of 582) | Longest ad naming them |
+| Group | Store reviews (of 8,664, unverified) | Forum and social rows (of 582) | Longest ad naming them |
 |---|---|---|---|
 | **Hunters** | **1** (plus 10 of 48 at Kenetrek) | **203** | none for sleeves; pads 254 d |
 | Injury stated | 776 | 83 | not counted |
@@ -542,7 +715,7 @@ All "with pain" numbers are people × rate, so every one is INFERENCE. "Own rate
 | Racket sports | 293 | 8 | 278 d (pickleball) |
 | Hikers | 232 | 126 | 54 d |
 | Golf | 89 | 7 | 154 d |
-| Bigger legs or body | 77, lowest rating at 4.40 | 4 | 27 d |
+| **Bigger legs or body** | 77, lowest rating at 4.40 | 4 | **224 d** (OneCompress, no dial) |
 | On feet at work / standing jobs | 73 | 13 | 47 d (warehouse and shift) |
 | Trades | 35 | 11 | 121 d |
 | Farm, land, yard | 21 | 111 | none |
@@ -550,7 +723,20 @@ All "with pain" numbers are people × rate, so every one is INFERENCE. "Own rate
 
 Review counts come from the full sets, where Incrediwear is 64% of the pool. Forum rows were hand-picked, so they show what people say, not how many they are [S20][S21].
 
-**Switch rule result: no group is bigger, more proven AND untargeted.** So we do not switch.
+**Switch rule result: none of the 15 other groups we checked passes all three parts of the rule.** So we do not switch. This covers the groups we checked, not every group there is.
+
+**One group to know about: anglers.** We did not score them alone. There are about 13.1M men aged 45+ who fish, so about 3.4M with knee pain on the same borrowed rate [S48] INFERENCE. No knee sleeve ad aimed at them was found in about 80 rows [S1]. They are bigger than hunters on paper. But proof of buying is just as thin: 4 of 8,664 reviews. They fail on "more proven".
+
+### Backup buyer: bigger bodies 45+
+**Test second, and only if the supplier's sizes go big enough.**
+- **Why they are strong:** 7.7M with knee pain (INFERENCE), about four times the hunter pool. They rate ordinary supports lowest, 4.40. They have a clear complaint: nothing fits.
+- **Who has sold to them:**
+  - **Patella Plus:** "for big people who can't find knee braces that fit". Ads from March 2024. Nine in 2026 ran up to 127 days, 19 Feb to 26 Jun. Its site is now a gambling page, so it is gone [S46].
+  - **OneCompress:** "they're designed for size 6 bodies, not size 16+." 224 days, last seen 26 Dec. A bamboo sleeve, no dial [S47].
+  - **Affirma (dial):** 12 ads in our log, 8 to 10 Nov, 11 naming bigger legs in the opening. Each was seen on one day. The store now sells something else [S1].
+- **Why they are not first:** the group is already targeted. Non-dial sellers are there now. We saw no live dial seller on it.
+- **What must be true:** sizes above 276 lb, where Dialed Knee's chart stops [S42]. Our supplier's sizes: NOT PROVEN.
+- **This is a judgement call.** On size and proof alone, this group beats hunters. It loses only on "already targeted".
 
 ### The Purple Ocean Gate
 | Test | Result | Why |
@@ -561,14 +747,14 @@ Review counts come from the full sets, where Incrediwear is 64% of the pool. For
 | **Fail 2: angle as market** | Avoided | "Going downhill" or "the pack-out" is one ad. The market behind it is hunters with bad knees |
 
 ### "Which competitor is already running this exact angle, and where?"
-**On Meta in the US: none found for a knee sleeve or brace.** Off Meta: Kenetrek sells a US$99.95 knee support to hunters in its own store. Alnura ran a hunter story for a pill in November. Tethrd sells hunters knee pads.
-**How ours is different:** a sleeve made about the season, with a squeeze they set themselves, at $49.99, with a guarantee that covers a worn sleeve.
+**On Meta in the US: no knee sleeve or brace ad found that opens on hunters.** Off Meta, Kenetrek sells a US$99.95 knee support to hunters in its own store. Nested ran almost the same message for a tree pad until 16 November.
+**How ours is different:** a whole store only for hunters. No golfer ad, no grandma ad. The dial is what we show, not what makes us different.
 
 ### Commit
-**Pick: US hunters 45+ with a hurt or worn knee who will not miss a season.** The wedge is the buyer. The mechanism, "your right squeeze isn't on the size chart", backs it up.
-**Runner-up:** bigger bodies 45+, 7.7M with knee pain. Only possible if the supplier has the sizes.
+**Pick: US hunters 45+ with a hurt or worn knee who will not miss a season.** The wedge is the buyer, and only the buyer.
+**Runner-up:** bigger bodies 45+, 7.7M with knee pain, only if the supplier has the sizes.
 
-**So What → do this:** run three hunter ads at about $100 each. Lead with the season. Keep downhill as one line, not the headline. If nobody buys, do not call the product dead: the test only judged this buyer, at this price, in this month.
+**So What → do this:** run three hunter ads at about $100 each. Lead with the season. Show the dial tighten and let go. Leave the size chart out. Keep downhill as one line, not the headline. If nobody buys, do not call the product dead: the test judged this version, at this price, in this month. Then ask the supplier about big sizes before testing the backup buyer.
 
 ---
 
@@ -578,7 +764,9 @@ Review counts come from the full sets, where Incrediwear is 64% of the pool. For
 A lot. The knee problem is well known.
 - 13 hunter threads with a knee word in the title were opened and read. The real number is higher [S20].
 - Posts read in the busiest ones: "Darn knees" 79, "How old is too old to hunt?" 71, "Hunting after knee replacement" 65, "High Country Hunt Knee Rehab" 56 [S15].
-- An earlier check found 38 of the top 100 "knee pain" results on Rokslide had a knee or joint title. SNIPPET.
+- Those threads were found by keyword, not by sorting a forum by replies.
+- **Reddit and X:** 44 searches gave 101 usable lines from 63 Reddit threads. 7 of those threads were from hunters. X gave no usable posts [S53] SNIPPET. Example: "Ok fellow hunters who are over 50 and refuse to not see what's over the next hill. What works for fairly minimal knee arthritis on all day ..." This counts what our searches returned, not how much people talk.
+- An earlier check found 38 of the top 100 "knee pain" results on Rokslide had a knee or joint title. No link was saved, so this is unverified.
 
 ### Way 2 · Where do they sit?
 Counted by script from the discussion rows only. 524 of 582 could be placed.
@@ -586,7 +774,7 @@ Counted by script from the discussion rows only. 524 of 582 could be placed.
 | Stage | All discussion | Hunters only | What it sounds like |
 |---|---|---|---|
 | Unaware | 0 (INFERENCE: not measurable) | 0 | Unaware people do not post |
-| Problem | 53 (10%) | 21 (12%) | "Left knee really slows me down when going downhill." (C-0043) |
+| Problem | 53 (10%) | 21 (12%) | "Left knee really slows me down when going downhill." (C-0043, a poster aged 33) |
 | **Solution** | **417 (80%)** | **147 (83%)** | "I've got a drawer full of knee braces." (C-0091) |
 | Product | 54 (10%) | 10 (6%) | Names a brand such as Incrediwear or Copper Fit |
 | Most aware | 0 | 0 | No deal hunting seen |
@@ -595,24 +783,25 @@ Counted by script from the discussion rows only. 524 of 582 could be placed.
 - "Solution" is set whenever any fix is discussed, so it is too high.
 - **Reviews are shown apart, because anyone who reviews has already bought:** 1,003 product-aware and 43 most-aware rows of 1,046. Adding them would hide the real picture.
 - **For the dial, awareness is close to zero.** No discussion row is a first-hand account of a dial knee sleeve. One poster had seen one and asked: "Gimmick or a useful item ..." (C-0506) [S34] SNIPPET.
+- The nearest thing people do talk about is Stoko, tights with dials at the knee. Users are split. For: "The ability to adjust throughout the day is huge too". Against: "The dials are uncomfortable and fiddly." [S53] SNIPPET. Most are skiers. These are tights, not a sleeve.
 
 **The answer: solution-aware of sleeves and braces. New to the dial.**
 
 ### Do we need a symptom bridge?
 Not to the knee pain. They know it hurts. So the "signs of" doctor-page search was not run: it is only for low-awareness markets.
-But they may not know that one fixed squeeze could be the reason a sleeve annoys them. That is a small bridge we can use, from things they already complain about:
+But they may not have thought about one fixed squeeze as a reason a sleeve annoys them. That is a small bridge, from things they already complain about. Rivals use it too, so it helps explain the demo. It does not set us apart. Fit and comfort only.
 
 | What they already notice | Bank rows: all (discussion / reviews) | Hidden problem | Our answer |
 |---|---|---|---|
 | It slides down | 140 (15 / 125) | One squeeze, one shape | Set it to the leg. **Do not promise it stays up:** 20 of 176 dial reviews (11%) still slide or roll |
-| Wrong size | 132 (4 / 128) | A chart guessed the squeeze | Fine-tune it on the leg. A dial does not fix a wrong size: it is the top dial complaint, 14 of 176 |
-| Rolls or bunches | 52 (5 / 47) | Same | Same caution |
+| Wrong size | 132 (4 / 128) | Bad fit from the start | A clear tape-measure guide and easy swaps. **A dial does not fix a wrong size:** it is the top dial complaint, 14 of 176 |
+| Rolls or bunches | 52 (5 / 47) | One squeeze, one shape | Same caution as sliding |
 | Too tight | 37 (0 / 37) | One squeeze all day | Let it off. **Best supported link** |
 | Cuts circulation | 16 (6 / 10) | Same | Let it off |
 
-The best evidence for the bridge: "when you sit down for a period of time, it feels too tight you can loosen it, which is nice." (B-0055, 4 star) [S35] VERBATIM. Changing tension is praised in 35% of happy dial reviews that were not free samples (34 reviews), against 10% for ordinary sleeves (160) [S20].
+The best evidence for the bridge: "when you sit down for a period of time, it feels too tight you can loosen it, which is nice." (B-0055, 4 star) [S35] VERBATIM. Changing tension is praised in 35% of happy dial reviews that were not free samples (34 reviews), against 10% for ordinary sleeves (160) [S20]. The 176 and 34 are hand counts whose full set was not saved, so they are unverified.
 
-**So What → do this:** do not explain knee pain. Start with the drawer of failed braces and the season ahead, then show the dial. Funnel type for this stage: ad → story page (advertorial) → offer page. The final pick is made in the Funnel Map (Doc 4).
+**So What → do this:** do not explain knee pain. Start with the hunter and the season ahead, then the braces that let them down, then show the dial. Funnel type for this stage: ad → story page (advertorial) → offer page. The final pick is made in the Funnel Map (Doc 4).
 
 ---
 
@@ -622,10 +811,10 @@ The best evidence for the bridge: "when you sit down for a period of time, it fe
 
 - For: 80% of discussion rows are solution-aware (§5). 97 of 634 dial ads open on "other braces failed". 47 of 71 Tredvik ads go to a story page first [S1].
 - Against: PeakFlex sends 98 of 121 ads straight to its product page, so both ways are in use. We cannot see which one makes money.
-- NOT PROVEN for hunters, because we found nobody advertising sleeves to them.
+- NOT PROVEN for hunters, because we found no sleeve or brace ad that opens on them.
 
 **The ad's job:** stop a hunter with a bad knee, name the season, and show the dial tighten AND release in the first seconds.
-**The first page's job:** pre-sell. Explain why the last sleeve disappointed, how a set-it-yourself squeeze is different, and what we cannot promise. Then send them to the offer page.
+**The first page's job:** pre-sell. Speak to the hunter, explain why the last sleeve disappointed, and show the squeeze being changed without taking the sleeve off. Plain limits go in the FAQ. Then send them to the offer page.
 
 **So What → do this:** pre-sell page first, product page second. Do not send cold hunters straight to a buy button in the first test.
 
@@ -658,7 +847,7 @@ PeakFlex runs many copies of one ad, which swells level 2. The last column takes
 | Reecov (103, includes some leg sleeves) | 60 | 33 | 10 |
 
 ### How burned are the buyers?
-- **33 of 1,628 rows** say things like "waste of money", "scam" or "tried everything". 28 are reviews and 5 are discussion [S20].
+- **33 of 1,628 bank rows** say things like "waste of money", "scam" or "tried everything". 28 are reviews and 5 are discussion [S20].
 - Only 1 of 214 hunter rows is burned.
 - 104 rows say a product did nothing (15 discussion, 89 reviews).
 - Some of the 33 are happy buyers who had wasted money on something else before.
@@ -675,36 +864,47 @@ PeakFlex runs many copies of one ad, which swells level 2. The last column takes
 | 1 | Just make the claim | No. Too late |
 | 2 | Make a bigger claim | No. PeakFlex does this, and we lack the proof |
 | 3 | Give a mechanism | Not alone. 49 stores advertised a dial |
-| 4 | Give a better mechanism | Yes, as support: "your right squeeze isn't on the size chart" |
-| 5 | Sell who they are | **Yes, lead with it:** hunters who are not done yet |
+| 4 | Give a better mechanism | Not as the lead. The size-chart line and "tight to move, loose to sit" are taken [S40][S41]. Show the dial as a demo |
+| 5 | Sell who they are | **Yes, lead with it:** hunters who are not done yet. DRAFT words: other brands already use "aren't done yet" on older buyers |
 
-**So What → do this:** open on identity (the hunter who will not miss the season), back it with the better mechanism (set your own squeeze), and prove it with the dial on screen. Never use "trust us" or "no scam" as the hook. Identity lines must not hint at a medical result.
+**So What → do this:** open on identity (the hunter who will not miss the season), then show the dial tighten and let go. Never use "trust us" or "no scam" as the hook. Identity lines must not hint at a medical result.
 
 ---
 
 ## Tools used for this doc
 | Tool | Status | Note |
 |---|---|---|
-| WinningHunter (ads, stores, Google ads, TikTok Shop) | Ran | TikTok ads gave 0 rows for "knee brace", US: a tool gap or a real absence |
-| Google Trends in a browser | Ran | Dial words page did not load |
+| WinningHunter ad search | Ran | Main source of the ad log. US only |
+| WinningHunter store details and shop search | Ran | Store figures. Not every small seller was looked up |
+| WinningHunter top ads per store | Ran | 7 stores, Meta, one page each |
+| WinningHunter most-copied search | Ran for 2 of 3 | Tredvik and PeakFlex. Reecov was read from our log |
+| Find similar shops | Ran, weak | Gave only copycats |
+| Competitor brief | Ran | Tredvik only |
+| Exploding topics | Ran as a backup | Not country-filtered |
+| Google ads and TikTok ads | Ran | PeakFlex: 10 of 23 Google ads read. TikTok: 10 of 19 rows read |
+| TikTok Shop products | Ran in part | Search results only. The per-product history was not opened |
+| Google Trends in a browser | Ran | The dial words loaded on the second try |
 | Amazon and Etsy pages | Ran | Three Amazon searches hit a bot check and were stopped |
-| Headless browser (store walks) | Ran | Some carts not walked |
+| Playwright browser (store walks, page audits) | Ran | Some carts not walked |
 | Firecrawl | Ran | - |
-| Facebook Ad Library | Swapped | WinningHunter used for US ads |
+| Meta Ad Library | Ran for 2 searches, otherwise swapped | WinningHunter supplied the counts |
+| product-pulse | Ran | Through Firecrawl search of Reddit and X. Search text only |
 | agent-reach command line | Swapped | Not installed. Web search, Firecrawl and direct reads used |
-| SimilarWeb | Failed | Empty page. No age or sex split |
+| Patent search | Ran | US patent office pages |
+| Notion | Ran 27 Dec | The owner's playbook pages |
+| SimilarWeb | Failed | Empty page, then refused three times. No age or sex split |
 
 ---
 
 ## Appendix · Full long list and TAKEN map (144 stores)
-Built by script from the ad log [S1]. All were seen in US Meta ad results. Runs are the least possible lengths. "Ads on its page" counts every product that page sells, so huge numbers belong to general stores. "Angle" is a text rule's best guess. "Active" means seen on or after 14 Dec 2026. "Not seen since" is not proof that it stopped.
+Built by script from the ad log [S1]. All were seen in US Meta ad results. Runs are the least possible lengths. Tredvik's run comes from the later top-ads check [S50]. "Ads on its page" counts every product that page sells, so huge numbers belong to general stores. "Angle" is a text rule's best guess. "Active" means seen on or after 14 Dec 2026. "Not seen since" is not proof that it stopped. **Region:** only US ads were read, so other regions were not checked, except where the TAKEN map in §1 gives a visitor share. Active ad counts for knee products alone were not available.
 
 ### Dial sellers (49)
 | Store | Angle seen most in its ads | Longest run · ads on its page | State |
 |---|---|---|---|
 | trypeakflex.com | bone-on-bone / arthritis (names: 55+/senior, warehouse/shift) | 147 d · 585 | active, seen 12-28 |
 | mixxali.com | general knee relief / support | 87 d · 4 | GONE (site dead or changed) |
-| tredvik.com | offer / sale (names: golf, trades) | 73 d · 7,604 | active, seen 12-28 |
+| tredvik.com | offer / sale (names: golf, trades) | 94 d · 7,604 | active, seen 12-28 |
 | varitino.com | general knee relief / support | 68 d · 22 | active, seen 12-27 |
 | meainthile.com | downhill / stairs | 66 d · 0 | active, seen 12-20 |
 | nurevoco.com | offer / sale | 54 d · 1 | not seen since 12-08 |
@@ -853,42 +1053,66 @@ Built by script from the ad log [S1]. All were seen in US Meta ad results. Runs 
 
 ---
 
-> **REMINDER TO THE OWNER: send the real cost (COGS) to finish the KPI table.** One checkout screenshot for 1 sleeve and one for 2 sleeves, sent to a US address, showing price, shipping, duty and delivery date. Every margin in this doc is a guess until then.
+> **REMINDER TO THE OWNER: send the real landed cost (COGS) to finish the KPI table.** One checkout screenshot for 1 sleeve and one for 2 sleeves, sent to a US address, showing price, shipping, duty and delivery date. Until then every margin and every CPA line in this doc is a best case built on a guess: shipping and handling are set at $0.
 
 ## Sources
-All read 28 Dec 2026 unless noted.
-1. WinningHunter Meta ad search, US · DATA · 1,201 worn-on-knee ads from 144 stores, logged in A-ad-log.csv. Open any ad at https://www.facebook.com/ads/library/?id=AD_ID
-2. WinningHunter store details · DATA · November 2026 estimates, includes Black Friday · https://app.winninghunter.com
-3. Tredvik product page · store · VERBATIM · https://tredvik.com/products/tredvik-knee-sleeve-instant-relief-all-day-stability-adjustable-support
-4. Tredvik refund policy · store · VERBATIM · https://tredvik.com/policies/refund-policy
-5. Tredvik story pages · store · VERBATIM · https://tredvik.com/pages/knee-pain-solutions and https://tredvik.com/pages/5-reasons-knee-braces-failed
-6. Tredvik on Trustpilot · 3.5 from 61, 30 read through the store tool · DATA and SNIPPET · https://www.trustpilot.com/review/tredvik.com
-7. Google Trends, US, 5 years · DATA · https://trends.google.com/trends/explore?date=today%205-y&geo=US&q=knee%20brace,knee%20sleeve,knee%20pain
-8. WinningHunter exploding topics · DATA, not country-filtered
-9. Amazon US search pages: knee sleeve, knee brace, dial knee sleeve and others · VERBATIM badges · https://www.amazon.com/s?k=dial+knee+sleeve
-10. AliExpress listings 1005013497006863 (captcha, not read) and 1005013577499382 (not opened) · prices from an earlier note
-11. AliExpress wholesale search · SNIPPET · https://inbusiness.aliexpress.com/wholesale/knob-knee-brace.html
-12. Exchange rate, 15 Dec 2026 · SNIPPET · https://journalarta.com/en/2026/12/15/australian-dollar-falls-1-09-as-fed-rba-policy-gap-weighs/
-13. Kenetrek GenuTrain, $99.95, price confirmed in the product feed · store · VERBATIM · https://kenetrek.com/products/genutrain-knee-support-1
-14. US Fish and Wildlife Service, 2022 National Survey · VERBATIM; the big-game age sum, 12-day average and 77% come from the same survey via our earlier and audience notes · https://www.fws.gov/sites/default/files/documents/Final_2022-National-Survey_101223-accessible-single-page.pdf
-15. HuntTalk forum · VERBATIM · https://www.hunttalk.com/threads/hunting-with-a-knee-injury.276202/ · https://www.hunttalk.com/threads/how-old-is-too-old-to-hunt.322448/ · https://www.hunttalk.com/threads/darn-knees.301039/ · https://www.hunttalk.com/threads/knee-braces-compression-sleeves-bands-anyone-using-one-or-a-pair-tell-me-about-them.297412/ · https://www.hunttalk.com/threads/best-way-to-wrap-knees-for-backpack-hiking.319469/
-16. CDC NHIS 2016-2018 public files, 85,074 adults, our own calculation · DATA · https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/ · other group sizes and their links are in E-audience.md
-17. US12778228B2, Under Armour · VERBATIM · https://patents.google.com/patent/US12778228B2/en
-18. US11388943B2, Under Armour · VERBATIM · https://patents.google.com/patent/US11388943B2/en
-19. US10772388B2, BOA · VERBATIM · https://patents.google.com/patent/US10772388B2/en
-20. Our data bank: DATABANK.csv, 1,628 rows (1,046 reviews, 582 discussion), and the full-set counts in B-notes.md and C-notes.md · DATA · every row holds its own URL. Elk101 quotes (C-0091): https://forums.elk101.com/threads/elk-hunting-with-bad-knees.6070/
-21. Pooled reviews, 8,664: Incrediwear, Copper Fit, Old Bones Therapy, Amazon non-dial · DATA · https://incrediwear.com/products/incrediwear-knee-sleeve · https://copperfitusa.com
-22. 21 CFR 807.40(c) · VERBATIM · https://www.ecfr.gov/current/title-21/section-807.40
-23. CBP Dec. 26-13, low-value parcels pay duty · VERBATIM · https://public-inspection.federalregister.gov/2026-12669.pdf
-24. US tariff schedule · VERBATIM · https://hts.usitc.gov
-25. CBP notice on the 12.5% China duty · VERBATIM · https://content.govdelivery.com/accounts/usdhscbp/bulletins/421d887
-26. WinningHunter TikTok Shop US, last 30 days · DATA
-27. Etsy search, "knee sleeve", page 1 · VERBATIM · https://www.etsy.com/search?q=knee+sleeve
-28. PeakFlex on Trustpilot · SNIPPET · https://www.trustpilot.com/review/trypeakflex.com
-29. Rival product and policy pages, 19 dial stores · VERBATIM · each store is listed with its prices in A-offers.md
-30. Hassan 2002, 68 people · abstract · https://pubmed.ncbi.nlm.nih.gov/11779753/
-31. Cudejko 2017, 44 people · full text · https://pubmed.ncbi.nlm.nih.gov/29191237/
-32. Same research group, 38 people · abstract · https://pubmed.ncbi.nlm.nih.gov/29931372/
-33. Dialed Knee story page · VERBATIM · https://www.dialedknee.com/pages/adv-2-5-reasons
-34. AR15.com forum · SNIPPET · https://www.ar15.com/forums/general/adjustable-knee-braces/5-2861830/
-35. Amazon.ca dial sleeve review, 16 Dec 2026 · VERBATIM · https://www.amazon.ca/dp/B0HDS4F9HJ#customer_review-R2D12MWMFI2BEK
+Each entry has its own read date. Tool pages marked "login" need an account and have no public link for one record.
+1. Our tally of A-ad-log.csv · 1,201 rows with worn_on_knee = yes, 144 store domains, counted by script; group names come from a text rule · Meta ads, US, through WinningHunter · DATA · example ads: https://www.facebook.com/ads/library/?id=1665527928490151 · https://www.facebook.com/ads/library/?id=3476990319170494 (Chipaki) · https://www.facebook.com/ads/library/?id=1122059300432996 (Affirma) · https://www.facebook.com/ads/library/?id=2974356766108301 (Tethrd) · https://tryalnura.com/products/tc (Alnura) · read 28 Dec 2026
+2. WinningHunter store records, November 2026 estimates, includes Black Friday · tool, login · DATA · https://app.winninghunter.com · read 28 Dec 2026
+3. Tredvik product page · store · VERBATIM · https://tredvik.com/products/tredvik-knee-sleeve-instant-relief-all-day-stability-adjustable-support · read 28 Dec 2026
+4. Tredvik refund policy · store · VERBATIM · https://tredvik.com/policies/refund-policy · read 28 Dec 2026
+5. Tredvik story pages · store · VERBATIM · https://tredvik.com/pages/knee-pain-solutions · https://tredvik.com/pages/5-reasons-knee-braces-failed · read 28 Dec 2026
+6. Tredvik on Trustpilot, 3.5 from 106 · review site · page copy dated 27 Dec 2026, read 28 Dec 2026. The complaint counts come from an older set of 30 read through the store tool · DATA and SNIPPET · https://www.trustpilot.com/review/tredvik.com
+7. Google Trends, US, 5 years, knee words · DATA · https://trends.google.com/trends/explore?date=today%205-y&geo=US&q=knee%20brace,knee%20sleeve,knee%20pain · read 28 Dec 2026
+8. WinningHunter exploding topics, not country-filtered · tool, login · DATA · https://app.winninghunter.com · read 28 Dec 2026
+9. Amazon US search pages · store · VERBATIM badges, page copies of 27 and 28 Dec 2026 · https://www.amazon.com/s?k=dial+knee+sleeve · https://www.amazon.com/s?k=knee+sleeve · https://www.amazon.com/s?k=hunting+knee+brace · read 28 Dec 2026
+10. AliExpress listings · store · **not read:** the first showed a captcha on 28 Dec 2026, the second was not opened. Prices come from an earlier note of 27 Dec 2026, unverified · https://www.aliexpress.com/item/1005013497006863.html · https://www.aliexpress.com/item/1005013577499382.html
+11. AliExpress wholesale search · store · SNIPPET · https://inbusiness.aliexpress.com/wholesale/knob-knee-brace.html · read 28 Dec 2026
+12. Exchange rate, article of 15 Dec 2026 · news · SNIPPET · https://journalarta.com/en/2026/12/15/australian-dollar-falls-1-09-as-fed-rba-policy-gap-weighs/ · read 28 Dec 2026
+13. Kenetrek GenuTrain, $99.95, price confirmed in the product feed · store · VERBATIM · https://kenetrek.com/products/genutrain-knee-support-1 · read 28 Dec 2026
+14. US Fish and Wildlife Service, 2022 National Survey: hunters by age, 12-day average, 77% men · government · VERBATIM · https://www.fws.gov/sites/default/files/documents/Final_2022-National-Survey_101223-accessible-single-page.pdf · read 28 Dec 2026
+15. HuntTalk · forum · VERBATIM · https://www.hunttalk.com/threads/hunting-with-a-knee-injury.276202/ and /page-2 · https://www.hunttalk.com/threads/how-old-is-too-old-to-hunt.322448/page-3 · https://www.hunttalk.com/threads/darn-knees.301039/ · https://www.hunttalk.com/threads/knee-braces-compression-sleeves-bands-anyone-using-one-or-a-pair-tell-me-about-them.297412/ · https://www.hunttalk.com/threads/best-way-to-wrap-knees-for-backpack-hiking.319469/page-2 · https://www.hunttalk.com/threads/hunting-after-knee-replacement.295994/ · read 28 Dec 2026
+16. CDC NHIS public files for 2016, 2017 and 2018, about 85,000 adults, our own weighted calculation, re-run by a second checker · government · DATA · https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/ · read 28 Dec 2026
+17. US12778228B2, Under Armour · US patent office · VERBATIM claims, expiry is our calculation · https://ppubs.uspto.gov/pubwebapp/external.html?q=12778228.pn.&db=USPAT · https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12778228 · read 28 Dec 2026
+18. US11388943B2, Under Armour · US patent office · VERBATIM claims, expiry is our calculation · https://ppubs.uspto.gov/pubwebapp/external.html?q=11388943.pn.&db=USPAT · https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11388943 · read 28 Dec 2026
+19. US10772388B2, BOA · US patent office · VERBATIM · https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10772388 · read 28 Dec 2026
+20. Our tally of DATABANK.csv · 1,628 rows (1,046 reviews, 582 discussion), counted by tag with a script. Every row holds its own link · DATA · one checker found a clear tag error in about 27% of sampled review rows and 9% of talk rows, so treat close ranks as ties. The 176-review dial count was made by hand from Amazon pages such as https://www.amazon.com/dp/B0F482PFSG and the full set was not saved · Elk101 quote (C-0091): https://forums.elk101.com/threads/elk-hunting-with-bad-knees.6070/#post-59027 · read 28 Dec 2026
+21. Pooled reviews, 8,664: Incrediwear, Copper Fit, Old Bones Therapy, Amazon non-dial · store reviews, counted by word pattern · DATA, unverified total · https://incrediwear.com/products/incrediwear-knee-sleeve · https://copperfitusa.com/products/mobilizer-knee · https://copperfitusa.com/products/freedom-knee-sleeves · https://www.oldbonestherapy.com/products/compression-knee-brace · read 28 Dec 2026
+22. 21 CFR 807.40(c) · government · VERBATIM · https://www.ecfr.gov/current/title-21/section-807.40 · read 28 Dec 2026
+23. CBP Dec. 26-13, low-value parcels pay duty · government · VERBATIM · https://public-inspection.federalregister.gov/2026-12669.pdf · read 28 Dec 2026
+24. US tariff schedule, codes 6307.90.98 and 9021.10, and chapter 99 · government · VERBATIM · https://hts.usitc.gov/reststop/file?release=currentRelease&filename=Chapter%2099 · https://hts.usitc.gov · read 28 Dec 2026
+25. CBP notice on the 12.5% China duty · government · VERBATIM · https://content.govdelivery.com/accounts/usdhscbp/bulletins/421d887 · read 28 Dec 2026
+26. WinningHunter TikTok Shop US, last 30 days · tool, login · DATA from search results only; the per-product history was not opened and the figures were not re-pulled · https://app.winninghunter.com · read 28 Dec 2026
+27. Etsy search, "knee sleeve", page 1 · store · VERBATIM · https://www.etsy.com/search?q=knee+sleeve · read 28 Dec 2026
+28. PeakFlex on Trustpilot · review site · SNIPPET · https://www.trustpilot.com/review/trypeakflex.com · read 28 Dec 2026
+29. The 19 dial stores read · product pages · VERBATIM · read 28 Dec 2026 · https://tredvik.com/products/tredvik-knee-sleeve-instant-relief-all-day-stability-adjustable-support · https://www.trypeakflex.com/products/peakflex-knee-sleeve · https://reecov.com/products/reecov-knee-sleeve-instant-relief-all-day-stability-adjustable-support · https://www.dialedknee.com/products/the-dialed-knee · https://chipaki.org/products/chipaki-knee-brace · https://kneevant.com/products/knee-sleeve-template · https://kinlevo.com/products/dial-fit-knee-sleeve · https://nurevoco.com/products/dual-dial-compression-knee-support · https://vuoravo.com/products/vuoravo-dial-lace-knee-sleeve · https://getveylor.com/products/veylor-knee-sleeve · https://movelva.com/products/movelva-dial-knee-sleeve · https://luvarelle.co/products/dial-knee-sleeve · https://getsnugly.us/products/snuglyflex-knee-sleeve · https://easefinds.com/products/smart-dial-knee-brace · https://nexaluma.com/products/lumaflex-adjustable-knee-support · https://holdwell.shop/products/dialfit-knee-sleeve · https://tryeversteady.com/products/eversteady-knee-sleeve · https://tryostra.co/products/ostra-knee-sleeve · https://get-sora.com/products/adjustable-knee-support
+30. Hassan 2002, 68 people, bandage, 20 minutes · study, abstract · https://pubmed.ncbi.nlm.nih.gov/11779753/ · read 28 Dec 2026
+31. Cudejko 2017, 44 people, soft knee brace · study, full text · https://pmc.ncbi.nlm.nih.gov/articles/PMC5709997/ · https://pubmed.ncbi.nlm.nih.gov/29191237/ · read 28 Dec 2026
+32. Same trial as 31, 38 people, wobble measured by machine · study, abstract · https://pubmed.ncbi.nlm.nih.gov/29931372/ · read 28 Dec 2026
+33. Dialed Knee story page · store · VERBATIM · https://www.dialedknee.com/pages/adv-2-5-reasons · read 28 Dec 2026
+34. AR15.com · forum · SNIPPET · https://www.ar15.com/forums/general/adjustable-knee-braces/5-2861830/ · read 28 Dec 2026
+35. Amazon.ca dial sleeve review of 16 Dec 2026 · store review · VERBATIM · https://www.amazon.ca/dp/B0HDS4F9HJ#customer_review-R2D12MWMFI2BEK · read 28 Dec 2026
+36. Hunter ad and study searches · about 16 hunting-word searches in WinningHunter (Meta, US), plus "hunting knee" and "knee sleeve hunters" in Meta's own ad library (US, all ads) · DATA · https://www.facebook.com/ads/library/ · nearest study found, a count of 725 injured hunters with no knee figure in its abstract: https://pubmed.ncbi.nlm.nih.gov/17447709/ · read 28 Dec 2026
+37. FWS big-game hunter report, ages · government · VERBATIM · https://www.fws.gov/sites/default/files/documents/2025-02/big-game-hunters-demographic-characteristics-and-expenditures.pdf · read 28 Dec 2026
+38. FWS public hunter data file, our own weighted count: men 45+ 5.88M, middle hunter 8 big-game days · government · DATA · https://www.fws.gov/sites/default/files/documents/2025-05/fhwar-hunter-data.xlsx · read 28 Dec 2026
+39. Google Trends, US, 12 months, dial words · DATA · https://trends.google.com/trends/explore?date=today%2012-m&geo=US&q=dial%20knee%20brace,dial%20knee%20sleeve,knee%20brace%20with%20dial,knee%20sleeve · read 28 Dec 2026
+40. Rival size-chart ads · Meta, ad text read in WinningHunter · DATA · Eloria https://www.facebook.com/ads/library/?id=1579387863399933 · Reecov https://www.facebook.com/ads/library/?id=1621571126668838 and https://www.facebook.com/ads/library/?id=1678006344122081 · Kelvoi https://www.facebook.com/ads/library/?id=1656529002527955 · Vydrah https://www.facebook.com/ads/library/?id=27908815282128600 · Vuoravo https://www.facebook.com/ads/library/?id=1214501550910783 · read 28 Dec 2026
+41. Rival ads on when to turn the dial · Meta, ad text read in WinningHunter · DATA · Vuoravo https://www.facebook.com/ads/library/?id=1051248637264573 · Reecov https://www.facebook.com/ads/library/?id=1685747349659411 and https://www.facebook.com/ads/library/?id=1699276478350554 · Chipaki https://www.facebook.com/ads/library/?id=1510384717943207 · read 28 Dec 2026
+42. KneeVant and Dialed Knee product pages · stores · VERBATIM · https://kneevant.com/products/knee-sleeve-template · https://www.dialedknee.com/products/the-dialed-knee · read 28 Dec 2026
+43. Thermal sleeve ads that list hunting · Meta, ad text read in WinningHunter · DATA · https://www.facebook.com/ads/library/?id=1138570885464158 · https://www.facebook.com/ads/library/?id=2160971164779948 · read 28 Dec 2026
+44. Nested Kneequilizer · Meta ad (DATA) and store page (VERBATIM) · https://www.facebook.com/ads/library/?id=1660258782412057 · https://nestedtreestands.com/products/kneequilizer · read 28 Dec 2026
+45. Relaxrich dial brace, $29.99 · store · VERBATIM, cart walked · https://relaxrich.com/products/dial-adjustable-sports-knee-brace-with-alloy-spring-support · read 28 Dec 2026
+46. Patella Plus · Meta ad, read in WinningHunter · DATA · https://www.facebook.com/ads/library/?id=1783460465679687 · read 28 Dec 2026
+47. OneCompress size-16+ ads, 19 May to 26 Dec · Meta, read in WinningHunter · DATA · https://www.facebook.com/ads/library/?id=1171875304832952 · https://www.facebook.com/ads/library/?id=1530067542159237 · read 28 Dec 2026
+48. Group sizes · read 28 Dec 2026 · anglers: same FWS survey as 14 · farmers, VERBATIM https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Full_Report/Volume_1,_Chapter_1_US/st99_1_052_052.pdf · women 50+, Census https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/national/asrh/nc-est2024-agesex-res.csv · veterans, VERBATIM https://www.census.gov/newsroom/facts-for-features/2025/veterans-day.html · golfers, SNIPPET https://www.ngf.org · pickleball, SNIPPET https://sfia.org/?p=9814 and https://www.aarp.org/family-relationships/pickleball/ · hikers, SNIPPET https://outdoorindustry.org/?p=152458 · caregivers, SNIPPET https://www.aarp.org/caregiving/basics/caregiving-in-us-survey-2025/ · advanced knee arthritis, SNIPPET https://pubmed.ncbi.nlm.nih.gov/27014966/ · brace use at one clinic, SNIPPET https://pmc.ncbi.nlm.nih.gov/articles/PMC3706686 · arthritis, bigger bodies, trades, food service and healthcare: the CDC files in 16
+49. Rival return policies · stores · VERBATIM · https://luvarelle.co/policies/refund-policy · https://chipaki.org/policies/refund-policy · https://getsnugly.us/policies/refund-policy · https://tryrelevo.com/policies/refund-policy · https://holdwell.shop/policies/refund-policy · https://reecov.com/policies/refund-policy · https://www.trypeakflex.com/policies/refund-policy · https://www.dialedknee.com/policies/refund-policy · https://getveylor.com/policies/refund-policy · https://tryeversteady.com/policies/refund-policy · read 28 Dec 2026
+50. Tredvik's longest knee ads, 26 Sep to 26 Dec · Meta, read in WinningHunter top ads · DATA · https://www.facebook.com/ads/library/?id=1661216012040747 · https://www.facebook.com/ads/library/?id=6896888313920063 · read 28 Dec 2026
+51. TikTok ads, US, "knee sleeve", 10 of 19 rows read · WinningHunter, login · DATA · https://app.winninghunter.com · read 28 Dec 2026
+52. Vayrin, a dial sleeve that names gardening · store · VERBATIM · https://vayrinrecovery.com/products/standryn · Vence strap for gardeners https://tryvence.com/products/vence-knee-strap · Olanera: seen in ad search, no link saved, unverified · read 28 Dec 2026
+53. Reddit and X search · 44 searches, 101 lines kept from 63 Reddit threads, none from X · SNIPPET, no page opened · hunters: https://www.reddit.com/r/Hunting/comments/1oebd4v/im_old_shut_up/ · dial tights: https://www.reddit.com/r/skiing/comments/1p2r8bz/are_any_of_the_knee_supporting_tights_actually/ · https://www.reddit.com/r/skiing/comments/1g681qs/stoko_any_good/ · read 28 Dec 2026
+54. OneCompress product page, ad page, policy and reviews · store and review site · VERBATIM · https://www.onecompress.com/products/bambookneesleeve · https://www.onecompress.com/pages/purelivingdigest1114-1 · https://www.onecompress.com/policies/refund-policy · https://www.trustpilot.com/review/onecompress.com · read 28 Dec 2026
+55. Simpliq pickleball brace · Meta ad, read in WinningHunter · DATA · https://www.facebook.com/ads/library/?id=827663426357865 · read 28 Dec 2026
+56. Track & Triggers, camo Bear KompleX lifting sleeves · store · VERBATIM · https://trackandtriggers.com/products/bear-komplex-knee-sleeves-camo · read 28 Dec 2026
+57. Google ads, US · WinningHunter records of Google's ad archive · DATA · Tredvik https://adstransparency.google.com/advertiser/AR08565205793807269889 · PeakFlex https://adstransparency.google.com/advertiser/AR02668461437248077825 · read 28 Dec 2026
+58. Season peaks for elk, deer and turkey searches · Google Trends, US, 5 years, from an earlier run of 28 Dec 2026, no link saved, not re-checked · DATA, unverified · https://trends.google.com/trends/
+59. Reecov product page and feed · store · VERBATIM · https://reecov.com/products/reecov-knee-sleeve-instant-relief-all-day-stability-adjustable-support · read 28 Dec 2026
