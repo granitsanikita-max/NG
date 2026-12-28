@@ -47,3 +47,9 @@
 - The session's worker restarted mid-run (about 12:13 → 19:00 UTC); publishing resumed after it.
 - Not done: knee-sleeve patent/ARTG checks from an earlier thread; slug rename.
 - 2026-12-27 · deep-research · All 17 section sub-pages published and word-checked against the source (research/p2/notion/verify.py). 0 wording differences left. 4 link fixes made by the publishers: a Wikipedia URL with underscores cut short on pages 3.3 and 3.4, and two app.notion.com URLs turned into page mentions on 4.4. Notion auto-links bare domain names (cdc.gov etc.); visible text unchanged. Notion file-upload URLs expire about 10 minutes after they are created: upload straight away.
+
+## Update 2026-12-28 — brand build started
+- Name chosen by Nikita: Rested Lioness (restedlioness.com now shows as registered; not trademark-checked). Product LOCKED: Supliful magnesium glycinate (275 mg per 3 capsules, 90 caps). One-time bundles, no subscription at launch.
+- Direction: nights only, say what it won't fix. Page = one long sales page (Primal Queen style), no listicle in front. Competitor teardown: research/p3/.
+- Look PROPOSED, not locked: brand-assets/brand-board-v1.png. Night #231714, Lioness gold #C99A5B, Linen #F3E9D9, Ember #A8462A (buttons only). Fonts: Cormorant + DM Sans.
+- Waiting on: Supliful exact cost; Nikita's OK on the look.
