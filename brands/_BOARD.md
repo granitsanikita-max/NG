@@ -29,4 +29,6 @@ ad-creation → live → scaling
 
 | nmn-perimenopause | parked | PARKED | Rested Lioness (magnesium glycinate). Parked by Nikita 28 Dec: no supplements. Research, name, page plan and look options are saved. Nikita is going back to the dial knee sleeve (scratch/product-hunt-round7-2026-12-27). | 2026-12-28 | deep-research |
 
+| dial-knee-sleeve | deep-research | IN PROGRESS | Step 1 research running: US outdoor men 45+, hunters first. Deliver to Google Docs. | 2026-12-28 | deep-research |
+
 <!-- Add new brands below. -->

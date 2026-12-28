@@ -1,0 +1,16 @@
+# Shared tag rules (lanes B and C)
+- Columns exactly as databank-header.csv. IDs: B-0001... (reviews), C-0001... (discussion). python csv module, UTF-8.
+- Tags snake_case joined with ";". Blank = the quote does not support it. NEVER infer. New tags allowed: list them with meaning and count in your *-tags.md.
+- quote: exact text, "..." only at the ends. solidity: VERBATIM or SNIPPET.
+- source_type: reddit | amazon_review | store_review | trustpilot | forum | facebook | youtube_comment | tiktok_comment | x | other
+- gender_signal: man | woman | unknown, ONLY from the poster's own words. A first name = name_m / name_f, kept separate.
+- age_signal: own words only. country: stated or site is country-specific.
+- product_type: dial_sleeve | compression_sleeve | hinged_brace | neoprene_brace | patella_strap | medical_brand_sleeve | infrared_or_copper | trekking_poles | tape | insoles_or_boots | injection | surgery_or_replacement | physio_or_strength | painkiller | cream | supplement | device | none
+- buyer_group (multi): hunter; hiker_backpacker; landowner_farmer; fishing; skier; golfer; runner; lifter_gym; racket_sport; cyclist; horse_rider; trades_worker; warehouse_driver; standing_job; military_leo; gardener; retiree; bigger_body; knee_replacement; arthritis_stated; injury_stated; caregiver_or_gift; other
+- pain starters: downhill_pain; stairs; uphill; kneeling; long_standing; after_activity_swelling; instability_or_giving_way; night_pain; stiffness_after_sitting; bone_on_bone; carrying_load; missing_out; slowing_group_down; fear_of_getting_stuck; giving_up_activity; dependence_on_painkillers
+- desire starters: keep_doing_activity; keep_up_with_others; stability_confidence; pain_free_descent; avoid_surgery; avoid_pills; stay_independent; comfort_all_day; easy_on_off
+- objection starters: slides_down; rolls_or_bunches; too_hot_sweaty; smell; cuts_circulation; wrong_size; sizing_chart_bad; weak_support; bulky_under_pants; itchy_or_rash; falls_apart; dial_breaks_or_slips; dial_snags_or_digs; no_effect; price; slow_shipping; refund_or_support; fake_or_ai_ads; weakens_muscle; see_a_doctor_first; noisy
+- failed_solution: name what they tried. trigger: concrete moments only (what happened, where, with whom).
+- belief: what they think causes it or fixes it, PLUS outcome_worked / outcome_no_difference / outcome_worse / outcome_stopped / outcome_unsure for anything tried.
+- authority: who they say they trust. awareness: unaware | problem | solution | product | most (per sec/5.md). burned: yes when they say tried everything / waste of money / scam.
+- incentivised: add to collected_by when gifted, sponsored, affiliate or reward-for-review.
