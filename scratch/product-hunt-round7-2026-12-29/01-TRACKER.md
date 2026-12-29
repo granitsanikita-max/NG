@@ -67,3 +67,14 @@ Running: Q (sport/personal care/office), R (health devices, baby, pet heroes).
 - R (health devices, baby, pet, grooming heroes): 0. SmoothSpine back traction = Amazon parity; Upright posture trainer generic doesn't work
   (teen/parent gap real in ads); SnoozeBand = Amazon $16-20. Scope is never-list items, regulated/app brands, bulky goods, Amazon commodities.
 Verifiers running: verify-1 (necklace, printer), verify-2 (jaw guard, earplug alarm), verify-3 (neck pillow drivers, dog grinder, stitch book).
+
+## Verification (verify-1, verify-3)
+- Neck pillow for older drivers: DEAD. Callixe, Artuvate + 8 others already run blind-spot / turn-your-head copy.
+- Dog grinder for arthritic owners: still borderline. ~9.9M dog owners 65+ with arthritis (NPHA 55% pet x 70% dog; any joint). 3x only with $8.95 unit; 2x Amazon only as $49-59 bundle. Heusom ran SENIOR20 code in June.
+- Stitch book for snackers: borderline leaning fail. Hero is the $39.99 kit (1.3-1.6x Amazon). Anecdotes only.
+- Weed cut-down necklace: WEAKENED, gap holds (390 device ads, 0 cannabis words). TAM 17.7M confirmed. BreatheFree only 50.6% US, visits -75% from April peak,
+  hero $24, Trustpilot 3.0 (category 2.0-4.0); Füm patents US-12053030, US-12114693 (twist airflow stick exposed; plain tube necklace looks outside);
+  Flow Pouches already sells a pouch to weed quitters; supplier $11.50 price not re-confirmed. Amazon $11.99-19.99.
+- Inkless A4 printer for parents: WEAKENED, gap holds (104 Trivana + 119 rival ads). Amazon is $50-80 (so 1.9-3.0x at $149). Trivana added a
+  "worksheets for the grandkids / study guides" bullet on 9 Dec; scale is 4 months old; $43.09 unit is 1500mAh vs Trivana 2000mAh; thermal paper only,
+  generic rated 3.9 on Walmart. TAM 26.5M not re-verified.
