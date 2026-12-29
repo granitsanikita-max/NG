@@ -29,6 +29,6 @@ ad-creation → live → scaling
 
 | nmn-perimenopause | parked | PARKED | Rested Lioness (magnesium glycinate). Parked by Nikita 28 Dec: no supplements. Research, name, page plan and look options are saved. Nikita is going back to the dial knee sleeve (scratch/product-hunt-round7-2026-12-27). | 2026-12-28 | deep-research |
 
-| dial-knee-sleeve | deep-research | DONE, waiting on supplier | Step 1 docs in Google Drive (link in STATE). Test only: US hunters 45+, US$300 cap. Gates: real US cost, patent strip answer, FDA, dial video. | 2026-12-28 | deep-research |
+| dial-knee-sleeve | deep-research | PARKED | Coach rejected: 2M audience too small. Docs kept in Google Drive. | 2026-12-29 | deep-research |
 
 <!-- Add new brands below. -->
