@@ -44,3 +44,12 @@ Shape that works: $1M+ hero sold to one group + second sourced 5M+ group nobody 
 - Kima wide-calf compression socks: FAIL. Wide calf taken (Dr Woof 2,324 ads, WellX, Groovy Things); Amazon 6 pairs $24.99; Spanish demand unproven.
 - Santevia shower filter: FAIL. Jolie est. $1.25-2.2M, Primals 1,625 ads, Qure, Filterbaby; every audience tested taken; Amazon AquaBliss ~$37.
 - Swellfree travel leggings: FAIL. No $300K hero; Amazon $16-22 vs $125.
+
+## Lanes L and N done (0 passes)
+- L: radiator fan UK fails 3x (Amazon £42.99 vs £35 cost); blackout curtain night shift taken by 3; cylinder-deactivation plug crowded on GM.
+- N BORDERLINE: quiet dog nail grinder for older owners with arthritic hands / thin skin. heusom.com est. $3.8-5.7M Nov, $39.95. Angle live for CATS
+  (felinefriends SmoothPaw $95.95, 465 ads since Aug) but not dogs. Cost $9-12 est; Amazon $18-27 (1.5-2.2x). TAM ~9M has one assumed step.
+- N BORDERLINE: heated air-traction neck pillow for drivers 65+ who can't turn their head. callixe Thera $129 (1,816 ads), cost $36.19 = 3.6x,
+  Amazon $60-70. 57.8M drivers 65+ but no % with limited neck rotation. Health-claim wording risk.
+- N rejects: Intake dilator patented+enforced; Mellow (pillow, never list); Rivanta; PurePath; Toddla; FisioRest clone (Amazon parity).
+Running: O (second audiences list 2), P (home/kitchen), Q (sport/personal care/office).

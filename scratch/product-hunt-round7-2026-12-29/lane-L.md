@@ -13,3 +13,8 @@ Sweep 2 (Luggage p1, Home Improvement p1-2, Appliances p1, Tools p1, Electronics
 - Spotminders tracker ($3.4-5.2M): angles travel/wallet theft/luggage/passport/keys/gifts (20 long-copy ads read). ADHD/dementia break-test inconclusive (search tool dedupe poor). Commodity vs AirTag -> not pursued.
 - heating bill (311 ads): thermal window covers by general stores (Kelovixla, Pinkdiyprint, Arithmeticlous), ThermoX heater, Boldr Kelvin; no hero.
 WH ~57, FC 15
+Sweep 3 (Camping p1, Automotive p4): luxelight head torch (never), terrabound sun hoodie, sierra madre emergency sleeping bag, blackbeard fire starter, reactive outdoor, holsters (weapons), docsdiesel, openthrottle DRL, motoloot, globlinker portable wifi $400-700K (44 ads, not analysed), rhino ratchet straps (never), ouvra titanlockpro $220-420K (<300K).
+- motion sickness US 90d (394): kids airplane seat extender (general stores) -> nothing. electric bill US (1776): Avera jewellery stories -> nothing.
+- UK: energy bills (303): water-heater descaler tool + "power saver box" (false claim) by general stores, RISION thermal imager, EcoFlow. radiator (2673)/radiators (705): showrooms, car radiator tablets.
+- SpeedComfort radiator fan (speedcomfort.com Shopify NL, $500-850K, v98K, GB 10% of visits; 157 ads to /en lander 86.6% GB). Sold to generic cold-room/old-house/heating-bill homeowners. Only seller found in UK. BUT Amazon UK Mono £42.99 (pricespy snippet) vs AliExpress generic 3-fan £35.29 landed (1005008541141884, 200 sold, 4.5) -> margin fail -> REJECT.
+FINAL: 0 passes. WH ~67 calls, FC ~22 credits.
