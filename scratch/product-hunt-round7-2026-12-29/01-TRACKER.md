@@ -78,3 +78,10 @@ Verifiers running: verify-1 (necklace, printer), verify-2 (jaw guard, earplug al
 - Inkless A4 printer for parents: WEAKENED, gap holds (104 Trivana + 119 rival ads). Amazon is $50-80 (so 1.9-3.0x at $149). Trivana added a
   "worksheets for the grandkids / study guides" bullet on 9 Dec; scale is 4 months old; $43.09 unit is 1500mAh vs Trivana 2000mAh; thermal paper only,
   generic rated 3.9 on Walmart. TAM 26.5M not re-verified.
+
+## verify-2 and sheet (end of day 29 Dec)
+- Jaw guard for medication clenchers: WEAKENED to borderline. TAM is ~4.8M strict (14% antidepressant-induced) to ~7M; Amazon $23.99 (<2x);
+  FDA product code OBR / 510(k) for bruxism guards; Reviv 37% US; no guard ad on meds in ~750 read.
+- Earplug wrist alarm: "no seller" BROKEN (HushBuzz 1-6 Dec, Histrips video), still under 3 sellers; FitSleeps falling 40% since Aug; Amazon $17-40.
+FINAL after 19 lanes + 3 verifiers: 0 clean passes on all gates; 2 strongest (necklace, printer) + 3 maybes written to Round 4 sheet Products!B3:L7.
+Main killers: coach's 2-3x-over-Amazon gate, heroes already testing the second audience, products that don't work.
