@@ -34,3 +34,10 @@ WARNING: search_shopify_stores & get_store_details return inline (8-40K tokens).
 - "swollen legs" US 30d (3410): trynoovaly.com $54.99 (edema, "compression socks a fight to pull on"), vibit $399, hyggear, flowell $699 compression device, onecompress bamboo recovery socks $49 pg956, senzio.store $37.95 pg1441 -> no leggings seller
 - "calcetines" es Shopify 30d total 4869 sorted by page ads: all 20 = theorthofitstore.com /es/ boots (US/CA/AU targeting, Spanish copy, page 14,104 ads) => big US dropshippers DO run Spanish-language ads to US. No compression-sock seller in the 20.
 STOP WH calls (context). Used approx: WH 34 calls, Firecrawl 5 credits.
+## Amazon US (firecrawl search snippets only, 8 credits)
+- chin strap/double chin reducer: listings "2K+ bought in past month"; one snippet price $66.10 (unclear item); typical price NOT confirmed
+- wide calf compression socks: LEVSOX wide calf (Amazon's Choice); "6 Pairs ... $24.99"
+- shower filter: AquaBliss SF100 GBP29.47 shown (~US$37), "10K+ bought in past month"
+- compression leggings 20-30mmHg: $16.19, $18.99, $21.59
+AliExpress landed cost: NOT CHECKED for any of the 4 (context ran out).
+VERDICTS: 1 face wrap BORDERLINE/FAIL(rule3 skincare-adjacent consumable); 2 socks FAIL rule1 (wide calf taken by 3+), Spanish unproven; 3 shower filter FAIL rule1 (saturated, no open audience found) ; 4 leggings FAIL (no $300K hero, Amazon $16-22 vs $125)

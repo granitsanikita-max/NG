@@ -37,3 +37,10 @@ BORDERLINE strong:
 Nikita's links (lane M running): Skult face wrap $600K-1.1M Nov (visits spike Nov only, Trustpilot 1.5); Kima socks $60-100K; Santevia $418K-1.4M
 (pitcher is hero); Swellfree $16-32K.
 Shape that works: $1M+ hero sold to one group + second sourced 5M+ group nobody advertises to.
+
+## Nikita's 4 links (lane M done)
+- Skult face wrap: BORDERLINE. 15-use "collagen yarn" consumable with refill subscription (skincare-adjacent). Skult 4 pages ~1,960 ads; proof = Nov only.
+  Angle idea: face sag after GLP-1 weight loss ("ozempic face" 1,149 ads, 20 read, no wrap; noverly.shop quiz unverified). TAM, cost not checked.
+- Kima wide-calf compression socks: FAIL. Wide calf taken (Dr Woof 2,324 ads, WellX, Groovy Things); Amazon 6 pairs $24.99; Spanish demand unproven.
+- Santevia shower filter: FAIL. Jolie est. $1.25-2.2M, Primals 1,625 ads, Qure, Filterbaby; every audience tested taken; Amazon AquaBliss ~$37.
+- Swellfree travel leggings: FAIL. No $300K hero; Amazon $16-22 vs $125.
