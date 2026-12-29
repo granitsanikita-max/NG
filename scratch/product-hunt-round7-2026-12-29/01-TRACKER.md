@@ -53,3 +53,11 @@ Shape that works: $1M+ hero sold to one group + second sourced 5M+ group nobody 
   Amazon $60-70. 57.8M drivers 65+ but no % with limited neck rotation. Health-claim wording risk.
 - N rejects: Intake dilator patented+enforced; Mellow (pillow, never list); Rivanta; PurePath; Toddla; FisioRest clone (Amazon parity).
 Running: O (second audiences list 2), P (home/kitchen), Q (sport/personal care/office).
+
+## Lanes O and P done (0 counted passes)
+- O: Krazy Klean magnet toilet ring preventer -> septic homes (60M people, EPA). Fits 4 rules on paper, NOT COUNTED: product barely works
+  (Trustpilot 1.5, Amazon 3.0, rival runs "magnet that does nothing"). P'kup, Boxbollen, Dosey, EDJY, Orthoflexx, Birdie, Spotminders-Android rejected.
+- P (home/kitchen): Souper Cubes freezer tray -> people living alone (39.7M one-person households). Leaning reject: same price on Amazon,
+  generics a third, design patents D887,460 / D905,133 enforced. Home $800K+ stores are mostly brands, liquids or never-list cousins.
+  Insight: "lives alone / widow" is a proven Meta hook nobody has paired with a problem-solving device.
+Running: Q (sport/personal care/office), R (health devices, baby, pet heroes).
