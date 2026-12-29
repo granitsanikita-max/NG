@@ -93,3 +93,13 @@ Added back: toilet ring preventer (septic), embroidery stitch book (snackers).
 Re-confirmed today: AliExpress item prices (11.50, 43.09, 7.33, 3.09, 4.72-23.69, 5.59, 12.15); EPA 60M+ on septic; Census 33.7M households with kids,
 79% with a child 6-17 (=~26M); live Ad Library links for Trivana, FitSleeps, Reviv, Heusom, Krazy Klean, Emberly. BreatheFree link is an Ad Library search URL.
 Not confirmed: shipping on 4 items (assumed), supplier units matching the hero products, revenue (tool estimates).
+
+## Store-level check + embroidery audience (late 29 Dec) -> sheet v4 (rows 3-9 rewritten around what the STORES target)
+- Embroidery: audience changed to women who live alone (10.1M women 65+ live alone, ACL 2021). 288/312 Emberly ads + store pages read: no widow/alone wording.
+  6 sellers of OTHER crafts have used widow/quiet-house stories. Nikita likes this one.
+- Inhaler -> weed: holds. No store mentions cannabis (one Füm review does).
+- Dog grinder -> owner's arthritis: holds at store and ad level.
+- Printer -> parents: Trivana store/ads clean; Best E-Store and Jadenspro ran homeschool-mum ads Aug-Nov 2026 (stopped, <100 impressions).
+- Wrist alarm -> earplugs: no store targets it; Histrips ran 2 earplug ads (27-30 Oct, 24 Nov-1 Dec), Lumavira and HushBuzz 1 each; all stopped.
+- Jaw guard -> medication: no store mentions meds; Reviv 9,023 ads 0 for medication/antidepressant; Reviv ran ~10 "ADHD-related jaw strain" ads May-Jul 2026.
+- Toilet magnet -> septic: both stores say "septic safe" as badge/FAQ; ~64 Krazy Klean ad candidates for septic, 3 opened (none lead with it).
