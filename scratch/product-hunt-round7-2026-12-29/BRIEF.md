@@ -57,3 +57,16 @@ ADVANTAGE sentence + type (audience/positioning/country/other) | break-it result
 price single/bundle | supplier URL, landed cost to launch country, multiple, break-even ROAS | Amazon price | biggest risk + fix | launch country.
 Then BORDERLINE (which claim is unproven), then one-line rejects, then what you did not check.
 Save notes as you go to /tmp/claude-0/s/723280983650/scratchpad/r7/lane-<X>.md so work survives an interruption.
+
+## Lessons from the first lanes (read these)
+- CONTEXT: earlier lanes ran out of working memory before finishing. Ad searches with under about 20 results come back inline at 15-25K tokens;
+  prefer 1-2 word terms that return large sets (saved to a file), then summarise the file with the helper scripts in
+  /tmp/claude-0/s/723280983650/scratchpad/r7/bin/ (python3 -I; ads.py and gr.py for ad-search files, mk.py for store lists, ld.py for landers).
+  Use size<=10 on store searches. Stop a lead at the FIRST rule it clearly fails. Hand back after about 100 tool calls even if not finished.
+- SEARCH: 3+ word ad-text searches falsely return 0; all-fields multi-word searches return junk. For break-tests use several 1-2 word ad-text
+  searches from the AUDIENCE side and the PRODUCT side, and read the hits.
+- Common killers so far: 3+ sellers already on the angle; Amazon sells the same item at the rival's price; AliExpress landed cost over a third
+  of the proven price; no US$300K hero seller; kids' items needing US safety certification; liquids/consumables.
+- A pass so far looked like this: a $1M+/month hero product sold only to one group (cigarette smokers), with a second, sourced, 10M+ group
+  with the same habit that nobody advertises it to. Look for that shape. Many competitors on the product is fine.
+- First-round rejects and leads are in /tmp/claude-0/s/723280983650/scratchpad/r7/lane-*.md. Skim the reject lists first; do not redo them.
