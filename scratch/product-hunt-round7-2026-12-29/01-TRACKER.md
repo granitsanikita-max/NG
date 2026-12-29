@@ -21,3 +21,19 @@ dust-mite cards for dog beds; dog nail scratch board; cat nail box UK; grandpare
 ## Patterns
 - New $300K+ stores are mostly supplements/skincare/never-list. EU winners are copies of US products (arbitrage runs US to EU).
 - Pets: every $300K non-edible hero already runs multiple audiences; cheap cousins fail 3x vs Amazon.
+
+## Update (later, 29 Dec)
+Lanes done since: D, H, I, J, K. Running: L (car/travel/tech), M (Nikita's 4 links), N and O (second audiences on named heroes).
+PASS 2. Inkless A4 thermal printer for parents of school kids (US). shoptrivana.com est. $1.3-3.6M, $149; 26.5M families with a 6-17 child
+   (ACS B11003); cost $43.09 = 3.46x; Amazon $35-70. Gap: OneTap mentions homework as a bullet; only ~40 of Trivana's 540 ads read. VERIFY.
+PASS 3 (qualified). Soft no-boil jaw guard for medication-caused clenching (US). getreviv.com est. $0.85-1.9M; ~8.3M (13.2% on antidepressants
+   x 24.3% bruxism, one study); cost ~$5-6; price $39-49. Risks: FDA OTC guard status, mouthpiece cousin of things he has seen. VERIFY.
+BORDERLINE strong:
+ - Vibrating wrist alarm for people who sleep in earplugs/white noise (lane K). fitsleeps.com est. $1.9-3.3M; 16% use earplugs (AASM 2023);
+   cost $7-12.50, price $49. ~25 advertisers, every other audience taken; 150 of 1,150 FitSleeps ads read; visits falling 40% in 3 months.
+ - Find My tracker card for adults with ADHD (lane J). spotminders est. $3.4-5.2M; 15.5M ADHD adults; hero ran "ADHD tax" ad 2 days in Oct.
+ - Warm-mist eye steamer, UK or contact-lens wearers (lane H): no $300K hero (Beminda $33-190K).
+ - Tech-neck device artuvate FisioRest $2.6-4.6M: second audience being tested by lane N.
+Nikita's links (lane M running): Skult face wrap $600K-1.1M Nov (visits spike Nov only, Trustpilot 1.5); Kima socks $60-100K; Santevia $418K-1.4M
+(pitcher is hero); Swellfree $16-32K.
+Shape that works: $1M+ hero sold to one group + second sourced 5M+ group nobody advertises to.

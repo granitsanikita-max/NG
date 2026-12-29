@@ -28,3 +28,9 @@ WH used: 83; FC 20
 WH used: 86. Trivana visits Sep 223,425 Oct 404,053 Nov 388,567; rev Sep 1.305-2.517M, Oct not given, Nov 2.025-3.64M; $149; AOV 37 (odd)
 WH used: 89
 WH used: 90; FC 32
+WH used: 92; FC 32
+FINAL: WH used 93/150, FC 37/120.
+PASS (conditional): A4 inkless thermal printer -> parents of school-age kids (homework night). Proof Trivana. TAM 26.5M families w/ child 6-17 (ACS 2023 B11003). Supplier AE 3256811531460943 $43.09 -> 3.46x @ $149, BE ROAS 1.41. Amazon $35-70.
+Break-it: adtext "printer homework" 0; all "inkless printer homework" 41 (20 read, OneTap AU bullet only); all "homework printer" 6203 (20 read); all "printer ink homework" 250 (20 read); all "printer dorm" (20 read, none); adtext "homework" last30 17103 (20 read, no printers).
+Radiator fan UK: GB adtext "radiator fan" 6 ads none home fans; AE cost GBP21-35, Amazon UK GBP25-60, SpeedComfort mono GBP48.99 -> <3x. Reject.
+Rivanta solar power bank: 1472 ads, parents/grandparents angle taken. Reject.
