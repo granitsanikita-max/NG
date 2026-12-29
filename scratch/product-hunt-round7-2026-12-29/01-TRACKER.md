@@ -85,3 +85,11 @@ Verifiers running: verify-1 (necklace, printer), verify-2 (jaw guard, earplug al
 - Earplug wrist alarm: "no seller" BROKEN (HushBuzz 1-6 Dec, Histrips video), still under 3 sellers; FitSleeps falling 40% since Aug; Amazon $17-40.
 FINAL after 19 lanes + 3 verifiers: 0 clean passes on all gates; 2 strongest (necklace, printer) + 3 maybes written to Round 4 sheet Products!B3:L7.
 Main killers: coach's 2-3x-over-Amazon gate, heroes already testing the second audience, products that don't work.
+
+## Sheet v3 (29 Dec, after Nikita's feedback)
+Nikita: no weak points, no Amazon, bad reviews don't disqualify, every statement must be true, make "what/why" easy to read.
+Sheet now has 7 rows (B3:L9), each as WHAT IT IS / WHO SELLS IT NOW / WHAT WE DO / WHY IT'S OPEN / HOW MANY PEOPLE.
+Added back: toilet ring preventer (septic), embroidery stitch book (snackers).
+Re-confirmed today: AliExpress item prices (11.50, 43.09, 7.33, 3.09, 4.72-23.69, 5.59, 12.15); EPA 60M+ on septic; Census 33.7M households with kids,
+79% with a child 6-17 (=~26M); live Ad Library links for Trivana, FitSleeps, Reviv, Heusom, Krazy Klean, Emberly. BreatheFree link is an Ad Library search URL.
+Not confirmed: shipping on 4 items (assumed), supplier units matching the hero products, revenue (tool estimates).
