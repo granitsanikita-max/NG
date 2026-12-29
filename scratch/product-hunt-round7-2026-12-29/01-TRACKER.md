@@ -61,3 +61,9 @@ Running: O (second audiences list 2), P (home/kitchen), Q (sport/personal care/o
   generics a third, design patents D887,460 / D905,133 enforced. Home $800K+ stores are mostly brands, liquids or never-list cousins.
   Insight: "lives alone / widow" is a proven Meta hook nobody has paired with a problem-solving device.
 Running: Q (sport/personal care/office), R (health devices, baby, pet heroes).
+
+## Lanes Q and R done (0 passes)
+- Q BORDERLINE: embroidery stitch book kit (myemberly.com est. Nov $2.55-4.2M, $49.99) for nightly snackers. Weak: 1 testimonial, Xmas spike risk, Amazon $25.
+- R (health devices, baby, pet, grooming heroes): 0. SmoothSpine back traction = Amazon parity; Upright posture trainer generic doesn't work
+  (teen/parent gap real in ads); SnoozeBand = Amazon $16-20. Scope is never-list items, regulated/app brands, bulky goods, Amazon commodities.
+Verifiers running: verify-1 (necklace, printer), verify-2 (jaw guard, earplug alarm), verify-3 (neck pillow drivers, dog grinder, stitch book).
