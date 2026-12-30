@@ -1,79 +1,79 @@
 # Doc 1 ledger
 
-L019 | done | Whole doc: sections run in page order (Doc 1 sections only; others are in Docs 2-4)
-L020 | blocked | a rule for every future run; this doc can only show this run
-L021 | done | Whole doc: sections run in page order (Doc 1 sections only; others are in Docs 2-4)
-L022 | done | Whole doc: sections run in page order (Doc 1 sections only; others are in Docs 2-4)
-L023 | done | Whole doc: sections run in page order (Doc 1 sections only; others are in Docs 2-4)
-L024 | blocked | partly closed: find_similar_shops, brief_competitor and the "signs of" search have now run (§1, §5). agent-reach is still not installed; Google AI overview returned nothing
-L025 | blocked | partly closed: same as L024
-L026 | done | Whole doc: each section names the tool behind its numbers; full table check belongs to §20 in Doc 4
-L027 | done | substitutes named: Market Explorer for find_similar_shops (it matched names only), Firecrawl search for agent-reach, expert pages read directly for the Google AI overview
-L028 | done | Whole doc: sections run in page order (Doc 1 sections only; others are in Docs 2-4)
-L075 | done | §Audit first · The page we are modelling
-L086 | done | §Audit first · The page we are modelling
-L090 | blocked | partly met: funnels, carts, Google Trends and Ad Library pages were read in a browser for Audit/§0B/§1/§2; Meta blocked further page views, and §15 belongs to Doc 4
-L101 | blocked | supplier is OPEN; the only cost is a listed, unconfirmed price from a data service. Duty and the real checkout total need a person to open the page or order a sample
-L102 | done | §Pre-0 · Economics and KPIs
-L103 | done | §Pre-0 · Economics and KPIs
-L104 | done | §Pre-0 · Economics and KPIs
-L105 | done | §Pre-0 · Economics and KPIs
-L106 | done | §Pre-0 · Economics and KPIs
-L107 | done | §Pre-0 · Economics and KPIs
-L108 | done | §Pre-0 · Economics and KPIs
-L109 | done | §Pre-0 · Economics and KPIs
-L110 | done | §Pre-0 · Economics and KPIs
-L111 | done | §Pre-0 · Economics and KPIs
-L112 | done | §0 · Product and core problem
-L113 | done | §0 · Product and core problem
-L114 | done | §0B · Demand and seasonality
-L115 | done | §0B · Demand and seasonality
-L116 | done | §0B · Demand and seasonality (TikTok metrics and history added; Amazon search-page figures marked UNVERIFIED)
-L117 | blocked | partly closed: "embroidery book" read to the end (3 advertisers); embroidery kit, stitch book and embroidery read further but not to the end; "living alone", "quiet house" and "cross stitch" only 1-2 pages, so counts are minimums
-L118 | done | §0B · Demand and seasonality
-L119 | done | §1 · Competitor scan
-L120 | done | §1 · Competitor scan (both tools ran; 25 stores added in list F, whose active ads, longest ad and region were not captured)
-L121 | done | §1 · Competitor scan
-L122 | done | §1 · Competitor scan
-L123 | done | §1 and §0B (min_duplicates=5 ran by keyword, not by store domain; most-copied ad per pick is from our ad log)
-L124 | done | §1 · Competitor scan
-L125 | done | §1 · Competitor scan
-L126 | done | §1 · Competitor scan (get_store_top_ads ran on Meta for all three picks)
-L127 | done | §1 · Competitor scan
-L128 | done | §1 · Competitor scan
-L129 | done | §1 · Competitor scan
-L130 | blocked | partly closed: the four big craft stores now have angles in the TAKEN map. Still open: Craft Club has more visits than Emberly and its page was not audited; angles of the other list F stores were not read
-L131 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
-L132 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
-L133 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
-L134 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
-L135 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
-L136 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
-L137 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
-L138 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
-L139 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
-L141 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
-L142 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
-L143 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
-L144 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
-L175 | done | §5 · Awareness level
-L176 | done | §5 · Awareness level
-L177 | done | §5 · Awareness level
-L178 | done | §5 · Awareness level
-L179 | done | §5 · Awareness level
-L180 | done | §5 · Awareness level
-L181 | done | §5 · Awareness level
-L182 | done | §5 · Awareness level
-L183 | done | §5 · Awareness level
-L184 | done | §5 · Awareness level
-L185 | blocked | Google AI overview was not returned by the tool; symptoms were hunted through L186 instead and chosen in §5
-L186 | done | §5 · Awareness level, "What the expert pages say"
-L192 | done | §7 · Funnel level
-L193 | done | §7 · Funnel level
-L194 | done | §8 · Sophistication stage
-L195 | done | §8 · Sophistication stage
-L196 | done | §8 · Sophistication stage
-L197 | done | §8 · Sophistication stage
-L198 | done | §8 · Sophistication stage
-L199 | done | §8 · Sophistication stage
-L200 | done | §8 · Sophistication stage
+L019 | done | Page order kept inside both docs; no §19
+L020 | blocked | A rule for future runs; one run cannot show it
+L021 | done | Page order kept inside both docs; no §19
+L022 | done | Page order kept inside both docs; no §19
+L023 | done | Page order kept inside both docs; no §19
+L024 | blocked | Doc 1 and Doc 4 tools ran or were swapped, except: Google AI overview returned nothing, agent-reach not installed, apps not checked for every store
+L025 | blocked | Doc 1 and Doc 4 tools ran or were swapped, except: Google AI overview returned nothing, agent-reach not installed, apps not checked for every store
+L026 | done | Tools lines added to Doc 1 §1 and Doc 4 §15; swaps named
+L027 | done | Tools lines added to Doc 1 §1 and Doc 4 §15; swaps named
+L028 | done | Exploding Topics was read as an extra, labelled "not country-filtered"
+L075 | done | Doc 1 §Audit first; Craft Club second audit added
+L086 | done | Doc 1 §Audit first, right after Pre-0, with URLs and weak points
+L090 | done | Browser ran for Audit, Trends, funnels and carts; where Meta refused, WinningHunter was used and named. Cart gaps are listed by store in Doc 4 §15
+L101 | blocked | Supplier is OPEN. $13.45 is a listed, unconfirmed price; landed cost needs a person to open the page or order a sample
+L102 | done | Doc 1 §Pre-0: two KPI tables, formulas, kill and scale lines; sums match Doc 4 §15
+L103 | done | Doc 1 §Pre-0: two KPI tables, formulas, kill and scale lines; sums match Doc 4 §15
+L104 | done | Doc 1 §Pre-0: two KPI tables, formulas, kill and scale lines; sums match Doc 4 §15
+L105 | done | Doc 1 §Pre-0: two KPI tables, formulas, kill and scale lines; sums match Doc 4 §15
+L106 | done | Doc 1 §Pre-0: two KPI tables, formulas, kill and scale lines; sums match Doc 4 §15
+L107 | done | Doc 1 §Pre-0: two KPI tables, formulas, kill and scale lines; sums match Doc 4 §15
+L108 | done | Doc 1 §Pre-0: two KPI tables, formulas, kill and scale lines; sums match Doc 4 §15
+L109 | done | Doc 1 §Pre-0: two KPI tables, formulas, kill and scale lines; sums match Doc 4 §15
+L110 | done | Doc 1 §Pre-0: two KPI tables, formulas, kill and scale lines; sums match Doc 4 §15
+L111 | done | Doc 1, reminder just above Sources
+L112 | done | Doc 1 §0: one line, and "need or want" answered: need for embroidery NOT PROVEN
+L113 | done | Doc 1 §0: 2, 4, 3 = 9 of 15, called weak to middling
+L114 | done | Doc 1 §0B
+L115 | done | Doc 1 §0B
+L116 | done | Doc 1 §0B
+L117 | blocked | Only "embroidery book" was read to the end. Other keywords are minimums, and Doc 1 says so
+L118 | done | Doc 1 §0B
+L119 | done | Doc 1 §1
+L120 | done | Doc 1 §1 lists A-G. Craft Club's ads, age and region added. For the other list F stores those fields read "not captured"
+L121 | done | Doc 1 §1: Emberly, Clever Poppy, HeyHobby; Craft Club added as fourth
+L122 | done | Doc 1 §1. "Not recorded" stands for HeyHobby's age and other pages, and some Craft Club fields
+L123 | done | Doc 1 §0B, §1 (by keyword, not by domain)
+L124 | done | Doc 1 §1 shop blocks
+L125 | done | Doc 1 §1 ad blocks
+L126 | done | Doc 1 §1: top 10 for each of the 3 picks; log is A-ad-log.csv. Craft Club: 4 written down of 10 read
+L127 | done | Doc 1 §1; Craft Club terms marked NOT PROVEN
+L128 | done | Doc 1 §1; Craft Club terms marked NOT PROVEN
+L129 | done | Doc 1 §1: Luhxe, Kaori, Selene
+L130 | done | Partly closed: Craft Club audited from store records and ads, and in the TAKEN map. Its product page, advertorial and policies were not opened, and angles of the other list F stores were not read
+L131 | done | Doc 1 §2: three gaps with for/against; mechanism now "closed"; buyer picked
+L132 | done | Doc 1 §2: three gaps with for/against; mechanism now "closed"; buyer picked
+L133 | done | Doc 1 §2: three gaps with for/against; mechanism now "closed"; buyer picked
+L134 | done | Doc 1 §2: three gaps with for/against; mechanism now "closed"; buyer picked
+L135 | done | Doc 1 §2: three gaps with for/against; mechanism now "closed"; buyer picked
+L136 | done | Doc 1 §2: three gaps with for/against; mechanism now "closed"; buyer picked
+L137 | done | Doc 1 §2: three gaps with for/against; mechanism now "closed"; buyer picked
+L138 | done | Doc 1 §2: three gaps with for/against; mechanism now "closed"; buyer picked
+L139 | blocked | Doc 1 §2: painkiller NOT PROVEN, stated
+L141 | done | Doc 1 §2: passes at the wide size only; shared pain NOT PROVEN, stated
+L142 | done | Doc 1 §2: vitamin "at risk", scene "pass"
+L143 | done | Doc 1 §2: who already runs it, how ours differs, runner-up
+L144 | done | Doc 1 §2: who already runs it, how ours differs, runner-up
+L175 | done | Doc 1 §5; 83 US widowed rows, 78 with a readable stage; bridge table now uses the final mechanism
+L176 | done | Doc 1 §5; 83 US widowed rows, 78 with a readable stage; bridge table now uses the final mechanism
+L177 | done | Doc 1 §5; 83 US widowed rows, 78 with a readable stage; bridge table now uses the final mechanism
+L178 | done | Doc 1 §5; 83 US widowed rows, 78 with a readable stage; bridge table now uses the final mechanism
+L179 | done | Doc 1 §5; 83 US widowed rows, 78 with a readable stage; bridge table now uses the final mechanism
+L180 | done | Doc 1 §5; 83 US widowed rows, 78 with a readable stage; bridge table now uses the final mechanism
+L181 | done | Doc 1 §5; 83 US widowed rows, 78 with a readable stage; bridge table now uses the final mechanism
+L182 | done | Doc 1 §5; 83 US widowed rows, 78 with a readable stage; bridge table now uses the final mechanism
+L183 | done | Doc 1 §5; 83 US widowed rows, 78 with a readable stage; bridge table now uses the final mechanism
+L184 | done | Doc 1 §5; 83 US widowed rows, 78 with a readable stage; bridge table now uses the final mechanism
+L185 | blocked | Google AI overview not returned; expert pages used instead (L186)
+L186 | done | Doc 1 §5 expert table
+L192 | done | Doc 1 §7
+L193 | done | Doc 1 §7
+L194 | done | Doc 1 §8: 187 ads counted; Craft Club is outside the count and the doc says so
+L195 | done | Doc 1 §8: 187 ads counted; Craft Club is outside the count and the doc says so
+L196 | done | Doc 1 §8: 187 ads counted; Craft Club is outside the count and the doc says so
+L197 | done | Doc 1 §8: 187 ads counted; Craft Club is outside the count and the doc says so
+L198 | done | Doc 1 §8: 187 ads counted; Craft Club is outside the count and the doc says so
+L199 | done | Doc 1 §8: 187 ads counted; Craft Club is outside the count and the doc says so
+L200 | done | Doc 1 §8: 187 ads counted; Craft Club is outside the count and the doc says so

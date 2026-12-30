@@ -1,79 +1,17 @@
 # Doc 4 · Brand, Offer & Funnel
 **Embroidery kit · US women 50+ who live alone · 30 Dec 2026**
 
-Drive folder: (link added by the lead on upload)
+**Drive folder:** [Open the Drive folder](https://drive.google.com/drive/folders/1iKn08LJj-VmyE24MZgW_x48cFYJMkvXB)
 
 ## Top 5 takeaways
-(written by the lead after the fact-check)
-
-## Where this doc stands
-- **Verdict: CONDITIONAL.** One capped US$300 test, after a sample kit passes. Not a brand build.
-- **Market, locked by the owner: US women 50+ who live alone.** 16.09M. [S1] DATA About 6.6M of them shop online and use social. [S2] DATA That passes the coach's 5M floor. **The store and the page speak to all of them.**
-- **First ad persona: widows, about 55-75.** 2.64M live alone [S1] DATA; about 1.1M shop online and use social. [S2] DATA Too small to be the market, so they are only who the first ads picture.
-- **Second ad persona: divorced or separated, 50+.** About 2.9M reachable. [S2] DATA Message: "my evening, my way".
-- **The two gates.** Painkiller: **NOT PROVEN.** Big enough market: **passes only at the wide definition above.** That she buys embroidery for hard evenings is not proven either.
-- "55-75", "past the first months" and "once made things" are **our choices**, not findings. How many once made things: NOT PROVEN.
-- **§4 and §4B: LOCKED 30 Dec 2026, as a bet to test.**
-- **Supplier: OPEN.** Kit A is the cheapest fit, judged from pictures only. We also want a bound book. Both routes are at the end.
-
-## Corrections made during verification
-Every change to the draft of this doc. Draft → what is true → source.
-
-**Who she is**
-1. "6.65M US widows" sized the ads → that is every widow 50+ living alone, and 59% are 76 or older. Widows 55-75: 2.64M, about 1.1M reachable. [S1] [S2]
-2. Widows were the buyer → they are the first ad persona. The market is all US women 50+ who live alone. (Owner's lock.)
-3. Awareness of 312 widowed rows, 109 / 63 / 31 / 3 → the one split used in all docs is Doc 1's: 306 widowed rows, problem 158, solution 74, unaware 71, product 3 (after one unusable row was removed). [S3]
-4. Raw tag counts → Doc 2's cleaned counts, everywhere in this doc. [S3]
-
-**The enemy**
-5. "31 rows" of being patronised → on a strict read, about 8 of the 21 widowed rows show pity or being handled. None is American. [S3]
-6. The AARP row was used as the US pity quote → it is about being rushed and judged. There is **no US pity quote**. [S4]
-7. "All 4 rows push back on 'keep busy'" → none of those four says she is widowed. Two widowed rows carry the tag and were left out. Both are added. [S5] [S6]
-8. "I am me" read like many voices → it is one UK poster, widowed at 46, who likes living alone. [S7]
-
-**The ads**
-9. "8 of 12 sad story ads stopped fast" as a reason to avoid them → **deleted**. The cause is unknown and the sample was biased. The widow opening is untested, not failed.
-10. "None opens on widowhood" → true of first lines only. The Quilting Art ad seen for about 117 days tells of a widowed neighbour living alone. [S8]
-11. Angle 1 looked open → Quilting Art ran nearly this story in the US from 3 December 2026. [S9]
-12. "TV on" looked like ours → Emberly ran it on 8-11 October. Only our **reason** was not found. [S10] [S11]
-13. "Clever Poppy's video has run 1,006 days" → first and last seen 1,006 days apart, with long gaps. [S12]
-14. Run lengths for Kaori and Breathly → Kaori's has a 104-day hole [S13]; Breathly's ad had under 100 impressions. [S14]
-
-**Offers and prices**
-15. "Above every other stitch book found" → above every stitch book on Amazon and in the brand stores we read. Etsy listings go up to $67.98. [S15]
-16. "Nobody covers a started kit" → not found among the stitch-book and beginner-kit rivals we read. The Crewel Work Company may refund "even during the stitching". [S16]
-17. "Nobody offers a magnifier" → one reseller lists a stitch-book set with one. [S17]
-18. "Large print is open" → a stitch book is listed as "73 Larger Patterns for Adults Seniors". [S18]
-19. VVORK's grief kit $32 → $36.00, live page. [S19]
-20. Free shipping "7 of 8" → our two counts disagree (5 and 7). Marked unverified.
-21. Store tiers, carts and labels → a second check was refused by the stores. Marked as read once.
-22. AliExpress prices as facts → "listed, from a data service, unconfirmed". The lookup describes itself as getting past AliExpress's bot check. Open each page by hand.
-23. "Pattern-only set at $7.39" → its title says "with Embroidery Hoop", and the birds look much harder than kit A. Removed as a second set. [S20]
-24. The US-printed panel at $13.19 → only the $5.59 shipping was confirmed. The $7.60 panel price is unverified. [S21]
-25. Test bands 0-2 / 3-8 / 9-11 / 12+ → 0-2 / 3-11 / 12+. The old bands were finer than the test can see.
-26. "Low-star reviews" had no rule → 1 to 3 stars, stitch books and embroidery kits only. [S3]
-27. The kit called settled → supplier is open.
-
-**Rules**
-28. "Actors must be disclosed" → only when viewers would take them for real customers. We label anyway. [S22]
-29. "An endorser must be a real user" → when the ad says they use it. [S22]
-30. Pay-later link → the right Meta page. [S23]
-31. New York start date and FTC health guidance → both pages now opened, so both are VERBATIM. [S24] [S25]
-32. "The largest study" → "the largest study we found". [S26]
-
-## Conflicts with the first plan
-1. **"Keep busy" is a weak enemy. Pity is a bit stronger, on a thin base.** Keeping busy helps: 16 discussion rows. Being busy does not fix it: 5 (2 widowed). [S3] DATA About 8 widowed rows show pity or being handled. So the brand line aims at **the pat on the head**.
-2. **Selling a hobby kit "against being told to find a hobby" can look two-faced.** §4B has the fix: we never prescribe.
-3. **The guarantee gap is real but narrow.** Breathly, MyKintsugi and HeyHobby make promises that sound good after use. Pinwheel (kids' crafts) refunds used kits in writing. Crewel Work may.
-4. **A finished piece in one evening is a taken promise.** Emberly sells one page a sitting. Breathly's home page says "finished in one quiet evening by the fire". [S27] VERBATIM
-5. **The plain-spoken voice is not empty ground.** MyKintsugi's page says: "We are selling something, and we won't pretend we're not." [S28] VERBATIM It sells bowl repair, not embroidery.
-6. **A used-kit guarantee and duty together break the 1.7 limit.** At $5 extra cost plus 10% full refunds, break-even ROAS is 2.00 (sum in §15).
-7. **Demand is falling year on year.** US searches were down 14-22% in October-December and 23-30% in December. [S29] DATA Sales are proven at $14-30, not at $49.99. Emberly's sales are a tool's estimate.
-
----
+1. **One store, one buyer, one voice.** "We are the dry, plain-spoken brand that stands FOR women who still make things and AGAINST the pat on the head." → **Locked as a bet. Show it to 10 US women who live alone first.**
+2. **One kit, preselected.** Emberly's cart starts on two kits, "1 for your evenings. 1 for hers." Craft Club pushes three and five. → **Sell one for her. Offer the second after.**
+3. **Copy Craft Club's page order, not its words.** Hook, her night, what she tried, the belief, three reasons, the box, the offer. → **Ad → advertorial → offer page.** No invented writer.
+4. **$49.99 needs a reason.** Similar kits sell for $14-30 on Amazon, and Craft Club's best seller is $34 and ends as a usable pouch. → **Show the finished piece, printed steps and a guarantee that lets her stitch some first.**
+5. **The supplier is open.** A bound book is the proven format; the cheapest fit we found is three loose cloths. → **Find the book first: large print, real floss, printed steps, video, $19.08 or less landed.**
 
 ## §2B · SAY / DON'T SAY
-The playbook removed this section but still asks for the table. It is research, not legal advice. **On upload, shade the SAY column green and the DON'T SAY column red.**
+The playbook removed this section but still asks for the table. It is research, not legal advice.
 
 ### Talking about her
 | SAY | DON'T SAY | Why |
@@ -108,7 +46,10 @@ The playbook removed this section but still asks for the table. It is research, 
 | *If kit A ships:* "Three printed cloths, a hoop, thread and needles" | "Book", "60 pages", "finished book" | Kit A is pictured as three loose cloths. [S35] DATA, unconfirmed |
 | *If a bound book ships:* "Book", with its true page count and size | A page count or size taken from a listing | Only the sample proves it. |
 | "The printed picture is __ inches across" (measured) | "Large print", "easy on older eyes" | Print size is NOT PROVEN for any kit yet. |
-| "The TV can stay on." | "The only kit made for TV time", "nobody else says this" | Emberly has already run it. [S10] DATA |
+| "The TV can stay on." | "The only kit made for TV time", "nobody else says this" | Emberly [S10] and Craft Club [S128] have already run it. DATA |
+| "The picture is already drawn on the cloth. Nothing to plan." | "A new way to stitch", "the first kit that…" | Emberly and Craft Club already say it is printed for her. [S127] [S128] DATA |
+| "One small picture", with its size in inches | "Small" with no size; "finish it tonight" | Kit A's cloth size is not known. Time to finish is NOT PROVEN. |
+| "You can stop halfway along a line." | The same line before the test | Only after the kill test passes. |
 | "Fabric" | "Linen", "linen-look", "cotton floss" | Naming a fibre triggers full fibre disclosure. [S36] VERBATIM Kit A's fibre is unknown. |
 | "Imported" | "Designed in America", "Made in USA" | Origin must be stated for covered textiles [S36] VERBATIM; US claims need "all or virtually all" US content. [S37] VERBATIM |
 | "Printed patterns" | "Hand-drawn", "handmade" | Only if a named person drew these and we hold proof. |
@@ -140,22 +81,98 @@ The playbook removed this section but still asks for the table. It is research, 
 
 ---
 
+## Where this doc stands
+- **Verdict: CONDITIONAL.** One capped US$300 test, after a sample kit passes. Not a brand build.
+- **Market, locked by the owner: US women 50+ who live alone.** 16.09M. [S1] DATA About 6.6M of them shop online and use social. [S2] DATA That passes the coach's 5M floor. **The store and the page speak to all of them.**
+- **First ad persona: widows, about 55-75.** 2.64M live alone [S1] DATA; about 1.1M shop online and use social. [S2] DATA Too small to be the market, so they are only who the first ads picture.
+- **Second ad persona: divorced or separated, 50+.** About 2.9M reachable. [S2] DATA Message: "my evening, my way".
+- **The two gates.** Painkiller: **NOT PROVEN.** Big enough market: **passes only at the wide definition above.** That she buys embroidery for hard evenings is not proven either.
+- "55-75", "past the first months" and "once made things" are **our choices**, not findings. How many once made things: NOT PROVEN.
+- **§4 and §4B: LOCKED 30 Dec 2026, as a bet to test.**
+- **Mechanism (final decision): the old projects were too big for an evening; this is one small picture, already drawn on the cloth.** It is **proven, not new**: Emberly has kept it running about 57 days. [S127] DATA That is an ad left on, not proof of profit. "TV on" is now only the scene for ad 3.
+- **Our difference: the buyer the store speaks to, and the voice.** No store we read is built for women 50+ living alone. Both are bets. This is a direct-compete test with a sharper buyer, not an unowned idea.
+- **Supplier: OPEN.** Kit A is the cheapest fit, judged from pictures only. We also want a bound book. Both routes are at the end.
+
+## Corrections made during verification
+Every change to the draft of this doc. Draft → what is true → source.
+
+**Who she is**
+1. "6.65M US widows" sized the ads → that is every widow 50+ living alone, and 59% are 76 or older. Widows 55-75: 2.64M, about 1.1M reachable. [S1] [S2]
+2. Widows were the buyer → they are the first ad persona. The market is all US women 50+ who live alone. (Owner's lock.)
+3. Awareness of 312 widowed rows, 109 / 63 / 31 / 3 → the one split used in all docs is Doc 1's: 304 widowed rows, problem 156, solution 74, unaware 71, product 3 (after one unusable row and two men were taken out). [S3]
+4. Raw tag counts → Doc 2's cleaned counts, everywhere in this doc. [S3]
+
+**The enemy**
+5. "31 rows" of being patronised → on a strict read, about 8 of the 21 widowed rows show pity or being handled. None is American. [S3]
+6. The AARP row was used as the US pity quote → it is about being rushed and judged. There is **no US pity quote**. [S4]
+7. "All 4 rows push back on 'keep busy'" → none of those four says she is widowed. Two widowed rows carry the tag and were left out. Both are added. [S5] [S6]
+8. "I am me" read like many voices → it is one UK poster, widowed at 46, who likes living alone. [S7]
+
+**The ads**
+9. "8 of 12 sad story ads stopped fast" as a reason to avoid them → **deleted**. The cause is unknown and the sample was biased. The widow opening is untested, not failed.
+10. "None opens on widowhood" → true of first lines only. The Quilting Art ad seen for about 117 days tells of a widowed neighbour living alone. [S8]
+11. Angle 1 looked open → Quilting Art ran nearly this story in the US from 3 December 2026. [S9]
+12. "TV on" looked like ours; then only our reason did → **neither is ours.** Emberly ran TV-on ads 8-11 October. [S10] [S11] Craft Club has said "already printed... while the telly's on" since 2 October. [S128] Quilting Art gave the reason in December: "I liked hearing another voice in the room." [S9]
+13. "Clever Poppy's video has run 1,006 days" → first and last seen 1,006 days apart, with long gaps. [S12]
+14. Run lengths for Kaori and Breathly → Kaori's has a 104-day hole [S13]; Breathly's ad had under 100 impressions. [S14]
+
+**Offers and prices**
+15. "Above every other stitch book found" → above every stitch book on Amazon and in the brand stores we read. Etsy listings go up to $67.98. [S15]
+16. "Nobody covers a started kit" → not found among the stitch-book and beginner-kit rivals we read. The Crewel Work Company may refund "even during the stitching". [S16]
+17. "Nobody offers a magnifier" → one reseller lists a stitch-book set with one. [S17]
+18. "Large print is open" → a stitch book is listed as "73 Larger Patterns for Adults Seniors". [S18]
+19. VVORK's grief kit $32 → $36.00, live page. [S19]
+20. Free shipping "5 or 7 of 8" → **7 of 8**, re-counted from the store blocks in §15 (Sashiko's threshold was not found). Each store was read once.
+21. Store tiers, carts and labels → a second check was refused by the stores. Marked as read once.
+22. AliExpress prices as facts → "listed, from a data service, unconfirmed". The lookup describes itself as getting past AliExpress's bot check. Open each page by hand.
+23. "Pattern-only set at $7.39" → its title says "with Embroidery Hoop", and the birds look much harder than kit A. Removed as a second set. [S20]
+24. The US-printed panel at $13.19 → only the $5.59 shipping was confirmed. The $7.60 panel price is unverified. [S21]
+25. Test bands 0-2 / 3-8 / 9-11 / 12+ → 0-2 / 3-11 / 12+. The old bands were finer than the test can see.
+26. "Low-star reviews" had no rule → 1 to 3 stars, stitch books and embroidery kits only. [S3]
+27. The kit called settled → supplier is open.
+
+**Rules**
+28. "Actors must be disclosed" → only when viewers would take them for real customers. We label anyway. [S22]
+29. "An endorser must be a real user" → when the ad says they use it. [S22]
+30. Pay-later link → the right Meta page. [S23]
+31. New York start date and FTC health guidance → both pages now opened, so both are VERBATIM. [S24] [S25]
+32. "The largest study" → "the largest study we found". [S26]
+
+**Added in the last check**
+33. Craft Club left out → added everywhere rivals are compared. 431,666 November visits, 69.12% US. [S128]
+34. The lead mechanism was "busy ears, empty hands" → now "the old projects were too big for an evening". The One Belief and the kill test are reworded to match.
+35. A mechanism could set us apart → **no.** All those we tested are in rivals' ads. Emberly runs this one: "Her problem was never starting. It was always going way too big." [S127]
+36. Evening-ad count, 48 happy copies and a middle of 75 days → **49 and 76**. [S116]
+37. "To copy us a rival must drop its pairs" → true of Emberly only. Craft Club pushes 3 and 5 kits. [S132]
+
+## Conflicts with the first plan
+1. **"Keep busy" is a weak enemy. Pity is a bit stronger, on a thin base.** Keeping busy helps: 16 discussion rows. Being busy does not fix it: 5 (2 widowed). [S3] DATA About 8 widowed rows show pity or being handled. So the brand line aims at **the pat on the head**.
+2. **Selling a hobby kit "against being told to find a hobby" can look two-faced.** §4B has the fix: we never prescribe.
+3. **The guarantee gap is real but narrow.** Breathly, MyKintsugi and HeyHobby make promises that sound good after use. Pinwheel (kids' crafts) refunds used kits in writing. Crewel Work may.
+4. **A finished piece in one evening is a taken promise.** Emberly sells one page a sitting. Breathly's home page says "finished in one quiet evening by the fire". [S27] VERBATIM
+5. **The plain-spoken voice is not empty ground.** MyKintsugi's page says: "We are selling something, and we won't pretend we're not." [S28] VERBATIM It sells bowl repair, not embroidery.
+6. **A used-kit guarantee and duty together break the 1.7 limit.** At $5 extra cost plus 10% full refunds, break-even ROAS is 2.00 (sum in §15).
+7. **The mechanism is shared.** Emberly has the cause and the answer in one live ad. [S127] DATA We use it because it is clear, can be shown and fits the lead story, not because it is different.
+8. **Demand is falling year on year.** US searches were down 14-22% in October-December and 23-30% in December. [S29] DATA Sales are proven at $14-30, not at $49.99. Emberly's sales are a tool's estimate.
+
+---
+
 ## §4 · Contrast (LOCKED 30 Dec 2026)
-**The exact contrast: they sell easy and pretty, two at a time. We show the real size, big-type steps and a promise that survives the first stitch. One kit, one lamp-lit room, the TV on.**
+**The exact contrast: they sell easy and pretty to everyone, often two at a time. We speak to one woman, plainly: one small picture at its real size, big-type steps, and a promise that survives the first stitch. One kit, one lamp-lit room.**
 
 This is a bet for the test, not a proven winner. Proof leads and looks come second, because poor instructions, refunds and small size are what reviewers complain about most (counts in §15).
 
 ### What changed from the draft
 Doc 3 §11 set ten locks. These are the ones for §4, as corrected.
 - **LOCK 4 · Proof before looks.** The draft led with the night-time look. Real size, clear steps and the promise now come first.
-- **LOCK 5 · "The TV stays on" is added, but it is not ours alone.** Emberly ran "My chair. My show. My needle." in October. [S10] DATA What we did not find is the reason: the TV is the other voice in the house.
+- **LOCK 5 · Changed after the lock.** "The TV stays on" is now only the scene for ad 3. Emberly [S10] and Craft Club [S128] use the scene, and Quilting Art the reason. [S9] DATA The line that carries the page is "one small picture, already drawn on the cloth". Emberly says that too [S127], so the contrast is **who we speak to and how we show it**: real size, real mess, one kit.
 - **LOCK 6 · Format words wait for the kit.** No "no hoop" and no "finished book" while kit A is the lead. If a bound book is chosen, this lock reopens.
 - **LOCK 7 · One kit, for one person.** Emberly's add-to-cart placed two. [S41] VERBATIM
 - **Not used:** any attack on Emberly's print size. Which size ships now is unknown.
 
 ### 1. Claim
-- **They all:** easy for anyone, everything included. Punchora: "Perfect for beginners and experts alike". [S42] VERBATIM Embroom: "made for every skill level". [S43] VERBATIM
-- **We do:** claim the result. "There's something to show for the evening." Then name the hard part, once a sample shows which part it is.
+- **They all:** easy for anyone, everything included. Craft Club: "No experience needed." [S128] DATA Punchora: "Perfect for beginners and experts alike". [S42] VERBATIM Embroom: "made for every skill level". [S43] VERBATIM
+- **We do:** claim the result. "There's something to show for the evening." Take the blame off her: the old projects were too big for an evening. Then name the hard part, once a sample shows which part it is.
 
 ### 2. Offer
 - **They all:** a sale that never ends. A crossed-out price at 8 of 8 direct sellers; a multi-kit deal at 5 of 8 (table in §15).
@@ -167,15 +184,15 @@ Doc 3 §11 set ten locks. These are the ones for §4, as corrected.
 
 ### 4. Look
 - **They all:** cream or bright flat-lays, pretty hands, finished flowers. Seen on Emberly [S41], Embroom [S43], Punchora [S42], Clever Poppy [S45] and CraftHoop [S46]. Judged by eye, not counted.
-- **We do:** night. One lamp, the TV glow, one mug, a piece half done. Show the back of the cloth and a wobbly stitch.
+- **We do:** night. One lamp, one mug, one small picture, a line stopped halfway. (The TV glow is for ad 3.) Show the back of the cloth and a wobbly stitch.
 
 ### 5. Tone
-- **They all:** soft and soothing. Embroom: "helps you unwind & release daily stress". [S43] VERBATIM Breathly: "Quiet your mind in 10 minutes". [S27] VERBATIM
+- **They all:** soft and soothing. Craft Club: "a rest from the screens" for "your busy brain". [S129] DATA Embroom: "helps you unwind & release daily stress". [S43] VERBATIM Breathly: "Quiet your mind in 10 minutes". [S27] VERBATIM
 - **We do:** dry and plain. Never "unwind", "ritual", "self-care", "journey" or "calm".
 
 **Evidence against:** the common way may be common because it sells. Clever Poppy's soft, easy-for-beginners video was first and last seen 1,006 days apart. [S12] DATA (There are long gaps in between, and days are not sales.) Being different is a test, not a proven gain.
 
-**So What → do this:** before any filming, get three things in hand: the ruler photo, the large-type card and the costed promise. Then shoot everything at night in one room. If a frame would fit on a rival's page, reshoot it.
+**So What → do this:** run the kill test first (Funnel Map, Stage 2). Then get three things in hand: the ruler photo, the large-type card and the costed promise. Then shoot everything at night in one room. If a frame would fit on a rival's page, reshoot it.
 
 ---
 
@@ -183,7 +200,7 @@ Doc 3 §11 set ten locks. These are the ones for §4, as corrected.
 **The locked line:**
 > We are the dry, plain-spoken brand that stands FOR women who still make things and AGAINST the pat on the head: the craft kit for women who want something to show for their evening.
 
-**Answer: be the brand that never pats her on the head.** We sell a kit and judge it by what is on the cloth. The moat is moderate, not strong.
+**Answer: be the brand that never pats her on the head.** We sell a kit and judge it by what is on the cloth. The moat is moderate, not strong. It comes from the buyer and the voice, not from the mechanism.
 
 **How sure are we?**
 - US widows mock the sweet-old-lady picture (two quotes below).
@@ -194,10 +211,11 @@ Doc 3 §11 set ten locks. These are the ones for §4, as corrected.
 ### What changed from the draft
 - **LOCK 1 · Kept, reworded.** The gap is now "no embroidery kit or stitch-book ad leading with a woman who lives alone, in the ads and stores we read". Three small grief-stitching kits exist: Mourning Goods, VVORK and Kaleidoscope. [S47] [S19] [S48]
 - **LOCK 2 · Added to the buyer:** she can still hold and see a needle, or can with a threader and a lamp. Hands or eyes: 20 discussion rows, none from a widowed writer. [S3] DATA
-- **LOCK 3 · Narrowed.** From "long evenings" to "long evenings with the TV on and nothing in her hands". NOT PROVEN as a reason to buy.
+- **LOCK 3 · Changed.** From "long evenings" to "long evenings, and old projects too big for one of them". Craft stopped or stalled in 20 discussion rows, 17 widowed, but only 1 of the 20 blames project size. [S3] DATA NOT PROVEN as a reason to buy.
 - **LOCK 8 · The enemy changed.** Draft: "being told to 'keep busy'". Lock: **the pat on the head**. The reason is smaller than the draft said: about 8 widowed rows, not 31 rows.
 - **LOCK 9 · Kept:** "something to show for her evening". Cut from the line: "not something to pass the time". One person says passing the time is what puzzles are for. [S49] VERBATIM
 - **LOCK 10 · Kept:** trust and honesty are never the marketing lever. Scam worry gets fixed on the page.
+- **What the mechanism adds:** "women who still make things" and "it's not that you gave up making things" say the same thing. It treats her as a maker, not a beginner to be cheered along. INFERENCE.
 - **Also changed:** the brand speaks to every woman in the locked market. Widows are the first ad persona only.
 
 The playbook's model is Liquid Death: a plain product that won on identity. We did not check that story here; it is used only as the pattern.
@@ -241,7 +259,7 @@ The test: if Emberly took this position tomorrow, would it **indict** them or ma
 **1. No pat on the head (the pick)**
 - *Who we are:* dry, plain, on her side. "We're not telling anyone to take up a hobby. It's a kit. It's good."
 - *Evidence:* the quotes above. Some long-seen ads to older women share one shape: she is written off, then proves them wrong. Overpack was live 289 days; 66% of its UK reach was women 55+. [S63] DATA Luhxe was first and last seen 159 days apart. [S64] DATA Neither sells a craft.
-- *Uncopyable?* **Mostly.** Emberly's page is built on two people ("1 for your evenings. 1 for hers.") [S41] VERBATIM and on soothing. To copy the whole store it must drop the pair it labels "Most Popular" and its voice. It can still copy one ad in a day.
+- *Uncopyable?* **Mostly.** Emberly's page is built on two people ("1 for your evenings. 1 for hers.") [S41] VERBATIM and on soothing. To copy the whole store it must drop the pair it labels "Most Popular" and its voice. It can still copy one ad in a day. **Craft Club is a different case:** it has the size (about 298,000 US visits). [S128] DATA Its 10 top ads speak to beginners and busy brains, never to a woman alone. We found nothing that would stop it from adding her: NOT PROVEN either way, because its product pages were not read.
 - *Verdict:* **pick, moderate moat, thin evidence.**
 
 **2. The kit company that tells you the hard bits**
@@ -259,7 +277,7 @@ The test: if Emberly took this position tomorrow, would it **indict** them or ma
 **4. The maker comes back**
 - *Who we are:* for hands that used to sew, knit and stitch.
 - *Evidence:* "Now,at 62, I'm looking to return to some of those fun crafts like embroidery." [S67] VERBATIM Quilting Art's "others want what she makes" ad was first and last seen about 117 days apart. [S8] DATA
-- *Uncopyable?* **No.** Emberly already has "Haven't stitched in 40 years – They remember faster than you expect". [S41] VERBATIM Quilting Art ran nearly our story in December. [S9] DATA
+- *Uncopyable?* **No.** Emberly already has "Haven't stitched in 40 years – They remember faster than you expect". [S41] VERBATIM Quilting Art ran nearly our story in December [S9] DATA, and Emberly says old projects went "way too big". [S127] DATA
 - *Verdict:* an **ad angle** inside identity 1, not the brand.
 
 **5. The after-dinner club**
@@ -304,18 +322,18 @@ The test: if Emberly took this position tomorrow, would it **indict** them or ma
 **The Attitude: dry, plain, a bit funny.**
 - She is capable and has a life. The evening is just long.
 - Sample lines (ours, not quotes): "Nobody needs another candle." · "It's a flower. It's not therapy." · "The TV can stay on."
-- We found no embroidery seller that sounds like this in the stores we read. MyKintsugi comes nearest, in another craft.
+- We found no embroidery seller that sounds like this in the stores we read. MyKintsugi comes nearest, in another craft. Craft Club's "while the telly's on" is casual too. [S128]
 
 **The Uncopyable Test.**
 - *Would indict:* a brand that preselects two kits, "one for hers", cannot say "one kit, for the woman buying it".
 - *Would look silly:* a page that promises to calm nerves cannot say "it's not therapy".
-- *Can be copied:* any single ad, in a day. Also the lamp-lit room, the product, and the TV scene, which Emberly has already used both ways: "turn on my show and open the book" [S10] DATA and "Why Women Over 60 Turn Off the TV at 8". [S69] VERBATIM
-- *Score:* moderate. A whole store is harder to copy than an ad, because Emberly's page sells pairs. It holds only if the whole store does it.
+- *Can be copied:* any single ad, in a day. Also the lamp-lit room, the product, the mechanism (Emberly has it already [S127]), and the TV scene, which Craft Club uses [S128] and Emberly has used both ways: "turn on my show and open the book" [S10] DATA and "Why Women Over 60 Turn Off the TV at 8". [S69] VERBATIM
+- *Score:* moderate against Emberly, **weaker against Craft Club**. A whole store is harder to copy than an ad, because Emberly's page sells pairs. It holds only if the whole store does it.
 
 **Whole-store thread.**
 - **Name:** short, dry, no "calm", "bloom", "cozy" or "stitch book". Pick 3 and search USPTO classes 16, 26 and 28 before buying a domain.
-- **About page (draft):** "We make kits for women who make things. We won't tell anyone to keep busy, take up a hobby or look on the bright side. The picture is printed on the cloth. The thread's in the box. The TV can stay on. In a few evenings there's a flower that wasn't there before. That's all it does. We think that's plenty." ("We make" becomes "We sell" until we do. "A few evenings" waits for the filmed test.)
-- **Product-page proof:** the cloth beside a mug and a ruler, the back of the work, one tester's first try next to her third.
+- **About page (draft):** "We make kits for women who make things. We won't tell anyone to keep busy, take up a hobby or look on the bright side. It's one small picture, already drawn on the cloth. The thread's in the box. Stop halfway along a line if you like. In a few evenings there's a flower that wasn't there before. That's all it does. We think that's plenty." ("We make" becomes "We sell" until we do. "Small", "stop halfway" and "a few evenings" wait for the kill test and the measured sample.)
+- **Product-page proof:** one cloth beside a mug and a ruler, a line stopped halfway, the back of the work, one tester's first try next to her third.
 - **Offer:** one kit, one price. The guarantee lets her start stitching.
 - **Reviews shown:** all of them, crooked stitches included. First in line: women who hung it up or gave it away.
 - **Voice in small places:** the order email says "It's on its way. Nothing to do till then." The card says "The first one's always wonky. Do it anyway."
@@ -342,9 +360,11 @@ How it was done: product pages, store data and policies opened on 30 Dec 2026. A
 
 **How far to trust it:** each store was read once. A second check was refused by most stores. A tool's saved copies agree on the single-kit price for Punchora, Clever Poppy, HeyHobby and Sashiko; Emberly's prices, and the Rubbyoo and Selene return rules, were read again and match. **Every other tier, cart step and label below is unverified a second time.** Open the page before quoting one.
 
-**Who sells at real US scale:** Emberly, Clever Poppy and HeyHobby (417,169, 132,858 and 115,053 visits in November). Punchora had 9,658, down from 42,407 in December 2025. Sashiko is tiny, and its visitors are modelled as 100% Italy. [S71] DATA
+**Who sells at real US scale** (all November visits): Emberly 417,169, Craft Club 431,666, Clever Poppy 132,858, HeyHobby 115,053. Craft Club's are 69.12% US, about 298,000, so Emberly still has the most US visits. [S128] DATA Punchora had 9,658, down from 42,407 in December 2025. Sashiko is tiny, and its visitors are modelled as 100% Italy. [S71] DATA
 
-**After-purchase offers were never seen for any store.** Where store code showed an upsell app we say so, as INFERENCE. "None seen" means not seen on the pages read.
+**Tools:** Firecrawl and direct page reads, one headless browser script, WinningHunter store records, and the owner's two Notion references (opened 27 December).
+
+**After-purchase offers were never seen for any store.** A full check of each store's installed apps was not done: NOT PROVEN for the stores with no app named below. Where store code showed an upsell app we say so, as INFERENCE. "None seen" means not seen on the pages read.
 
 ### Direct sellers
 
@@ -414,6 +434,19 @@ How it was done: product pages, store data and policies opened on 30 Dec 2026. A
 - **Discounts:** clock at zero; "58+ bought in past month".
 - **Gap:** crowded page.
 - **Cart:** walked, $61.95.
+
+**Craft Club** (needlepoint; Australian store, 69% US visits) · [S128] DATA · best seller page [S131], advertorial [S132] and returns policy [S133] opened 30 December
+- **One kit:** needlepoint pouch kits $34, woven tote kit $39, moss coaster kit $39. "Was" prices: not captured.
+- **Its home page says:** "Beginner-friendly DIY craft kits for adults". [S100] VERBATIM
+- **Average order:** $37.27, close to one kit.
+- **Tiers (advertorial):** 1 kit 30% off, from $34 · 3 kits 53% off + free shipping · 5 kits 57% off + free shipping. Any mix. [S132] VERBATIM
+- **Subscription, gifts, upsells:** not seen on the pages opened. One Trustpilot complaint names an unwanted subscription.
+- **Guarantee and returns:** "30-day money-back guarantee" on a 30%-off kit [S132], but the policy says "sale items" cannot be returned and she pays change-of-mind postage. [S133] VERBATIM
+- **Shipping:** free in the US from $65, "tariffs covered". [S132] VERBATIM Complaints name late or missing orders.
+- **Discounts:** New Year deal with a countdown clock. [S132]
+- **Funnel:** ad to an advertorial or a video sales page. [S129] The same shape as ours.
+- **Gap:** beginners and busy brains only. Its embroidery starter kit is loose supplies, "not pre-printed".
+- **Cart not walked:** found after the cart script ran.
 
 **The Sashiko Mastery** (tiny; not a guide to US buyers) · [S79] VERBATIM
 - **One kit:** $59.90, was $179.99. Christmas kit $49.90.
@@ -594,7 +627,7 @@ How it was done: product pages, store data and policies opened on 30 Dec 2026. A
 | VVORK, $36.00 [S19] VERBATIM | grief-stitch needlepoint kit; found late, offer not read in full |
 | Kaleidoscope, about $59 [S48] · Mourning Goods, about $39 [S47] | grief-stitch kits; prices from search text only, SNIPPET |
 | The Crewel Work Company [S16] | page refused us. Its policy text: unhappy "at any point", "even during the stitching", may bring "a refund, a replacement, or a voucher". SNIPPET |
-| Craft Club [S100], Stitched Up Kits and about 23 more needlework stores | found in a late market sweep; stores not opened for offers |
+| Stitched Up Kits and about 23 more needlework stores | found in a late market sweep; stores not opened for offers |
 | wordmindglow, tryemily, jinjiswimming | new stitch-book sellers seen in ads; stores not opened |
 
 "Moxie Stitch Book" is a sewing-machine practice book, not a rival.
@@ -608,6 +641,7 @@ How it was done: product pages, store data and policies opened on 30 Dec 2026. A
 | StitchGrid | $49 | early price | pre-order |
 | Melocadesigns | from $42 | 10% off first order | free shipping only over $135 |
 | Clever Poppy | $40 | 30% off three | she pays return |
+| Craft Club | $34-39 | 30% off (December ads) | 30-day guarantee, but sale items excluded in the policy |
 | Punchora | $39.95 | buy 2 get 1; free label | weak trust |
 | HeyHobby | $39.95 | buy 2 get 1; kindest terms | not embroidery |
 | Embroom | $34.99 | sewing kit per book | extra fee added by itself |
@@ -631,7 +665,7 @@ How it was done: product pages, store data and policies opened on 30 Dec 2026. A
 
 Prices are from each store's page above.
 
-- **Table stakes** (at least 4 of the 8 main direct sellers): a crossed-out price, 8 of 8 · free shipping always or over a set spend, 5 to 7 of 8 (our two counts differ; unverified) · 30 days or more to return, 6 of 8 · a multi-kit deal, at least 5 of 8 · a clock or low-stock line, 4 of 8. **Match the shipping and the 30 days. Skip the clock and the fake "was".**
+- **Table stakes** (at least 4 of the 8 main direct sellers): a crossed-out price, 8 of 8 · free shipping always or over a set spend, 7 of 8 · 30 days or more to return, 6 of 8 · a multi-kit deal, at least 5 of 8 · a clock or low-stock line, 4 of 8. (Craft Club is not in these counts; its shop pages were not read.) **Match the shipping and the 30 days. Skip the clock and the fake "was".**
 - **Best-in-class:** Pinwheel (kids' crafts) for the used-kit refund. Among embroidery sellers: Emberly for length (90 days), Punchora and CraftHoop for free return labels. Best gift stack: MyKintsugi.
 - **Nobody offers** (true only as "not found in the ads and stores we read"): a written refund on a started kit, from a stitch-book or beginner-kit rival · a reason to buy a second kit **for herself** · a named person to write to when stuck. The last two rest on four small searches.
 - **Not open after all:** a magnifier in the box (one reseller lists a 106-pattern set with one [S17] SNIPPET) · larger patterns for seniors (one stitch book is titled that way [S18] SNIPPET).
@@ -645,16 +679,16 @@ Prices are from each store's page above.
 | Amazon, stitch books | $13.99-39.99 | TenDawn, a bound fabric book, $24.99, 4.3 from 300, 4K+ a month. One listing uses the Emberly name at $26.99. [S106] DATA |
 | Etsy | $13.99-67.98 | Stitch books. [S15] SNIPPET |
 | TikTok Shop US | $11-28 | Embroidery kits. No stitch book found. Best seller: 35 sold in 30 days. [S107] DATA |
-| Own stores | $34.99 · $39.95 · $40 · $49 · **$49.99** · $59.90 · $61.95 | Blocks above. |
+| Own stores | $34 and $39 (Craft Club, needlepoint) · $34.99 · $39.95 · $40 · $49 · **$49.99** · $59.90 · $61.95 | Blocks above. |
 
 - **Floor:** about $12-13 to us as listed (unconfirmed); about $15 to her on Amazon.
 - **Ceiling seen:** $61.95 for a single kit, from an established store.
-- **What the brand must earn:** about **$25-35** over an Amazon kit. Demand is proven at $14-30, not at $49.99; Emberly's sales at that price are a tool's estimate. Contents alone do not justify that. Readable print, plain teaching, help from a person and a guarantee she can use might. NOT PROVEN that she pays it.
+- **What the brand must earn:** about **$25-35** over an Amazon kit. Demand is proven at $14-30, not at $49.99; Emberly's sales at that price are a tool's estimate. Contents alone do not justify that. One small picture she can start at once, readable print, plain teaching, help from a person and a guarantee she can use might. NOT PROVEN that she pays it.
 
 ### Offer inputs for Step 2
 
 **Problems the stack must solve**
-Objections, by Doc 2's cleaned counts [S3] DATA. Independent reviews (of 357) and discussion rows (of 766) are kept apart. Brand-hosted reviews are left out. Counts are approximate: in a random check, 12 of 62 tag matches did not fit. Rows with fewer than 10 are not ranked. **Reviewers are not proven to be our buyer.**
+Objections, by Doc 2's cleaned counts [S3] DATA. Independent reviews (of 357) and discussion rows (of 764) are kept apart. Brand-hosted reviews are left out. Counts are approximate: in a random check, 12 of 62 tag matches did not fit. Rows with fewer than 10 are not ranked. **Reviewers are not proven to be our buyer.**
 
 | Problem | Independent reviews | Discussion | What we do |
 |---|---|---|---|
@@ -674,7 +708,14 @@ Objections, by Doc 2's cleaned counts [S3] DATA. Independent reviews (of 357) an
 
 One Emberly review holds three at once: "it is much smaller than the images show; the instructions are tiny and rudimentary". The writer had emailed "nine times" for a refund. [S108] VERBATIM Which size Emberly ships now is unknown, so this is a lesson for our page, not an attack line.
 
-**Pains it sits beside** (discussion rows) [S3] DATA: evenings are worst 144 (widowed 75, US widowed 25) · house too quiet 51 · empty weekends 47 · coming home to an empty house 43 · boredom 40 · grief 35 · nobody to talk to 33 · no energy 32 · eating alone 31 · tagged patronised 31 (on a strict read, about 8 widowed rows are truly that). These rows were picked by topic, so they are not rates. The kit speaks to **the evening and the hands only**.
+**What the mechanism asks of the offer**
+- **Start inside 10 minutes.** She opens one cloth first, marked "start here". The rest stay in the box.
+- **Nothing to plan.** Thread and needle for that cloth sit together. Kit A's cloth still has to go in the hoop: time that step in the kill test.
+- **Stop anywhere.** Show a line stopped halfway. Never "finish tonight".
+- **Do not sell by count.** "86 stitches" and "106 patterns" make it a big project again. INFERENCE.
+- **The weak spot:** kit A holds three cloths, not one. A bound book looks bigger still.
+
+**Pains it sits beside** (discussion rows) [S3] DATA: evenings are worst 144 (widowed 75, US widowed 25) · house too quiet 51 · empty weekends 45 · coming home to an empty house 43 · boredom 40 · grief 35 · nobody to talk to 33 · no energy 32 · eating alone 31 · tagged patronised 31 (on a strict read, about 8 widowed rows are truly that). These rows were picked by topic, so they are not rates. Craft stopped or stalled: 20 rows (widowed 17). The kit speaks to **the evening and the size of the job only**.
 
 **The guarantee gap**
 > Test: "Stitch some of it first. If it's not for you within 30 days of delivery, email us and we'll refund it. Keep the cloth."
@@ -684,7 +725,7 @@ One Emberly review holds three at once: "it is much smaller than the images show
 - "Money back" must mean money. If we cannot pay it, we do not print it.
 
 **Natural bundles**
-- One kit, then **a second pattern set for herself**: "the next lot", about $35. The price is an assumption and take-up is NOT PROVEN.
+- One kit, then **a second pattern set for herself**: "the next lot", about $35. Unticked and lower down, so the offer does not look like a big project. The price is an assumption and take-up is NOT PROVEN.
 - Not "one for you, one for her". A gift option can be a quiet line lower down.
 - Skipped for now: magnifier, light. No supplier cost collected.
 
@@ -746,18 +787,18 @@ One Emberly review holds three at once: "it is much smaller than the images show
 
 **Why this funnel**
 - It is the owner's default for one new hero product.
-- **She knows the problem, not the product.** Of 306 widowed rows where a stage can be read: problem-aware 158, solution-aware 74, unaware 71, product-aware 3. All 756 rows: problem 303, unaware 228, solution 200, product 25. (Doc 1 §5's split.) [S3] DATA
+- **She knows the problem, not the product.** Of 304 widowed rows where a stage can be read: problem-aware 156, solution-aware 74, unaware 71, product-aware 3. All 754 rows: problem 301, unaware 228, solution 200, product 25. (Doc 1 §5's split.) [S3] DATA
 - **But the sad evening fits widows best.** Divorced rows (84) are 57% unaware; never-married rows (25) are 96% unaware. [S3] DATA So the page must not assume a hard evening. It says "the evening is long", not "the evening hurts".
-- The largest rival uses this funnel in part: 105 of 271 Emberly ads we logged go to an advertorial. [S71] DATA
+- The two largest rivals use this funnel in part: 105 of 271 Emberly ads we logged go to an advertorial [S71] DATA, and Craft Club has sent a "busy brain" ad to one since 9 December. [S129] DATA Its order is hook, her night, everything she tried, the belief, three reasons, the box, the routine, the offer, reviews. [S132] VERBATIM **Use that order, not its words.**
 - *Against:* the other 166 go straight to the product page, and Clever Poppy uses no advertorial that we found.
 - Not a quiz (nothing to personalise), not a listicle (few proven reasons), never the home page with cold traffic.
 
-**The map in one line:** Ad shows one evening → Advertorial says why the TV can stay on and shows the printed cloth → Offer page sells this kit at one price → Cart offers one more set → After purchase gets the first stitch done.
+**The map in one line:** Ad shows an old hoop and one evening → Advertorial says the old projects were too big and shows one small picture, already drawn on the cloth → Offer page sells this kit at one price → Cart offers one more set → After purchase gets the first stitch done.
 
 **The One Belief (a bet, same words in Docs 2 and 3)**
-> Printed cloth made for the hours when the TV is on is the key to having something to do in the evening, and something to show for it, because it gives her hands a job while the TV keeps the house from being quiet.
+> A small picture, already drawn on the cloth, is the key to having something to do in the evening, and something to show for it, because there is nothing to plan and she can stop partway.
 
-Among US widows, "something to do in the evening" is 2 cleaned rows, in a three-way tie. [S3] DATA The most counted driver is connection, which a kit cannot promise. We point at having a say over her own evening. That step is INFERENCE.
+It speaks to beginners too, not only to women who come back. Among US widows, "something to do in the evening" is 2 cleaned rows, in a three-way tie. [S3] DATA The most counted driver is connection, which a kit cannot promise. We point at having a say over her own evening. That step is INFERENCE.
 
 ### Stage 1 · Ad: stop her with a scene she knows
 - **Does:** shows one evening, one feeling. Earns the click. No price and no full explanation.
@@ -765,11 +806,11 @@ Among US widows, "something to do in the evening" is 2 cleaned rows, in a three-
 - **Never:** "you" plus alone, widow, age or lonely. Never "widow" or "lonely" in our own voice.
 - **All three angles are bets.** None is proven for an embroidery kit.
 
-**Angle 1 · She used to make things, and picks it up again**
+**Angle 1 · She used to make things, and picks it up again (the lead ad; it carries the mechanism)**
 - *Scene:* a drawer, an old hoop, a hand that remembers how to knot.
-- *Opening (draft):* "The hoop had been in the drawer for thirty years. The TV was on. She got it out anyway."
+- *Opening (draft):* "The hoop had been in the drawer for thirty years. She never gave up making things. Those projects just wanted a free Saturday. This is one small picture, already drawn on the cloth."
 - *For:* Quilting Art ran nearly this story in the US from 3 December 2026: 72, widowed, the TV left running, old fabric in a box. [S9] DATA Its neighbour-tells-it widow story was first and last seen about 117 days apart. [S8] DATA Serevi's (wrist wraps for knitters) was seen 67 days. [S112] DATA
-- *Against:* **it is not new.** Quilting Art sells a digital guide, not a kit, and we last saw the December ad on 5 December. Emberly already speaks to lapsed stitchers. How many women alone once stitched is NOT PROVEN; 24.5% of women 50+ did some needlework in the past year (2022, all kinds, not only embroidery). [S113] DATA
+- *Against:* **it is not new.** Quilting Art sells a digital guide, not a kit, and we last saw the December ad on 5 December. Emberly already speaks to lapsed stitchers, and gives the same cause: "Her problem was never starting. It was always going way too big." [S127] DATA The 3 "used to make things" evening ads we found were seen for 4 days or so. [S116] DATA How many women alone once stitched is NOT PROVEN; 24.5% of women 50+ did some needlework in the past year (2022, all kinds, not only embroidery). [S113] DATA
 
 **Angle 2 · They patted her on the head. Now they want what she made**
 - *Scene:* a pat on the arm at lunch. Weeks later, the same friend eyes the wall.
@@ -777,16 +818,16 @@ Among US widows, "something to do in the evening" is 2 cleaned rows, in a three-
 - *For:* the written-off-then-proves-them-wrong shape. Overpack, live 289 days [S63] DATA; Kaori, first and last seen 285 days apart with a 104-day hole [S13] DATA; Luhxe, 159 days apart. [S64] DATA
 - *Against:* that shape is seen on bags and soap, not kits. No US pity quote exists in our data. Do not copy Luhxe's "trip without me" plot.
 
-**Angle 3 · The TV stays on; hands have a job**
+**Angle 3 · The TV stays on; hands have a job (a scene, not the mechanism)**
 - *Scene:* TV light, two hands in a lap, then two hands with a needle. The TV never goes off.
 - *Opening (draft):* "The TV's on. It's the other voice in the house. She leaves it on. Her hands have a job now." (No "you": "your hands" beside a one-person house could break Meta's rule.)
-- *For:* it is the mechanism in one picture. A US widow who tried hand work in front of the TV wrote "That worked". [S114] VERBATIM
-- *Against:* **"TV on" is not ours.** Emberly ran "My chair. My show. My needle... turn on my show and open the book" on 8-11 October. [S10] [S11] DATA Only our reason, the TV as the other voice, was not found in the ads we read. Spoken words in videos were not checked. Emberly's opposite ad, "Turn Off the TV at 8", shows under 100 impressions. [S69] VERBATIM
+- *For:* it is easy to picture. A US widow who tried hand work in front of the TV wrote "That worked". [S114] VERBATIM
+- *Against:* **none of it is ours.** Emberly ran "My chair. My show. My needle... turn on my show and open the book" on 8-11 October. [S10] [S11] DATA Craft Club: "The design is already printed on the canvas, so you just follow it stitch by stitch while the telly's on", two ads seen 89 and 80 days apart, both to late December. [S128] DATA The reason is Quilting Art's: "I would leave the television running, not because I was watching anything, but because I liked hearing another voice in the room." [S9] DATA Emberly's opposite ad, "Turn Off the TV at 8", shows under 100 impressions. [S69] VERBATIM
 
 **Is a widow opening safe to use?** It is **untested, not failed**.
 - Sashiko's widow ad had under 100 impressions in one tool, so it tested nothing. Meta later disabled the page. [S115] DATA
 - A US widow story told by a neighbour was seen across about 117 days. [S8] DATA
-- The wider count: 10 different sad-evening craft ads had a middle run of 11.5 days, and 48 happy ones had 75. Within 16 days, 7 of the 10 and 13 of the 48 had stopped. [S116] DATA
+- The wider count: 10 different sad-evening craft ads had a middle run of 11.5 days, and 49 happy ones had 76. Within 16 days, 7 of the 10 and 13 of the 49 had stopped. [S116] DATA
 - **Do not read that as "sad fails".** The cause is unknown. We hunted for sad ads by keyword and found happy ones by sorting for the longest running, which widens the gap.
 - No sad-evening ad for an embroidery kit was found at all.
 
@@ -795,22 +836,25 @@ Among US widows, "something to do in the evening" is 2 cleaned rows, in a three-
 ### Stage 2 · Advertorial: change one belief
 **Written for every woman in the market.** No line on it needs her to be a widow.
 
-**Belief to shift:** from "the evening just goes" to "I sit down, the TV stays on, and there's something to show for it."
+**Belief to shift:** from "I gave all that up" or "I'd never stick at it" to "this one is small enough for tonight, and there's something to show for it."
 
-**Mechanism pair (Pair A in Doc 3)**
-- *Why evenings feel wasted:* the TV keeps the house from being quiet, so of course it's on. But it takes ears and eyes. The hands get nothing. (The link from idle hands to a wasted evening is INFERENCE; no study we found tests it.)
-- *Why this is different:* the picture is already printed on the cloth. Leave the TV on, thread a needle, follow the line.
-- *Picture to hold:* **busy ears, empty hands.**
-- **Kill test, before this page is written:** film one person stitching the kit through one whole show. If the eyes must keep choosing between screen and cloth, this pair is out. Pair C leads instead: big projects are too big for an evening, this one is small.
+**Mechanism pair (Pair C in Doc 3; final decision)**
+- *Why it stopped (UMP):* "It's not that you gave up making things. The projects in the cupboard were built for a clear head and a free Saturday."
+- *Why this is different from that (UMS):* "One small picture, already drawn on the cloth. Nothing to plan. You can stop halfway along a line."
+- *Picture to hold:* **one small picture on the arm of the chair.**
+- **Proven, not new.** Emberly: "Her problem was never starting. It was always going way too big." "This is one page at a time, and the pattern's already printed for you." Headline: "Finally, a project your size". First and last seen 2 November to 29 December, about 57 days. [S127] DATA "Already printed" is Craft Club's too. [S128] DATA
+- **Thin in people's own words.** Craft stopped or stalled in 20 rows, but only 1 of them blames project size. [S3] DATA Two people went to smaller hand work: "I just wasn’t ready. I did cross stitch instead." (site down at the second check) [S130] and a US widow's "That worked". [S114] VERBATIM How many women once made things: NOT PROVEN.
+- **For a woman who never stitched,** drop the cupboard and start at "nothing to plan".
+- **Kill test, before this page is written:** give one kit to one woman in her sixties or older on an ordinary evening, no help: does she start inside 10 minutes, and stop and restart without losing her place? If not, the mechanism fails for that kit. Filming it with the TV on also tests angle 3.
 
 **What it must do, in order**
 1. **Label it.** "Advertisement" at the top. No fake reporter, no fake date.
 2. **Pick up the ad's scene.** The next moment that evening, not a repeat of the ad.
-3. **Name the feeling without pity.** The day was fine. It is the bit after dinner.
-4. **Say what she has tried, fairly.** The phone, a book, a big project in the cupboard. None of it is her fault. The TV is not the enemy.
-5. **Turn it.** Busy ears, empty hands.
+3. **Name the feeling without pity.** The day was fine. It is the bit after dinner, with nothing on the go.
+4. **Say what she has tried, fairly.** The big project in the cupboard, a book, the phone. None of it is her fault. The TV is not the enemy.
+5. **Turn it.** Those projects were built for a clear head and a free Saturday. Not for a Tuesday at eight.
 6. **Knock back the pat on the head.** This is not "find a hobby".
-7. **Show the printed cloth.** Close up, real size, beside a mug. First stitch in one photo.
+7. **Show one small picture, already drawn on the cloth.** Close up, real size, beside a mug. First stitch in one photo. Then a line stopped halfway, needle parked.
 8. **Answer "I can't".** Tired eyes, stiff hands, never done it. Say which picture to start with, and which one is fiddly. Say plainly who it is not for: anyone who cannot hold a needle.
 9. **Prove it with real testers.** Name, age if she offers it, "we sent her this kit free". First try and third try, side by side. Mix them: widowed, divorced, never married, if they choose to say.
 10. **Say what it won't do.** It does not fix a hard year. It makes a flower.
@@ -821,7 +865,7 @@ Among US widows, "something to do in the evening" is 2 cleaned rows, in a three-
 |---|---|---|
 | 10-15 real testers | Yes, the main proof | Not recruited yet: BLOCKED |
 | Our own photos of the cloth | Yes | Needs the sample |
-| The filmed one-show test | Yes | Only if it passes |
+| The filmed kill test: start in 10 minutes, stop, restart | Yes | Only if it passes, and she agrees in writing |
 | 1921, US book: "There will always be quiet souls" [S117] VERBATIM | Maybe, one line | Could sound sad; test it |
 | 1923 packet ad [S68] SNIPPET | Not yet | Open the scan by hand first |
 | Widow blog lines [S114] VERBATIM [S118] VERBATIM | **No**, research only | Not our customers; one speaks of easing pain, and its site was down at the second check |
@@ -830,10 +874,10 @@ Among US widows, "something to do in the evening" is 2 cleaned rows, in a three-
 
 ### Stage 3 · Offer page: sell this kit
 It assumes she has read the story. It does not retell it. It speaks to every woman in the market, so it names no life event at all.
-1. **Top:** kit name, real photo, $49.99, delivery included, delivery range, one button. One kit chosen.
+1. **Top:** kit name, real photo of one small picture, "Already drawn on. Nothing to plan.", $49.99, delivery included, delivery range, one button. One kit chosen.
 2. **What's in the box:** the true list from the sample. For kit A as pictured: 3 printed cloths, 8 in hoop, thread, needles, instruction sheets. For a bound book: true page count, page size and thread type.
 3. **Real size:** cloth or page beside a mug and a ruler, with inches.
-4. **Which picture first,** and how each one looks half done.
+4. **Which picture first,** how each one looks half done, and how to stop and pick it up again.
 5. **How it teaches:** large-type steps in the box and a short video for each stitch.
 6. **Guarantee,** in one sentence.
 7. **Second set,** an unticked box lower down.
@@ -856,7 +900,7 @@ It assumes she has read the story. It does not retell it. It speaks to every wom
 | Right away | "It's on its way. About __ days. Nothing to do till then." | Calm the wait |
 | If she passed on set two | One offer of it, one click, one "no thanks" | Upsell |
 | When it ships | Tracking link; what the parcel looks like | Stop "where is it?" |
-| Delivery day | "Start with this one. Leave that one for later." (named after the sample) | First stitch |
+| Delivery day | "Start with this one. Leave the rest in the box. Stop wherever you like." (named after the sample) | First stitch |
 | 3 days after | "Stuck? Reply. A person answers." | Kill regret |
 | 14 days after | Ask for a photo and honest words, good or bad | Real proof |
 | 30-45 days after | The next pattern set | Repeat buy |
@@ -868,7 +912,7 @@ It assumes she has read the story. It does not retell it. It speaks to every wom
 | Stage | New thing it adds | Leaves for the next |
 |---|---|---|
 | Ad | The scene | Why it feels that way |
-| Advertorial | The reason and the printed cloth | Price, contents, terms |
+| Advertorial | The reason (old projects were too big) and one small picture | Price, contents, terms |
 | Offer page | Kit, price, guarantee | A second set |
 | Cart | One more set | Everything else |
 | After purchase | The first stitch | The next kit |
@@ -884,17 +928,96 @@ It assumes she has read the story. It does not retell it. It speaks to every wom
 - **Timing:** January has held up against the December before (68-98% of it, depending on the search), then interest softens from March. But the trend is down: October-December 2026 ran 14-22% below 2025, and December 23-30% below. [S29] DATA
 - **Audience size:** 16.09M US women 50+ live alone [S1] DATA; about 6.6M shop online and use social. [S2] DATA First persona, widows 55-75: 2.64M and about 1.1M.
 
-**So What → do this:** sample first, film the one-show test second, testers third, pages fourth, ads last. If only one ad can be made, make angle 1, and make it clearly about a kit, since Quilting Art's version is not.
+**So What → do this:** sample first, kill test second (filmed, TV on), testers third, pages fourth, ads last. If only one ad can be made, make angle 1, and make it clearly about a small kit, since Quilting Art's version sells a guide.
+
+**What goes in each ad brief**
+| Ad | Carries | Must not say |
+|---|---|---|
+| 1 · Picks it up again | The mechanism: old projects too big; one small picture, already drawn on the cloth; nothing to plan | "New", "only", "finish tonight" |
+| 2 · Pat on the head | They want what she made. The cloth appears late | "Lonely", pity, a rival's name |
+| 3 · TV stays on | The scene only: TV light, hands busy | "You live alone", or that the TV idea is ours |
 
 ---
 
 ## §20 · Verify
-**(placeholder: the lead writes this section after the fact-check)**
+**Result: every section of the page is written and checked. It is not a clean pass.** The painkiller gate is not proven, the landed cost is not confirmed, and some tools could not run. Each is listed below.
 
-What this doc hands over for checking:
-- Every §20 line is open. The tool list, the fact-check and the self-approval boxes are the lead's.
-- **Riskiest facts here:** every AliExpress price and contents list (data service, unconfirmed) · which version of kit A $13.45 buys · AliExpress delivery days · the 1923 packet wording (scan not opened) · store tiers and carts (read once) · app names read from store code · Meta's view of "widow" and "lonely".
-- **Locked 30 Dec 2026:** §4 and §4B, including the enemy swap. Both are bets.
+### A · Every tool on the page
+| Tool | Status | Note |
+|---|---|---|
+| research-doc | ✅ | The page was re-read before delivery: 0 changes since the start |
+| Audit first | ✅ | Emberly's kit page and advertorial; then Craft Club's |
+| product-pulse | ✅ | 30 searches on Reddit and X, 278 unique results, mostly off-topic. See below |
+| agent-reach | 🔁 | Not installed. Firecrawl search and scrape did its jobs |
+| Firecrawl | ✅ | Searches and page reads |
+| playwright-skill | ✅ | Store pages and carts that opened. Some stores refused a second look |
+| Amazon trick | ✅ | "Customers say" blocks and top reviews; 1-2★ wording is partly SNIPPET |
+| Forum tactics | ✅ | Threads ranked by comments. Reddit pages would not open, so SNIPPET |
+| SimilarWeb | ✅ | Where the page opened; else WinningHunter |
+| Winning Hunter | ✅ | Ads, stores, top ads, TikTok Shop, TikTok and Google ads. find_similar_shops matched names only, so Market Explorer was added |
+| Facebook Ad Library | ✅ | Plus WinningHunter for US ads |
+| TikTok · Google · Amazon · Etsy | ✅ | TikTok customer comments: ❌ 0 rows |
+| Google Trends | ✅ | Doc 1 §0B |
+| search_exploding_topics | ➖ | Fallback only |
+| Notion connector | ✅ | Funnel Board and Offer Build pages opened |
+| Google Drive | ✅ | This folder |
+| Google AI overview | ❌ | Never came back. Expert pages used instead |
+
+**One method problem.** AliExpress prices came from a data service whose item-page lookup says it gets past AliExpress's bot check. Our own rules forbid that. We stopped using it. **Every AliExpress price, sold count and contents list is unconfirmed until a person opens the page.**
+
+### product-pulse: what Reddit and X added
+Based on about 20 on-topic threads. All SNIPPET. No percentage split: too few comments name a stitch book.
+- **Badly printed AI books are a known joke.** "It's got some crazy spellings and stitches I've never heard of. Is it AI?" One reply showed 1,291 points. https://reddit.com/r/Embroidery/comments/1qa31xn/wtf_is_up_with_this_stitch_book
+- **Returners ask to see inside.** "I'm getting back into embroidery after many years away... haven't ordered one because I hadn't seen the inside." https://reddit.com/r/Embroidery/comments/1seqji9/finished_stitch_book
+- **Clever Poppy is the one people praise most,** for its videos. https://reddit.com/r/Embroidery/comments/1qoiyoc/my_first_two_projects
+- **Craft Club is liked for easy, finished objects;** one buyer called the painting "pretty sloppy". https://reddit.com/r/Needlepoint/comments/1syde81/craft_club_goose_pouch
+- **Emberly by name: no comment found.** No one said they live alone or are widowed.
+- **So What → do this:** show every page of the book, have a person proofread every word on it, and film the stitches.
+
+### B · Fact-check by people told to prove it wrong
+| Check | Claims | Confirmed | Corrected | Could not verify |
+|---|---|---|---|---|
+| Market, rivals, money | 72 | 37 | 28 | 7 |
+| Science, history, ad rules | 83 | 56 | 22 | 5 |
+| Customer counts and quotes | 68 | 20 | 43 | 5 |
+
+**The corrections that changed the plan**
+- The buyer was cut down to widows of 55-75, using a number for all widows 50+. That group is 2.64M, too small. Back to every woman 50+ living alone.
+- "Keep the TV on" was called ours. Three sellers already had it.
+- "Projects too big" was then called unseen. Emberly runs it. It stays, as a proven idea.
+- "Loose sheets rate better than books" was wrong. The 4.3-star kit is a bound book. The supplier is open again.
+- "Sad evening ads fail" is not proven. In a small, uneven sample they ran shorter.
+- "8 sales means spend more" is gone. The new bands are in Doc 1.
+- Every correction is listed inside each doc.
+
+### C · Is everything on the page here?
+All 350 lines of the page were checked against the four docs. Lines still open, and why:
+- **Painkiller:** NOT PROVEN. The evening is a real hard time; that it makes women buy a kit is not shown.
+- **Landed cost and supplier:** open.
+- **Ad lists:** only "embroidery book" was read to the end. Other seller counts are minimums.
+- **Offers of about 24 smaller stores,** and upsells after paying: not read.
+- **Upsell apps:** checked on a few stores only.
+- **Talk from TikTok, X, YouTube and Facebook:** almost none.
+- **Google AI overview:** did not load.
+
+**Where the quotes came from:** Reddit (search text), widow blogs and forums, SeniorForums, Gransnet, AARP, news features, Amazon 1-5★, Trustpilot, Etsy and store reviews, plus rival ads and pages.
+
+### D · Self-approval
+- ☑ Every line is covered, or listed above as open.
+- ☑ Every tool ran, was swapped or is marked.
+- ☑ Data bank: 1,805 rows, more than 4 source types. Lists are ranked by real counts. A random check found 12 of 62 tags did not fit, so counts are approximate.
+- ☑ Facts that could go into ads have a link, or are marked "do not use yet". The 1923 advert wording still needs a person to open the original.
+- ☐ **Painkiller + real market.** The market passes at the wide definition. The painkiller does not.
+- ☑ The SAY / DON'T SAY table fits a craft kit.
+- ☐ **Real price in the economics.** The selling price is real. The cost is a listed price nobody has confirmed.
+- ☑ Product and mechanism gaps are stated.
+- ☑ The Funnel Map is filled.
+- ☑ §2, §4 and §4B were locked after §11, and the One Belief rewritten after §13. Changes are written down.
+- ☑ The US came from the numbers in Doc 1, and Audit first is done.
+- ☑ Folder link, Top 5 and Sources are in each doc. The quote bank is in the folder.
+- ☑ Corrections are shown, not hidden.
+
+**Approved as research. Not approved as a launch.** Two boxes stay empty until the kit and its real cost are known, and a test shows she buys.
 
 ---
 
@@ -909,7 +1032,7 @@ What this doc hands over for checking:
 | For | Cheapest fit, by pictures only. Room under the $19.08 limit | The type that sells. TenDawn's bound book holds 4.3 stars from 300 on Amazon, at $24.99. Praise names instructions (40 good, 14 bad) and beginners (34, 0) [S106] DATA |
 | Against | No reviews. No rating evidence found for this format sold as a stitch book. TenDawn's page sells against it: "Unlike loose practice cloths, your stitches come together in a bound fabric book." [S106] VERBATIM Five reviewers elsewhere expected a book and got loose sheets [S3] DATA | A bound book can fail too: one sewn-shut book holds 3.3 stars from 225, with 0 good and 52 bad on instructions [S120] DATA |
 
-**What a pass looks like, either route:** print she can see without a magnifier, real embroidery thread, printed steps she can read, video help, and a landed cost at or under **$19.08** at $49.99.
+**What a pass looks like, either route:** print she can see without a magnifier, real embroidery thread, printed steps she can read, video help, and a landed cost at or under **$19.08** at $49.99. **And it passes the kill test:** give one kit to one woman in her sixties or older on an ordinary evening, no help: does she start inside 10 minutes, and stop and restart without losing her place? If not, the mechanism fails for that kit.
 
 **Books we looked at for route 2**
 | Book | Listed price | Why it does not pass yet |
@@ -931,37 +1054,38 @@ Amazon and Etsy rows are for samples and comparison. Terms for reselling them we
 6. Is it real embroidery floss or sewing thread? How many colours, how much of each?
 7. Are the steps printed, in clear English? How big is the type?
 8. Is there a video for each stitch? Who owns it, and may our buyers use it?
+9. How long does set-up take, from opening the parcel to the first stitch? Is the thread cut and sorted for each cloth? We time this ourselves on the sample.
 
 ### Kit A only
-9. Can the "Bulion Stitch" misprint be fixed?
-10. The photos show white cloth and pale blue-green cloth. Which one ships?
-11. Is there no needle threader and no scissors, as the main picture suggests?
+10. Can the "Bulion Stitch" misprint be fixed?
+11. The photos show white cloth and pale blue-green cloth. Which one ships?
+12. Is there no needle threader and no scissors, as the main picture suggests?
 
 ### Bound book only
-12. How many pages, and how many are pictures rather than rows of practice stitches?
-13. Does it open flat? Can one page be taken out and put in a hoop?
-14. Does stitching show through, or spoil the page behind?
-15. Is there a larger-page or larger-print version? What would one cost, with no minimum order?
+13. How many pages, and how many are pictures rather than rows of practice stitches?
+14. Does it open flat? Can one page be taken out and put in a hoop?
+15. Does stitching show through, or spoil the page behind?
+16. Is there a larger-page or larger-print version? What would one cost, with no minimum order?
 
 ### Cost and delivery
-16. Total cost for one kit to a US address, with shipping, duty and tax. The $800 duty-free rule is suspended. [S125] VERBATIM
-17. Who pays duty: us, the supplier, or her at the door?
-18. Real delivery days to the US, door to door, with tracking. NOT PROVEN for either route.
-19. Price for two sets in one parcel. For kit A that means kit A plus kit B. [S101]
-20. Stock on hand, and warning before it runs out.
+17. Total cost for one kit to a US address, with shipping, duty and tax. The $800 duty-free rule is suspended. [S125] VERBATIM
+18. Who pays duty: us, the supplier, or her at the door?
+19. Real delivery days to the US, door to door, with tracking. NOT PROVEN for either route.
+20. Price for two sets in one parcel. For kit A that means kit A plus kit B. [S101]
+21. Stock on hand, and warning before it runs out.
 
 ### The parcel
-21. Which country is it made in, and how is the pack marked? Imports must show it, with some exceptions. [S126] VERBATIM
-22. Can it ship plain, with no prices, other shop names or leaflets?
-23. Can our own large-type card go in? At what cost?
+22. Which country is it made in, and how is the pack marked? Imports must show it, with some exceptions. [S126] VERBATIM
+23. Can it ship plain, with no prices, other shop names or leaflets?
+24. Can our own large-type card go in? At what cost?
 
 ### Rights and problems
-24. Who drew the pictures? Written proof that they may be sold in the US.
-25. May we use their photos? (Best plan: take our own.)
-26. What happens with missing, damaged or lost parcels, and how fast?
-27. Is there a second maker for the same or a like kit? For kit A, kit C is the nearest. [S102]
+25. Who drew the pictures? Written proof that they may be sold in the US.
+26. May we use their photos? (Best plan: take our own.)
+27. What happens with missing, damaged or lost parcels, and how fast?
+28. Is there a second maker for the same or a like kit? For kit A, kit C is the nearest. [S102]
 
-**So What → do this:** open kit A's page by hand and order one. At the same time, search by hand for a bound book that passes, and buy TenDawn and yewgag as yardsticks. Put all of them beside a mug, and film the one-show test with each. **The owner decides which route leads.** The $49.99 page should not go live until 1, 2, 5, 6, 16, 18 and 24 are answered.
+**So What → do this:** open kit A's page by hand and order one. At the same time, search by hand for a bound book that passes, and buy TenDawn and yewgag as yardsticks. Put all of them beside a mug, and run the kill test with each, filmed with the TV on. **The owner decides which route leads.** The $49.99 page should not go live until 1, 2, 5, 6, 9, 17, 19 and 25 are answered, and the kill test passes.
 
 **Later route:** our own large-print cloth, printed in the US one at a time. Shipping $5.59 is confirmed; the $7.60 panel price is unverified. About $13.19 together, for the cloth alone. [S21] DATA
 
@@ -972,7 +1096,7 @@ Numbered in order of first use. Labels: VERBATIM = page opened, wording confirme
 
 - [S1] https://www2.census.gov/programs-surveys/cps/datasets/2026/march/asecpub26csv.zip · Census CPS, March 2026, our tabulation · 30 Dec 2026
 - [S2] https://www2.census.gov/programs-surveys/cps/datasets/2025/supp/nov25pub.csv · Census CPS internet survey, Nov 2025, our tabulation · 30 Dec 2026
-- [S3] Our tally of DATABANK.csv, cleaned counts as printed in Doc 2 (1,805 rows after one was removed: 766 discussion, 1,039 review, 357 of the reviews on independent sites). One row counts once per tag; 76 tag matches that did not fit were dropped and are listed in Doc 2. Awareness split: Doc 1 §5. Strict pity count, low-star count and writer count: rows read one by one. Every row carries its own URL · 30 Dec 2026
+- [S3] Our tally of DATABANK.csv, cleaned counts as printed in Doc 2 (1,805 rows after one was removed: 766 discussion (two from men, not counted), 1,039 review, 357 of the reviews on independent sites). One row counts once per tag; 76 tag matches that did not fit were dropped and are listed in Doc 2. Awareness split: Doc 1 §5. Strict pity count, low-star count and writer count: rows read one by one. Every row carries its own URL · 30 Dec 2026
 - [S4] https://community.aarp.org/grief-loss-11/the-right-fit-for-positive-healing-during-grief-1228 · AARP community, row C-0321 · 30 Dec 2026
 - [S5] https://widowsvoice.com/post/time/ · US site for widows, row G-0077 · 30 Dec 2026
 - [S6] https://www.joscountryjunction.com/ignore-embrace/comment-page-1/#comment-313306 · blog comment, row G-0113; site down at the second check · 30 Dec 2026
@@ -1069,7 +1193,7 @@ Numbered in order of first use. Labels: VERBATIM = page opened, wording confirme
 - [S97] https://try-kaori.com (home, /policies/refund-policy) · Kaori store · 30 Dec 2026
 - [S98] https://selenepets.com (home, /policies/refund-policy) · Selene Pets store · 30 Dec 2026
 - [S99] https://avera-paris.com (home, /policies/refund-policy) · Avera Paris store · 30 Dec 2026
-- [S100] https://craftclubco.com · Craft Club home page · 30 Dec 2026
+- [S100] https://www.craftclubco.com · Craft Club home page · 30 Dec 2026
 - [S101] https://www.aliexpress.com/item/3256808410792431.html · AliExpress, kit B; listed, from a data service, unconfirmed · 30 Dec 2026
 - [S102] https://www.aliexpress.com/item/3256807891066825.html · AliExpress, kit C; listed, from a data service, unconfirmed · 30 Dec 2026
 - [S103] https://www.aliexpress.com/item/3256810181714594.html and https://www.aliexpress.com/item/3256812680098676.html · AliExpress, similar sets; listed, unconfirmed · 30 Dec 2026
@@ -1085,7 +1209,7 @@ Numbered in order of first use. Labels: VERBATIM = page opened, wording confirme
 - [S113] https://www2.census.gov/programs-surveys/cps/datasets/2022/supp/jul22pub.csv · NEA arts survey, July 2022, our tabulation · 30 Dec 2026
 - [S114] https://tierneycreates.com/tag/spousal-loss · US blog, row G-0052 · 30 Dec 2026
 - [S115] https://www.facebook.com/ads/library/?id=2389637135184474 · WinningHunter and Meta Ad Library, Sashiko Mastery widow ad, 24 Nov to 8-10 Dec 2026 · 30 Dec 2026
-- [S116] Our tally of G3-evening-ads.csv: 259 craft ads with an evening scene, near-identical copies grouped, classes set by hand; every row carries its Ad Library link · 30 Dec 2026
+- [S116] Our tally of G3-evening-ads.csv: 260 craft ads with an evening scene, near-identical copies grouped, classes set by hand; every row carries its Ad Library link · 30 Dec 2026
 - [S117] https://www.gutenberg.org/cache/epub/24165/pg24165.txt · Candace Wheeler, 1921 book · 30 Dec 2026
 - [S118] https://joscountryjunction.com/cross-stitch-updates · US blog, row G-0054 · 30 Dec 2026
 - [S119] https://www.cleverpoppy.com/ · brand-hosted review, row B-0604 · 30 Dec 2026
@@ -1096,3 +1220,11 @@ Numbered in order of first use. Labels: VERBATIM = page opened, wording confirme
 - [S124] https://www.aliexpress.com/item/3256810576334939.html · AliExpress search listing, 106-pattern sewn book; unconfirmed · 30 Dec 2026
 - [S125] https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12669.htm and https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12670.htm · Federal Register, $800 rule suspended · 30 Dec 2026
 - [S126] https://www.ecfr.gov/current/title-19/part-134 · eCFR, country marking · 30 Dec 2026
+- [S127] https://www.facebook.com/ads/library/?id=4558506710961872 · WinningHunter, Emberly, "always going way too big", headline "Finally, a project your size", seen 2 Nov to 29 Dec 2026, US · 30 Dec 2026
+- [S128] https://www.craftclubco.com · WinningHunter store record and top 10 ads, Craft Club; https://www.facebook.com/ads/library/?id=1648935753466255 (since 2 Oct) and https://www.facebook.com/ads/library/?id=1093492773062801 (since 11 Oct), last seen 27-29 Dec 2026; countries not shown · 30 Dec 2026
+- [S129] https://www.facebook.com/ads/library/?id=3253196904875677 (to its advertorial, since 9 Dec 2026) and https://www.facebook.com/ads/library/?id=4627151390864746 (to its video page) · WinningHunter, Craft Club · 30 Dec 2026
+- [S130] https://www.joscountryjunction.com/what-im-working-on-334/comment-page-1/#comment-235244 · blog comment, row G-0106, husband died, country not stated · 30 Dec 2026
+- [S131] https://www.craftclubco.com/products/duck-duck-goose-square-pouch-kit · Craft Club best seller page · 30 Dec 2026
+- [S132] https://get.craftclubco.com/hs-brain-adv/advertorial/ · Craft Club advertorial · 30 Dec 2026
+- [S133] https://www.craftclubco.com/policies/refund-policy · Craft Club refund policy · 30 Dec 2026
+

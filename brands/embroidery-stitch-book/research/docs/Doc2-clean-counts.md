@@ -9,9 +9,9 @@ Script tally of DATABANK.csv after row G-0101 was removed, and after dropping 76
 ## Base sizes
 | | Voice | Target | Widowed | USwid | Reviews | Indep |
 |---|---|---|---|---|---|---|
-| rows | 766 | 550 | 311 | 83 | 1039 | 357 |
+| rows | 764 | 548 | 309 | 83 | 1039 | 357 |
 
-All rows: 1805. Divorced and not also widowed: 87 (21 tagged US). Older drafts say 84 US widowed rows, 312 widowed, 767 voice, 1,806 in all: that is before G-0101 came out. At least two widowed rows are by men (C-0163, C-0172: the open pages say "wife"); they are still counted, do not quote them.
+All rows: 1805. Divorced and not also widowed: 87 (21 tagged US). Older drafts say 84 US widowed rows, 312 widowed, 767 voice, 1,806 in all: that is before G-0101 came out. Two widowed rows are by men (C-0163, C-0172: the open pages say "wife"). This research is about women, so they stay in DATABANK.csv, marked "man, not counted", and are left out of every count below. That took voice 766 to 764, target 550 to 548, widowed 311 to 309; US widowed did not move. Tags that moved, voice · widowed: empty_weekends 47 to 45 · 29 to 27; keeping_busy_daytime 18 to 17 · 10 to 9; spouse_died 186 to 184 · 180 to 178.
 
 **Who the US rows are.** Before G-0101 came out: 84 rows, about 51 writers, 15 American by their own words, 63 by publication only, 6 with no basis noted. G-0101 was a by-publication row, so now 83 rows, about 50 writers, 15 / 62 / 6.
 
@@ -39,9 +39,9 @@ All rows: 1805. Divorced and not also widowed: 87 (21 tagged US). Older drafts s
 |---|---|---|---|---|---|---|
 | evenings_worst | 144 | 99 | 75 | 25 | 0 | 0 |
 | house_too_quiet | 51 | 42 | 30 | 13 | 1 | 0 |
-| empty_weekends | 47 | 39 | 29 | 5 | 0 | 0 |
 | grief | 35 | 27 | 27 | 14 | 13 | 0 |
 | coming_home_empty | 43 | 40 | 27 | 10 | 0 | 0 |
+| empty_weekends | 45 | 37 | 27 | 5 | 0 | 0 |
 | patronising_words | 31 | 25 | 21 | 1 | 0 | 0 |
 | nobody_to_talk_to | 33 | 27 | 19 | 2 | 3 | 1 |
 | eating_alone | 31 | 28 | 18 | 9 | 0 | 0 |
@@ -121,7 +121,7 @@ All rows: 1805. Divorced and not also widowed: 87 (21 tagged US). Older drafts s
 ## failed_solution
 | Item | Voice | Target | Widowed | USwid | Reviews | Indep |
 |---|---|---|---|---|---|---|
-| keeping_busy_daytime | 18 | 15 | 10 | 3 | 0 | 0 |
+| keeping_busy_daytime | 17 | 14 | 9 | 3 | 0 | 0 |
 | tv | 13 | 10 | 8 | 3 | 1 | 0 |
 | eating_or_wine | 11 | 9 | 3 | 2 | 0 | 0 |
 | therapy_or_grief_group | 2 | 2 | 2 | 0 | 0 | 0 |
@@ -134,7 +134,7 @@ All rows: 1805. Divorced and not also widowed: 87 (21 tagged US). Older drafts s
 ## trigger
 | Item | Voice | Target | Widowed | USwid | Reviews | Indep |
 |---|---|---|---|---|---|---|
-| spouse_died | 186 | 180 | 180 | 36 | 8 | 0 |
+| spouse_died | 184 | 178 | 178 | 36 | 8 | 0 |
 | winter_dark_evenings | 16 | 11 | 8 | 2 | 5 | 0 |
 | retired | 10 | 3 | 3 | 2 | 23 | 0 |
 | last_child_left | 5 | 4 | 1 | 1 | 0 | 0 |
@@ -199,22 +199,22 @@ All rows: 1805. Divorced and not also widowed: 87 (21 tagged US). Older drafts s
 | nostalgic | 1 | 0 | 0 | 0 | 19 | 1 |
 
 ## Awareness (the Doc 1 §5 split, the one set used everywhere)
-G rows had no stage tag, so the Doc 1 writer tagged them by hand. The 10 rows with no readable stage are left out. Removing G-0101 takes one row off "solution"; percentages move by one point at most.
+G rows had no stage tag, so the Doc 1 writer tagged them by hand. The 10 rows with no readable stage are left out. Removing G-0101 takes one row off "solution"; percentages move by one point at most. The two men's rows came off "problem".
 
 | Stage | All voice rows | Widowed | US widowed | Divorced |
 |---|---|---|---|---|
 | unaware | 228 (30%) | 71 (23%) | 10 (13%) | 48 (57%) |
-| problem | 303 (40%) | 158 (52%) | 46 (59%) | 23 (27%) |
-| solution | 200 (26%) | 74 (24%) | 21 (27%) | 9 (11%) |
+| problem | 301 (40%) | 156 (51%) | 46 (59%) | 23 (27%) |
+| solution | 200 (27%) | 74 (24%) | 21 (27%) | 9 (11%) |
 | product | 25 (3%) | 3 (1%) | 1 (1%) | 4 (5%) |
-| readable | 756 | 306 | 78 | 84 |
+| readable | 754 | 304 | 78 | 84 |
 
 ## Core drivers (Doc 2 §10A)
 Each row counts once per driver; a row can feed two. Which tag feeds which driver is the Doc 2 writer's choice.
 
 | Driver | Desire rows: widowed (USwid) | All rows: widowed (USwid) | All rows without "evenings worst" |
 |---|---|---|---|
-| Connection / love | 9 (2) | 108 (30) | 108 (30) |
+| Connection / love | 9 (2) | 106 (30) | 106 (30) |
 | Control of her own evening | 10 (4) | 93 (30) | 35 (10) |
 | Freedom | 0 (0) | 38 (4) | 38 (4) |
 | Identity | 3 (2) | 31 (9) | 31 (9) |

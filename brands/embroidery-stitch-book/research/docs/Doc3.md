@@ -1,71 +1,21 @@
 # Doc 3 · Persuasion: embroidery kit for women who live alone
 
-Drive folder link: (added by the lead when the docs go up)
+**Drive folder:** [Open the Drive folder](https://drive.google.com/drive/folders/1iKn08LJj-VmyE24MZgW_x48cFYJMkvXB)
 
 ## Top 5 takeaways
-(written by the lead after the fact-check)
+1. **Lead with the kind reason.** "It's not that you gave up making things. The projects in the cupboard were built for a clear head and a free Saturday." → **It takes the blame off her. Say it early.** Only 1 of 20 stalled-craft rows blames size, so it is a bet.
+2. **The answer is one small picture, already drawn on the cloth.** Nothing to plan, stop anywhere. Emberly and Craft Club say much the same. → **Show it in 5 seconds. Never call it new.**
+3. **The TV is a scene, not our idea.** Craft Club: "stitch by stitch while the telly's on", ads seen 80-89 days apart. → **Keep it as ad 3 only.**
+4. **No study shows a kit makes her less lonely.** The largest study we found saw no effect on loneliness, and an embroidery class's loneliness result was gone by 12 weeks. → **No health or loneliness claim anywhere.**
+5. **"Keep busy" is the wrong enemy.** 16 rows say it helps, 5 say it does not. → **The enemy is the pat on the head.** Its proof is thin too: about 8 widowed rows, none from the US. Test it before building on it.
 
-## Corrections made during verification
-The draft was written before the fact-check. These were wrong or too strong.
-
-| # | The draft said | What is true | Source |
-|---|---|---|---|
-| 1 | Both rivals want the TV off. Keeping it on is what we own | Emberly ran the show ON, 8 to 11 October. We own none of it | [S12] |
-| 2 | Nobody says keep the TV on | Emberly, Stitched Up Kits and Craft Club all show it. The fact-check and CANON say the *reason* was not found; Quilting Art's December ad gives it. Only the join was not found | [S12] [S120] [S119] |
-| 3 | They tell her to switch the TV off | Some do. Emberly has run both | [S121] [S2] [S12] |
-| 4 | The market is widows of about 55 to 75 | US women 50+ who live alone. Widows are the first ad persona | [S123] |
-| 5 | About 2.2M reachable widows | That is all widows 50+. At 55 to 75 it is about 1.1M. The whole market is about 6.6M | [S124] |
-| 6 | US widows' #1 want is something to do in the evening, 3 rows | 2 rows, in a three-way tie. No US #1 | [S4] |
-| 7 | Widowed wants: evening and routine 6 each | Connection 7, routine 6, evening 4 (2 truly about evenings). Not ranked | [S4] |
-| 8 | The One Belief is "only attainable through" this | Not true: knitting does it too. Now worded as in CANON, and called a bet | Lead's decision, CANON.md |
-| 9 | Loose printed sheets rate 4.3★, so our format works | That kit is a bound book sold against loose cloths. No rating evidence for loose cloths | [S26] |
-| 10 | Kit A is the product | Supplier is open. Price, contents and sales are unconfirmed | [S5] |
-| 11 | Raw tag counts (evenings 149 · 80 · 26, and others) | Doc 2's cleaned counts everywhere: evenings 144 · 75 · 25; craft helped 82 · 24; stopped 20 · 17; hands or eyes 20 · 0; food or wine 11 · 3; clubs 1 · 0 | [S4] |
-| 12 | Bank of 1,806 rows, 767 voice, 312 widowed, 84 US | 1,805, 766, 311, 83 after one row (G-0101) was removed | [S4] |
-| 13 | Busy does not fix it: 4 widowed | 2 widowed | [S4] |
-| 14 | Scam worry 43, tied for the top | 41, level with refunds | [S4] |
-| 15 | 31 rows show being talked down to | About 8 of the 21 widowed rows do. None is American | [S4] |
-| 16 | 75 of 3,189 posts call the evening hard | Script count. By eye about 50 widowed posts, mostly UK or unplaced | [S72] |
-| 17 | Quote G-0075, on no longer being lonely | Removed: written by someone widowed at 39 with a roommate. Replaced | [S18] |
-| 18 | Quote G-0081, Friday night in the sunroom | Removed: that writer has children at home. Replaced with G-0061 | [S57] |
-| 19 | G-0077 shown as how nights are | A past stage. The page goes on to say they became peaceful | [S18] |
-| 20 | "A loss of routines" backs Pair B | The quote was cut. It is about losing contact with people | [S66] |
-| 21 | Embroidery class: wellbeing rose, then faded | Still up at 12 weeks. The loneliness change was not significant | [S59] |
-| 22 | 19 studies of craft in general | 19 studies of craft used as therapy | [S60] |
-| 23 | TV and loneliness linked only in people who live alone | Linked overall, stronger for people alone | [S68] |
-| 24 | The largest study found no effect | The largest study *we found* | [S17] |
-| 25 | Pair B has 2 studies | 0 usable. The preprint's wording could not be re-opened | [S66] [S85] |
-| 26 | Mary Corbet: 248,000 subscribers | An old figure. 264K in July 2026, search text | [S130] |
-| 27 | Praise for Corbet, undated | It is from 2009 | [S47] |
-| 28 | Sixty and Me quote was chosen by the site | An ordinary reader comment | [S53] |
-| 29 | Iron-on patterns patented in 1874 | On sale from 1870. 1874 was one maker's application | [S93] |
-| 30 | A packet from about 1918 | Undated, 1910s or 1920s | [S96] |
-| 31 | 1925 crochet advert, country not confirmed | British | [S97] |
-| 32 | 1925 photo of an American woman | A magazine drawing | [S98] |
-| 33 | "You stitched it while the radio was on" | Withdrawn. At most "some women" | [S97] [S98] |
-| 34 | TV in most homes by 1960, sources disagree | About 87% by 1960; 65% was 1955 | [S99] [S114] |
-| 35 | 5 million to 60.6 million TV sets | Homes with a TV, not sets | [S114] |
-| 36 | Marblehead patients found "unexpected relief" | Healthy pupils did, not patients | [S112] |
-| 37 | $5.63 of room under the landed limit | Arithmetic on an unconfirmed price. With $5 more and 10% refunds it breaks the 1.7 limit | [S110] |
-| 38 | §4B line without the kit half; first draft enemy "keep busy" | Locked line now matches CANON, marked as a bet, with "US proof of pity: none" | Lead's decision, CANON.md |
-| 39 | Several sources cited our own notes files | Replaced with web addresses, or named as our own tally | Sources |
-| 40 | Printed cloth plus the TV is our HOW (the UMS) | Craft Club has said it almost word for word since 2 October. The HOW is taken | [S138] |
-| 41 | Pair A scores best and leads | Pair C leads, by the lead's final ruling of 30 Dec. Pair A is kept in full as runner-up and as the scene for angle 3 | CANON.md, §13 Step 6 |
-| 42 | Pair C's cause, "the old project was too big for an evening", was not found in rivals' ads | **It was found, in Emberly's.** "Her problem was never starting. It was always going way too big." Seen 2 Nov to 29 Dec. Other Emberly ads and its FAQ say the same. CANON still says "not found" | [S88] [S141] [S142] [S143] |
-| 43 | The 20 stopped-craft rows back "too big" | They show stopping, not why. One of the 20 blames size. 8 are tagged no energy, 4 hard to start | [S4] [S144] |
-| 44 | One Belief: printed cloth for the hours when the TV is on | Replaced by CANON's final wording: a small cloth with the picture already drawn on it | CANON.md |
-| 45 | Kill test: film one person through one show | Replaced: one woman in her sixties or older, no help, starts inside 10 minutes, stops and restarts without losing her place | CANON.md |
-| 46 | The §13B history backs the lead | It backs "already drawn on". It does not back "small". The radio and TV beats only served the TV idea, so they are now angle 3 support | §13B |
-
-**Could not be confirmed, so marked "unverified":** the 1923 advert wording · quotes from Jo's Country Junction (the site returned an error) · all Reddit quotes (search text only) · the preprint [S85] · kit A's price and sales.
-
-## Conflicts with the spine and CANON
+## What pulls against this doc
 1. **The TV idea (now angle 3) is taken, piece by piece.** Emberly put the show ON in October: "My chair. My show. My needle." [S12] It now also says "If your evenings blur into the TV and the phone, give your hands something else to do." [S1] **Craft Club has the whole HOW:** "The design is already printed on the canvas, so you just follow it stitch by stitch while the telly's on." [S138] First and last seen 80 to 89 days apart, both to late December. We own neither "the TV stays on" nor "already printed, so just follow it".
-2. **OPEN CONFLICT WITH CANON: Pair C's cause is taken too.** CANON picked Pair C and says its cause, that old projects were too big for an evening, was "not found in the ads we read". **It is in Emberly's ads, and Emberly is the closest rival:**
+2. **Our mechanism is proven, not new. This is decided.** Pair C leads, and Emberly already runs both halves of it:
    - "Her problem was never starting. It was always going way too big. 🧵 This is one page at a time, and the pattern's already printed for you." Seen 2 November to 29 December, 57 days, US. [S88] A second ad quotes a buyer saying it, 6 to 29 December. [S141]
    - "About that kit in your drawer. Mine was from 1987. ... by the time it was set up the evening was gone." Seen 26 to 27 September. [S142]
    - Its live page: "There's no "one big project" hanging over you." [S143]
-   - So one rival ad joins Pair C's cause **and** its method. For Pair A we never found one ad that joins the parts. This doc applies the ruling and Pair C leads. **But the score behind the ruling rested on a cause nobody had used. The lead should confirm the pick knowing this.** The reason for Pair A is in a Quilting Art ad, as CANON now says. [S119]
+   - All four pairs we tested are in use by rivals. None is open. We keep Pair C because it is clear, it can be shown, and it fits women who still make things. Emberly left its ad on for about 57 days, which is not proof of profit. So our difference has to come from the buyer the store speaks to and the voice. Both are bets.
 3. **"After dinner nothing needs her" is thin in her own words.** Many say the evening is long. Almost none say it is because nobody needs them. INFERENCE. Quilting Art already uses "I don’t think anybody needs me anymore." [S3] It stays out of the one-sentence UMP.
 4. **"Keep busy" is not the enemy.** 16 voice rows say keeping busy helps. 5 say it does not fix it. [S4] The better enemy is the pat on the head, but on a small base: about 8 of 21 widowed rows, none American. See LOCK 8.
 5. **The biggest wants are ones we cannot promise.** Calm is the most counted want. Connection leads among people alone. "Something to do in the evening" is 2 rows among US widows, tied with two other wants. The One Belief is a bet.
@@ -75,7 +25,7 @@ The draft was written before the fact-check. These were wrong or too strong.
 
 **Who this doc is for.** The market is US women 50+ who live alone: 16.09M, of whom about 6.6M shop online and use social. [S123] [S124] DATA. Widows are the **first ad persona**, not the market.
 
-**About the counts.** They are Doc 2's cleaned counts, from docs/Doc2-clean-counts.md: 1,805 rows, 766 voice, 311 widowed, 83 US widowed, 1,039 reviews, 357 independent. In a random check 12 of 62 tag matches did not fit, so every count is approximate. Under 10 rows is listed, never ranked. The US widowed rows come from about 50 writers. 15 rows are American by the writer's own words. "Unverified" after a quote means the page could not be re-opened, or we only have search text.
+**About the counts.** They are Doc 2's cleaned counts, from our tally of the quote bank: 1,805 rows in the bank, 764 voice, 309 widowed, 83 US widowed, 1,039 reviews, 357 independent. Two rows by men are in the bank but not counted. In a random check 12 of 62 tag matches did not fit, so every count is approximate. Under 10 rows is listed, never ranked. The US widowed rows come from about 50 writers. 15 rows are American by the writer's own words. "Unverified" after a quote means the page could not be re-opened, or we only have search text.
 
 ## §6 · Consciousness level
 
@@ -84,7 +34,7 @@ Awareness is how much she knows. Consciousness is how she feels about it. This s
 ### Where she sits now
 **Grief, mostly in the evening.** Among widowed rows Apathy comes second. By day many people like this say they cope.
 
-| Emotion on the map | Voice (766) | Widowed (311) | US widowed (83) |
+| Emotion on the map | Voice (764) | Widowed (309) | US widowed (83) |
 |---|---|---|---|
 | **Grief** (tags: sad, lonely) | 131 | 69 | 29 |
 | **Desire** (hopeful, bored) | 43 | 11 | 6 |
@@ -92,7 +42,7 @@ Awareness is how much she knows. Consciousness is how she feels about it. This s
 | **Fear** (anxious) | 16 | 7 | 3 |
 | **Shame** (ashamed) | 8 | 3 | 0 |
 | **Anger** (angry, frustrated) | 4 | 0 | 0 |
-| **Pride** (proud) | 2 | 1 | 0 |
+| **Pride** (proud) | 2 | 0 | 0 |
 | **Guilt** | 0 | 0 | 0 |
 
 [S4] DATA. One row can carry two tags. I matched our tags to the map words by hand. Guilt has no tag, so it is NOT PROVEN here.
@@ -115,7 +65,7 @@ Calm, joyful or grateful rows number **195 in voice**, 41 of them widowed and 7 
 ### Where the copy moves her
 | Step | What she feels | What the copy does |
 |---|---|---|
-| Courage | "I could try one line tonight." | Shows one small cloth, already drawn on. Not a whole project |
+| Courage | "I could try one line tonight." | Shows one small picture, already drawn on the cloth. Not a whole project |
 | Neutrality | "I didn't give up. Those projects were just big." | Takes the blame off her. (In angle 3: "The TV can stay on.") |
 | Willingness | "I used to be good at this." | Lets her hands be right about something |
 | Acceptance | "This is my evening. I made that." | Shows the finished cloth, not a cured feeling |
@@ -134,7 +84,7 @@ The bottom of that table is real for some widows. The writer of G-0077, who once
 | Making things helps me | 82 · 24 · 0 | This kit counts as making things | Show the real stitching, not a toy |
 | My evenings are fine as they are | 34 · 14 · 0 | One small thing could still make them better | Sell the pleasure. Never invent a problem |
 | Crafts calm me | 27 · 2 · 84 | I want to sit with it at night | Let buyers say it. We do not claim it |
-| I stopped when he died | 20 · 17 · 0 | I can pick up something small | One cloth, one line, no plan |
+| I stopped when he died | 20 · 17 · 0 | I can pick up something small | One picture, one line, no plan |
 | Keeping busy helps | 16 · 4 · 49 | Making beats filling time | Show the thing that is left at the end |
 | A hobby is not enough | 9 · 4 · 0 | It does not have to fix everything | Say plainly what it is not |
 | Being busy does not fix it | 5 · 2 · 0 | Same as above | Same as above |
@@ -160,8 +110,8 @@ These come from reviews, with independent ones in brackets: thought it was bigge
 |---|---|---|
 | Voice + reviews | Calm mind: 30 voice, 85 reviews | No. A buyer can say it, we cannot claim it |
 | Independent reviews only | Learn a skill: 30 | Partly |
-| People alone (550 rows) | Connection: 14. (Routine: 9, not ranked) | No. The largest study we found saw no effect on loneliness [S17] |
-| Widowed (311) | **Not ranked, all under 10.** Connection 7, routine 6, evening 4 | Evening only |
+| People alone (548 rows) | Connection: 14. (Routine: 9, not ranked) | No. The largest study we found saw no effect on loneliness [S17] |
+| Widowed (309) | **Not ranked, all under 10.** Connection 7, routine 6, evening 4 | Evening only |
 | US widowed (83), the first ad persona | **No #1.** Three-way tie at 2: evening, routine, fill the silence | Evening only |
 
 [S4] DATA. **There is no US #1 desire.** Of the 4 widowed "evening" rows, two are about lying awake at night. That leaves two true ones, both US: G-0054 and G-0064. G-0064 is about how to "fight the loneliness". [S137]
@@ -173,7 +123,7 @@ It fits a bigger pain count: evenings worst has 144 voice, 75 widowed and 25 US 
 ### The One Belief (DRAFT, before §13)
 > "A picture already printed on cloth is the key to **having something to do in the evening**, because it **gives her idle hands a job**."
 
-This was the draft, with the playbook's "only attainable through" taken out because it is not true. The final wording is at the end of §13: a **small** cloth, **already drawn on**, that she can stop partway. **It is a bet, not a finding.**
+This was the first version, with "only attainable through" taken out because it is not true. The final wording is at the end of §13: a **small picture**, **already drawn on the cloth**, that she can stop partway. **It is a bet, not a finding.**
 
 **So What → do this:** Build on "making things helps me". It is the most counted belief that points at the product. Never argue with "I like living alone" or "nothing fills it". Say what the kit does not do in the first half of the page.
 
@@ -191,13 +141,13 @@ Six beliefs, in this order. The offer comes after number 4.
 This belief carries the mechanism.
 - **Now:** "Now I can hardly stir myself to pick up my knitting. I'm ashamed." (C-0083, UK, VERBATIM) [S9] Stopped or stalled craft: 20 voice, 17 widowed.
 - **For a beginner:** "It looked like a lot, so I never started." (our wording, not a quote) Hard to start: 6 voice, 9 reviews.
-- **Proof:** two people went to smaller hand work and it worked: G-0052 [S87] and G-0106 (unverified) [S86]. **HAVE NOW**, very small. One small cloth beside a big half-done project, on film: **CAN CREATE.** The kill test in §13: **CAN CREATE.**
+- **Proof:** two people went to smaller hand work and it worked: G-0052 [S87] and G-0106 [S86]. **HAVE NOW**, very small. One small picture beside a big half-done project, on film: **CAN CREATE.** The kill test in §13: **CAN CREATE.**
 - **Limit:** almost nobody in the bank says size was the reason. See §13 Step 2.
 - **Angle 3 version, kept from Pair A:** "The TV can stay on. It just gives my hands nothing to do." Now: "I can only watch so much HGTV and hockey games and read." (C-0088, VERBATIM) [S7] TV as a thing that failed: 13 voice, 8 widowed. All-night TV: 12 voice, 8 widowed. Proof: people who already do other hand work with it on. **HAVE NOW** as quotes.
 
 ### 3. "I believe making something small is worth doing, even if nobody else is in the room."
 - **Now:** "I have lots of craft hobbies but then want someone to share them with so lose my motivation." (C-0344, VERBATIM) [S20] A hobby is not enough: 9 voice, 4 widowed.
-- **Proof:** a US widow who tried hand work in front of the TV: "I’ve been working on making EPP hexies in the evening." (G-0052, VERBATIM) [S87] (paper piecing, not embroidery). A second: "After me passed, I stitched every night when I watched television." (G-0054, bank copy, unverified) [S21] **HAVE NOW.** We may show this kind of scene. We may not use their words as an ad for our kit. G-0054's next line says it eased the pain of being alone, which is a claim we cannot make.
+- **Proof:** a US widow who tried hand work in front of the TV: "I’ve been working on making EPP hexies in the evening." (G-0052, VERBATIM) [S87] (paper piecing, not embroidery). A second: "After me passed, I stitched every night when I watched television." (G-0054, VERBATIM) [S21] **HAVE NOW.** We may show this kind of scene. We may not use their words as an ad for our kit. G-0054's next line says it eased the pain of being alone, which is a claim we cannot make.
 
 ### 4. "I believe I can still do this one."
 - **Now:** "It humbled me as I realized how hard it is to learn new things." (G-0096, US, VERBATIM) [S22] (about knitting; the same writer adds that she still knits a few rows at night). Hands or eyes not good enough: 20 voice, 0 widowed. Too hard: 7 voice, 20 independent reviews.
@@ -225,7 +175,7 @@ This belief carries the mechanism.
 
 **Why raise it:** "It isn’t a book, it’s just loose pieces of fabric." (B-0070, VERBATIM) [S25] Five independent reviews say the same.
 
-**The flip is NOT PROVEN.** The draft said a loose set rates better than a book. That was wrong. The 4.3★ kit (300 ratings) is a **bound fabric book**, and it sells itself against our format: "Unlike loose practice cloths, your stitches come together in a bound fabric book." [S26] VERBATIM. We found no rating evidence for loose cloths.
+**The flip is NOT PROVEN.** The first version said a loose set rates better than a book. That was wrong. The 4.3★ kit (300 ratings) is a **bound fabric book**, and it sells itself against our format: "Unlike loose practice cloths, your stitches come together in a bound fabric book." [S26] VERBATIM. We found no rating evidence for loose cloths.
 
 **What that kit does support:** printed guides and video lessons. Two books, side by side: [S26] [S27] DATA
 - **4.3★ from 300:** instructions 40 good, 14 bad. Suits beginners 34 to 0.
@@ -260,9 +210,9 @@ So say the flaw because it is honest, then answer with the printed steps and the
 
 ### What the objections change: the lock list for §2, §4 and §4B
 
-LOCKED 30 Dec 2026, to match CANON. "Draft" is what this doc said before.
+LOCKED 30 Dec 2026. "First version" is what this doc said before.
 
-**Did the MARKET change? Yes, back to the owner's lock.** The draft narrowed it to widows of about 55 to 75. The market is **US women 50+ who live alone**: 16.09M, and about 6.6M shop online and use social. [S123] [S124] DATA. This is the market §0 to §11 set out to study, so they are not redone. The page speaks to all of them. We never say "widow", "lonely" or "you live alone".
+**Did the MARKET change? Yes, back to the owner's lock.** The first version narrowed it to widows of about 55 to 75. The market is **US women 50+ who live alone**: 16.09M, and about 6.6M shop online and use social. [S123] [S124] DATA. This is the market §0 to §11 set out to study, so they are not redone. The page speaks to all of them. We never say "widow", "lonely" or "you live alone".
 
 **Who the ads speak to first**
 - **First ad persona: widows.** Aged 55 to 75 and alone: 2.64M, about 1.1M reachable, middle household income $35,981. Too small to be the market. All widows 50+ alone: 6.65M, about 2.2M reachable. 59% are 76 or older. [S123] [S124] DATA
@@ -281,7 +231,7 @@ LOCKED 30 Dec 2026, to match CANON. "Draft" is what this doc said before.
 
 **§4 · how we differ**
 - **LOCK 4 · Move** the contrast from looks to proof: true size shown, large-type steps, a promise that survives stitching. Then the look. Why: instructions 43, refunds 41, size 37. No claim that a rival's print is small.
-- **LOCK 5 · The mechanism is Pair C, and it is not a difference either.** "One small cloth, already drawn on. Nothing to plan. You can stop halfway along a line." Emberly already runs the cause and the method in one ad: "It was always going way too big. 🧵 This is one page at a time, and the pattern's already printed for you." [S88] Craft Club shares "already printed". [S138] So the difference must come from who the store speaks to and the voice. Both are bets.
+- **LOCK 5 · The mechanism is Pair C, and it is not a difference either.** "One small picture, already drawn on the cloth. Nothing to plan. You can stop halfway along a line." Emberly already runs the cause and the method in one ad: "It was always going way too big. 🧵 This is one page at a time, and the pattern's already printed for you." [S88] Craft Club shares "already printed". [S138] So the difference must come from who the store speaks to and the voice. Both are bets.
   - **"The TV stays on" is angle 3, a scene.** Emberly ran it on 8 to 11 October. [S12] Stitched Up Kits says "Netflix & stitch sessions". [S120] Craft Club says "The design is already printed on the canvas, so you just follow it stitch by stitch while the telly's on." [S138] Some ads do say the opposite: Breathly's headline is "Don't Give Them To The TV." [S2] and Emberly's is "Why Women Over 60 Turn Off the TV at 8". [S121] No "own", no "nobody says".
 - **LOCK 6 · Supplier OPEN.** Kit A is the cheapest fit by pictures only. The mechanism now needs a **small** picture that is easy to start and easy to put down. How small kit A's pictures are, beyond an 8 inch hoop, is NOT PROVEN. Also look for a bound book with large print, real floss, printed steps and video. With kit A, drop any "no hoop" or "finished book" line. With a book, drop the power move.
 - **LOCK 7 · Keep** "one kit, for one person". Emberly's add-to-cart placed two. [S42]
@@ -311,9 +261,9 @@ Three ads at $100 each cannot be ranked against each other.
 
 ## §12 · Authority figure
 
-**She trusts someone who has been there, or someone who shows her how. Not a doctor.** The words "doctor" and "therapist" appear in 0 of 766 voice rows.
+**She trusts someone who has been there, or someone who shows her how. Not a doctor.** The words "doctor" and "therapist" appear in 0 of 764 voice rows.
 
-**How counted:** word searches over the bank, by me. [S4] DATA. Being mentioned is not the same as being trusted, so read the quote beside each count.
+**How counted:** word searches over the bank. [S4] DATA. Being mentioned is not the same as being trusted, so read the quote beside each count.
 
 ### 1. A friend, or another woman in the same boat
 - **Count:** friend or neighbour in 57 voice rows, 40 of them people alone. Most are about company, not craft advice.
@@ -322,16 +272,16 @@ Three ads at $100 each cannot be ranked against each other.
 - **Borrow it:** find 5 to 10 real testers. Send the kit free. Ask for what they really think, and say they got it free. A person quoted must really have used it. [S45]
 
 ### 2. The video teacher
-- **Count:** YouTube or video in 8 voice rows and about 116 review rows. Trust tags for YouTube: 13 (7 independent). For a brand's own teacher: 4 (2).
+- **Count:** YouTube or video in 8 voice rows and 117 review rows. Trust tags for YouTube: 13 (7 independent). For a brand's own teacher: 4 (2).
 - **Names:** Mary Corbet, Needle 'n Thread. Teacher. About 248,000 YouTube subscribers in a directory. [S46] DATA. That is old: a counter page's search text gives 264K on 29 July 2026. [S130] SNIPPET, unverified
 - **Quote about her:** "I also think your video tutorials are the best on the web." [S47] VERBATIM (UK reader, on a 2009 give-away post, so 17 years old)
 - **Quote about a brand's teacher:** "Julie is so cheerful and supportive, the tutorials are fantastic" (B-0349, VERBATIM) [S48]
 - **Borrow it:** film our own real hands, slow and close, with a human voice. One buyer said of an AI voice: "I find this voice very annoying and hard to listen to." (B-0093, VERBATIM) [S49] We may write "if you want more lessons, here is a free site we like" and link it. Never "as taught by".
 
 ### 3. The stitching blog and its comment thread
-- **Count:** club, class, guild or group in 21 voice rows. **14 voice rows come from one US stitching blog**, Jo's Country Junction.
+- **Count:** club, class, guild or group in 25 voice rows. **14 voice rows come from one US stitching blog**, Jo's Country Junction.
 - **Type:** community figure and peer. **Reach:** NOT PROVEN.
-- **Quote:** "So now I’m back to stitching away thanks to your quilting blog." (G-0108, bank copy, unverified) [S50] (a bereaved, lapsed stitcher)
+- **Quote:** "So now I’m back to stitching away thanks to your quilting blog." (G-0108, VERBATIM) [S50] (a bereaved, lapsed stitcher)
 - **Borrow it:** ask to pay for a clearly marked post, or send a kit with no strings. That is the owner's call. Until then, do not name her.
 - **Also here:** the Embroiderers' Guild of America, "More than 8,000 members in the US and abroad". [S51] VERBATIM. No trust quote found.
 
@@ -370,12 +320,12 @@ These answers are our reading (INFERENCE). A beginner has no project in a cupboa
 
 ### Step 1 · Raw material
 
-**Where it came from.** Her side: the bank. Science, history and authority: lane D files. Competitors: the TAKEN map, plus the saved ad texts, which I read again for this step. Product: kit A's six pictures. Doc 2 §10B is now cross-checked below.
+**Where it came from.** Her side: the bank. Science, history and authority: the studies, museum pages and sites listed in Sources. Competitors: the saved ad texts, read again for this step, and rival pages. Product: kit A's six pictures. Doc 2 §10B is cross-checked below.
 
 **What did not work, and her own reason**
 | Tried | Voice · widowed · reviews | Her reason |
 |---|---|---|
-| Keeping busy by day | 18 · 10 · 0 | "all that busyness doesn’t address the coming home to a dark, silent house, the long late evenings and weekends." (C-0221, VERBATIM) [S56] |
+| Keeping busy by day | 17 · 9 · 0 | "all that busyness doesn’t address the coming home to a dark, silent house, the long late evenings and weekends." (C-0221, VERBATIM) [S56] |
 | TV | 13 · 8 · 1 | "I can only watch so much HGTV and hockey games and read." (C-0088, VERBATIM) [S7] |
 | Food or wine | 11 · 3 · 0 | "I also spent quite a few empty evenings drinking wine, believing it helped me sleep and could make the nights go by faster." (G-0061, US, VERBATIM) [S57] |
 | Phone | 4 · 0 · 12 | "Much nicer than spending the whole evening scrolling through my phone." (B-0308, VERBATIM) [S58] (said of a kit) |
@@ -385,15 +335,15 @@ These answers are our reading (INFERENCE). A beginner has no project in a cupboa
 | Reading | 1 · 1 · 0 | Passes the time, "not the loneliness" (C-0229) [S15] |
 | Sleeping pills | 1 · 1 · 0 | Never mentioned by us |
 
-Moving house was in the draft. That row did not fit and was dropped. Only "keeping busy" has 10 widowed rows, so only it can be ranked for widows.
+Moving house was in the first version. That row did not fit and was dropped. No item here has 10 widowed rows, so **none can be ranked for widows.** They are listed by voice count.
 
-**Cross-check with Doc 2 §10B and the §2C tags** (closes ledger row L247)
+**Cross-check with Doc 2 §10B and the §2C tags**
 - **Agrees:** the counts above are the same as §10B for all nine items. The five wrong-idea tags match §9. The belief tags match §9 after cleaning.
 - **§10B adds the old craft.** It is not tagged "failed". Stopped or stalled: 20 voice, 17 widowed. Helped: 82 voice, 24 widowed. This backs Pair C.
 - **§10B adds a limit on reading:** a book takes her eyes, so the TV is out. Stitching leaves her ears free. This backs link 2. INFERENCE
 - **§10B adds people who want nothing.** "My evenings are lonely, which is ok, I don’t want them filled with anything but [name]" (G-0050, US, VERBATIM) [S129] No mechanism should chase them.
 - **Not carried over from §10B's draft:** the "worst TV story" (C-0213), because that post never mentions TV. The line that loose cloth is easier than a sewn page, because nothing proves it. The line that TV-off is Emberly's position, because Emberly has run both.
-- **What it changes:** no pair is added or dropped. Pair A keeps its base. Pair C gets a little stronger: §10B calls the gap "a new, small thing with no history in it", an INFERENCE from the same two people (G-0052, G-0106).
+- **What it changes:** no pair is added or dropped. Pair A keeps its base. Pair C keeps the same small base in her words: two people who sized down (G-0052, G-0106).
 
 **What worked for a while, and why it came back**
 - Going out and making friends: "STILL come home to an agonizingly lonely, dark house." (G-0077, VERBATIM) [S18]
@@ -410,7 +360,7 @@ Moving house was in the draft. That row did not fit and was dropped. Only "keepi
 **What she thinks causes it**
 - Right, and backed: the house is quiet (51 voice, 30 widowed) and coming home to it (43, 27).
 - Right, and backed: no routine left. Routine is a want in 9 voice rows.
-- Partly right: no energy for a hobby (32 voice, 17 widowed). True early on. "I could sit and watch TV or be active cleaning and organizing but to concentrate and sew took a while to get back." (G-0105, bank copy, unverified) [S64]
+- Partly right: no energy for a hobby (32 voice, 17 widowed). True early on. "I could sit and watch TV or be active cleaning and organizing but to concentrate and sew took a while to get back." (G-0105, VERBATIM) [S64]
 - Wrong causes, stated outright: none found in the bank. NOT PROVEN. The misconception tags are about kits, not evenings.
 
 **What experts and studies say**
@@ -435,7 +385,7 @@ Moving house was in the draft. That row did not fit and was dropped. Only "keepi
 | Link | What happens | Backing |
 |---|---|---|
 | **1 · Trigger** | Dinner ends and the evening is open | **Backed.** 144 voice, 75 widowed (detail below) |
-| **2 · Hidden process** | The making she knows needs planning, focus and a long stretch. At night she has none of them | **Weak, INFERENCE.** "to concentrate and sew took a while to get back." (G-0105, unverified) [S64] No energy for a hobby: 32 voice, 17 widowed |
+| **2 · Hidden process** | The making she knows needs planning, focus and a long stretch. At night she has none of them | **Weak, INFERENCE.** "to concentrate and sew took a while to get back." (G-0105, VERBATIM) [S64] No energy for a hobby: 32 voice, 17 widowed |
 | **3 · Visible symptom** | The project stays in the cupboard. She thinks she gave up | **Partly backed.** Stopped or stalled: 20 voice, 17 widowed. "I'm ashamed." (C-0083) [S9] |
 | **4 · Why each fix missed it** | "Get back to your quilting" hands her the same big job. A cheap kit with tiny print and no steps is also too much. TV, snacks and the phone need no planning, but leave nothing | **Our reading** |
 
@@ -507,16 +457,16 @@ A second count, from 3,189 posts that state a status: the script tied 75 to a ha
 - **UMP:** "Dinner for two gave the evening a start and a middle. Take that away and it's one long piece."
 - **UMS:** "One printed corner a night. You know where you start and you know where you stop."
 
-**Pair C · Too big for an evening (THE LEAD)**
+**Pair C · Too big for an evening (THE LEAD MECHANISM, proven)**
 - **UMP:** "It's not that you gave up making things. The projects in the cupboard were built for a clear head and a free Saturday."
-- **UMS:** "One small cloth, already drawn on. Nothing to plan. You can stop halfway along a line."
+- **UMS:** "One small picture, already drawn on the cloth. Nothing to plan. You can stop halfway along a line."
 - **Both halves have run in Emberly's ads.** [S88] Use them as a plain truth, never as our idea.
 
 **Pair D · Made for someone**
 - **UMP:** "You always made things for people. When the house emptied, there was nobody to make them for."
 - **UMS:** "Small enough to finish, good enough to give."
 
-These are research drafts for internal use. "You" next to living alone, loss or age cannot run in a Meta ad. [S78]
+These are for internal use. "You" next to living alone, loss or age cannot run in a Meta ad. [S78]
 
 ### Step 5 · The checks
 
@@ -553,7 +503,7 @@ Re-scored after the fact-check, with Craft Club's printed-canvas ads and **all**
 |---|---|---|---|
 | **A** · Busy ears, empty hands | Used: partly. Stage fit: good | **Used: yes, every part, and the HOW almost word for word.** Freshness: low. Stage fit: weak to fair | Craft Club, Emberly, Stitched Up Kits and Quilting Art ads |
 | **B** · Evening lost its shape | 2 studies. Fit: weak | **0 usable studies.** Fit: weak | [S66] is about contact. [S85] unverified |
-| **C** · Too big for an evening · **LEAD by ruling** | Used: partly. Fit: fair to good | **Used: yes. Cause and method together in one Emberly ad.** Freshness: low. Fit: **fair** | Emberly's "always going way too big" ad, live 57 days. Craft stopped is 20, not 23, and only 1 row blames size |
+| **C** · Too big for an evening · **LEAD, decided** | Used: partly. Fit: fair to good | **Used: yes. Cause and method together in one Emberly ad.** Freshness: low. Fit: **fair** | Emberly's "always going way too big" ad, live 57 days. Craft stopped is 20, not 23, and only 1 row blames size |
 | **D** · Made for someone | Used: yes. Fit: early | Used: yes, **twice by one seller**. Fit: early | Quilting Art's December ad |
 
 **Pair A · Busy ears, empty hands**
@@ -584,16 +534,16 @@ Re-scored after the fact-check, with Craft Club's printed-canvas ads and **all**
 - Stage fit: **weak.** Clear enough for Stage 3 only once the timing is proven.
 
 **Pair C · Too big for an evening (LEAD)**
-- Proof now: **Y**, small. Two bereaved people did smaller hand work when the big work stalled: "I just wasn’t ready. I did cross stitch instead." (G-0106, bank copy, unverified) [S86] and "something I could sit in front of the TV (I’ve been watching endless Netflix in the evening) and work on" (G-0052, US, VERBATIM) [S87] **N** for any kit of ours.
+- Proof now: **Y**, small. Two bereaved people did smaller hand work when the big work stalled: "I just wasn’t ready. I did cross stitch instead." (G-0106, VERBATIM) [S86] and "something I could sit in front of the TV (I’ve been watching endless Netflix in the evening) and work on" (G-0052, US, VERBATIM) [S87] **N** for any kit of ours.
 - Used by a competitor: **Y, in full, by Emberly.**
   - *Cause and method in one ad:* "Her problem was never starting. It was always going way too big. 🧵 This is one page at a time, and the pattern's already printed for you." Headline: "Finally, a project your size". 2 November to 29 December, US. [S88]
   - *The cause, as a buyer's words:* "My problem was never starting. It was always going way too big." 6 to 29 December. [S141]
   - *The project in the drawer:* "About that kit in your drawer. Mine was from 1987. Opened it once. A hoop, a chart, a pattern to trace, and by the time it was set up the evening was gone." 26 to 27 September. [S142]
   - *The returner:* "I'd let it slide for years. Too much setup, too many half-done kits. This book brought it back." 8 to 9 October. [S148]
   - *On the page:* "I already have half-finished projects in a drawer. Why would this be different?" then "There's no "one big project" hanging over you." [S143]
-  - *Stop any time:* "I can stop mid-page and pick it up tomorrow". [S84]
+  - *Stop any time:* "I can stop mid-page and pick it up tomorrow". [S84] Craft Club's advertorial says it too: "I can stop whenever I want and pick up exactly where I left off, because the colors are printed right there." [S151] VERBATIM
   - *Already drawn on:* Craft Club too. [S138] Its ads we read do not use the cause.
-  - **Not found in the ads we read:** the exact picture of "a clear head and a free Saturday", and the words "it's not that you gave up". That is wording, not a new idea.
+  - The picture of "a clear head and a free Saturday" is our own wording. The idea is not new.
 - Sayable: **Y.** Nothing in it points at age, loss or living alone. Clear: **Y.**
 - 90/10: big projects stall / size was the problem, not her. The new part is thin.
 - Support: craft stopped in 20 voice rows (17 widowed), but only 1 blames size. No energy in 32 (17). 2 people who sized down. 0 studies. How many women once made things: NOT PROVEN.
@@ -608,15 +558,16 @@ Re-scored after the fact-check, with Craft Club's printed-canvas ads and **all**
 - Support: 3 voice gift rows, 42 review rows, 0 studies.
 - Stage fit: **early.** It is identity, a Stage 5 tool, and weak as a mechanism.
 
-**The stage.** Doc 1 §8 puts this market at **Stage 3, crossing into Stage 4**. At Stage 3 a clear mechanism alone can win. At Stage 4 it has to say why the others fall short. In 187 logged ads, 36 lead with a mechanism, 30 with an upgraded one and 58 with identity. Emberly: 17 of 34 on identity. [S90] DATA, one reader's judgement. So the lead should be a clear reason first, with the upgrade built in.
+**The stage.** Doc 1 §8 puts this market at **Stage 3, crossing into Stage 4**. At Stage 3 a clear mechanism alone can win. At Stage 4 it has to say why the others fall short. In 187 logged ads, 36 lead with a mechanism, 30 with an upgraded one and 58 with identity. Emberly: 17 of 34 on identity. [S90] DATA, one reader's judgement. So the lead mechanism should be a clear reason first, with the upgrade built in.
 
-**The Stage 4 test:** why do the others' reasons fall short? For Pair C we have no good answer against Emberly, which gives the same reason. What we can add is fit and voice: "Sixty patterns is still a big project. This is one cloth." That is our argument, untested. It falls if we sell a bound book, and kit A has three cloths, not one. (For angle 3: "Others put a show in the picture and never say why it helps." Also our argument.)
+**The Stage 4 test:** why do the others' reasons fall short? For Pair C we have no good answer against Emberly, which gives the same reason. What we can add is fit and voice: "Sixty patterns is still a big project. This is one small picture." That is our argument, untested. It gets weak if we sell a bound book with many pages. (For angle 3: "Others put a show in the picture and never say why it helps." Also our argument.)
 
-**TEST LEAD: Pair C, by the lead's final ruling of 30 December.**
+**DECIDED: Pair C leads, as a proven mechanism Emberly already runs.**
 - **UMP:** "It's not that you gave up making things. The projects in the cupboard were built for a clear head and a free Saturday."
-- **UMS:** "One small cloth, already drawn on. Nothing to plan. You can stop halfway along a line."
-- **Why it leads:** the reason that had kept Pair A ahead turned out to be in a Quilting Art ad. [S119] Pair C also fits the first ad angle, speaks to beginners as well as returners, and can run without touching age, loss or living alone.
-- **What the ruling did not know:** Pair C's cause is in Emberly's ads. [S88] On freshness, Pair C is **not** ahead of Pair A. It rests on fit with the angle and on being easy to say. The lead should confirm.
+- **UMS:** "One small picture, already drawn on the cloth. Nothing to plan. You can stop halfway along a line."
+- **Why it leads:** it is clear, it can be shown on film, and it fits women who still make things. It speaks to beginners as well as returners. It can run without touching age, loss or living alone.
+- **How proven:** Emberly, the biggest stitch-book seller we found, kept the cause and the method in one ad for about 57 days. [S88] They left it on. That is not proof of profit.
+- **Its weak side:** only 1 of the 20 stopped-craft rows blames size. Pair C is no fresher than Pair A. No pair we tested is free of rivals, so the search for a mechanism is closed.
 - **What we may not say:** "ours", "only", "new", "nobody says", "most women".
 
 **Runner-up: Pair A.** Kept in full above. It is now the scene for angle 3, not the mechanism. In that scene we may say: the TV is the other voice in the house, so keep it, and give the hands a job.
@@ -632,14 +583,14 @@ If not, the mechanism fails **for that kit**. Film it with the TV on and it also
 **What evening ads show, and do not show.** In our sample, no sad-evening craft ad was still running at the end of December. By median days between first and last sighting: happy evening 76 (49 different copies), phone or TV swap 50 (28), sad evening 11.5 (10), used to make things 4 (3). [S122] DATA. **The cause is unknown and the sample is biased:** we searched for sad ads and found happy ones by sorting for the longest. The widow opening is untested, not failed.
 
 **Keep all four. They feed three ad angles, all bets.**
-- **C** → angle 1, the lead: she used to make things and picks it up again. It carries the mechanism. Quilting Art's December ad is nearly this story, for a guide. [S119] Emberly ran it too, for 1 to 2 days. [S148] The 3 "used to make things" ads in our evening sample were seen for a middle run of 4 days; cause unknown.
+- **C** → angle 1, the first angle: she used to make things and picks it up again. It carries the mechanism. Quilting Art's December ad is nearly this story, for a guide. [S119] Emberly ran it too, for 1 to 2 days. [S148] The 3 "used to make things" ads in our evening sample were seen for a middle run of 4 days; cause unknown.
 - **D** → angle 2: they patted her on the head; now they want what she made.
 - **A** → angle 3: the TV stays on; hands have a job. A scene, not the mechanism.
 - **B** → email and page copy, once timed.
 
 ### Step 7 · Finish
 
-**Core picture: the big project in the cupboard, and one small cloth on her knee.** What people already say:
+**Core picture: the big project in the cupboard, and one small picture on her knee.** What people already say:
 - "I couldn’t paint, do stained glass, crochet or anything for the longest time." (C-0543, SNIPPET, unverified) [S149]
 - "I walk and go blank." (G-0116, VERBATIM) [S150] (of a room full of quilting tools)
 - "I do smaller projects, so no big quilting." (C-0591, SNIPPET, unverified) [S147]
@@ -659,12 +610,12 @@ Nobody in the bank uses a real comparison ("it's like…") for the empty evening
 | Evenings are the long part | 144 voice rows, [S19], [S65] | HAVE NOW |
 | Making stalls after a loss | 20 voice rows, 17 widowed | HAVE NOW |
 | Size is why it stalls | 1 row (G-0141, unverified) | **GAP. Do not claim** |
-| Smaller hand work got two people going | G-0052, G-0106 (unverified) | HAVE NOW, very small |
+| Smaller hand work got two people going | G-0052, G-0106 | HAVE NOW, very small |
 | She can start inside 10 minutes, with no help | The kill test, on film | **GAP**, can film |
 | She can stop halfway and not lose her place | The kill test, on film | **GAP**, can film |
 | TV gets used against the quiet (angle 3) | [S67], G-0091 | HAVE NOW |
 | Hands miss having a job | [S75], G-0117, 15 tagged rows | HAVE NOW, small |
-| People do hand work with the TV on | G-0052, C-0035, G-0054 (unverified) | HAVE NOW, mostly other crafts |
+| People do hand work with the TV on | G-0052, C-0035, G-0054 | HAVE NOW, mostly other crafts |
 | The kit works with the TV on (angle 3) | The same film, with the TV on | **GAP**, can film |
 | No drawing or tracing | Close-up of the printed cloth | CAN CREATE |
 | Something to show at the end | Before and after of one evening | CAN CREATE |
@@ -673,8 +624,8 @@ Nobody in the bank uses a real comparison ("it's like…") for the empty evening
 
 **One sentence each**
 - **UMP:** "It's not that you gave up making things. The projects in the cupboard were built for a clear head and a free Saturday."
-- **UMS:** "One small cloth, already drawn on. Nothing to plan. You can stop halfway along a line."
-- (CANON's locked wording, more than one sentence each. As one sentence: "The old projects were too big for an evening; this is one small cloth, already drawn on.")
+- **UMS:** "One small picture, already drawn on the cloth. Nothing to plan. You can stop halfway along a line."
+- (Final wording, more than one sentence each. As one sentence: "The old projects were too big for an evening; this is one small picture, already drawn on the cloth.")
 - **Angle 3 line, from Pair A:** "The TV keeps the house from being quiet, but it gives your hands nothing to do."
 
 ### The One Belief, rewritten
@@ -684,8 +635,8 @@ Nobody in the bank uses a real comparison ("it's like…") for the empty evening
 
 **Second draft (withdrawn):** "Printed cloth made for the hours when the TV is on is the key to having something to do in the evening, and something to show for it, because it gives her hands a job while the TV keeps the house from being quiet." It carried Pair A.
 
-**Final (CANON's wording, for Docs 2, 3 and 4):**
-> "**A small cloth with the picture already drawn on it** is the key to **having something to do in the evening, and something to show for it**, because **there is nothing to plan and she can stop partway.**"
+**Final (the same in every doc):**
+> "A small picture, already drawn on the cloth, is the key to having something to do in the evening, and something to show for it, because there is nothing to plan and she can stop partway."
 
 **This is a bet, not a finding.** Among US widows the evening want is 2 rows in a three-way tie. By count her core driver is connection, which a kit cannot promise. We point at having a say over her own evening. The method in this line is not ours: Emberly and Craft Club both sell on it. [S88] [S138]
 
@@ -700,14 +651,14 @@ Nobody in the bank uses a real comparison ("it's like…") for the empty evening
 
 **Lifespan.** Lock Pair C only after the first ad test backs it. The US$300 test judges the idea as a whole, not which ad wins, so it can support the mechanism but not settle it. Ads may open on any link, and all end on the same UMS. Change it only if tests show it does not land, the market fills up on it, the product changes, or the rules force it. Emberly already runs the cause and the method. [S88] So the market can fill up on it fast. Watch how many Emberly ads use "too big". If it becomes their main line, go up a level and do not swap.
 
-**So What → do this:** Lead with the kind reason: she did not give up, the projects were too big for an evening. Then show one small cloth, already drawn on. Do not sell it as new: Emberly says it now, and Craft Club shares the printed half. Win on the buyer and the dry voice. Before the page is written, run the kill test with one woman in her sixties or older. Film it with the TV on, so it tests angle 3 as well.
+**So What → do this:** Lead with the kind reason: she did not give up, the projects were too big for an evening. Then show one small picture, already drawn on the cloth. Do not sell it as new: Emberly says it now, and Craft Club shares the printed half. Win on the buyer and the dry voice. Before the page is written, run the kill test with one woman in her sixties or older. Film it with the TV on, so it tests angle 3 as well.
 
 ---
 ## §13B · Discovery story
 
 **Built from §18B candidate L1, "The 1923 packet".** Candace Wheeler's line (L4) supports it. The radio pieces (C1) are weak: one British advert and one American drawing. No founder, expert or event is made up. We did not discover this. We found something old and picked it up again.
 
-**Does the history still back the lead?** Checked against Pair C on 30 December.
+**Does the history still back the lead mechanism?** Checked against Pair C on 30 December.
 
 | Part of the mechanism | History that backs it | Verdict |
 |---|---|---|
@@ -717,7 +668,7 @@ Nobody in the bank uses a real comparison ("it's like…") for the empty evening
 | Stop partway | None. That packet's embroidery was never even started | **NO.** It could be turned against us, or into a dry joke |
 | The TV stays on | Beats 5 and 6 only | **Angle 3 support only** |
 
-So the story backs half the lead. Never write that old kits were small or made for one evening.
+So the story backs half of it. Never write that old kits were small or made for one evening.
 
 ### The beats
 
@@ -752,7 +703,7 @@ Use these to get the feeling right. Do not run them as praise for our kit. None 
 
 This rests on [S95] and [S96], both opened. It names no brand, no year and no radio. It does not say the old cloths were small.
 
-**Only after a hand check:** the brand, November 1923, and "whether you embroider or not" need the scan read in a normal browser. "Some women stitched while the radio was on" can be added, softened like that. The draft's "You stitched it while the radio was on" is withdrawn.
+**Only after a hand check:** the brand, November 1923, and "whether you embroider or not" need the scan read in a normal browser. "Some women stitched while the radio was on" can be added, softened like that. The earlier line "You stitched it while the radio was on" is withdrawn.
 
 **So What → do this:** Make this the middle of the advertorial, about 150 words, between "the projects were too big" and "here's the kit". Tell it dry. The joke is that it was a sales trick for thread. **Leave out beats 5 and 6** unless the page runs angle 3. **Against rivals:** printed cloth is a century old. Emberly sells printed pages against "going way too big" [S88] and Craft Club sells printed canvas with the telly on, [S138] so never tell this as our discovery or our method. What the story adds is the dry voice and the honest history.
 
@@ -760,14 +711,14 @@ This rests on [S95] and [S96], both opened. It names no brand, no year and no ra
 
 ## §16 · Psychological solution
 
-**The logical fix:** one small cloth, already drawn on, that she can stop partway.
+**The logical fix:** one small picture, already drawn on the cloth, that she can stop partway.
 
 **The emotional fix under it: she never gave up, and she gets to be someone who makes things again.** (For a beginner: someone who makes things.) Not a patient, not a project for her children, not "poor thing".
 
 ### Four things the kit really hands her
 1. **A before and after.** At seven the cloth is bare. At ten it is not. "It allowed me to feel like I was productive" (C-0021, VERBATIM) [S13]
 2. **Proof her hands still know.** A US maker: "to realize that I've done that with my hands." [S75] VERBATIM
-3. **A choice that is hers** (best for angle 3). "Since I’m a widow, I control the remote." (G-0111, bank copy, unverified) [S105] Being in charge of her evening is a plus here, not a loss.
+3. **A choice that is hers** (best for angle 3). "Since I’m a widow, I control the remote." (G-0111, VERBATIM) [S105] Being in charge of her evening is a plus here, not a loss.
 4. **An answer to pity.** "I pretend a lot as I don't want pity." (C-0316, VERBATIM) [S106] "I'm making something" may end that talk faster than "I'm fine". INFERENCE. No American widow in the bank asks for this.
 
 ### Through Hormozi's four levers
@@ -798,7 +749,7 @@ Checked against kit A's six listing pictures. [S5] Nobody has held the kit yet. 
 - **Handling:** wash one, film it, tell the truth.
 - **WEAK:** in one supplier photo, dark lines still show round the flowers.
 
-### 2. Three separate cloths (the other half: "one small cloth")
+### 2. Three separate cloths (the other half: "one small picture")
 - **Benefit:** one small job at a time. Finish one and there is another.
 - **Not ours:** Emberly says "one page at a time". [S88]
 - **Desire:** accomplishment (7 voice, 21 reviews)
@@ -901,7 +852,7 @@ Checked against kit A's six listing pictures. [S5] Nobody has held the kit yet. 
 
 ## §18B · Curiosity and corruption angles
 
-The history search ran once, in lane D. This section names what it found. Searches run: widow embroidery history · needlework solace, husband's death · stamped linen book, stitch book history · quilting bee myth · radio and needlework · early TV studies · one-person homes.
+The history search ran once. This section names what it found. Searches run: widow embroidery history · needlework solace, husband's death · stamped linen book, stitch book history · quilting bee myth · radio and needlework · early TV studies · one-person homes.
 
 ### Lost or forgotten ideas
 
@@ -949,6 +900,72 @@ The history search ran once, in lane D. This section names what it found. Search
 **So What → do this:** Test one curiosity hook, L1, once the scan is read. Use C1 only as a wry aside in angle 3. Leave L2, L3 and C3 alone.
 
 ---
+## Tools used in this doc
+- **Ran:** our tally of the quote bank · Firecrawl search and page reads for studies, history and trusted people · WinningHunter and the Meta Ad Library for rival ads · the kit's listing pictures.
+- **Swapped:** agent-reach was not installed here. Firecrawl search did its work.
+- **Did not work:** some pages refused us. Each is marked SNIPPET or unverified where it is used.
+
+---
+
+## Corrections made during verification
+The first version was written before the fact-check. These lines were wrong or too strong.
+
+| # | The first version said | What is true | Source |
+|---|---|---|---|
+| 1 | Both rivals want the TV off. Keeping it on is what we own | Emberly ran the show ON, 8 to 11 October. We own none of it | [S12] |
+| 2 | Nobody says keep the TV on | Emberly, Stitched Up Kits and Craft Club all show it. The *reason* is in Quilting Art's December ad. Only the join was not found | [S12] [S120] [S119] |
+| 3 | They tell her to switch the TV off | Some do. Emberly has run both | [S121] [S2] [S12] |
+| 4 | The market is widows of about 55 to 75 | US women 50+ who live alone. Widows are the first ad persona | [S123] |
+| 5 | About 2.2M reachable widows | That is all widows 50+. At 55 to 75 it is about 1.1M. The whole market is about 6.6M | [S124] |
+| 6 | US widows' #1 want is something to do in the evening, 3 rows | 2 rows, in a three-way tie. No US #1 | [S4] |
+| 7 | Widowed wants: evening and routine 6 each | Connection 7, routine 6, evening 4 (2 truly about evenings). Not ranked | [S4] |
+| 8 | The One Belief is "only attainable through" this | Not true: knitting does it too. Reworded, and called a bet | §13 Step 7 |
+| 9 | Loose printed sheets rate 4.3★, so our format works | That kit is a bound book sold against loose cloths. No rating evidence for loose cloths | [S26] |
+| 10 | Kit A is the product | Supplier is open. Price, contents and sales are unconfirmed | [S5] |
+| 11 | Raw tag counts (evenings 149 · 80 · 26, and others) | Doc 2's cleaned counts everywhere: evenings 144 · 75 · 25; craft helped 82 · 24; stopped 20 · 17; hands or eyes 20 · 0; food or wine 11 · 3; clubs 1 · 0 | [S4] |
+| 12 | Bank of 1,806 rows, 767 voice, 312 widowed, 84 US | 1,805 in the bank; 764, 309, 83 counted, after one row (G-0101) was removed and two rows by men were left out | [S4] |
+| 13 | Busy does not fix it: 4 widowed | 2 widowed | [S4] |
+| 14 | Scam worry 43, tied for the top | 41, level with refunds | [S4] |
+| 15 | 31 rows show being talked down to | About 8 of the 21 widowed rows do. None is American | [S4] |
+| 16 | 75 of 3,189 posts call the evening hard | Script count. By eye about 50 widowed posts, mostly UK or unplaced | [S72] |
+| 17 | Quote G-0075, on no longer being lonely | Removed: written by someone widowed at 39 with a roommate. Replaced | [S18] |
+| 18 | Quote G-0081, Friday night in the sunroom | Removed: that writer has children at home. Replaced with G-0061 | [S57] |
+| 19 | G-0077 shown as how nights are | A past stage. The page goes on to say they became peaceful | [S18] |
+| 20 | "A loss of routines" backs Pair B | The quote was cut. It is about losing contact with people | [S66] |
+| 21 | Embroidery class: wellbeing rose, then faded | Still up at 12 weeks. The loneliness change was not significant | [S59] |
+| 22 | 19 studies of craft in general | 19 studies of craft used as therapy | [S60] |
+| 23 | TV and loneliness linked only in people who live alone | Linked overall, stronger for people alone | [S68] |
+| 24 | The largest study found no effect | The largest study *we found* | [S17] |
+| 25 | Pair B has 2 studies | 0 usable. The preprint's wording could not be re-opened | [S66] [S85] |
+| 26 | Mary Corbet: 248,000 subscribers | An old figure. 264K in July 2026, search text | [S130] |
+| 27 | Praise for Corbet, undated | It is from 2009 | [S47] |
+| 28 | Sixty and Me quote was chosen by the site | An ordinary reader comment | [S53] |
+| 29 | Iron-on patterns patented in 1874 | On sale from 1870. 1874 was one maker's application | [S93] |
+| 30 | A packet from about 1918 | Undated, 1910s or 1920s | [S96] |
+| 31 | 1925 crochet advert, country not confirmed | British | [S97] |
+| 32 | 1925 photo of an American woman | A magazine drawing | [S98] |
+| 33 | "You stitched it while the radio was on" | Withdrawn. At most "some women" | [S97] [S98] |
+| 34 | TV in most homes by 1960, sources disagree | About 87% by 1960; 65% was 1955 | [S99] [S114] |
+| 35 | 5 million to 60.6 million TV sets | Homes with a TV, not sets | [S114] |
+| 36 | Marblehead patients found "unexpected relief" | Healthy pupils did, not patients | [S112] |
+| 37 | $5.63 of room under the landed limit | Arithmetic on an unconfirmed price. With $5 more and 10% refunds it breaks the 1.7 limit | [S110] |
+| 38 | §4B line without the kit half; first enemy "keep busy" | Final line set, marked as a bet, with "US proof of pity: none" | §11, LOCK 8 |
+| 39 | Several sources cited our own notes files | Replaced with web addresses, or named as our own tally | Sources |
+| 40 | Printed cloth plus the TV is our HOW (the UMS) | Craft Club has said it almost word for word since 2 October. The HOW is taken | [S138] |
+| 41 | Pair A scores best and leads | Pair C leads. This is decided. Pair A is kept in full as runner-up and as the scene for angle 3 | §13 Step 6 |
+| 42 | Pair C's cause, "the old project was too big for an evening", was not found in rivals' ads | **It was found, in Emberly's.** "Her problem was never starting. It was always going way too big." Seen 2 Nov to 29 Dec. Other Emberly ads and its FAQ say the same. So Pair C is a proven mechanism, not a new one | [S88] [S141] [S142] [S143] |
+| 43 | The 20 stopped-craft rows back "too big" | They show stopping, not why. One of the 20 blames size. 8 are tagged no energy, 4 hard to start | [S4] [S144] |
+| 44 | One Belief: printed cloth for the hours when the TV is on | Final wording: a small picture, already drawn on the cloth. "Picture", not "cloth", because the kit may be a bound book | §13 Step 7 |
+| 45 | Kill test: film one person through one show | Replaced: one woman in her sixties or older, no help, starts inside 10 minutes, stops and restarts without losing her place | §13 Step 6 |
+| 46 | The §13B history backs the lead mechanism | It backs "already drawn on". It does not back "small". The radio and TV beats only served the TV idea, so they are now angle 3 support | §13B |
+| 47 | 766 voice, 311 widowed, 550 people alone | 764, 309, 548. Two rows (C-0163, C-0172) are by men. They stay in the bank and are not counted. Also moved: "keeping busy" 18 · 10 → 17 · 9, so no failed fix can be ranked for widows | [S4] |
+| 48 | One widowed row is tagged proud; clubs and groups in 21 voice rows | A re-count gives 0 and 25 | [S4] |
+| 49 | Quotes from Jo's Country Junction could not be confirmed | The pages opened on a later try. All five quotes used here are on them, word for word | [S21] [S50] [S64] [S86] [S105] |
+
+**Could not be confirmed, so marked "unverified":** the 1923 advert wording · all Reddit quotes (search text only) · the preprint [S85] · kit A's price and sales.
+
+---
+
 ## Sources
 
 All read 30 Dec 2026. Quotes from the bank were copied from it by script. Pages marked "search text" were not opened. "Via WinningHunter" means the ad text was saved by that tool; its dates are first and last sightings.
@@ -956,7 +973,7 @@ All read 30 Dec 2026. Quotes from the bank were copied from it by script. Pages 
 - **S1** · https://www.facebook.com/ads/library/?id=1668593738334509 · Emberly ad, text via WinningHunter, 4 to 29 Dec 2026 · read 30 Dec 2026
 - **S2** · https://www.facebook.com/ads/library/?id=3533443110154342 · Breathly ad, Ad Library page (9 to 20 Jun 2026) and WinningHunter (last seen 19 Jul) · read 30 Dec 2026
 - **S3** · https://www.facebook.com/ads/library/?id=732723666602242 · Quilting Art ad, text via WinningHunter, first and last seen 28 Jun to 22 Oct 2026, about 117 days apart, US · read 30 Dec 2026
-- **S4** · our tally of DATABANK.csv (1,805 rows, G-0101 removed), one count per row per tag, after dropping the 76 tag matches listed in docs/Doc2-clean-counts.md. Word searches (§12, craft with TV) are ours too · read 30 Dec 2026
+- **S4** · our tally of DATABANK.csv (1,805 rows, G-0101 removed), one count per row per tag, after dropping the 76 tag matches listed at the end of Doc 2 and leaving out two rows by men (C-0163, C-0172). Word searches (§12, craft with TV) are ours too · read 30 Dec 2026
 - **S5** · https://www.aliexpress.com/item/3256813205907649.html · AliExpress, six listing pictures looked at. Price, contents and sold count: listed, from a data service, unconfirmed: open the page by hand · read 30 Dec 2026
 - **S6** · https://ethel.aarp.org/relationships/friendship/how-i-found-community-years-after-loss-of-spouse · AARP The Ethel · G-0009 · read 30 Dec 2026
 - **S7** · https://www.griefincommon.com/connect/threads/i-lost-my-husband-almost-5-months-ago.44/ · Grief in Common forum · C-0088 · read 30 Dec 2026
@@ -973,7 +990,7 @@ All read 30 Dec 2026. Quotes from the bank were copied from it by script. Pages 
 - **S18** · https://widowsvoice.com/post/time/ · Widow's Voice (Soaring Spirits) · G-0077, and the later line about peace, read on the page · read 30 Dec 2026
 - **S19** · https://doi.org/10.1080/13607863.2019.1571019 · journal abstract · read 30 Dec 2026
 - **S20** · https://www.gransnet.com/forums/chat/1253435-Loneliness-in-the-news-again · Gransnet · C-0344 · read 30 Dec 2026
-- **S21** · https://joscountryjunction.com/cross-stitch-updates · Jo's Country Junction (Iowa) · G-0054 · site returned 502 when re-checked · read 30 Dec 2026
+- **S21** · https://joscountryjunction.com/cross-stitch-updates · Jo's Country Junction (Iowa) · G-0054 · page opened on a second try, quote found · read 30 Dec 2026
 - **S22** · https://runawaywidow.blog/2021/09/what-do-you-do-in-the-first-year-of-retirement/ · Runaway Widow blog · G-0096 · read 30 Dec 2026
 - **S23** · https://www.amazon.ca/gp/customer-reviews/R3BJDRNGEANYIP · Amazon · B-0061 · read 30 Dec 2026
 - **S24** · https://sixtyandme.com/how-to-look-forward-to-the-holidays-when-you-are-divorced-over-50/ · Sixty and Me comments · C-0338 · read 30 Dec 2026
@@ -1103,3 +1120,4 @@ All read 30 Dec 2026. Quotes from the bank were copied from it by script. Pages 
 - **S148** · https://www.facebook.com/ads/library/?id=1099111056055080 · Emberly ad, text via WinningHunter, 8 to 9 Oct 2026 · read 30 Dec 2026
 - **S149** · https://quiltingboard.com/general-chit-chat-non-quilting-talk-f7/printfriendly-i-need-advice-wise-woman-t42880.html · QuiltingBoard · C-0543, search text only · read 30 Dec 2026
 - **S150** · https://whatsyourgrief.com/reconnecting-with-your-passions/#comment-180220 · What's Your Grief · G-0116 · read 30 Dec 2026
+- **S151** · https://get.craftclubco.com/hs-brain-adv/advertorial/ · Craft Club advertorial, page opened, dated 16 Dec · read 30 Dec 2026

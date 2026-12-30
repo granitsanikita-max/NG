@@ -1,7 +1,7 @@
 # Doc 1 · Market & Competition
 **Embroidery kit for US women who live alone · 30 Dec 2026 · corrected after the fact-check**
 
-Drive folder: (link added by the lead on upload)
+**Drive folder:** [Open the Drive folder](https://drive.google.com/drive/folders/1iKn08LJj-VmyE24MZgW_x48cFYJMkvXB)
 
 Is there money here, and where is the opening?
 
@@ -10,7 +10,11 @@ How to read the labels: **VERBATIM** = exact words on a page the team opened. **
 "Not found" always means "not found in the ads and stores we read". It never means nobody does it.
 
 ## Top 5 takeaways
-(written by the lead after the fact-check)
+1. **The money is real, but a copy of it is crowded.** Emberly had 417,169 visits in November and an estimated $2.55-4.2M; Craft Club 431,666 visits (69% US) and $2.46-3.69M. DATA → **Direct compete with one small test. Do not build a brand first.**
+2. **Nobody we read builds a store for her.** None of the stores and top ads we opened is made for women 50+ who live alone. There are 16.09M of them in the US, and about 6.6M shop online and use social. → **Aim the whole store at all of them, not only widows.** Widows of 55-75 living alone are just 2.64M.
+3. **Every selling reason we tested is already in a rival's ad.** Emberly: "Her problem was never starting. It was always going way too big." → **Use it because it is proven. Our difference is who we speak to and how.** Both are bets.
+4. **Demand is cooling and proven at $14-30, not $49.99.** Searches ran 14-22% below last year from October to December. → **One capped $300 test: 0-2 orders stop, 3-11 fix once and retest, 12+ go bigger.**
+5. **The numbers only work under $19.08 landed.** At $49.99 that is a break-even ROAS of 1.7. The $13.45 kit price is unconfirmed, and $5 more plus 10% refunds takes it to 2.00. → **No ads until a real delivered US price, duty included, is on screen.**
 
 ## Conflicts with the spine
 None open. The draft's conflicts were settled in the fact-check, and every change is in the next section.
@@ -30,7 +34,7 @@ What the first draft said, what is true, and where that comes from. Biggest effe
 | 6 | "Nobody found" for a woman alone, across the category | No embroidery **ad** was found. Three small **grief-stitching kits** exist. They lead with loss, not living alone | [S49] [S50] [S51] |
 | 7 | Large print for older eyes is open | A book of "73 Larger Patterns for Adults Seniors" is listed. Large-print **instructions** as a brand's main promise: not found | [S52] |
 | 8 | A guarantee on a started kit is open | Crewel Work Company may refund a started kit, at its choice. No stitch-book or beginner-kit rival we read does | [S54] |
-| 9 | The TV staying on is ours; later, "only our reason is ours" | **Neither is.** Emberly ran TV-on ads, 8-11 Oct. Craft Club has said "already printed... while the telly's on" since 2 Oct. Quilting Art gave the reason in Dec: "I liked hearing another voice in the room." Only one ad that **joins** all three was not found | [S48] [S71] [S46] |
+| 9 | The TV staying on is ours; later, "only our reason is ours" | **Neither is.** Emberly ran TV-on ads, 8-11 Oct. Craft Club has said "already printed... while the telly's on" since 2 Oct. Quilting Art gave the reason in Dec: "I liked hearing another voice in the room." | [S48] [S71] [S46] |
 | 10 | Demand is "stable after four years of growth" | **Falling year on year since autumn:** October to December down 14-22%, December down 23-30% | [S27] |
 | 11 | Demand for the product is proven | Proven at **$14-30**. Not proven at $49.99: Emberly's sales are a tool's estimate | [S30] [S31] |
 | 12 | 75 posts call evening hard, 63 widowed; so widows are the buyer | Read one by one, **about 50 widowed posts truly say it**, mostly UK or unplaced, from a pool that was 61% widowed. Fair rates are in §0 | [S14] |
@@ -46,9 +50,9 @@ What the first draft said, what is true, and where that comes from. Biggest effe
 | 22 | Emberly's tiny print is a weakness to attack | Buyers complained of it, but **which size ships now is unknown**. Not an attack line | [S12] [S13] |
 | 23 | "Embroidery book" has 1 advertiser | It has **3**, read to the end | [S28] |
 | 24 | Embroom: 0 seen since 2 Dec | Both its pages now show **0 active ads** | [S28] |
-| 25 | Craft stopped in 14 rows and helped in 12 | That was one lane. Whole bank, cleaned, with G-0101 removed: **helped 24, stopped 17**. Not a rate | [S13] |
+| 25 | Craft stopped in 14 rows and helped in 12 | That was one part of the bank. Whole bank, cleaned, with G-0101 removed: **helped 24, stopped 17**. Not a rate | [S13] |
 | 26 | Evenings are worst: 149 rows, 80 widowed | Cleaned count: **144, and 75 widowed** | [S13] |
-| 27 | Awareness split used 767 rows | Row G-0101 is removed (a working artist, not our buyer), so **766**. Only the solution row moves, by one | [S13] |
+| 27 | Awareness split used 767 rows | One working artist's row is removed, and two rows turned out to be from men, so **764**. Solution moves by one, problem by two | [S13] |
 | 28 | US rows treated as American women | The 83 US widowed rows (84 before G-0101 came out) are **about 50 writers**. Only 15 rows are American by their own words; 62 are by publication | [S13] |
 | 29 | 45 of 79 US widowed rows carry an evening or empty-house pain | Re-tallied by tag without G-0101: **42 of 78** | [S13] |
 | 30 | Clever Poppy has 284 active ads | One tool screen says 284, another 304: **about 300** | [S6] |
@@ -57,8 +61,8 @@ What the first draft said, what is true, and where that comes from. Biggest effe
 | 33 | Needlework 22.6% and 26.8% | Right, but it is a **2022** answer covering all needle crafts, not embroidery | [S26] |
 | 34 | Highest landed cost $15.26 at $39.99 and $32.44 at $84.99 | $15.27 and $32.45. Rounding | Our arithmetic |
 | 35 | "Signs of" pages were not read | Now read: NIA, Cleveland Clinic, Mayo, NHS, AARP, Hospice Foundation. None of the five big health pages names the evening | §5 |
-| 36 | The mechanism is "busy ears, empty hands" (TV on) | **Replaced by the lead's ruling.** The mechanism is now "the old projects were too big for an evening". TV-on is only the scene for ad 3 | §2 |
-| 37 | The new cause was "not found in the ads we read" | **Too strong.** One Emberly ad comes very close: "by the time it was set up the evening was gone." Seen 26-27 Sep 2026 only | [S72] |
+| 36 | The mechanism is "busy ears, empty hands" (TV on) | **Replaced by the final decision:** "the old projects were too big for an evening". TV-on is only the scene for ad 3 | §2 |
+| 37 | A mechanism could be our opening | **No mechanism we tested is open.** Emberly runs the new one in a live ad: "Her problem was never starting. It was always going way too big." We use it as a **proven** reason, not a new one | [S72] |
 | 38 | "Rivals with US scale: Emberly, Clever Poppy, HeyHobby" | **Four, with Craft Club second** by US visits | [S71] |
 | 39 | Craft Club's ads were not logged | Four of its ads are now read. **None of its 10 top ads mentions widowhood or living alone** | [S71] |
 | 40 | Kaori's 285-day ad ran straight through | It has a **104-day hole** | [S2] |
@@ -192,7 +196,7 @@ Emberly sells a well-made kit to a busy, overwhelmed woman with a phone, a husba
 Not checked: every gallery picture, the videos, and offers after payment.
 
 ### Second audit: Craft Club, the busiest rival by total visits
-From store records, 10 top ads and the home page. **We did not open its product pages, advertorial, cart or policies**, so this is not a full page audit. [S71] DATA
+From store records, 10 top ads, its best seller page, its advertorial and its returns policy, all opened 30 December. The cart was not walked. [S71] DATA · [S74] [S75] [S76] VERBATIM
 
 **What is strong**
 - **It says the easy part in one line:** "No experience needed. The design is already printed on the canvas, so you just follow it stitch by stitch while the telly's on." Two ads, first and last seen 89 and 80 days apart, both to late December.
@@ -203,9 +207,22 @@ From store records, 10 top ads and the home page. **We did not open its product 
 - It speaks to beginners and busy brains. None of its 10 top ads mentions widowhood or living alone.
 - Its embroidery starter kit is loose supplies, "not pre-printed".
 - Trustpilot 4.5 from 196 (tool copy, 16 November). Complaints: zips, late or missing orders, one unwanted subscription, videos not beginner enough.
-- Guarantee, returns, delivery and what the advertorial says: **NOT PROVEN**, not read.
+- **Its return terms do not line up.** The advertorial sells a kit at 30% off with a "30-day money-back guarantee". [S75] The policy page says "sale items" cannot be returned, and that change-of-mind postage is at her cost. [S76] VERBATIM
+- Its best seller page never speaks to a woman living alone. It sells "Your Weekly Reset Ritual". [S74] VERBATIM
 
-**So What → do this.** Build the page Emberly's store is not set up for: **one kit, for one woman, after dinner.** Emberly can copy one ad in a day; a whole store for one woman is harder, because its page sells pairs. The TV-on scene is taken, and so is its reason, so do not lean on it. Show **one small cloth, already drawn on**. Show our own real size, with a ruler in the picture. State the delivery days. Offer a guarantee that still counts after a few stitches, once it is costed.
+**The advertorial, step by step** [S75] VERBATIM
+1. Headline: "My Brain Wouldn't Switch Off at Night. This Is What Finally Worked."
+2. Her night, as a list of racing thoughts.
+3. "Everything I tried": meditation, journaling, sleep stories, reading in bed, scrolling. Each gets one funny line on why it failed.
+4. The belief: "My brain didn't need to be empty. It needed one simple thing to do."
+5. Three reasons it works, what is in the box, her night routine, a friend's texts.
+6. "I can stop whenever I want and pick up exactly where I left off, because the colors are printed right there." **So "stop anywhere" is taken too.**
+7. Offer: 1 kit from $34 (30% off), 3 kits 53% off, 5 kits 57% off, free US shipping from $65, "tariffs covered", "4.9 from 3,800+ reviews", a countdown clock, three reviews.
+8. It is signed "Jess Morgan", a "project manager by day, professional overthinker by night", and marked "An advertising feature from Craft Club". Whether Jess is a real customer is not shown.
+
+**Copy the order. Do not copy the words, the texts or a made-up writer.** Our woman is not a busy manager. Her evening is too empty, not too full.
+
+**So What → do this.** Build the page Emberly's store is not set up for: **one kit, for one woman, after dinner.** Emberly can copy one ad in a day; a whole store for one woman is harder, because its page sells pairs. The mechanism is not the difference; Emberly runs it too. Show **one small picture, already drawn on the cloth**, to a woman no store we read is built for. Show our own real size, with a ruler in the picture. State the delivery days. Offer a guarantee that still counts after a few stitches, once it is costed.
 
 ---
 
@@ -214,7 +231,7 @@ From store records, 10 top ads and the home page. **We did not open its product 
 **One line:** a printed embroidery kit that gives a woman living alone something to do with her hands in the evening, and something to show for it.
 
 - **What it is:** cloth with the picture already printed on it, floss, needles, a guide. **Loose cloths or a bound book: OPEN.** The proven product type is a book.
-- **The one problem:** the day has things in it. After dinner nothing needs her. If she used to make things, the projects in the cupboard ask for a clear head and a free Saturday. That last part is our reading, INFERENCE.
+- **The one problem:** the day has things in it. After dinner nothing needs her. If she used to make things, the projects in the cupboard ask for a clear head and a free Saturday. INFERENCE: only 1 of 20 stopped-craft rows blames project size.
 - **Who the store is for:** US women 50 and over who live alone.
 - **Who the first ads show:** a widow, about 55-75, living alone, past the first months, who once made things. "55-75", "past the first months" and "once made things" are **our choices, not findings**.
 
@@ -242,7 +259,7 @@ From store records, 10 top ads and the home page. **We did not open its product 
 **Against**
 - 5 of 7,629 posts on four US widow blogs mention needlework. None is a widow taking it up. DATA [S15]
 - 0 embroidery reviews name a widow, or a woman who lives alone. DATA [S19]
-- Craft helped in 24 widowed rows and stopped or stalled in 17. The stalled rows also support our mechanism (§2). Hand-picked rows, so not a rate either way. DATA, our tally [S13]
+- Craft helped in 24 widowed rows and stopped or stalled in 17. Only 1 of the 20 stopped rows in the bank blames project size. Hand-picked rows, so not a rate either way. DATA, our tally [S13]
 - Puzzles and books help "with the boredom but not the loneliness." UK, C-0229, VERBATIM [S20]
 - The largest study read (7,182 adults) found crafts went with a little more happiness and had no effect on loneliness. DATA [S21]
 - Trouble concentrating and losing interest in hobbies are both named signs of grief. A fiddly new craft may be wrong for the early months. [S56] [S60]
@@ -270,7 +287,7 @@ DATA for headcount [S24]. Reach is INFERENCE from survey rates [S25].
 - Money is tight. Median household income: $34,721 for women 50+ alone; $35,981 for widows 55-75 alone. DATA [S24]
 - The desire we aim at is "something to do this evening, and something to show for it", not "fix my loneliness". **That is a bet.** In the US widowed rows it rests on 2 rows, tied with two other wants. [S13]
 
-**So What → do this.** Do not lean on pain; it is not strong enough to carry the sale. Speak to every woman 50+ who lives alone. Let the ad paint the moment (after dinner, an old hoop in a drawer) and let the page sell one small cloth, with something to show at the end of it.
+**So What → do this.** Do not lean on pain; it is not strong enough to carry the sale. Speak to every woman 50+ who lives alone. Let the ad paint the moment (after dinner, an old hoop in a drawer) and let the page sell one small picture, with something to show at the end of it.
 
 ---
 
@@ -513,7 +530,9 @@ VVORK "Aakh – A Stitch for Grief", $36 [S49] · Mourning Goods "For Your Tears
 
 **Correction:** the "Moxie Stitch Book" (320 days) is for a sewing machine. It is not a rival.
 
-**Tools:** find_similar_shops ran on five stores and was no use: it matched names, not products ("Punchora" brought back ponchos). Market Explorer replaced it. brief_competitor ran on Emberly, Clever Poppy and HeyHobby. The first list came from 34,522 saved ads. Stores 201 to 1,387 of the needlework market were not read.
+**Tools used in this doc:** WinningHunter (ads, stores, top ads, TikTok Shop, TikTok and Google ads, Market Explorer), Meta Ad Library, SimilarWeb, Google Trends in a normal browser, Amazon and Etsy, Firecrawl for pages and searches. **Swapped:** agent-reach is not installed, so Firecrawl did its jobs. **Failed:** Google's AI overview did not come back. **Limits:** Meta stopped some Ad Library page views, so regions come from WinningHunter plus the Library searches in [S32].
+
+**How the seller list grew:** find_similar_shops ran on five stores and was no use: it matched names, not products ("Punchora" brought back ponchos). Market Explorer replaced it. brief_competitor ran on Emberly, Clever Poppy and HeyHobby. The first list came from 34,522 saved ads. Stores 201 to 1,387 of the needlework market were not read.
 
 ### The three direct picks, in depth
 **Emberly, Clever Poppy and HeyHobby.** They sell the closest products at US scale. **Craft Club is added as a fourth**, because it is bigger than two of them. **Changed from the draft:** Sashiko Mastery was third. It is tiny and its visitors are modelled as 100% Italy, so it is kept below only because it tried a widow story.
@@ -637,6 +656,8 @@ All from [S71], DATA, unless marked.
 **Shop**
 - Visits: 431,666 in November, US 69.12%, AU 15.66%, UK 6.2%. Earlier months not captured. Est. revenue $2.46-3.69M in 30 days. Average order **$37.27**. 256 products. Surry Hills, Australia.
 - Active ads: 167-174. Longest logged: [1648935753466255](https://www.facebook.com/ads/library/?id=1648935753466255), 89 days.
+- Its home page says "Beginner-friendly DIY craft kits for adults". [S55]
+- Best seller: Duck, Duck, Goose pouch kit, $34, 878 reviews at 4.7. The back and zip are already sewn, so the last stitch is a finished pouch. [S74] [S75] VERBATIM
 - Not captured: how long in business, most copied ad, other pages running its ads.
 
 **Ads**
@@ -732,8 +753,9 @@ One line per seller. Active = seen on or after 26 Dec 2026. [S32] [S1] [S35]
 | **Emberly** | Swap the nightly scroll for a printed page; one for you, one for her | US | Active |
 | **Emberly** | Women over 60 turn off the TV at 8 | US | Active, under 100 impressions |
 | **Emberly** | "My chair. My show. My needle." TV on, book open | US | Stopped, 8-11 Oct |
-| **Emberly** | An old kit ate the evening: "by the time it was set up the evening was gone"; the pattern is already printed [S72] | US | Seen 26-27 Sep only |
-| **Emberly** | "Finally, a project your size" [S72] | US | Active, last 29 Dec |
+| **Emberly** | **The mechanism we also use:** "Her problem was never starting. It was always going way too big." One page at a time, already printed. Headline: "Finally, a project your size" [S72] | US | Active, last 29 Dec |
+| **Emberly** | An old kit ate the evening: "by the time it was set up the evening was gone" [S72] | US | Seen 26-27 Sep only |
+| Breathly | Old projects never got done; now "One small page, one evening." [S72] | US | Seen 24-30 Aug |
 | **Emberly** | Evenings "blur into the TV and the phone", so give the hands a job [S72] | US | Active, last 29 Dec |
 | **Clever Poppy** | Embroidery is not hard, we teach you by video | US, NZ, AU, CA | Active |
 | **Sashiko Mastery** | A hobby that makes your evenings something to look forward to | NZ, CA, GB, AU, US | Active |
@@ -805,9 +827,9 @@ One line per seller. Active = seen on or after 26 Dec 2026. [S32] [S1] [S35]
 - A written refund on a **started** kit, from any stitch-book or beginner-kit rival we read. (Crewel Work Company may refund one, at its choice. SNIPPET [S54])
 - Large-print **instructions** as a brand's main promise. (Larger patterns "for Adults Seniors" are already listed [S52], and so is a kit with a magnifier [S53].)
 
-**Not open: the TV idea.** TV-on is taken (Emberly, Craft Club, Stitched Up Kits). "Already printed, so just follow it" is taken (Craft Club). The reason, that the TV is another voice in the room, is taken (Quilting Art). Only one ad joining all three was not found, and that is too thin to build on.
+**Not open: the TV idea.** TV-on is taken (Emberly, Craft Club, Stitched Up Kits). "Already printed, so just follow it" is taken (Craft Club). The reason, that the TV is another voice in the room, is taken (Quilting Art).
 
-**Nearly closed: "old projects were too big for an evening".** Emberly's two-day September ad says almost this. Our wording, "built for a clear head and a free Saturday", was not found in the ads we read.
+**Not open either: "old projects were too big".** Emberly says it in a live US ad: "Her problem was never starting. It was always going way too big." [S72] **No mechanism we tested is open.**
 
 "Open" means not found. It does not mean it works.
 
@@ -839,7 +861,7 @@ One line per seller. Active = seen on or after 26 Dec 2026. [S32] [S1] [S35]
 4. A sale that never ends, and buy more to save. A crossed-out price: 8 of 8 stores.
 5. Ad to product page, 4.9 stars, a very large customer count. [S6] [S37]
 
-**So What → do this.** Look different on purpose: a lamp-lit room at night, one woman, one small cloth, no "unwind", small real numbers. Match rivals on what buyers now expect (free shipping, 30+ days). Aim to beat them on the guarantee and on large, clear instructions, once we have a kit in hand that allows it.
+**So What → do this.** Look different on purpose: a lamp-lit room at night, one woman, one small picture, no "unwind", small real numbers. Match rivals on what buyers now expect (free shipping, 30+ days). Aim to beat them on the guarantee and on large, clear instructions, once we have a kit in hand that allows it.
 
 ---
 
@@ -855,7 +877,7 @@ One line per seller. Active = seen on or after 26 Dec 2026. [S32] [S1] [S35]
 | **Gate: a market** | "Pass, with a flag" | **Passes only at the wide size.** The widow slice fails |
 | **Gate: painkiller** | Not proven | **Still NOT PROVEN** |
 | **0-2 orders means** | Drop the buyer | Stop this kit, page and price |
-| **Mechanism** | TV on, busy ears and empty hands | **The old projects were too big for an evening.** TV-on is one ad scene |
+| **Mechanism** | TV on, busy ears and empty hands | **The old projects were too big for an evening** (proven by a rival, not new). TV-on is one ad scene |
 
 **Why it changed:** the draft counted all widows from 50 up, but described widows 55-75. Those are 2.64M, and about 1.1M can be reached. That is too small alone. So we went back to the market the owner locked.
 
@@ -863,17 +885,19 @@ One line per seller. Active = seen on or after 26 Dec 2026. [S32] [S1] [S35]
 | Gap | For | Against | Call |
 |---|---|---|---|
 | **1. Format** | First-person older-woman stories stay on for months outside craft (Kaori 285 d, Overpack 289 d) | Emberly tried at least six and they stopped; Sashiko and Quilting Art use the format | **Partly open. Not ours to own** |
-| **2. Mechanism** | We say why she stopped: the old projects were built for a clear head and a free Saturday. That wording was not found in the ads we read. Craft stopped or stalled in 20 voice rows, 17 of them widowed [S13] | Emberly has "Finally, a project your size" and, for two days in September, "by the time it was set up the evening was gone" [S72]. "Already printed" is Craft Club's too [S71]. TV-on **and** its reason are taken [S48] [S46]. CraftHoop advertised a "PRE-PUNCHED Stitch Book" in Sep-Oct 2025 ([4211492779096531](https://www.facebook.com/ads/library/?id=4211492779096531), 37 d) [S35] | **Nearly closed. It cannot be the difference. It backs the buyer** |
+| **2. Mechanism** | None found | **Every one we tested is taken.** Emberly, live: "Her problem was never starting. It was always going way too big." and "Finally, a project your size" [S72]. "Already printed" is Craft Club's too [S71]. TV-on and its reason are taken [S48] [S46]. CraftHoop advertised a "PRE-PUNCHED Stitch Book" in Sep-Oct 2025 ([4211492779096531](https://www.facebook.com/ads/library/?id=4211492779096531), 37 d) [S35] | **Closed. It backs the buyer; it is not the difference** |
 | **3. Buyer** | No embroidery ad was found for a woman living alone, and no kit store we read describes her | Quilting Art and Sashiko have used a widow. Three grief-stitching kits exist. Emberly is edging toward over-60s | **Open in what we read, and closing** |
 
 **The pick: gap 3, the buyer.** The format gap comes first in the playbook, but rivals are already in it, so we cannot clearly win it. We borrow a first-person format to carry the buyer.
 
-**Our difference rests on two things, both bets: who the store speaks to, and the voice it uses.** Not on the mechanism.
+**Our difference rests on two things, both bets: who the store speaks to** (women 50+ living alone; no store we read is built for her), **and the voice.** This is a direct-compete test with a sharper buyer, not an unowned idea.
 
-### The mechanism that backs it (lead's ruling, 30 Dec 2026; a bet)
+### The mechanism that backs it: proven, not new (lead's final ruling, 30 Dec 2026)
 - **Why she stopped:** "It's not that you gave up making things. The projects in the cupboard were built for a clear head and a free Saturday."
-- **Why this is different:** "One small cloth, already drawn on. Nothing to plan. You can stop halfway along a line."
-- **Proof is thin:** 20 stalled-craft rows, and 2 people who went to smaller hand work when big work stalled: "I just wasn’t ready. I did cross stitch instead." (G-0106, bank copy, unverified [S73]) and G-0052, a US widow [S70]. Neither says size was the reason. That is INFERENCE.
+- **Why this is different:** "One small picture, already drawn on the cloth. Nothing to plan. You can stop halfway along a line."
+- **Who proved it:** Emberly, the biggest stitch-book seller found. "Her problem was never starting. It was always going way too big." "This is one page at a time, and the pattern's already printed for you." First and last seen 2 November to 29 December, about 57 days. [S72] DATA. Left on, not proof of profit.
+- **Why we use it:** it is clear, it can be shown, and it fits "women who still make things".
+- **Proof in people's own words is thin:** craft stopped or stalled in 20 voice rows (17 widowed), but **only 1 of the 20 blames project size**. [S13] And 2 people who went to smaller hand work when big work stalled: "I just wasn’t ready. I did cross stitch instead." (G-0106, bank copy, unverified [S73]) and G-0052, a US widow [S70]. Neither says size was the reason.
 - **Not proven:** how many women once made things. The 3 "used to make things" evening ads were seen for 6 days at most. [S63]
 - **Kill test:** give one kit to one woman in her sixties or older on an ordinary evening, no help: does she start inside 10 minutes, and stop and restart without losing her place? If not, the mechanism fails for that kit.
 
@@ -906,10 +930,10 @@ One line per seller. Active = seen on or after 26 Dec 2026. [S32] [S1] [S35]
 4. **Emberly.** US. "At 8 PM the house gets quiet." [1177050018613434](https://www.facebook.com/ads/library/?id=1177050018613434), since 5 December, under 100 impressions. And "My chair. My show. My needle", 8-11 October. [S48]
 5. **Three small grief-stitching kits:** VVORK, "Aakh – A Stitch for Grief", $36 [S49]; Mourning Goods, a "For Your Tears" handkerchief kit [S50]; Kaleidoscope, a Grief Stitching Kit (SNIPPET) [S51]. They lead with loss, not with living alone.
 
-**How ours is different**
+**How ours is different** (1, 4 and 5 carry it; 3 is shared)
 1. **A kit in a box,** with the picture printed. Quilting Art sells a guide and she finds the rest.
 2. **She picks making back up.** It is not a grief kit. No shirt, no "take him with you", no early weeks.
-3. **We take the blame off her.** The old projects were too big for an evening; this is one small cloth, already drawn on. Emberly has come close to this, so it is support, not the difference.
+3. **We take the blame off her.** The old projects were too big for an evening; this is one small picture, already drawn on the cloth. Emberly says this too, so it is support, not the difference.
 4. **One kit for one woman.** Emberly's "Most Popular" tier needs a second woman.
 5. **Something to show for the evening.** People patted her on the head; now they want what she made. This is a **bet**: US widows mock the sweet-old-lady picture [S69], but no US row shows pity.
 6. **No invented widow.** Real, named-with-consent testers only.
@@ -951,32 +975,32 @@ One line per seller. Active = seen on or after 26 Dec 2026. [S32] [S1] [S35]
 Pages of threads means she is at least problem-aware. No threads on the product means **the product must be introduced from zero.**
 
 ### Way 2: the split, by count
-**This is the one set of awareness counts for all four docs.** Of 766 rows of people's own words, 756 show a stage. [S13] DATA, judged by reading
+**This is the one set of awareness counts for all four docs.** Of 764 rows of women's (or unstated) own words, 754 show a stage. [S13] DATA, judged by reading
 
-| Stage | All rows (756) | Widowed (306) | US widowed (78) |
+| Stage | All rows (754) | Widowed (304) | US widowed (78) |
 |---|---|---|---|
 | **Unaware** (content, names no problem) | 228 · 30% | 71 · 23% | 10 · 13% |
-| **Problem** (names a hard time, no fix) | **303 · 40%** | **158 · 52%** | **46 · 59%** |
-| **Solution** (names something tried or advised) | 200 · 26% | 74 · 24% | 21 · 27% |
+| **Problem** (names a hard time, no fix) | **301 · 40%** | **156 · 51%** | **46 · 59%** |
+| **Solution** (names something tried or advised) | 200 · 27% | 74 · 24% | 21 · 27% |
 | **Product** (names a kit, an ad or a seller) | 25 · 3% | 3 · 1% | 1 · 1% |
 | **Most aware** (wants a deal or code) | 0 | 0 | 0 |
 
-**Count only people who state a problem or a fix (528 rows):** problem 57%, solution 38%, product 5%.
+**Count only people who state a problem or a fix (526 rows):** problem 57%, solution 38%, product 5%.
 
 **By status, all rows:** divorced and not also widowed (84 readable): unaware 57%, problem 27%, solution 11%, product 5%. Never married (25): unaware 96%. **So a hard-evening opening suits the widow persona best.** For the others, open on a good evening of her own. These rows cannot rule out divorced women who find evenings hard.
 
 ### How it was counted
 - The draft used 767 rows (307 widowed, 79 US, 75 and 22 at "solution"). Row G-0101 is now removed: a working embroidery artist, not our buyer.
 - US rows: the 83 widowed ones come from about 50 writers. Only 15 are American by their own words; 62 are "US" because the site or paper is.
-- Lane C tagged its 598 rows. The 168 G rows had **no** tag, so this writer read each one and applied the same rule, one reader, no second check:
+- The first pass tagged its 598 rows. The 168 G rows had **no** tag, so we read each one and applied the same rule, one reader, no second check:
   - *Problem:* says a time is hard. *Solution:* names something done, tried or advised to fill the time or feel better. *Product:* names a kit or a craft product bought, given or planned. *Unaware:* content, states no problem. *None:* no stage can be read (10 rows, left out).
 - Result for the 168: problem 63 · solution 58 · unaware 30 · product 7 · none 10. Row numbers are listed at the end of this section.
 
 ### Flags
 - **These are not population rates.** Rows were picked by topic.
 - **Truly unaware people do not post.** The "unaware" rows are content people. The real unaware share is **INFERENCE:** large, since 63% of women 50+ alone say they are rarely or never lonely. [S22]
-- **The product row is weaker than it looks.** 16 of lane C's 18 are warnings about ads or scams. Only C-0597 and C-0598 name a stitching kit someone bought.
-- **The line between problem and solution is soft.** Some rows say "I kept busy and it still hurt". Lane C put its one above under problem; this writer put similar G rows under solution. Moving them would only make "problem" bigger.
+- **The product row is weaker than it looks.** 16 of the first pass's 18 are warnings about ads or scams. Only C-0597 and C-0598 name a stitching kit someone bought.
+- **The line between problem and solution is soft.** Some rows say "I kept busy and it still hurt". The first pass put its one above under problem; we put similar G rows under solution. Moving them would only make "problem" bigger.
 - "Solution" is mostly pets, outings, church and TV. Not embroidery.
 
 ### In their words
@@ -992,11 +1016,11 @@ She knows evenings are hard. She may not have noticed **why**. So start from wha
 | Step | What we show | Proof |
 |---|---|---|
 | **Symptom she sees** | Dinner is done, the evening is open, and the half-done project stays in the cupboard | Evenings worst: 144 voice rows, 75 widowed. The cupboard is INFERENCE |
-| **Hidden problem** | She did not give up making things. Those projects were built for a clear head and a free Saturday | Craft stopped or stalled: 20 voice rows, 17 widowed. No energy for a hobby: 32, 17 widowed. That size is the cause is INFERENCE |
-| **Product** | One small cloth, already drawn on. Nothing to plan. She can stop halfway along a line | Our own claim. It must pass the kill test in §2 |
+| **Hidden problem** | She did not give up making things. Those projects were built for a clear head and a free Saturday | Craft stopped or stalled: 20 voice rows, 17 widowed. No energy for a hobby: 32, 17 widowed. That size is the cause is INFERENCE: 1 of the 20 says so |
+| **Product** | One small picture, already drawn on the cloth. Nothing to plan. She can stop halfway along a line | Our own claim, shared with Emberly. It must pass the kill test in §2 |
 
 - **She never made things?** Then start at "nothing to plan". The mechanism must work for beginners too.
-- **Symptoms by count, cleaned, voice rows (widowed in brackets):** evenings worst 144 (75) · house too quiet 51 (30) · empty weekends 47 (29) · coming home to an empty house 43 (27) · grief 35 (27) · eating alone 31 (18) · trouble sleeping 15 (9) · idle hands 15 (6) · TV all night 12 (8). Counts are approximate: in a random check, 12 of 62 tags did not fit. Widowed counts under 10 are not ranked. Reviews, counted apart: idle hands 19 · grief 13 · house too quiet 1 · TV all night 1 · evenings 0. [S13]
+- **Symptoms by count, cleaned, voice rows (widowed in brackets):** evenings worst 144 (75) · house too quiet 51 (30) · empty weekends 45 (27) · coming home to an empty house 43 (27) · grief 35 (27) · eating alone 31 (18) · trouble sleeping 15 (9) · idle hands 15 (6) · TV all night 12 (8). Counts are approximate: in a random check, 12 of 62 tags did not fit. Widowed counts under 10 are not ranked. Reviews, counted apart: idle hands 19 · grief 13 · house too quiet 1 · TV all night 1 · evenings 0. [S13]
 - Studies agree that evening is a named hard time for older people alone: "They were more likely to experience it when alone in the evening and on weekends, and when distracting activities were not available." 35 people, Israel, VERBATIM [S42]. A larger English study found mood **best** in the early evening across everyone. [S43]
 - **No scare version.** We will not tie her evenings to illness.
 
@@ -1084,7 +1108,7 @@ Expert words are VERBATIM. People's words are SNIPPET from r/widowers [S62]; sex
 **Where the leader is going.** 17 of Emberly's 34 logged ads lead with identity: the mother, the grandmother, the tired scroller. **None is a woman alone.** Craft ads elsewhere have used her: see Quilting Art in §2.
 
 ### The count: how burned people are
-| Signal | People's own words (766 rows) | Reviews (1,039) | Independent reviews (357) |
+| Signal | People's own words (764 rows) | Reviews (1,039) | Independent reviews (357) |
 |---|---|---|---|
 | Rows tagged burned | **4** | 294 | 122 |
 | "scam" | 9 | 13 | 10 |
@@ -1102,12 +1126,12 @@ Expert words are VERBATIM. People's words are SNIPPET from r/widowers [S62]; sex
 - **Level 1, just make the claim:** past. Plain claims are 29% of needle-craft ads, and Clever Poppy has said "easy" since 2024.
 - **Level 2, a bigger claim:** past. Only 10% use it. "60 patterns", "86 stitches" and "106 patterns" already cancel out.
 - **Level 3, a reason why:** **here.** The biggest group among ads that stayed up 100 days or more (16 of 43).
-- **Level 4, a better reason why:** **starting.** Few use one (6%), so there is room for a better one.
+- **Level 4, a better reason why:** **starting.** Few in this sample lead with one (6%). But no reason we tested is unused, so do not count on a new one.
 - **Level 5, identity:** **arriving early at Emberly**, but buyers have not stopped believing reasons. "Tried everything" and "nothing works" barely appear.
 
 **One caution.** This is the level of the **kit** market. A woman 50+ living alone may be newer to it, since no target row is burned by a kit. That she is less tired of these ads is INFERENCE.
 
-**So What → do this.** Lead with **who she is** (a woman who still makes things) and back it with **one simple reason why** (the old projects were built for a clear head and a free Saturday; this is one small cloth, already drawn on). Rivals are close to this reason too, so who we speak to must do the work. Do not shout "easy" or "relaxing". Prove it by showing the real print size, a real first evening, and terms that hold. Never use "trust us" or "not a scam" as the pitch.
+**So What → do this.** Lead with **who she is** (a woman who still makes things) and back it with **one simple reason why** (the old projects were built for a clear head and a free Saturday; this is one small picture, already drawn on the cloth). Emberly uses this reason too, so who we speak to must do the work. Do not shout "easy" or "relaxing". Prove it by showing the real print size, a real first evening, and terms that hold. Never use "trust us" or "not a scam" as the pitch.
 
 ---
 
@@ -1187,5 +1211,8 @@ All read 30 Dec 2026. "WinningHunter" and "SimilarWeb" numbers are tool estimate
 - **[S69]** https://hopeforwidows.org/2018/03/6386/ (G-0073) · https://marbleheadweeklynews.com/the-sober-widow-adventures-in-retirement/ (G-0007) · US widow blog and column · read 30 Dec 2026
 - **[S70]** https://tierneycreates.com/tag/spousal-loss · blog (G-0052) · read 30 Dec 2026
 - **[S71]** https://www.craftclubco.com · Craft Club, store record and 10 top ads from WinningHunter · https://www.facebook.com/ads/library/?id=1648935753466255 · https://www.facebook.com/ads/library/?id=1093492773062801 · https://www.facebook.com/ads/library/?id=3253196904875677 (to https://get.craftclubco.com/hs-brain-adv/advertorial/, not opened) · https://www.facebook.com/ads/library/?id=4627151390864746 · read 30 Dec 2026
-- **[S72]** https://www.facebook.com/ads/library/?id=1001436916290968 (Emberly, "About that kit in your drawer.", seen 26-27 Sep 2026, US) · https://www.facebook.com/ads/library/?id=4558506710961872 (Emberly, headline "Finally, a project your size", 2 Nov to 29 Dec 2026) · https://www.facebook.com/ads/library/?id=1668593738334509 (Emberly, "blur into the TV and the phone", 4-29 Dec 2026) · ad text saved by WinningHunter · read 30 Dec 2026
+- **[S72]** https://www.facebook.com/ads/library/?id=4558506710961872 (Emberly, "always going way too big", headline "Finally, a project your size", 2 Nov to 29 Dec 2026, US) · https://www.facebook.com/ads/library/?id=1001436916290968 (Emberly, "About that kit in your drawer.", 26-27 Sep 2026, US) · https://www.facebook.com/ads/library/?id=2325560354938473 (Breathly, 24-30 Aug 2026, US) · https://www.facebook.com/ads/library/?id=1668593738334509 (Emberly, "blur into the TV and the phone", 4-29 Dec 2026) · ad text saved by WinningHunter · read 30 Dec 2026
 - **[S73]** https://www.joscountryjunction.com/what-im-working-on-334/comment-page-1/#comment-235244 · blog comment (G-0106), country not stated · site was down for the fact-check · read 30 Dec 2026
+- **[S74]** https://www.craftclubco.com/products/duck-duck-goose-square-pouch-kit · Craft Club best seller page · read 30 Dec 2026
+- **[S75]** https://get.craftclubco.com/hs-brain-adv/advertorial/ · Craft Club advertorial, dated 16 Dec 2026 · read 30 Dec 2026
+- **[S76]** https://www.craftclubco.com/policies/refund-policy · Craft Club refund policy · read 30 Dec 2026

@@ -12,7 +12,7 @@ L229 | done | §11 · Objections → answers > main table
 L230 | done | §11 · Objections → answers > Checklist
 L231 | done | §11 · Objections → answers > Power move (flaw raised; the flip is NOT PROVEN, the 4.3-star kit is a bound book)
 L232 | done | §11 · Objections → answers > main table (OPEN flags)
-L233 | done | §11 > What the objections change: the lock list (LOCK 3, 5, 6 updated for the Pair C ruling)
+L233 | done | Doc 3 §11 lock list, 10 locks
 L234 | done | §12 · Authority figure
 L235 | done | §12 · Authority figure
 L236 | done | §13 > The four questions, answered (rewritten for Pair C)
@@ -32,25 +32,25 @@ L249 | done | §13 · Unique mechanism > Step 1 · Raw material
 L250 | done | §13 · Unique mechanism > Step 1 · Raw material
 L251 | done | §13 · Unique mechanism > Step 1 · Raw material
 L252 | done | §13 · Unique mechanism > Step 1 · Raw material
-L253 | done | §13 > Step 2 · The problem in four links (Pair C chain added as lead; Pair A chain kept for angle 3)
-L254 | done | §13 > Step 2 · The problem in four links (Pair C chain added as lead; Pair A chain kept for angle 3)
-L255 | done | §13 > Step 2 · The problem in four links (Pair C chain added as lead; Pair A chain kept for angle 3)
-L256 | done | §13 > Step 2 · The problem in four links (Pair C chain added as lead; Pair A chain kept for angle 3)
-L257 | done | §13 > Step 2 · The problem in four links (Pair C chain added as lead; Pair A chain kept for angle 3)
+L253 | done | Doc 3 §13 Step 2, both chains
+L254 | done | Doc 3 §13 Step 2, both chains
+L255 | done | Doc 3 §13 Step 2, both chains
+L256 | done | Doc 3 §13 Step 2, both chains
+L257 | done | Doc 3 §13 Step 2, both chains
 L258 | done | §13 · Unique mechanism > Step 3 · What the product does
-L259 | done | §13 > Step 4 · The candidate pairs (Pair C lead by ruling; all four kept)
-L260 | done | §13 > Step 4 · The candidate pairs (Pair C lead by ruling; all four kept)
-L261 | done | §13 > Step 4 · The candidate pairs (Pair C lead by ruling; all four kept)
-L262 | done | §13 > Step 4 · The candidate pairs (Pair C lead by ruling; all four kept)
+L259 | done | Doc 3 §13 Step 4: 4 pairs
+L260 | done | Doc 3 §13 Step 4: 4 pairs
+L261 | done | Doc 3 §13 Step 4: 4 pairs
+L262 | done | Doc 3 §13 Step 4: 4 pairs
 L263 | done | §13 · Unique mechanism > Step 5 · The checks
 L264 | done | §13 · Unique mechanism > Step 5 · The checks
 L265 | done | §13 · Unique mechanism > Step 5 · The checks
 L266 | done | §13 · Unique mechanism > Step 5 · The checks
 L267 | done | §13 · Unique mechanism > Step 5 · The checks
-L268 | done | §13 > Step 6 · Scores (re-scored 30 Dec 2026 with Emberly's TV-on and "too big" ads and Craft Club; lead = Pair C by ruling)
-L269 | done | §13 > Step 6 · Scores (re-scored 30 Dec 2026 with Emberly's TV-on and "too big" ads and Craft Club; lead = Pair C by ruling)
-L270 | done | §13 > Step 6 · Scores (re-scored 30 Dec 2026 with Emberly's TV-on and "too big" ads and Craft Club; lead = Pair C by ruling)
-L271 | done | §13 > Step 6 · Scores (re-scored 30 Dec 2026 with Emberly's TV-on and "too big" ads and Craft Club; lead = Pair C by ruling)
+L268 | done | Doc 3 §13 Step 6. Fixed: Pair C stated as decided and proven, no open question left; all four pairs kept
+L269 | done | Doc 3 §13 Step 6. Fixed: Pair C stated as decided and proven, no open question left; all four pairs kept
+L270 | done | Doc 3 §13 Step 6. Fixed: Pair C stated as decided and proven, no open question left; all four pairs kept
+L271 | done | Doc 3 §13 Step 6. Fixed: Pair C stated as decided and proven, no open question left; all four pairs kept
 L272 | done | §13 > Step 7 · Finish (core picture, UMP, UMS, proof list and One Belief now Pair C)
 L273 | done | §13 > Step 7 · Finish (core picture, UMP, UMS, proof list and One Belief now Pair C)
 L274 | done | §13 > Step 7 · Finish (core picture, UMP, UMS, proof list and One Belief now Pair C)

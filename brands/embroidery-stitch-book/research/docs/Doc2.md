@@ -1,112 +1,26 @@
 # Doc 2 — The Customer
 
-Embroidery kit research · 30 Dec 2026, corrected after the fact-check.
+Embroidery kit research · 30 Dec 2026, corrected after the fact-check and a line-by-line audit.
+
+**Drive folder:** [Open the Drive folder](https://drive.google.com/drive/folders/1iKn08LJj-VmyE24MZgW_x48cFYJMkvXB)
+
 **Market (locked by the owner): US women 50+ who live alone. First ad persona: widowed, about 55–75, past the first months, once made things. Second ad persona: divorced or separated, 50+.**
 
 ## Top 5 takeaways
-(written by the lead after the fact-check)
-
-## Where this doc stands
-1. **The market is wide. The persona is narrow.** The store and page speak to all US women 50+ who live alone. The widow is only who the first ads picture. "55–75", "past the first months" and "once made things" are **our choices**, not findings.
-2. **What is well supported:** widowed writers often name the evening as the hard part of the day. **What is not:** that they want a craft for it, or that a US widow buys an embroidery kit for it. 0 rows.
-3. **Connection leads the core drivers.** A kit cannot honestly promise company. We point at "having a say over her own evening" instead. No widowed row says that in so many words. It is INFERENCE and a **bet** for the $300 test.
-4. **The enemy (the pat on the head) is a bet too.** About 8 of 21 widowed rows really show pity or being handled. None is American. US proof of pity: none.
-5. **"Lonely" and "widow" are her words too.** We leave them out of our voice by choice, not because she avoids them.
-6. **Craft helped or stopped?** In widowed rows it helped in 24 and stopped in 17 (US: 6 and 2). One row, G-0106, is in both. Rows were hand-picked, so neither is a rate. Do not say "most widows find craft helps", or the opposite.
-7. **Age.** The US widowed rows that state an age are 39, 80, 80s, mid-80s, 84 and 87. None is between 55 and 75.
-
-## Corrections made during verification
-What the draft said → what is true → source.
-
-**Who she is**
-1. The US widow was written up as the one buyer → the market is all US women 50+ who live alone (16.09M, about 6.6M reachable). The widow is the first ad persona. Owner's choice. [S1] [S2]
-2. "About 55–75" was backed by the sizes for all widows 50+ (6.65M) → widows **55–75** living alone are **2.64M**, about 1.1M reachable. [S1] [S2]
-3. "55–75" read as a finding → it is a choice. 59% of widows 50+ alone are 76 or older. [S1]
-4. Income $32,081, "about $2,700 a month" → $35,981 at 55–75, about $3,000 a month. [S1]
-5. "59.5% retired" and "22.4% of 65–74 still work" → 59.5% is all women 50+ alone. Widows 55–75 alone: 65.7% retired, 23.3% working. [S1]
-6. "73.4% own it" → right for all widows 50+. At 55–75 it is 72.0%. [S1]
-7. Online 74.0%, shop 61.9%, social 63.3% → right for all widows 50+. At 55–75: 82.1%, 68.0%, 70.4%, both 51.6%. [S2]
-8. Needlework 26.8% → at 55–75 it is 32.9%, give or take 8 points, so not proven higher. [S3]
-9. "Past the first months" was called INFERENCE while the typical day used writers days or weeks after the death (C-0089, C-0100, C-0097, C-0156) → marked as a choice, and the day is rebuilt from writers about five months to three years on. [S4]
-10. "Once made things" read as a fact → a choice. The US rows are about 6 or 7 people, mostly active stitchers who paused. Size NOT PROVEN. [S5]
-11. "2.9M divorced" → that is divorced **plus separated**. [S2]
-12. Divorced women had a short entry → they are now the second persona with a full block (§3A). [S1]
-
-**Counts**
-13. 1,806 rows, 767 voice, 312 widowed, 84 US, 551 stated → 1,805, 766, 311, 83, 550. Row G-0101 was removed: a working embroidery artist, on a page about a kind of death we do not bank. [S5]
-14. Craft helped 25, stopped 18 (US 7 and 3) → 24 and 17 (US 6 and 2), for the same reason. [S5]
-15. "US = 84 women", in effect → 83 rows from about 50 writers; 15 American by their own words. [S5]
-16. Reddit "30 other" → 46 other. [S5]
-17. The 76 dropped matches were counted but not listed → the list is printed near the end. [S5]
-18. Counts were given as exact → a random check found 12 of 62 matches did not fit. They are approximate. [S5]
-19. 357 "independent reviews" → right, but 109 of them are search or Amazon summary text. [S5]
-20. Lists were ranked however small → anything under 10 rows now says "not ranked". That covers all widowed desires, needs, objections, and all failed fixes but one. [S5]
-21. "Evenings worst 75 (25)" read as widows living alone → only 9 of the 75 say they live alone. 25 are US, 18 UK, 32 not stated. [S5]
-22. Awareness 109 / 63 / 31 / 3 of 206 → one split for all docs: 158 / 71 / 74 / 3 of 306, US 46 / 10 / 21 / 1 of 78. [S5]
-23. Nobody had flagged men in the widowed group → at least two rows are by men (C-0163, C-0172). A swipe phrase from C-0172 is out. [S6]
-24. Pool counts for "lonely" (346), "widow" (207) and guilt (1) stood as fact → "lonely" and "widow" figures are out; guilt is marked unverified. [S7]
-
-**Drivers, enemy, belief**
-25. "Treat connection and control as level" → **connection leads**, 108 to 93, and control falls to 35 without one pain tag. [S5]
-26. "145 to 45 (US 35 to 10)" → our re-count gives 145 to 35 (US 45 to 10). The draft had two figures swapped. [S5]
-27. "Control edges ahead" on stated wants → with misfit rows out it is 7 against 9 for connection. Neither is a ranking. [S5]
-28. "This evening is mine to fill" as the top driver → no widowed row says it. INFERENCE and a bet. [S5]
-29. The One Belief had different words in different docs → one wording everywhere, labelled a bet. (The lead's ruling.)
-30. "Being talked down to: 21" → about 8 of the 21 are really pity or being handled. No American pity quote. [S5]
-31. "Keep busy is a weaker enemy than pity", on 21 against 2 → on a strict read it is about 8 against 2. [S5]
-32. Keep the TV on, treated as our line → rivals have run it. It is a scene, not the mechanism, and not ours. [S8] [S9] [S10] [S11]
-33. Hooks led with "hands busy, the TV on" → they now lead with one small cloth, to match the lead mechanism. (The lead's ruling.)
-
-**Quotes used wrongly**
-34. One UK writer (C-0010, C-0272, C-0311) stood behind three drivers → now said openly. [S12]
-35. G-0095 and G-0096 were counted as two people → one writer, who also knits some nights. [S13]
-36. Friday in the sunroom (G-0081) was trigger 1 → that writer has children at home. Replaced with G-0048. [S14]
-37. G-0074, G-0075, G-0079 (one writer, widowed at 39, with a roommate) → removed. [S15]
-38. "LOVED living alone" (G-0085) → a younger writer moving in with a new partner. Replaced with G-0060. [S16]
-39. "I could watch what I wanted on TV" (G-0004) → about life **before** marriage. Removed. [S17]
-40. "One unending weekend" (G-0063) → written in the April 2020 lockdown. Removed. [S18]
-41. "Those evenings alone were too isolated" (G-0068) → about the pandemic. Replaced with G-0002. [S19]
-42. G-0005 was cut short → it ends "in order to keep busy". Full line restored. [S20]
-43. G-0077 read as the end of the story → the writer later found peace in evenings alone. Said so. [S21]
-44. C-0091 and C-0092 were used for the evening → both are about not sleeping. Out of the ladder and the journey. [S22]
-45. "I haven't moved off the couch" (C-0213) as the worst TV story → the post never mentions TV. Replaced with G-0009. [S23]
-46. "Hands busy after dinner" (G-0047) as a want → a journalist's line. No want is stated. Said so. [S24]
-47. The G-0101 quote under "Where she has won before" → removed with its row. Replaced with G-0105. [S25]
-48. G-0025 (aged 39) is in the evening count → still counted, now said here. [S5]
-49. C-0165 opened the emotional journey → it is about dinner and does not fit its tag. Replaced with C-0108. [S26]
-
-**The product**
-50. "Loose cloth in a hoop is easier than a page sewn shut" → no evidence. The 4.3-star kit is a bound fabric book sold against loose cloths. Removed. [S27]
-51. "Say three printed cloths" → the supplier and format are open. Say what really ships.
-52. "The supplier's English sheet has a misprint" → not seen in hand. Removed.
-53. Craft Club was missing → its ads already say the design is printed on the canvas. Limit added in §10B. [S8]
-
-**Checks that changed a label**
-54. The fact-check could not open Jo's Country Junction or Better After 50 → both opened on a second try, and every quote used here from them was found on the page. No longer unverified. [S25] [S28]
-55. Reddit, Quora, SeniorForums, QuiltingBoard, Etsy and Kentucky paper quotes looked the same as checked ones → each is now marked unverified.
-56. Sources pointed at our own working files → now public links, or "our tally" with how it was counted.
-
-## How to read the counts
-- **W** = writer states a husband, wife or partner died (311 rows). **US** = those also tagged US (83). **T** = widowed, divorced, never married or lives alone, all stated (550). **R** = product reviews (1,039), with the independent ones (not on a brand's own site, 357) in brackets. **Other voice** = forum or blog rows where the writer's status is not stated.
-- All counts come from a script [S5]. DATA. The full clean tables are in Doc2-clean-counts.md, for the other docs to use.
-- Rows were picked by topic. **A count ranks things inside this bank. It is not a share of all widows.**
-- **No ranking on fewer than 10 rows.** Where a list drops below 10 it says "not ranked: under 10 rows".
-- **Counts are approximate.** I read the quotes behind the tags and dropped 76 tag matches on 73 rows that did not fit. The full list is near the end of this doc. A random check of 62 matches then found 12 that did not fit (about 1 in 5). Ten of those are still counted: C-0028, C-0091, C-0165, C-0175, C-0309, C-0312, C-0494, C-0504, C-0555, C-0594.
-- **US rows are fewer people than rows.** The 83 US rows come from about 50 writers. 15 rows are American by the writer's own words. 62 are "US" only because the site or paper is. 6 give no basis. The 25 US "evenings worst" rows come from about 19 writers.
-- **At least two widowed rows were written by men** (C-0163, C-0172: the open pages say "wife"). They are still in the counts. I quote neither. Only 103 of 311 widowed rows state the writer is a woman (60 of 83 in the US).
-- 109 of the 357 independent reviews are search-result or Amazon summary text, not reviews somebody opened.
-- Labels: VERBATIM = copied from the page. SNIPPET = search-result text only. **unverified** = we could not open the page to check it, so never use it in an ad. DATA = counted or measured. INFERENCE = my reading.
-
----
+1. **The hard hours are dinner to bed.** "Evenings are worst" is the top pain: 144 of 764 rows of people's own words, 75 of them widowed. → **Set the ad in that window.** The proof is mostly from widows, and much of it is from the UK or gives no country.
+2. **What she wants most is company, and a kit cannot give it.** Connection leads her deeper wants, 106 widowed rows to 93 for having a say over her evening. → **Never promise less loneliness. Promise something to do, and something to show for it.**
+3. **She knows the problem, not the product.** 156 of 304 widowed rows name the hard time and no fix; 3 name a product. → **Use an advertorial before the offer page.**
+4. **Craft helped 24 people and stalled for 17.** Grief and tiredness stop hands too. → **Easy to start, easy to stop. Do not aim at the first months after a death.**
+5. **We have not seen a US woman living alone buy one of these kits.** No embroidery-kit review in the bank says she lives alone or is widowed. A few reviews of puzzles, diamond painting and paint-by-numbers do. The US rows come from about 50 writers. → **Treat the buyer as a bet. Show the page to 10 real women first.**
 
 ## §2C · Data bank summary
 
-**How much:** 1,805 unique rows: 766 from forums, blogs, papers and comments, and 1,039 product reviews. [S5] DATA
+**How much:** 1,805 unique rows: 766 from forums, blogs, papers and comments, and 1,039 product reviews. We count 764 of the 766: two are by men. [S5] DATA
 
 ### Rows per source type
 - Gransnet (UK forum): 194
 - Reddit (search snippets only): 77 r/AskWomenOver60 · 53 r/widowers · 33 r/LivingAlone · 23 r/AskWomenOver50 · 21 r/Divorce · 46 other
-- Grief in Common forum: 48
+- Grief in Common forum: 48 (2 by men, not counted)
 - Sixty and Me comments: 38
 - Can I Do It Alone? (Substack): 35
 - Hope for Widows (US): 25
@@ -116,32 +30,59 @@ What the draft said → what is true → source.
 
 **Missing or thin:** TikTok 0 rows. X 0 usable (shops and spam only). YouTube comments 2: the comment sections did not load. Facebook 2. Reddit was never opened, only its search snippets.
 
+**Gaps in the columns:** every row has its quote, link, platform and solidity label. A date is on 402 of the 766 voice rows and 931 of the 1,039 reviews: many pages show none. Stars are on 930 reviews. "Trusted authority" is tagged on 1 voice row and "burned" on 4, so §12 in Doc 3 leans on word searches.
+
 **So What → do this:** the bank passes the 100-snippet and 4-source test. It is weak on video comments and on US women aged 55–75. Fill that gap from the comments on the $300 test ads.
 
 ### Top 10 of each tag
 Number shown is W, then US in brackets, unless the line names another column. Only items with 10 or more rows are ranked.
 
-- **Pain:** ranked: evenings worst 75 (25) · house too quiet 30 (13) · empty weekends 29 (5) · grief 27 (14) · coming home empty 27 (10) · patronising words 21 (1) · nobody to talk to 19 (2) · eating alone 18 (9) · no energy for hobby 17 (2) · too tired 12 (0)
+- **Pain:** ranked: evenings worst 75 (25) · house too quiet 30 (13) · grief 27 (14) · coming home empty 27 (10) · empty weekends 27 (5) · patronising words 21 (1) · nobody to talk to 19 (2) · eating alone 18 (9) · no energy for hobby 17 (2) · too tired 12 (0)
 - **Desire:** **no widowed ranking, under 10 rows each.** connection 7 (0) · routine 6 (2) · something to do in evening 4 (2) · calm mind 3 (1) · fill the silence 2 (2) · learn new thing 2 (1) · gift to family 2 (1) · relive mum or grandma 1 (1) · sense of accomplishment 1 (0) · less screen time 1 (0)
 - **Need:** **no widowed ranking, under 10 rows each.** Independent reviews, ranked: clear instructions 104 (W 0) · no experience needed 56 (W 0) · video help 44 (W 0) · good quality thread 20 (W 0) · everything included 15 (W 0) · large print or easy to see 12 (W 0) · *under 10:* portable lap 8 (W 1) · fair price 6 (W 0) · can stop and start 2 (W 0) · finish in one sitting 0 (W 0)
 - **Objection:** **no widowed ranking, under 10 rows each.** Independent reviews, ranked: poor instructions 43 (W 0) · refund trouble 39 (W 0) · small or hard to see 37 (W 0) · scam worry 27 (W 1) · poor quality fabric 24 (W 0) · late delivery 22 (W 0) · not as pictured 22 (W 0) · too hard 20 (W 2) · thread breaks or tangles 19 (W 0) · missing items 13 (W 0)
-- **Failed solution:** ranked: keeping busy daytime 10 (3) · *not ranked, under 10 widowed rows:* tv 8 (3) · eating or wine 3 (2) · therapy or grief group 2 (0) · reading 1 (1) · sleeping pills 1 (0) · clubs church T 1 · other craft kit R 5 (3) · phone social media R 12 (2)  (only 9 exist)
-- **Trigger:** ranked: spouse died 180 (36) · *not ranked, under 10 widowed rows:* winter dark evenings 8 (2) · retired 3 (2) · last child left 1 (1) · divorce or split T 23 · gift received T 1 · found old sewing box T 1 · holiday or anniversary R 66 (18) · quit tv or phone R 8 (2) · saw ad R 5 (2)
+- **Failed solution:** **no widowed ranking, under 10 rows each.** keeping busy daytime 9 (3) · tv 8 (3) · eating or wine 3 (2) · therapy or grief group 2 (0) · reading 1 (1) · sleeping pills 1 (0) · clubs church T 1 · other craft kit R 5 (3) · phone social media R 12 (2)  (only 9 exist)
+- **Trigger:** ranked: spouse died 178 (36) · *not ranked, under 10 widowed rows:* winter dark evenings 8 (2) · retired 3 (2) · last child left 1 (1) · divorce or split T 23 · gift received T 1 · found old sewing box T 1 · holiday or anniversary R 66 (18) · quit tv or phone R 8 (2) · saw ad R 5 (2)
 - **Misconception:** **no widowed ranking, under 10 rows each.** thought it was a bigger book or canvas 9 (W 0) · expected real embroidery floss, got sewing thread 8 (W 0) · thought the store was local, ships from China 6 (W 0) · expected a bound book, got loose sheets 5 (W 0) · thought written instructions were in the box 4 (W 0) (first number: independent reviews)  (only 5 exist)
 - **Belief:** ranked: likes living alone 36 (4) · craft helped 24 (6) · craft stopped in grief 17 (2) · evenings ok 14 (3) · *not ranked, under 10 widowed rows:* alone not lonely 9 (3) · keeping busy helps 4 (1) · hobby not enough 4 (0) · nothing fills it 2 (2) · its for grandmas 2 (2) · busy does not fix it 2 (1)
 - **Emotional state:** ranked: lonely 47 (18) · calm 39 (5) · sad 25 (14) · *not ranked, under 10 widowed rows:* anxious 7 (3) · hopeful 6 (6) · bored 5 (0) · joyful 4 (2) · ashamed 3 (0) · numb 3 (0) · grateful 1 (0)
 - **Burned:** **no widowed ranking, under 10 rows each.** Independent reviews, ranked: yes 122 (W 0)  (only 1 exist)
 - **Authority:** **no widowed ranking, under 10 rows each.** YouTube 7 (W 0) · Trustpilot 6 (W 0) · teacher on video (brand founder) 2 (W 0) · daughter 0 (W 0) · yes 0 (W 0) (first number: independent reviews)  (only 5 exist)
+- **Buyer group** (voice rows; one row can sit in two): widowed 309 (83) · lives alone 206 · divorced 88 · aged 60 or more 79 · retired 25 · never married 25 · experienced stitcher 24 · in their 50s 24 · beginner 22 · lapsed stitcher 13 · *under 10:* gift buyer 7 (reviews: 94)
+- **Great phrase:** 140 voice rows flagged. The best are in §14.
 
 ### Awareness, the one split all docs use
-| Stage | Widowed (306 readable) | US widowed (78) | Divorced (84) |
+| Stage | Widowed (304 readable) | US widowed (78) | Divorced (84) |
 |---|---|---|---|
-| Knows the problem | 158 (52%) | 46 (59%) | 23 (27%) |
+| Knows the problem | 156 (51%) | 46 (59%) | 23 (27%) |
 | Knows of an answer | 74 (24%) | 21 (27%) | 9 (11%) |
 | Not looking at it as a problem | 71 (23%) | 10 (13%) | 48 (57%) |
 | Knows a product | 3 (1%) | 1 (1%) | 4 (5%) |
 
 [S5] DATA. The US-blog rows had no stage, so they were set by hand.
+
+### How to read the counts
+- **W** = writer states a husband, wife or partner died (309 rows). **US** = those also tagged US (83). **T** = widowed, divorced, never married or lives alone, all stated (548). **R** = product reviews (1,039), with the independent ones (not on a brand's own site, 357) in brackets. **Other voice** = forum or blog rows where the writer's status is not stated.
+- All counts come from a script [S5]. DATA. The full tables are in our tally file, Doc2-clean-counts.md.
+- Rows were picked by topic. **A count ranks things inside this bank. It is not a share of all widows.**
+- **No ranking on fewer than 10 rows.** Where a list drops below 10 it says "not ranked: under 10 rows".
+- **Counts are approximate.** I read the quotes behind the tags and dropped 76 tag matches on 73 rows that did not fit. The full list is near the end of this doc. A random check of 62 matches then found 12 that did not fit (about 1 in 5). Ten of those are still counted: C-0028, C-0091, C-0165, C-0175, C-0309, C-0312, C-0494, C-0504, C-0555, C-0594.
+- **US rows are fewer people than rows.** The 83 US rows come from about 50 writers. 15 rows are American by the writer's own words. 62 are "US" only because the site or paper is. 6 give no basis. The 25 US "evenings worst" rows come from about 19 writers.
+- **This research is about women, so two widowed rows by men are not counted** (C-0163, C-0172: the open pages say "wife"). They stay in the bank, marked. Others may hide: only 103 of 309 widowed rows state the writer is a woman (60 of 83 in the US).
+- 109 of the 357 independent reviews are search-result or Amazon summary text, not reviews somebody opened.
+- Labels: VERBATIM = copied from the page. SNIPPET = search-result text only. **unverified** = we could not open the page to check it, so never use it in an ad. DATA = counted or measured. INFERENCE = my reading.
+
+---
+
+## Where this doc stands
+1. **The market is wide. The persona is narrow.** The store and page speak to all US women 50+ who live alone. The widow is only who the first ads picture. "55–75", "past the first months" and "once made things" are **our choices**, not findings.
+2. **What is well supported:** widowed writers often name the evening as the hard part of the day. **What is not:** that they want a craft for it, or that a US widow buys an embroidery kit for it. 0 rows.
+3. **Connection leads the core drivers.** A kit cannot honestly promise company. We point at "having a say over her own evening" instead. No widowed row says that in so many words. It is INFERENCE and a **bet** for the $300 test.
+4. **The mechanism is proven, not new.** Emberly, the biggest stitch-book seller we found, already runs it. Our bet is on the buyer we speak to and the voice (§10B).
+5. **The enemy (the pat on the head) is a bet too.** About 8 of 21 widowed rows really show pity or being handled. None is American. US proof of pity: none.
+6. **"Lonely" and "widow" are her words too.** We leave them out of our voice by choice, not because she avoids them.
+7. **Craft helped or stopped?** In widowed rows it helped in 24 and stopped in 17 (US: 6 and 2). One row, G-0106, is in both. Rows were hand-picked, so neither is a rate. Do not say "most widows find craft helps", or the opposite.
+8. **Age.** The US widowed rows that state an age are 39, 80, 80s, mid-80s, 84 and 87. None is between 55 and 75.
 
 ---
 
@@ -183,7 +124,7 @@ Two steps. First the market the owner locked. Then the one person the first ads 
 | **Widowed first** | Hard evenings show up most in widowed posts: 3.2%, against 1.9% for "lives alone", 0.6% divorced (2 of 309), 0 of 127 never married [S7] | About 50 widowed posts truly say it, mostly UK or no country given, from a pool that is 61% widowed. It cannot size the US | CHOICE, some support |
 | **About 55–75** | More of them are online than widows 50+ as a whole (82.1% v 74.0%) [S2] | 59% of widows 50+ alone are 76 or older [S1]. No US widowed row states an age in this band | CHOICE |
 | **Past the first months** | Selling into fresh grief is wrong, and focus is poor then. Trouble concentrating is a named sign of grief [S30] | Two writers could not stitch or plan early on (C-0582, unverified; G-0069). Many "hard evening" quotes come from the first weeks | CHOICE |
-| **Once made things** | It fits the lead angle: old projects too big for an evening | 11 US rows, about 6 or 7 people. Most were active stitchers who paused, found on craft sites. **How many widows this fits: NOT PROVEN** | CHOICE, weak support |
+| **Once made things** | It fits the first ad angle: old projects too big for an evening | 11 US rows, about 6 or 7 people. Most were active stitchers who paused, found on craft sites. **How many widows this fits: NOT PROVEN** | CHOICE, weak support |
 
 **The nearest real match** for "used to, then came back years later" gives no country: "So now I’m back to stitching away" (country not stated, widowed, G-0108, VERBATIM [S31]), five years after the death. In the US there is a Kentucky woman in a journalist's words (G-0135, unverified) and one who had taken a single class decades before (G-0102).
 
@@ -194,15 +135,15 @@ Two steps. First the market the owner locked. Then the one person the first ads 
 |---|---|---|---|
 | Age | About 55–75 | A choice, see above. 22 W rows state 60 or more | CHOICE |
 | Life stage | Widowed, past the first months, mostly retired | 65.7% retired [S1]. 5 W rows say so | DATA for retired |
-| Household | One person. Often a pet | 46 W rows (5 US) state living alone. 20 W rows (6 US) mention a cat or dog [S5] | DATA |
+| Household | One person. Often a pet | 45 W rows (5 US) state living alone. 20 W rows (6 US) mention a cat or dog [S5] | DATA |
 | Income | Middle figure $35,981 a year, about $3,000 a month before tax | Widows 55–75 alone [S1] | DATA |
-| Work | 23.3% still work | [S1]. 16 W rows use the words work, job or retired | DATA. Job type: NOT PROVEN |
+| Work | 23.3% still work | [S1]. 16 W rows use the words work, job or retired | DATA. Job type: NOT PROVEN. INFERENCE: mostly none, she is retired |
 | Home | 72.0% own it | [S1] | DATA |
 | Place | US. Same map as the market above | Not cut for this persona | DATA for the market |
 | Online | 82.1% use the internet. Of those, 68.0% shop online, 70.4% use social, 51.6% do both (give or take 4 points) | [S2] | DATA |
 | Craft past | Once made things | W rows: 21 experienced stitchers (11 US), 5 lapsed (2 US). 32.9% of widows 55–75 alone did needlework in 2022, give or take 8 points [S3] | "Once did, now stopped": NOT PROVEN |
 
-No SimilarWeb figure for her was in the evidence. Census is used instead.
+**Who visits the proven sellers** (SimilarWeb, a model, November 2026): Emberly's visitors are 76.9% women and 32.1% aged 55 or more. [S221] Clever Poppy's are 81.9% women and 43.0% aged 55 or more; its biggest age group is 55–64, at 28.9%. [S222] DATA. **Against us:** about 68% of Emberly's visitors are under 55. No tool shows who lives alone, so the table above rests on Census figures.
 
 **So What → do this:** $49.99 is a real purchase on about $3,000 a month. That price is not proven for this kind of kit. Say what is in the box and what she will have made, before the price.
 
@@ -215,7 +156,7 @@ Each step is a real line from a different person, all past the first months. Joi
 - **The weekend is longer.** "nights and weekends can be pure hell to get through alone" (US, widowed, G-0062, VERBATIM [S36]) Nearly three years on.
 - **And for some it eases.** "after ten months of enduring his absence, I can cope with coming home to the empty house" (US, widowed, G-0059, VERBATIM [S37])
 
-**So What → do this:** set the ad between dinner and bed, not in bed and not at the funeral. The scene is a lamp, a chair and a small cloth.
+**So What → do this:** set the ad between dinner and bed, not in bed and not at the funeral. The scene is a lamp, a chair and one small picture on cloth.
 
 ### How she sees the world
 Each line rests on a quote or is marked.
@@ -223,7 +164,7 @@ Each line rests on a quote or is marked.
 **Religion: NOT PROVEN.** In the W rows I found only loose words such as "blessing". Church as part of life was named by divorced writers, not widowed US ones: "It feels good having the added support of a church family." (US, divorced, G-0098, VERBATIM [S38]) Searched: church, faith, God, pray, bless, spiritual.
 - *Do this:* no Bible lines and no jokes about faith.
 
-**Politics: NOT PROVEN.** I searched all 766 voice rows for party, vote, president and similar words and found no political statement. The nearest is what is on the TV: "CNN’s Wolf Blitzer, who reported the news to me each evening" (US, widowed, G-0016, VERBATIM [S39])
+**Politics: NOT PROVEN.** I searched all 764 voice rows for party, vote, president and similar words and found no political statement. The nearest is what is on the TV: "CNN’s Wolf Blitzer, who reported the news to me each evening" (US, widowed, G-0016, VERBATIM [S39])
 - *Do this:* stay out of it completely.
 
 **Social: "I am not a sad old lady."**
@@ -329,7 +270,7 @@ Ranked by fit with the kit and reach. Group 1 is the second ad persona and gets 
 
 **Where she is:** Gransnet (15 rows, UK), Reddit women-over-50, over-60, living-alone and divorce groups (34, snippets), Better After 50 (11), Business Insider essays (7), Sixty and Me (5), Midlife Divorce Recovery (2).
 
-**Angle (a bet): "My evening, my way."** Her chair, her remote, a small cloth already drawn on, and something to show for it. Happy, a little cheeky. The first-time writer above fits our One Belief well: nothing to plan, done in a couple of hours.
+**Angle (a bet): "My evening, my way."** Her chair, her remote, a small picture already drawn on the cloth, and something to show for it. Happy, a little cheeky. The first-time writer above fits our One Belief well: nothing to plan, done in a couple of hours.
 
 **What argues against her as the first persona**
 - Hard evenings turn up in only 0.6% of divorced posts (2 of 309), against 3.2% of widowed ones [S7]. With so few posts this cannot rule her out.
@@ -395,20 +336,20 @@ How big is the evening pain? A script tied 75 of 3,189 posts with a stated statu
 > "Evenings are the hardest for me by far. I believe it is because of the quiet."
 > — country not stated · widowed · G-0051 · VERBATIM [S71]
 
-3. **Empty weekends.** **W 29 · US 5 · T 39 · R 0 (0) · other voice 8**
-
-> "Weekends are often difficult and long for widowed people, and holiday weekends are especially challenging."
-> — US · widowed · G-0082 · VERBATIM [S72]
-
-4. **Grief itself.** **W 27 · US 14 · T 27 · R 13 (0) · other voice 8** We do not sell to this.
+3. **Grief itself.** **W 27 · US 14 · T 27 · R 13 (0) · other voice 8** We do not sell to this.
 
 > "After everyone was gone, I was sad and lonely and cried much of the time."
 > — US · widowed · G-0010 · VERBATIM [S33]
 
-5. **Coming home to nobody.** **W 27 · US 10 · T 40 · R 0 (0) · other voice 3**
+4. **Coming home to nobody.** **W 27 · US 10 · T 40 · R 0 (0) · other voice 3**
 
 > "I actually sat in my car in the dark garage for nearly an hour"
 > — US · widowed · G-0058 · VERBATIM [S73]
+
+5. **Empty weekends.** **W 27 · US 5 · T 37 · R 0 (0) · other voice 8**
+
+> "Weekends are often difficult and long for widowed people, and holiday weekends are especially challenging."
+> — US · widowed · G-0082 · VERBATIM [S72]
 
 6. **Being talked down to, pitied or hurried.** **W 21 · US 1 · T 25 · R 0 (0) · other voice 6** **The count is too high for what it claims.** Read one by one, about 8 of the 21 are pity or being handled (C-0212, C-0315, C-0316, C-0317, C-0319, C-0320, C-0321, C-0324) and 3 come near (C-0322, C-0329, C-0332). The rest dislike the word "widow", say they will never move on, or feel left out by couples. The one US row is about being rushed. **There is no American pity quote.**
 
@@ -536,7 +477,7 @@ Note the end: this writer **chose** to keep busy.
 
 (this row carries no count: it was not tagged)
 
-**So What → do this:** set the scene in the evening. Coming home and the empty weekend are second scenes. The stalled craft (17 rows here, 20 stopped-craft rows under Mindset) is what the lead angle speaks to. Leave out grief, sleep, drink and phone.
+**So What → do this:** set the scene in the evening. Coming home and the empty weekend are second scenes. The stalled craft (17 rows here, 20 stopped-craft rows under Mindset) is what the first ad angle speaks to. Leave out grief, sleep, drink and phone.
 
 ### Desires (not ranked for widows: under 10 rows each)
 She states very few wants. The biggest widowed count is 7. The biggest US count is 2. So the order below is not a ranking, and **there is no US #1 desire**: "something to do in the evening", "a shape to the day" and "something in the silence" tie on 2.
@@ -835,7 +776,7 @@ Counts of 10 or more W rows come first. From "Alone isn't lonely" down: not rank
 5. One day being home is all right. "living alone is easier" (US, widowed, G-0012, VERBATIM [S33]) (a little over a year on)
 
 ### Where she has won before
-- **A smaller project than the old one.** Two people moved to smaller hand work when the big project was too much: a US quilter who turned to small paper pieces in the evening (G-0052) and a quilter who "did cross stitch instead" (G-0106). This is the whole proof behind our lead mechanism. Two people.
+- **A smaller project than the old one.** Two people moved to smaller hand work when the big project was too much: a US quilter who turned to small paper pieces in the evening (G-0052) and a quilter who "did cross stitch instead" (G-0106). In her own words, these two people are all we have for the "small" part of our mechanism. The rest of the proof is a rival's ad (§10B).
 - **Going back after a break.** "to concentrate and sew took a while to get back" (country not stated, widowed, G-0105, VERBATIM [S25]) (nearly two years)
 - **First-timers too, but rarely.** "This is my first block ever, my husband passed away very unexpectedly in July and this has helped keep my hands busy" (country not stated, widowed, G-0169, SNIPPET, unverified [S140])
 
@@ -857,7 +798,7 @@ Counts of 10 or more W rows come first. From "Alone isn't lonely" down: not rank
 - **Anxiety (answered in §11):** too small to see, no steps, too hard, not as pictured, can't return it. From reviews.
 - **Habit (answered in §11):** the TV asks nothing of her; no energy (17 W); and for some, his absence is in the craft itself (§10B). Rivals are not the habit. The remote is.
 
-**So What → do this:** the push is strong and the pull is thin. The ad has to show the pull: one small cloth, already drawn on, a flower growing, and stopping halfway along a line with no harm done.
+**So What → do this:** the push is strong and the pull is thin. The ad has to show the pull: one small picture, already drawn on the cloth, a flower growing, and stopping halfway along a line with no harm done.
 
 ---
 ## §10A · Desire ladder
@@ -892,7 +833,7 @@ I counted two ways, because one count alone would mislead. **Desire rows** = row
 
 | Core driver | Desire rows W (US) | All rows W (US) | Fed by ladders |
 |---|---|---|---|
-| Connection / love | 9 (2) | 108 (30) | 1, 5 |
+| Connection / love | 9 (2) | 106 (30) | 1, 5 |
 | Control of her own evening | 10 (4) | 93 (30) | 2, 3, 10 |
 | Freedom | 0 (0) | 38 (4) | 16 |
 | Identity | 3 (2) | 31 (9) | 6, 8, 14, 15 |
@@ -900,22 +841,22 @@ I counted two ways, because one count alone would mislead. **Desire rows** = row
 | Significance | 3 (1) | 13 (5) | 7, 9, 11 |
 | Security / peace | 3 (1) | 12 (2) | 4, 13 |
 
-- **#1 is connection.** It leads on all rows, 108 to 93.
+- **#1 is connection.** It leads on all rows, 106 to 93.
 - **Control rests on one pain tag.** Take "evenings are the worst" out and control falls from 93 to 35 (US 30 to 10). I put that tag under control. That was my choice, not hers.
-- If those rows moved to connection, it would lead 145 to 35 (US 45 to 10). 38 of the 75 also carry a company tag of their own.
-- With the known misfit rows out, the fact-check got 105 to 85 (US 28 to 25), and on stated wants 9 for connection and 7 for control. Stated wants are under 10, so that is not a ranking.
+- If those rows moved to connection, it would lead 143 to 35 (US 45 to 10). 38 of the 75 also carry a company tag of their own.
+- With the known misfit rows out, the fact-check got 105 to 85 (US 28 to 25; run before the two men's rows came out), and on stated wants 9 for connection and 7 for control. Stated wants are under 10, so that is not a ranking.
 - **One UK writer sits behind three drivers.** C-0010 (freedom), C-0272 (connection) and C-0311 (self-worth) are the same person.
 - **A kit does not answer connection.** Four W rows say a hobby is not enough. "helps with the boredom but not the loneliness" (UK, widowed, C-0229, VERBATIM [S151])
 
 ### Wire it in
-- **Surface (hooks):** something to do tonight, one small cloth, something to show for it.
+- **Surface (hooks):** something to do tonight, one small picture, something to show for it.
 - **§9 One Belief. A BET, same words as Docs 3 and 4:**
 
-> "A small cloth with the picture already drawn on it is the key to having something to do in the evening, and something to show for it, because there is nothing to plan and she can stop partway."
+> "A small picture, already drawn on the cloth, is the key to having something to do in the evening, and something to show for it, because there is nothing to plan and she can stop partway."
 
 - It speaks to beginners too, not only to women who once made things.
 - **Why not point it at #1?** The playbook says to. But #1 (connection) is his place, and we cannot sell it. We point at the top driver a kit can honestly serve: a say over her own evening. INFERENCE, and a bet.
-- **What the bet stands on:** "something to do in the evening" is 2 true rows among US widows, level with two other wants. Two people sized down to a smaller project (G-0052, G-0106). 20 voice rows tell of a stalled craft. That is all.
+- **What the bet stands on:** "something to do in the evening" is 2 true rows among US widows, level with two other wants. Two people sized down to a smaller project (G-0052, G-0106). 20 voice rows tell of a stalled craft, but only 1 of the 20 blames size. That is all.
 - **§4B identity:** a woman who still makes things (identity: 31 W rows, 9 US). Also a bet. Show the brand line to 10 US women who live alone before building on it.
 - **§13B story:** may show the empty chair. Must not say the kit fills it.
 - **"Something to show for it"** (significance) is thin in widowed rows (13; US 5) and stronger in reviews. Use it as the result, not the reason.
@@ -927,10 +868,10 @@ I counted two ways, because one count alone would mislead. **Desire rows** = row
 
 ## §10B · What she already uses
 
-Only "keeping busy" has 10 widowed rows. **The rest are not ranked: under 10 rows.** The numbers are only labels. "Fail" means the writer said it did not fix the evening. It does not mean the thing is useless.
+**Nothing here is ranked: every one has under 10 widowed rows.** They are listed highest count first, and the numbers are only labels. "Fail" means the writer said it did not fix the evening. It does not mean the thing is useless.
 
 ### 1. Keeping busy all day
-**Fail:** **W 10 · US 3 · T 15 · R 0 (0) · other voice 3**
+**Fail:** **W 9 · US 3 · T 14 · R 0 (0) · other voice 3**
 - **Like:** "never ever idle or at a loss how to spend my time" (UK, widowed, C-0206, VERBATIM [S152])
 - **Dislike:** "Most days I keep busy enough but boy when things get idle or quiet" (country not stated, widowed, G-0113, VERBATIM [S144])
 - **Worst story:** "stay busy all day and STILL come home to an agonizingly lonely, dark house" (US, widowed, G-0077, VERBATIM [S21]) A past stage: the same writer later found "a quiet peace and contentment in my nights alone".
@@ -1005,8 +946,9 @@ Only "keeping busy" has 10 widowed rows. **The rest are not ranked: under 10 row
 - **Dislike:** "partly because it reminds me of him" (country not stated, widowed, C-0084, SNIPPET, unverified [S167])
 - **Why it stalled:** no energy or focus for the big old project (G-0053, G-0105), or his memory is in it (C-0084).
 - **Worst story:** "I got so mad at him even though he was gone that I tossed all cross-stitch supplies in trash." (country not stated, widowed, G-0108, VERBATIM [S31]) The writer went back to it.
-- **Our gap (the lead mechanism, a bet):** "It's not that you gave up making things. The projects in the cupboard were built for a clear head and a free Saturday." So: one small cloth, already drawn on, nothing to plan, stop halfway along a line.
-- **Its limits:** the proof is two people who sized down (G-0052, G-0106) plus the 20 stalled rows. How many women once made things is NOT PROVEN. Emberly already says "Finally, a project your size" [S168], and Craft Club's ads already say the design is printed on [S8]. Only the cause (old projects too big for an evening) was not found in the ads we read.
+- **Our gap (the mechanism, decided):** "It's not that you gave up making things. The projects in the cupboard were built for a clear head and a free Saturday." So: "One small picture, already drawn on the cloth. Nothing to plan. You can stop halfway along a line."
+- **It is proven, not new.** Emberly already runs it, cause and method in one ad: "Her problem was never starting. It was always going way too big. 🧵 This is one page at a time, and the pattern's already printed for you." Seen in the US from 2 November to 29 December, about 57 days. [S168] They left it on. That is not proof of profit. Craft Club's ads also say the design is already printed. [S8]
+- **Its limits:** from her side we have two people who sized down (G-0052, G-0106) and 20 stalled rows, of which only 1 blames size (G-0141, unverified). How many women once made things is NOT PROVEN. So our difference has to come from who the store speaks to and the voice. Both are bets.
 
 **Cheap stitch-book kits (direct rivals).** 294 of 1,039 reviews describe being let down (122 independent). This tag covers all craft kits, not only stitch books.
 - **Like:** "For the price, getting a full sampler book, materials, and clear instruction is kind of wild." (country not stated, independent review, B-0213, SNIPPET [S169])
@@ -1045,7 +987,7 @@ Joined up from different people, so the order is INFERENCE.
 3. **Looking for something to do:** "What can I do tonight to fight the loneliness?" (US, widowed, G-0064, VERBATIM [S89]) She looks for a way through tonight. **No row shows her looking for a product.**
 4. **Relief and commitment:** "I did cross stitch instead." (country not stated, widowed, G-0106, VERBATIM [S177]) and, from a UK widow of 76, "I am never idle, always things to do" (UK, widowed, C-0025, VERBATIM [S178])
 
-**Where our traffic comes in: between 1 and 2.** Of 306 W rows we could read for a stage, 158 (52%) know the problem, 74 (24%) know of an answer, 71 (23%) are not looking at it as a problem and 3 (1%) know a product. US: 46, 21, 10 and 1 of 78.
+**Where our traffic comes in: between 1 and 2.** Of 304 W rows we could read for a stage, 156 (51%) know the problem, 74 (24%) know of an answer, 71 (23%) are not looking at it as a problem and 3 (1%) know a product. US: 46, 21, 10 and 1 of 78.
 
 **So What → do this:** open on the scene, not the kit. She is not shopping for embroidery.
 
@@ -1136,8 +1078,26 @@ Joined up from different people, so the order is INFERENCE.
 
 **So What → do this:** hooks come from the first three groups, and only from lines **not** marked unverified. Show the "hard part" words in a real tester's mouth only, never in ours and never with "you".
 
+### Thread-title hooks
+The most-answered threads we found, by the comment count the site shows. The titles come from the thread address, so the punctuation may differ. DATA. Nearly all are from Gransnet, a UK site. Reddit does not show counts in search text, so none is listed.
+- "Cross-stitch" — 477 comments [S223]
+- "Spending weekend alone" — 207 comments [S224]
+- "Do any of you still do knitting as a hobby" — 152 comments [S225]
+- "Long evenings" — 84 comments [S226]
+- "Want to take up embroidery/crochet again but who will want the results?" — 81 comments [S227]
+- "What do you do in the evening" — 70 comments [S98]
+- "A perfect evening with yourself" — 61 comments [S228]
+- "Dark evenings" — 52 comments [S229]
+- "How do you spend your evenings" — 34 comments [S230]
+- "It looked so simple on the box. Cross-stitch, hmm" — 30 comments [S231]
+- "Nights are the hardest" — 16 comments on the page we read [S232]
+
+**Bigger, but not for us:** "I'm starting this thread for anyone who is widowed" 581 [S233] · "Widowhood" 512 [S234] · "Feeling lonely? Let's chat and support each other" 450 [S235]. They use the words we leave out.
+
+**So What → do this:** try "Long evenings", "What do you do in the evening" and "It looked so simple on the box" as email subjects first. The embroidery one ("who will want the results?") is a worry to answer on the page.
+
 ### Quote buckets
-None of these is shown in §10 or §10B.
+None of these is shown in §10 or §10B. (C-0316 and C-0240 also appear in the §10A ladders, and G-0062 in §3.)
 
 **Pain and frustration**
 
@@ -1225,7 +1185,7 @@ None of these is shown in §10 or §10B.
 evening · tonight · after dinner · in front of the TV · the house is quiet · one small thing · already drawn on · stop anywhere · my way · pick it back up · something for me · a treat · my own company · stitch · thread · cloth · needle · hoop
 
 ### Words to avoid
-The left word may appear only on the product page or FAQ if accuracy needs it. I counted each in the 766 voice rows. **Several are words people do use** (lonely, widow, hobby, keep busy). We avoid those by choice, not because they are strange to her.
+The left word may appear only on the product page or FAQ if accuracy needs it. I counted each in the 764 voice rows. **Several are words people do use** (lonely, widow, hobby, keep busy). We avoid those by choice, not because they are strange to her.
 
 | Avoid | Say instead | Why | Seen in voice rows |
 |---|---|---|---|
@@ -1233,7 +1193,7 @@ The left word may appear only on the product page or FAQ if accuracy needs it. I
 | lonely, loneliness | the house is quiet | Meta risk and pity | 108 |
 | grief, bereaved, healing | (leave it out) | health claim, not our place | 19 |
 | therapeutic, therapy | a quiet hour | health claim | 5 |
-| anxiety relief, stress relief | unwind | health claim | 5 |
+| anxiety relief, stress relief | unwind | health claim | 4 |
 | mindfulness, mindful | nothing to plan | coach talk | 0 |
 | self-care | a treat | coach talk | 1 |
 | digital detox, screen-free | after dinner | she has not asked for it | 0 |
@@ -1241,7 +1201,7 @@ The left word may appear only on the product page or FAQ if accuracy needs it. I
 | isolation, isolated | on my own | clinic talk | 4 |
 | cognitive, brain health | learning new stitches | health claim | 0 |
 | seniors, elderly, golden years | (say nothing about age) | talks down; Meta risk | 6 |
-| keep busy | something to show for it | what others tell her, though she says it too | 20 |
+| keep busy | something to show for it | what others tell her, though she says it too | 19 |
 | transform, journey, empower | pick it back up | marketer talk | 1 |
 | curated, premium, artisan | everything in the box | marketer talk | 0 |
 | stitch book | the exact thing in the box | true only if we ship a bound book | 0 |
@@ -1254,21 +1214,21 @@ The left word may appear only on the product page or FAQ if accuracy needs it. I
 
 ## §18 · Trigger moments
 
-Ordered by how close each scene is to an evening at home. **Not ranked:** many of these tags have under 10 rows. The count is for the whole tag. The quote is one concrete case of it. The sources give no proof that any of these moments led to buying a kit: that link is NOT PROVEN except where a kit is named.
+Listed highest widowed count first. **Only the first three have 10 or more widowed rows, so only those are ranked.** The count is for the whole tag. The quote is one concrete case of it. The sources give no proof that any of these moments led to buying a kit: that link is NOT PROVEN except where a kit is named.
 
-**The event under all of them:** the death, tagged **W 180 · US 36 · T 180 · R 8 (0) · other voice 6**. **Not an ad moment.** Two writers describe the first months as a time when they could not start anything (C-0582, G-0069).
+**The event under all of them:** the death, tagged **W 178 · US 36 · T 178 · R 8 (0) · other voice 6**. **Not an ad moment.** Two writers describe the first months as a time when they could not start anything (C-0582, G-0069).
 
-1. **Friday night, which used to be dinner out.** Empty weekends **W 29 · US 5 · T 39 · R 0 (0) · other voice 8**
-
-> "there’s no routine like the old days, and Friday nights can feel a little lonely"
-> — US · widowed · G-0048 · VERBATIM [S101]
-> https://newclevelandradio.net/dont-call-me-a-widow-my-name-is-karen
-
-2. **Home from the store with food for one.** Coming home **W 27 · US 10 · T 40 · R 0 (0) · other voice 3**
+1. **Home from the store with food for one.** Coming home **W 27 · US 10 · T 40 · R 0 (0) · other voice 3**
 
 > "coming home to an empty house with food just for me was an overwhelming idea that made me cry"
 > — US · widowed · G-0093 · VERBATIM [S189]
 > https://runawaywidow.blog/2025/04/how-exactly-do-you-move-out-of-your-comfort-zone/
+
+2. **Friday night, which used to be dinner out.** Empty weekends **W 27 · US 5 · T 37 · R 0 (0) · other voice 8**
+
+> "there’s no routine like the old days, and Friday nights can feel a little lonely"
+> — US · widowed · G-0048 · VERBATIM [S101]
+> https://newclevelandradio.net/dont-call-me-a-widow-my-name-is-karen
 
 3. **Reaching for two plates.** Eating alone **W 18 · US 9 · T 28 · R 0 (0) · other voice 3**
 
@@ -1338,12 +1298,12 @@ Ordered by how close each scene is to an evening at home. **Not ranked:** many o
 > — UK · lives alone · C-0001 · VERBATIM [S160]
 > https://www.gransnet.com/forums/ask_a_gran/1301622-Surviving-Living-Alone?pg=2
 
-**Best fit for our angles (a bet):** 6, 7 and 12 for the lead angle, 5 for the TV scene. **Most common but riskiest:** 1 to 4. Meta reads those as sadness about a personal loss, so show them, never say "you".
+**Best fit for our angles (a bet):** 6, 7 and 12 for the first angle, 5 for the TV scene. **Most common but riskiest:** 1 to 4. Meta reads those as sadness about a personal loss, so show them, never say "you".
 
 **So What → do this:** match the three ad angles, in this order. All are bets.
 1. **She used to make things.** The old half-done piece in the drawer (12), the sewing room she cannot start in (7), the needle picked up again (6).
 2. **The pat on the head.** No trigger here is American proof for it. Use C-0212 as the guide to tone.
-3. **The TV is on.** Dinner done, small cloth on her lap (5). A scene other brands have used too.
+3. **The TV is on.** Dinner done, one small picture on her lap (5). A scene other brands have used too.
 
 Use AI-labelled scenes or real people who agreed. Do not turn these writers into characters.
 
@@ -1358,10 +1318,96 @@ Use AI-labelled scenes or real people who agreed. Do not turn these writers into
 - Her trust in online ads. Her guilt about spending.
 - Her voice at 55–75 in the US. No stated ages in that range.
 - What she says on TikTok, X and YouTube.
-- Any website-traffic (SimilarWeb) figure for her.
+- Whether any visitor to a rival's site lives alone. No tool shows it.
 - Who most writers are: 32 of the 75 evening rows give no country, and only 9 say they live alone.
 
-**Could not open to check:** Reddit, Quora, SeniorForums, QuiltingBoard and Etsy pages; the Kentucky paper (G-0135, G-0136); G-0028 (page opened, quote not in its text). Quotes from these are marked unverified. Substack comment pages were read by the fact-checker but refused my second look.
+**Could not open to check:** Reddit, Quora, SeniorForums, QuiltingBoard and Etsy pages; the Kentucky paper (G-0135, G-0136); G-0028 (page opened, quote not in its text). Quotes from these are marked unverified. Substack comment pages opened once and refused a second look.
+
+---
+
+## Tools used in this doc
+- **Ran:** Firecrawl search and page reads · direct page downloads · Amazon "Customers say" blocks, Trustpilot and store reviews, sorted by us (the Amazon trick) · threads sorted by comment count (forum tactics) · SimilarWeb.
+- **Swapped:** product-pulse and agent-reach were not installed here, so Firecrawl search did the X and Reddit work.
+- **Did not work:** TikTok gave no rows. YouTube loaded a few comments, then asked for a bot check. Reddit would not open, so it is search text only.
+
+---
+
+## Corrections made during verification
+What the earlier version said → what is true → source.
+
+**Who she is**
+1. The US widow was written up as the one buyer → the market is all US women 50+ who live alone (16.09M, about 6.6M reachable). The widow is the first ad persona. Owner's choice. [S1] [S2]
+2. "About 55–75" was backed by the sizes for all widows 50+ (6.65M) → widows **55–75** living alone are **2.64M**, about 1.1M reachable. [S1] [S2]
+3. "55–75" read as a finding → it is a choice. 59% of widows 50+ alone are 76 or older. [S1]
+4. Income $32,081, "about $2,700 a month" → $35,981 at 55–75, about $3,000 a month. [S1]
+5. "59.5% retired" and "22.4% of 65–74 still work" → 59.5% is all women 50+ alone. Widows 55–75 alone: 65.7% retired, 23.3% working. [S1]
+6. "73.4% own it" → right for all widows 50+. At 55–75 it is 72.0%. [S1]
+7. Online 74.0%, shop 61.9%, social 63.3% → right for all widows 50+. At 55–75: 82.1%, 68.0%, 70.4%, both 51.6%. [S2]
+8. Needlework 26.8% → at 55–75 it is 32.9%, give or take 8 points, so not proven higher. [S3]
+9. "Past the first months" was called INFERENCE while the typical day used writers days or weeks after the death (C-0089, C-0100, C-0097, C-0156) → marked as a choice, and the day is rebuilt from writers about five months to three years on. [S4]
+10. "Once made things" read as a fact → a choice. The US rows are about 6 or 7 people, mostly active stitchers who paused. Size NOT PROVEN. [S5]
+11. "2.9M divorced" → that is divorced **plus separated**. [S2]
+12. Divorced women had a short entry → they are now the second persona with a full block (§3A). [S1]
+
+**Counts**
+13. 1,806 rows, 767 voice, 312 widowed, 84 US, 551 stated → 1,805 in the bank, and 764, 309, 83, 548 counted (two more came out as men, see 23). Row G-0101 was removed: a working embroidery artist, on a page about a kind of death we do not bank. [S5]
+14. Craft helped 25, stopped 18 (US 7 and 3) → 24 and 17 (US 6 and 2), for the same reason. [S5]
+15. "US = 84 women", in effect → 83 rows from about 50 writers; 15 American by their own words. [S5]
+16. Reddit "30 other" → 46 other. [S5]
+17. The 76 dropped matches were counted but not listed → the list is printed near the end. [S5]
+18. Counts were given as exact → a random check found 12 of 62 matches did not fit. They are approximate. [S5]
+19. 357 "independent reviews" → right, but 109 of them are search or Amazon summary text. [S5]
+20. Lists were ranked however small → anything under 10 rows now says "not ranked". That covers all widowed desires, needs, objections, and all failed fixes. [S5]
+21. "Evenings worst 75 (25)" read as widows living alone → only 9 of the 75 say they live alone. 25 are US, 18 UK, 32 not stated. [S5]
+22. Awareness 109 / 63 / 31 / 3 of 206 → one split for all docs: 156 / 71 / 74 / 3 of 304, US 46 / 10 / 21 / 1 of 78. [S5]
+23. Two widowed rows are by men (C-0163, C-0172: the open pages say "wife") → they stay in the bank, marked "man, not counted", and are out of every count. What moved: voice 766 → 764 · stated 550 → 548 · widowed 311 → 309 · empty weekends 29 → 27 · keeping busy by day 10 → 9, so it is no longer ranked · death as the event 180 → 178 · knows the problem 158 → 156 of 304 · connection 108 → 106 · living alone 46 → 45. No US count moved. [S5] [S6]
+24. Pool counts for "lonely" (346), "widow" (207) and guilt (1) stood as fact → "lonely" and "widow" figures are out; guilt is marked unverified. [S7]
+
+**Drivers, enemy, belief**
+25. "Treat connection and control as level" → **connection leads**, 106 to 93, and control falls to 35 without one pain tag. [S5]
+26. "145 to 45 (US 35 to 10)" → our re-count gives 143 to 35 (US 45 to 10). The first version had two figures swapped. [S5]
+27. "Control edges ahead" on stated wants → with misfit rows out it is 7 against 9 for connection. Neither is a ranking. [S5]
+28. "This evening is mine to fill" as the top driver → no widowed row says it. INFERENCE and a bet. [S5]
+29. The One Belief had different words in different docs → one wording everywhere, labelled a bet. It now says "a small picture", not "a small cloth", because the kit may be a bound book.
+30. "Being talked down to: 21" → about 8 of the 21 are really pity or being handled. No American pity quote. [S5]
+31. "Keep busy is a weaker enemy than pity", on 21 against 2 → on a strict read it is about 8 against 2. [S5]
+32. Keep the TV on, treated as our line → rivals have run it. It is a scene, not the mechanism, and not ours. [S8] [S9] [S10] [S11]
+33. Hooks led with "hands busy, the TV on" → they now lead with one small picture, already drawn on the cloth, to match the mechanism.
+
+**Quotes used wrongly**
+34. One UK writer (C-0010, C-0272, C-0311) stood behind three drivers → now said openly. [S12]
+35. G-0095 and G-0096 were counted as two people → one writer, who also knits some nights. [S13]
+36. Friday in the sunroom (G-0081) was trigger 1 → that writer has children at home. Replaced with G-0048. [S14]
+37. G-0074, G-0075, G-0079 (one writer, widowed at 39, with a roommate) → removed. [S15]
+38. "LOVED living alone" (G-0085) → a younger writer moving in with a new partner. Replaced with G-0060. [S16]
+39. "I could watch what I wanted on TV" (G-0004) → about life **before** marriage. Removed. [S17]
+40. "One unending weekend" (G-0063) → written in the April 2020 lockdown. Removed. [S18]
+41. "Those evenings alone were too isolated" (G-0068) → about the pandemic. Replaced with G-0002. [S19]
+42. G-0005 was cut short → it ends "in order to keep busy". Full line restored. [S20]
+43. G-0077 read as the end of the story → the writer later found peace in evenings alone. Said so. [S21]
+44. C-0091 and C-0092 were used for the evening → both are about not sleeping. Out of the ladder and the journey. [S22]
+45. "I haven't moved off the couch" (C-0213) as the worst TV story → the post never mentions TV. Replaced with G-0009. [S23]
+46. "Hands busy after dinner" (G-0047) as a want → a journalist's line. No want is stated. Said so. [S24]
+47. The G-0101 quote under "Where she has won before" → removed with its row. Replaced with G-0105. [S25]
+48. G-0025 (aged 39) is in the evening count → still counted, now said here. [S5]
+49. C-0165 opened the emotional journey → it is about dinner and does not fit its tag. Replaced with C-0108. [S26]
+
+**The product**
+50. "Loose cloth in a hoop is easier than a page sewn shut" → no evidence. The 4.3-star kit is a bound fabric book sold against loose cloths. Removed. [S27]
+51. "Say three printed cloths" → the supplier and format are open. Say what really ships.
+52. "The supplier's English sheet has a misprint" → not seen in hand. Removed.
+53. Craft Club was missing → its ads already say the design is printed on the canvas. Limit added in §10B. [S8]
+
+**Found in the last audit**
+54. "Only the cause was not found in rivals' ads" → wrong. Emberly runs the cause and the method in one ad. The mechanism is proven in the market, not new. [S168]
+55. "No website-traffic figure for her" → there is one for the sellers' visitors. Added to §3. [S221] [S222]
+56. Missing before → a buyer-group line and the column gaps (§2C), and thread-title hooks (§14).
+57. Pains 3 to 5 and triggers 1 and 2 changed places, because empty weekends fell to 27.
+
+**Checks that changed a label**
+58. The fact-check could not open Jo's Country Junction or Better After 50 → both opened on a second try, and every quote used here from them was found on the page. No longer unverified. [S25] [S28]
+59. Reddit, Quora, SeniorForums, QuiltingBoard, Etsy and Kentucky paper quotes looked the same as checked ones → each is now marked unverified.
+60. Sources pointed at our own working files → now public links, or "our tally" with how it was counted.
 
 ---
 
@@ -1387,15 +1433,15 @@ Use AI-labelled scenes or real people who agreed. Do not turn these writers into
 ---
 
 ## Sources
-All read 30 Dec 2026. Pages were opened by the research team; many were opened a second time for the fact-check and this correction. Row ids in brackets point to DATABANK.csv.
+All read 30 Dec 2026. Many pages were opened a second time to check the quotes. Row ids in brackets point to DATABANK.csv.
 
 1. [S1] https://www2.census.gov/programs-surveys/cps/datasets/2026/march/asecpub26csv.zip · US Census CPS ASEC, March 2026, our calculation from the public file, 6,111 women 50+ alone · read 30 Dec 2026
 2. [S2] https://www2.census.gov/programs-surveys/cps/datasets/2025/supp/nov25pub.csv · US Census internet use survey, Nov 2025, our calculation from the public file · read 30 Dec 2026
 3. [S3] https://www2.census.gov/programs-surveys/cps/datasets/2022/supp/jul22pub.csv · US arts participation survey, July 2022, our calculation from the public file · read 30 Dec 2026
 4. [S4] https://community.aarp.org/grief-loss-11/death-of-my-spouse-3513 · AARP Online Community · read 30 Dec 2026 (C-0089)
-5. [S5] Our tally of DATABANK.csv · one row counted once per tag, after removing G-0101 and dropping the 76 matches listed above; the public link for every quoted row is in this list · read 30 Dec 2026
+5. [S5] Our tally of DATABANK.csv · one row counted once per tag, after removing G-0101, leaving out two rows by men (C-0163, C-0172) and dropping the 76 matches listed above; the public link for every quoted row is in this list · read 30 Dec 2026
 6. [S6] https://www.griefincommon.com/connect/threads/my-new-life-is-horrible.1638/ · Grief in Common forum · read 30 Dec 2026
-7. [S7] Our word search of 31,815 public posts (3,189 with a stated status) · exact phrases, or a time word within 60 characters of a hard word; men removed where the post said so. Collected from https://www.gransnet.com/forums · https://www.griefincommon.com/connect/ · https://suelick.substack.com · https://www.reddit.com (snippets) · https://community.aarp.org · https://sixtyandme.com and smaller sites · read 30 Dec 2026
+7. [S7] Our word search of 31,815 public posts (3,189 with a stated status) · exact phrases, or a time word within 60 characters of a hard word; men removed where the post said so. Not run again after the two men above were found. Collected from https://www.gransnet.com/forums · https://www.griefincommon.com/connect/ · https://suelick.substack.com · https://www.reddit.com (snippets) · https://community.aarp.org · https://sixtyandme.com and smaller sites · read 30 Dec 2026
 8. [S8] https://www.facebook.com/ads/library/?id=1648935753466255 · Meta ad, Craft Club, seen since 2 Oct 2026 in WinningHunter · read 30 Dec 2026
 9. [S9] https://www.facebook.com/ads/library/?id=1410401913961653 · Meta ad, Emberly, seen Oct 2026 in WinningHunter · read 30 Dec 2026
 10. [S10] https://www.facebook.com/ads/library/?id=2090553341820807 · Meta ad, Emberly, seen Oct 2026 in WinningHunter · read 30 Dec 2026
@@ -1609,3 +1655,18 @@ All read 30 Dec 2026. Pages were opened by the research team; many were opened a
 218. [S218] https://huffpost.com/entry/widow-traveling-europe-with-boyfriend-in-80s_n_6a411e17e4b0f4826b45e175/amp · HuffPost · read 30 Dec 2026 (G-0029)
 219. [S219] https://runawaywidow.blog/2016/09/running-away-from-grief/ · Runaway Widow blog · read 30 Dec 2026 (G-0094)
 220. [S220] https://crythebird.com/2018/09/11/stitching-through-grief · Cry The Bird · read 30 Dec 2026 (G-0120)
+221. [S221] https://www.similarweb.com/website/myemberly.com/ · SimilarWeb, modelled, Nov 2026 · read 30 Dec 2026
+222. [S222] https://www.similarweb.com/website/cleverpoppy.com/ · SimilarWeb, modelled, Nov 2026 · read 30 Dec 2026
+223. [S223] https://www.gransnet.com/forums/arts_and_crafts/1287960-Cross-stitch · Gransnet, thread title · read 30 Dec 2026
+224. [S224] https://www.gransnet.com/forums/chat/1316385-Spending-weekend-alone · Gransnet, thread title · read 30 Dec 2026
+225. [S225] https://www.gransnet.com/forums/chat/1332330-Do-any-of-you-still-do-knitting-as-a-hobby · Gransnet, thread title · read 30 Dec 2026
+226. [S226] https://www.gransnet.com/forums/chat/1243956-Long-evenings · Gransnet, thread title · read 30 Dec 2026
+227. [S227] https://www.gransnet.com/forums/arts_and_crafts/1271779-Want-to-take-up-embroidery-crochet-again-but-who-will-want-the-results-Recommendations-please · Gransnet, thread title · read 30 Dec 2026
+228. [S228] https://www.gransnet.com/forums/chat/1321388-A-perfect-evening-with-yourself · Gransnet, thread title · read 30 Dec 2026
+229. [S229] https://www.gransnet.com/forums/chat/1231222-Dark-Evenings · Gransnet, thread title · read 30 Dec 2026
+230. [S230] https://www.gransnet.com/forums/chat/1238461-How-do-you-spend-your-evenings · Gransnet, thread title · read 30 Dec 2026
+231. [S231] https://www.gransnet.com/forums/arts_and_crafts/1286103-It-looked-so-simple-on-the-box-Cross-stitch-hmm · Gransnet, thread title · read 30 Dec 2026
+232. [S232] https://www.griefincommon.com/connect/threads/nights-are-the-hardest.3947/ · Grief in Common, thread title · read 30 Dec 2026
+233. [S233] https://www.gransnet.com/forums/chat/1363054-I-m-starting-this-thread-for-anyone-who-is-widowed · Gransnet, thread title · read 30 Dec 2026
+234. [S234] https://www.gransnet.com/forums/relationships/1212791-Widowhood · Gransnet, thread title · read 30 Dec 2026
+235. [S235] https://www.gransnet.com/forums/chat/1343441--Feeling-Lonely-Let-s-Chat-and-Support-Each-Other · Gransnet, thread title · read 30 Dec 2026
