@@ -31,6 +31,6 @@ ad-creation → live → scaling
 
 | dial-knee-sleeve | deep-research | PARKED | Coach rejected: 2M audience too small. Docs kept in Google Drive. | 2026-12-29 | deep-research |
 
-| embroidery-stitch-book | deep-research | IN PROGRESS | Step 1 on US women who live alone. Docs go to Google Docs. Pedro has not commented yet. | 2026-12-30 | deep-research |
+| embroidery-stitch-book | deep-research | IN PROGRESS | Step 1 on US women who live alone. Docs go to Google Docs. | 2026-12-30 | deep-research |
 
 <!-- Add new brands below. -->
