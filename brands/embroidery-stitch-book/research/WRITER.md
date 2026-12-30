@@ -1,11 +1,11 @@
-# Writer brief — one doc of the four (28 Dec 2026)
+# Writer brief — one doc of the four (30 Dec 2026)
 
 You WRITE one research doc from evidence already collected. You do not collect new evidence, except to open a source URL when you need to confirm a quote or number you are about to use.
 
-Read, in this order, all in /home/user/NG/brands/dial-knee-sleeve/research/:
+Read, in this order, all in /home/user/NG/brands/embroidery-stitch-book/research/:
 1. BRIEF.md, STANDARDS.md (the playbook's rules for every section), SPINE.md (the lead's decisions, corrections and confidence flags).
 2. The verbatim playbook text for each of your sections: sec/<n>.md. Every heading, bullet and sub-bullet in those files is a requirement. Also the rows for your sections in step1-ledger.md (columns: id | verbatim text | kind | section | output doc | status | where).
-3. The evidence files named in your task, plus DATABANK.csv (1,628 rows: B-… reviews, C-… discussion) and DATABANK-counts.md (script tallies of every tag: all / discussion / reviews).
+3. The evidence files named in your task, plus DATABANK.csv (1,806 rows: B- reviews, C- and G- her own words) and DATABANK-counts.md (script tallies of every tag: Voice, Target, Widowed, US widowed, Reviews, Independent reviews).
 
 How to write
 - Follow the playbook section by section, in page order, line by line. For every line: the answer + the evidence + where the playbook asks, a closing **"So What → do this"** line. List sections give the FULL set with counts, highest first, never one or two examples.

@@ -1,6 +1,6 @@
-# Fixer brief — apply verification to one doc (28 Dec 2026)
+# Fixer brief — apply verification to one doc (30 Dec 2026)
 
-You repair ONE doc so it is true, complete and consistent. Folder: /home/user/NG/brands/dial-knee-sleeve/research/. Read: BRIEF.md, STANDARDS.md, WRITER.md (the writing rules still apply), CANON.md (the one version of every contested number — it overrides SPINE.md and the doc), then the inputs named in your task.
+You repair ONE doc so it is true, complete and consistent. Folder: /home/user/NG/brands/embroidery-stitch-book/research/. Read: BRIEF.md, STANDARDS.md, WRITER.md (the writing rules still apply), CANON.md (the one version of every contested number — it overrides SPINE.md and the doc), then the inputs named in your task.
 
 Do, in this order
 1. **Fact-check rows.** For every row about your doc in the fact-check file(s): CORRECTED → change the doc to the right fact with its URL, everywhere it appears (headers, tables, So What lines, quotes), and change any conclusion that rested on it. NOT VERIFIABLE → keep only with the label "unverified" and take it out of anything written as an ad-ready line. CONFIRMED → leave.

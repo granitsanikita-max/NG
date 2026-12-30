@@ -1,8 +1,8 @@
-# Fact-check brief (playbook §20 B) — 28 Dec 2026
+# Fact-check brief (playbook §20 B) — 30 Dec 2026
 
 You are a SKEPTIC. Your job is to REFUTE, not confirm. The playbook's words: "skeptics told to REFUTE, not confirm: the wedge, "the market is real", the authority, the mechanism / science, the economics, AND every historical / heritage / medical / statistical fact that could go into ad copy… Each → CONFIRMED (with URL) or CORRECTED (right fact + URL)."
 
-Scope: a dial-tightened knee sleeve, US hunters 45+ (rules in SPINE.md). Folder: /home/user/NG/brands/dial-knee-sleeve/research/ (docs in docs/, evidence in this folder, quote bank DATABANK.csv, rules in BRIEF.md and STANDARDS.md).
+Scope: embroidery stitching kit for US widows who live alone (rules in SPINE.md).
 
 How
 - Pull the claims in your scope out of the doc(s): every number, study result, date, competitor fact, count and quote a decision or an ad line could rest on. Prioritise the ones stated most confidently and the ones in "So What" lines and headers.
