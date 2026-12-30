@@ -1,0 +1,16 @@
+# Tag vocabulary (shared by every lane; snake_case; several values in a cell split by ;)
+Leave a cell EMPTY when the quote does not show it. Add a new tag only if none fits, and list it with a one-line meaning in your notes.
+- buyer_group: lives_alone_stated · widow_stated · divorced_stated · never_married_stated · retired_stated · empty_nester · age_60plus_stated · age_50s_stated · caregiver · gift_buyer · lapsed_stitcher · beginner · experienced_stitcher · mum_with_kids · man_stated · other
+  (…_stated = the person said it. Never infer widowhood, living alone, sex or age. "my late husband" = widow_stated only if the writer is clearly a woman; else spouse_died_stated.)
+- product_type: stitch_book · embroidery_kit · cross_stitch · needlepoint · punch_needle · crochet_knit · diamond_painting · paint_by_numbers · quilting_sewing · colouring · puzzle · tv · phone_scrolling · pet · clubs_classes · other_craft · none
+- pain: evenings_worst · house_too_quiet · eating_alone · nobody_to_talk_to · cant_sit_still · idle_hands · tv_all_night · phone_scrolling · empty_weekends · holidays_hard · cant_sleep · loss_of_purpose · feels_invisible · grief · boredom · anxious_mind · unfinished_projects · eyesight · hand_pain · shaky_hands · hard_to_start · too_tired
+- desire: something_to_do_in_evening · calm_mind · sense_of_accomplishment · make_something_beautiful · gift_to_family · leave_something_behind · keep_mind_sharp · connection · feel_like_myself · less_screen_time · sleep_better · relive_mum_or_grandma · learn_new_thing · fill_the_silence · routine
+- need: no_experience_needed · everything_included · large_print_or_easy_to_see · clear_instructions · finish_in_one_sitting · portable_lap · good_quality_thread · no_hoop · video_help · fair_price · can_stop_and_start
+- objection: too_expensive · poor_quality_fabric · thread_breaks_or_tangles · too_hard · pattern_wont_wash_or_shows · small_or_hard_to_see · missing_items · not_as_pictured · poor_instructions · late_delivery · refund_trouble · looks_ai_or_fake · will_end_in_drawer · hands_or_eyes_not_good_enough · not_creative · scam_worry · boring
+- failed_solution: tv · phone_social_media · reading · puzzles · clubs_church · volunteering · dating · pets · eating_or_wine · sleeping_pills · therapy_or_grief_group · moving_house · other_craft_kit · keeping_busy_daytime · family_visits
+- trigger: spouse_died · divorce_or_split · retired · last_child_left · moved · winter_dark_evenings · holiday_or_anniversary · illness_or_surgery · found_old_sewing_box · saw_ad · gift_received · pet_died · doctor_advice · quit_tv_or_phone
+- belief: crafts_calm_me · crafts_keep_mind_sharp · im_not_crafty · too_old_to_learn · its_for_grandmas · keeping_busy_helps · nothing_fills_it · cheap_kits_are_junk · handmade_has_meaning · i_should_be_over_it
+- emotional_state: lonely · sad · calm · proud · joyful · anxious · bored · numb · ashamed · angry · hopeful · frustrated · grateful · nostalgic
+- awareness: unaware · problem · solution · product · most
+- burned: yes (disappointed by a product or felt scammed) · authority: who they trust, by name or type
+- gender_signal: woman_stated · man_stated · unknown. age_signal: exact words, else empty. country: only if stated or the site is country-specific.
