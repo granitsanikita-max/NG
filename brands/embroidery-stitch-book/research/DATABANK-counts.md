@@ -1,5 +1,5 @@
-# DATABANK counts (script tally, 30 Dec 2026)
-Total unique rows 1806: her own words 767 (target group stated 551; spouse died 312; US rows with spouse died 84), product reviews 1039 (independent, not brand-hosted 357).
+# DATABANK counts (script tally, 30 Dec 2026; re-run the same day after row G-0101 was removed)
+Total unique rows 1805: her own words 766 (target group stated 550; spouse died 311; US rows with spouse died 83), product reviews 1039 (independent, not brand-hosted 357).
 Rows were hand-picked by topic: rank inside the bank only, never quote as population rates. B rows were partly searched by older-buyer words.
 Voice = all C+G rows. Target = widowed/divorced/never married/lives alone stated. Widowed. USwid = widowed + US. Reviews = all B. Indep = B not brand-hosted.
 
@@ -7,7 +7,7 @@ Voice = all C+G rows. Target = widowed/divorced/never married/lives alone stated
 ## buyer_group
 | Item | Voice | Target | Widowed | USwid | Reviews | Indep |
 |---|---|---|---|---|---|---|
-| spouse_died_stated | 205 | 205 | 205 | 21 | 8 | 0 |
+| spouse_died_stated | 204 | 204 | 204 | 20 | 8 | 0 |
 | lives_alone_stated | 207 | 207 | 46 | 5 | 3 | 1 |
 | widow_stated | 107 | 107 | 107 | 63 | 1 | 0 |
 | gift_buyer | 7 | 1 | 1 | 0 | 94 | 30 |
@@ -15,7 +15,7 @@ Voice = all C+G rows. Target = widowed/divorced/never married/lives alone stated
 | divorced_stated | 88 | 88 | 1 | 0 | 0 | 0 |
 | beginner | 22 | 6 | 1 | 0 | 47 | 12 |
 | retired_stated | 25 | 16 | 5 | 2 | 23 | 0 |
-| experienced_stitcher | 25 | 23 | 22 | 12 | 16 | 2 |
+| experienced_stitcher | 24 | 22 | 21 | 11 | 16 | 2 |
 | lapsed_stitcher | 13 | 5 | 5 | 2 | 18 | 2 |
 | never_married_stated | 25 | 25 | 0 | 0 | 0 | 0 |
 | age_50s_stated | 24 | 20 | 2 | 0 | 0 | 0 |
@@ -26,7 +26,7 @@ Voice = all C+G rows. Target = widowed/divorced/never married/lives alone stated
 ## country
 | Item | Voice | Target | Widowed | USwid | Reviews | Indep |
 |---|---|---|---|---|---|---|
-| US | 114 | 109 | 84 | 84 | 102 | 102 |
+| US | 113 | 108 | 83 | 83 | 102 | 102 |
 | UK | 194 | 148 | 89 | 0 | 4 | 4 |
 | CA | 0 | 0 | 0 | 0 | 10 | 10 |
 | ES | 0 | 0 | 0 | 0 | 3 | 3 |
@@ -41,7 +41,7 @@ Voice = all C+G rows. Target = widowed/divorced/never married/lives alone stated
 ## solidity
 | Item | Voice | Target | Widowed | USwid | Reviews | Indep |
 |---|---|---|---|---|---|---|
-| VERBATIM | 477 | 402 | 277 | 81 | 930 | 248 |
+| VERBATIM | 476 | 401 | 276 | 80 | 930 | 248 |
 | SNIPPET | 290 | 149 | 35 | 3 | 109 | 109 |
 
 ## awareness
@@ -60,7 +60,7 @@ Voice = all C+G rows. Target = widowed/divorced/never married/lives alone stated
 ## gender_signal
 | Item | Voice | Target | Widowed | USwid | Reviews | Indep |
 |---|---|---|---|---|---|---|
-| unknown | 629 | 417 | 209 | 24 | 1036 | 357 |
+| unknown | 628 | 416 | 208 | 23 | 1036 | 357 |
 | woman_stated | 138 | 134 | 103 | 60 | 3 | 0 |
 
 ## pain
@@ -164,7 +164,7 @@ Voice = all C+G rows. Target = widowed/divorced/never married/lives alone stated
 ## trigger
 | Item | Voice | Target | Widowed | USwid | Reviews | Indep |
 |---|---|---|---|---|---|---|
-| spouse_died | 187 | 181 | 181 | 37 | 8 | 0 |
+| spouse_died | 186 | 180 | 180 | 36 | 8 | 0 |
 | holiday_or_anniversary | 4 | 0 | 0 | 0 | 66 | 18 |
 | retired | 10 | 3 | 3 | 2 | 23 | 0 |
 | divorce_or_split | 23 | 23 | 0 | 0 | 0 | 0 |
@@ -183,11 +183,11 @@ Voice = all C+G rows. Target = widowed/divorced/never married/lives alone stated
 |---|---|---|---|---|---|---|
 | likes_living_alone | 167 | 152 | 36 | 4 | 0 | 0 |
 | crafts_calm_me | 27 | 2 | 2 | 0 | 84 | 11 |
-| craft_helped | 85 | 37 | 27 | 7 | 0 | 0 |
+| craft_helped | 84 | 36 | 26 | 6 | 0 | 0 |
 | keeping_busy_helps | 16 | 6 | 4 | 1 | 49 | 1 |
 | evenings_ok | 34 | 26 | 14 | 3 | 0 | 0 |
 | alone_not_lonely | 25 | 23 | 9 | 3 | 0 | 0 |
-| craft_stopped_in_grief | 23 | 20 | 20 | 4 | 0 | 0 |
+| craft_stopped_in_grief | 22 | 19 | 19 | 3 | 0 | 0 |
 | hobby_not_enough | 9 | 5 | 4 | 0 | 0 | 0 |
 | handmade_has_meaning | 6 | 1 | 1 | 0 | 2 | 1 |
 | cheap_kits_are_junk | 0 | 0 | 0 | 0 | 8 | 3 |
@@ -204,7 +204,7 @@ Voice = all C+G rows. Target = widowed/divorced/never married/lives alone stated
 ## emotional_state
 | Item | Voice | Target | Widowed | USwid | Reviews | Indep |
 |---|---|---|---|---|---|---|
-| joyful | 8 | 8 | 5 | 3 | 289 | 70 |
+| joyful | 7 | 7 | 4 | 2 | 289 | 70 |
 | calm | 191 | 150 | 39 | 5 | 85 | 11 |
 | frustrated | 2 | 1 | 0 | 0 | 129 | 40 |
 | lonely | 97 | 77 | 47 | 18 | 3 | 1 |
@@ -251,7 +251,7 @@ Voice = all C+G rows. Target = widowed/divorced/never married/lives alone stated
 | diamond_painting | 1 | 0 | 0 | 0 | 49 | 1 |
 | pet | 28 | 23 | 12 | 4 | 0 | 0 |
 | puzzle | 10 | 7 | 3 | 0 | 17 | 0 |
-| embroidery | 17 | 6 | 5 | 4 | 0 | 0 |
+| embroidery | 16 | 5 | 4 | 3 | 0 | 0 |
 | needlepoint | 10 | 4 | 4 | 3 | 0 | 0 |
 | clubs_classes | 9 | 6 | 5 | 2 | 0 | 0 |
 | reading | 8 | 6 | 2 | 0 | 0 | 0 |

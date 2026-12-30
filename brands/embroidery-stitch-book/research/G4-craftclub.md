@@ -1,0 +1,10 @@
+# G4: Craft Club audit (read 30 Dec 2026)
+DATA = WinningHunter estimate. Ad text is quoted from WinningHunter's captured ads.
+- Australian store (Surry Hills), www.craftclubco.com. November: 431,666 visits, US share 69.12% (about 298,000 US visits), AU 15.66%, UK 6.2%. Est. $2.46M to $3.69M in 30 days. Average order $37.27. 256 products. Active ads 167 to 174. DATA. So Emberly (417,169 visits, 100% US) is still the busiest with US visitors.
+- Best sellers: needlepoint pouch kits $34, woven tote kit $39, moss coaster kit $39. Printed, pre-sewn: she ends with a usable object (pouch, cushion). Embroidery starter kit is loose supplies, "not pre-printed".
+- Trustpilot 4.5 of 196 (tool copy, 16 Nov 2026). Complaints named there: zips, late or missing orders, one unwanted subscription, videos not beginner enough.
+- Buyer it speaks to: beginners, busy brains, cute objects. None of the 10 top ads read mentions widowhood or living alone.
+- **TV is already here too:** "No experience needed. The design is already printed on the canvas, so you just follow it stitch by stitch while the telly's on." Ads 1648935753466255 (since 2 Oct 2026, 89 days) and 1093492773062801 (since 11 Oct, 80 days), both last seen 27-29 Dec. This is longer than Emberly's four-day test and uses our UMS almost word for word (already printed + TV on).
+- **Hands + evening is here too:** "Need a way to switch off your busy brain before bed?... Needlepoint gives your hands something to do and your brain a rest from the screens." Ad 3253196904875677 since 9 Dec, to an ADVERTORIAL (get.craftclubco.com/hs-brain-adv/advertorial/); 4627151390864746 to a VSL page (/hs-brain-vsl/vsl/). 30% off. Same funnel shape as ours.
+- Ad link: https://www.facebook.com/ads/library/?id= + number. Country of each ad not shown by the tool.
+**So what:** "already printed, so you can stitch with the TV on" is a taken HOW. What we still did not find: the REASON, that the TV is the other voice in the house. The mechanism is therefore weak as a claim of difference; difference must come from who we speak to and how.

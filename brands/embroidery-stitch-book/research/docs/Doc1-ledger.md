@@ -5,15 +5,15 @@ L020 | blocked | a rule for every future run; this doc can only show this run
 L021 | done | Whole doc: sections run in page order (Doc 1 sections only; others are in Docs 2-4)
 L022 | done | Whole doc: sections run in page order (Doc 1 sections only; others are in Docs 2-4)
 L023 | done | Whole doc: sections run in page order (Doc 1 sections only; others are in Docs 2-4)
-L024 | blocked | not every skill and tool ran: WinningHunter find_similar_shops and brief_competitor not recorded, agent-reach not installed, product-pulse only as a search method, "signs of" search not run
-L025 | blocked | not every skill and tool ran: WinningHunter find_similar_shops and brief_competitor not recorded, agent-reach not installed, product-pulse only as a search method, "signs of" search not run
+L024 | blocked | partly closed: find_similar_shops, brief_competitor and the "signs of" search have now run (§1, §5). agent-reach is still not installed; Google AI overview returned nothing
+L025 | blocked | partly closed: same as L024
 L026 | done | Whole doc: each section names the tool behind its numbers; full table check belongs to §20 in Doc 4
-L027 | blocked | substitutes are named where used, but the "signs of" search and the similar-shop tools had no direct substitute; both are declared in the text
+L027 | done | substitutes named: Market Explorer for find_similar_shops (it matched names only), Firecrawl search for agent-reach, expert pages read directly for the Google AI overview
 L028 | done | Whole doc: sections run in page order (Doc 1 sections only; others are in Docs 2-4)
 L075 | done | §Audit first · The page we are modelling
 L086 | done | §Audit first · The page we are modelling
 L090 | blocked | partly met: funnels, carts, Google Trends and Ad Library pages were read in a browser for Audit/§0B/§1/§2; Meta blocked further page views, and §15 belongs to Doc 4
-L101 | blocked | landed cost is a LISTED price only: duty and real checkout total to the US are unknown; all other inputs are given in §Pre-0
+L101 | blocked | supplier is OPEN; the only cost is a listed, unconfirmed price from a data service. Duty and the real checkout total need a person to open the page or order a sample
 L102 | done | §Pre-0 · Economics and KPIs
 L103 | done | §Pre-0 · Economics and KPIs
 L104 | done | §Pre-0 · Economics and KPIs
@@ -28,34 +28,34 @@ L112 | done | §0 · Product and core problem
 L113 | done | §0 · Product and core problem
 L114 | done | §0B · Demand and seasonality
 L115 | done | §0B · Demand and seasonality
-L116 | blocked | Amazon and TikTok Shop figures are in §0B, but TikTok "metrics" and "history" product slices are not recorded in any lane file
-L117 | blocked | counts, queries and longest runs are in §0B, but the ad lists were not read to the end, so advertiser counts are minimums
+L116 | done | §0B · Demand and seasonality (TikTok metrics and history added; Amazon search-page figures marked UNVERIFIED)
+L117 | blocked | partly closed: "embroidery book" read to the end (3 advertisers); embroidery kit, stitch book and embroidery read further but not to the end; "living alone", "quiet house" and "cross stitch" only 1-2 pages, so counts are minimums
 L118 | done | §0B · Demand and seasonality
 L119 | done | §1 · Competitor scan
-L120 | blocked | long list done (10+ sellers) in §1, but find_similar_shops and brief_competitor are not recorded as run
+L120 | done | §1 · Competitor scan (both tools ran; 25 stores added in list F, whose active ads, longest ad and region were not captured)
 L121 | done | §1 · Competitor scan
 L122 | done | §1 · Competitor scan
-L123 | blocked | most-copied ads given in §1 from copies counted in captured ads; the exact min_duplicates query is not recorded
+L123 | done | §1 and §0B (min_duplicates=5 ran by keyword, not by store domain; most-copied ad per pick is from our ad log)
 L124 | done | §1 · Competitor scan
 L125 | done | §1 · Competitor scan
-L126 | blocked | top 10 ads per direct pick are in §1 and A-ad-log.csv, but get_store_top_ads ran for TikTok only; Meta ranking is our own sort by days
+L126 | done | §1 · Competitor scan (get_store_top_ads ran on Meta for all three picks)
 L127 | done | §1 · Competitor scan
 L128 | done | §1 · Competitor scan
 L129 | done | §1 · Competitor scan
-L130 | blocked | TAKEN map and re-check done in §1; it does not name an angle for four big craft stores (DIY Art Club, Number Artist, Diamond Art Club, Pinwheel) because their ads were not logged
-L131 | done | §2 · Your gap (Purple Ocean) · DRAFT
-L132 | done | §2 · Your gap (Purple Ocean) · DRAFT
-L133 | done | §2 · Your gap (Purple Ocean) · DRAFT
-L134 | done | §2 · Your gap (Purple Ocean) · DRAFT
-L135 | done | §2 · Your gap (Purple Ocean) · DRAFT
-L136 | done | §2 · Your gap (Purple Ocean) · DRAFT
-L137 | done | §2 · Your gap (Purple Ocean) · DRAFT
-L138 | done | §2 · Your gap (Purple Ocean) · DRAFT
-L139 | done | §2 · Your gap (Purple Ocean) · DRAFT
-L141 | done | §2 · Your gap (Purple Ocean) · DRAFT
-L142 | done | §2 · Your gap (Purple Ocean) · DRAFT
-L143 | done | §2 · Your gap (Purple Ocean) · DRAFT
-L144 | done | §2 · Your gap (Purple Ocean) · DRAFT
+L130 | blocked | partly closed: the four big craft stores now have angles in the TAKEN map. Still open: Craft Club has more visits than Emberly and its page was not audited; angles of the other list F stores were not read
+L131 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
+L132 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
+L133 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
+L134 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
+L135 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
+L136 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
+L137 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
+L138 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
+L139 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
+L141 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
+L142 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
+L143 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
+L144 | done | §2 · Your gap (Purple Ocean) · LOCKED 30 Dec 2026
 L175 | done | §5 · Awareness level
 L176 | done | §5 · Awareness level
 L177 | done | §5 · Awareness level
@@ -66,8 +66,8 @@ L181 | done | §5 · Awareness level
 L182 | done | §5 · Awareness level
 L183 | done | §5 · Awareness level
 L184 | done | §5 · Awareness level
-L185 | blocked | Google AI overview for "signs of" was not run by any lane; symptoms in §5 come from the data bank instead
-L186 | blocked | Mayo Clinic, Cleveland Clinic and NHS pages were not read by any lane; declared in §5
+L185 | blocked | Google AI overview was not returned by the tool; symptoms were hunted through L186 instead and chosen in §5
+L186 | done | §5 · Awareness level, "What the expert pages say"
 L192 | done | §7 · Funnel level
 L193 | done | §7 · Funnel level
 L194 | done | §8 · Sophistication stage
