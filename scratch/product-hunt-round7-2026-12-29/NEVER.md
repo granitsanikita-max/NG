@@ -26,3 +26,5 @@ engraving pen, dog door mat, balance bike, extension wrench, grip trainer, ratch
 lights, litter splash guard, plush tree, fishing rods, shin guards, car floor mats, compression foot sleeves, potty-training underwear, wide-calf
 compression socks, anxiety hoodie, lipoedema leggings, grounding sheet, bunion splint, apron-belly slip short, washable pee pad, mesh nebuliser,
 pregnancy seat-belt adjuster, kids' mouth-breathing pillow.
+
+- (Round 11, 31 Dec) shown: SI joint belt. Out: dementia busy board, bladder-leak car seat cover, back massagers, gluteal tendinopathy devices
