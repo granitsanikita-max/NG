@@ -10,3 +10,4 @@ Results in sheet.csv. Notes:
 - LiquaGuard sells an incontinence auto seat cover at US$129; 2.9K visits Nov; est. US$16-30K whole store. Amazon also has cheap generic pads.
 - Supplier prices are search excerpts only. No delivered quote exists for any of the three.
 - Sleep pod patent US10463179B1, active to 2039; Hug Sleep v MartX 8:21-cv-00084.
+- Google Sheet: https://docs.google.com/spreadsheets/d/1BSGJX92paBFL0rbjMeOkzp_mRt8h3RjCoNQQDK-I_aU/edit
