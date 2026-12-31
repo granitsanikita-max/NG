@@ -28,3 +28,4 @@ compression socks, anxiety hoodie, lipoedema leggings, grounding sheet, bunion s
 pregnancy seat-belt adjuster, kids' mouth-breathing pillow.
 
 - (Round 11, 31 Dec) shown: SI joint belt. Out: dementia busy board, bladder-leak car seat cover, back massagers, gluteal tendinopathy devices
+- Round 12: automotive circuit tester pen; adult weighted calming vest (lead, awaiting supplier)
