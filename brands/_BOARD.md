@@ -32,5 +32,6 @@ ad-creation → live → scaling
 | dial-knee-sleeve | deep-research | PARKED | Coach rejected: 2M audience too small. Docs kept in Google Drive. | 2026-12-29 | deep-research |
 
 | embroidery-stitch-book | deep-research | DONE, waiting on supplier | Find a bound stitch book at US$19.08 or less landed in the US, then name, advertorial, offer page, 3 ads. One $300 test. | 2026-12-30 | deep-research |
+| urine-odor-fogger | deep-research | IN PROGRESS | Step 1 research running; product efficacy and landed cost are the launch gates | 2026-12-31 | deep-research |
 
 <!-- Add new brands below. -->
