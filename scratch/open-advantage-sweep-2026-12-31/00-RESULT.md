@@ -10,3 +10,9 @@
 - Use must include parent's consent; some US states limit audio recording.
 Ruled out in main-session check: Dyson mop attachment (Dripl hero is now its own vacuum; English stores exist; UK discount ads at GBP 18.89/24.99; owners negative).
 Best maybes: odour fogger (carers), belly wrap (GLP-1 constipation), titanium board (dishwasher homes).
+
+## Fogger: cause and TAM (added 31 Dec, Nikita interested)
+- TAM: AARP/NAC Caregiving in the US 2025: 22% of caregivers deal with incontinence (26% toilet help); 63M carers, 59M of adults = ~13-14M (my calculation). Share with a lasting smell NOT PROVEN. Florida 48% / Arizona 54% / Iowa 31% live with the person.
+- NCHS 2007-2010: 43.8% of 65+ at home report urine leakage; ~25% moderate or worse.
+- Cause (cleaning/mattress sites, consistent): urine soaks into foam/fabric; bacteria make ammonia; uric acid residue stays and smells again when damp. New accidents keep adding.
+- Fogger only suits reachable, still-wet or surface urine, sprayed until damp. Kill test: 7 days on a cushion.
