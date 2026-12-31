@@ -14,3 +14,4 @@ My own rules marked the stitch book BORDERLINE and I cut it; Nikita asked for it
 2. Nikita looks at each and picks: seen it before? would he stop scrolling? who else would want it, in one sentence?
 3. Claude tries to break the picks: competitor stores and ads, audience size, Reddit demand, cost.
 4. Max 3 go to Pedro, plain sheet, no colours.
+- Year-round only (Nikita, 31 Dec 2026): no seasonal products or season-based openings; check 12 months of demand.

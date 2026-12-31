@@ -20,3 +20,6 @@ F. MUST-FIX items: patent, regulation, ad policy, shipping limits (liquid, batte
 - No sign-ups, supplier messages, orders, ad accounts, or git. No personal info about the user in any request.
 - Write ONLY your notes file: scratch/product-hunt-round8-2026-12-31/deep-<n>.md, one per product. Save as you go.
 - Hand back, per product, max 200 words: sellers count, who's targeted now, the best 2 gaps with label + size + quote count, cost and multiple, must-fix, and what you could not confirm. No sales pitch.
+
+## Added rule from Nikita (31 Dec 2026): NO SEASONAL PRODUCTS OR OPENINGS
+"I want a product that can actually last longer than a season." Never propose a season, weather window, holiday or "it is summer there now" as an opening. For every product and every gap, show whether demand holds all 12 months (monthly traffic for 12+ months, search interest by month, reviews by month). Label it YEAR-ROUND / SEASONAL / NOT PROVEN. A seasonal product is still reported, clearly labelled, not hidden.
