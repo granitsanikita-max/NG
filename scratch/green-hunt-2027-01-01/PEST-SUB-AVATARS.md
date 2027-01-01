@@ -19,3 +19,10 @@ Reddit = search excerpts only. Ads = keyword searches, not every ad.
 
 ## Product truth
 Mixed to poor reviews: several call Sofyre useless; others say BugMD worked. Sell as prevention + seal gaps, never removal.
+
+## TAM estimates, have-problem vs would-buy (ESTIMATES, assumptions shown)
+Buy rate: 75% of homeowners said they'd try to trap a rodent themselves, 29% would call a pro (Harris/NPMA 2017, stated intent, businesswire). 
+- Hot tubs: 10.1M homes x 15-30% a year (GUESS, no source) = 1.5-3M, mid ~2M. Buy something: ~0.8-2M, mid ~1.2M. FAILS Pedro's 5M.
+- Bird feeders: 59M people = ~40M homes (GUESS) x 11.8% base rate = ~4.7M as floor, up to ~8M, mid ~6M. Many use free fixes; buy ~50% = ~3M (2-4M).
+- Fear: 9% very / 17% a little (YouGov, 2,088 adults) of ~265M adults = 24M / 45M. x 11.8% homes with mice = 2.8M very, ~8M any. x75% = ~2.1M very, ~6M any. Assumes fear and mice are unrelated.
+Pick changed from hot tubs to fear, with steel wool added to the pods (block + repel); birds and hot tubs become ad angles.
