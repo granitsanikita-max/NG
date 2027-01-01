@@ -1,4 +1,6 @@
 # PestBlock-type pods: opening = people scared of spiders, US (1 Jan 2027)
+
+**RESULT (force-0-spiders-check.md): PARKED.** Seasonal, angle already used by Vensarel, multi-packs miss 3x, up to 41 US states want a filing. The Bugstick proof is weak (about 1,150 visits in Nov on the site checked). Ignore the upbeat lines below.
 - Rival proof: trybravion.com visits Jun 21K, Jul 40K, Aug 34K, Sep 78K, Oct 276K, Nov 950K; tool est. US$5.0-8.1M Nov; by visits x2% x $44.99 = US$855K. Sells everything-pest, ants, mice, bed bugs; safe for kids and pets.
 - Fear angle proven elsewhere: Bugstick AU, 20 of 28 matching ads read, all "If you are scared of spiders you NEED bugstick", running since 31 Aug 2026 (ad 1647520557099349). Different product (a catcher), Australia.
 - Who sells spiders in US: Sofyre (spider pouches and spray; RV, storage, doors, Christmas; fear not the lead in about 35 ads read, 1 video transcribed, which mentions "above my bed" once). BugMD Spider Shield page says "Stop fearing spiders". EarthKind, Grandpa Gus sell spider pouches. So NOT untouched: problem is taken, the scared-person brand was not found.
