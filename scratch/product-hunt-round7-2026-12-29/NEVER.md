@@ -29,3 +29,6 @@ pregnancy seat-belt adjuster, kids' mouth-breathing pillow.
 
 - (Round 11, 31 Dec) shown: SI joint belt. Out: dementia busy board, bladder-leak car seat cover, back massagers, gluteal tendinopathy devices
 - Round 12: automotive circuit tester pen; adult weighted calming vest (lead, awaiting supplier)
+
+## Round 12 bank (already shown in the sheet, 1 Jan 2027; do not return as new)
+shower water softener, steel tongue drum, pump shower kit, pannier-backpack, bar-and-bands home gym, weighted plush, adult weighted vest, coverless duvet, portable bathtub, zip-off sheet, garage door seal, shade motor, plant milk maker, sewing projector, car smoke tester, reading pen, plant watering kit, pipe fitting saver, pull-down TV mount

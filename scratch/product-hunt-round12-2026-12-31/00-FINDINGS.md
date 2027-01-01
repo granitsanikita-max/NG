@@ -14,3 +14,7 @@ Status: ONE LEAD, NOT A PICK. Supplier gate not passed. Not in any sheet yet.
 - Circuit tester pen (SolderStick US$59.99): 9+ stores sell testers, many US$14-30.
 - Balmve, NuraCalm type stores: supplements/topicals. Senzio: balm, visits fell in Nov.
 - Not checked in depth: Modern Hearing (hearing aids US$249.99, 33K Sep to 95K Nov; FDA-regulated), EverCushion, Stepnura, Verticlear, Zyra, Blinky Bot.
+
+## Options bank (1 Jan 2027)
+Sheet: https://docs.google.com/spreadsheets/d/1Gx_NYe4vLbS_GZ9mgC_ZRULJaoKeEmZih6H_vhNbvxE/edit . 11 options, 0 passed every gate. Closest: shower softener (UK renters), steel tongue drum (UK sore hands).
+UK freight used: JunFeng DDP air, CNY 55 first 0.5 kg + 36 per 0.5 kg, duties and import VAT included (https://junfengfast.com/en/china-to-uk-shipping.html). 2 kg = US$24, 3 kg = US$35. Packed 10 inch drum weighs 2.6-3.2 kg. FX: US$1 = A$1.54, GBP1 = US$1.27.
