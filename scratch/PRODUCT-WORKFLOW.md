@@ -17,7 +17,7 @@ Seen it before? Would it stop you? Who else would want it, in one sentence?
 
 ## Current queue
 - Live: embroidery stitch book (started, per Nikita).
-- Backup: inkless A4 printer, US parents who rarely print (see below).
+- Backup: inkless A4 printer, US knitters and crocheters who need the pattern on paper (scratch/inkless-printer-gaps-2027-01-01/00-LEAD.md). The parents angle below FAILED: taken and poor fit.
 
 ## Backup: inkless A4 printer
 - Pedro: "i like the idea. i would test it, just make sure before testing that actually that underserved audience is really backed by research".

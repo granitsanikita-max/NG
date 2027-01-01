@@ -3,3 +3,9 @@
 - Meta, US/GB/CA/AU, all dates, "inkless printer knitting crochet patterns": 0 ads.
 - Open: highlighter on thermal paper, curling, paper cost about 4-10c (product.md) vs 20-26c (home.md): reconcile. Overlaps the stitch book buyer (older women who craft).
 - Failed: parents who rarely print (laser is the advice, black only). ADHD adults: real, size unproven.
+
+## Final ranking after the seller map (1 Jan 2027)
+1. Yarn crafters, pattern on paper: not found as a pitch in about 416 Trivana-type video scripts, 180 written ads or any store; one passing "my knitting bag" line. Open: highlighter/handling test, share without a working printer, Trivana can copy the ad fast.
+2. ADHD / can't take in text on a screen: not found as a pitch; size unproven, long documents costly.
+Taken: parents with a form due tomorrow (10+ Trivana scripts), rare printers with dried ink (TEKi, Thalique, others), teachers, truckers, trades, church, recipes, gardeners, crosswords.
+CORRECTION: a Meta keyword zero is weak proof here. Trivana names the buyer only in the video, so keyword search misses it. Trust the transcript read instead.
