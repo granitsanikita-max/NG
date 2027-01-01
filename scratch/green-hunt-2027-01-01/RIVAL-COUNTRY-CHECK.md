@@ -26,3 +26,6 @@
 
 ## Calming vest, women with ADHD
 - adtext "ADHD vest" = 0 anywhere since Oct. UK "calming vest" search = one dog vest. Close: Snoovie weighted colouring blanket uses an ADHD story (1478138001148033). US ~6.9M; UK not sized.
+
+## Sheet with only these 4 (Nikita asked, 1 Jan)
+Pods US fear, plush UK living alone, gym bar US jab users, vest US ADHD women: https://docs.google.com/spreadsheets/d/14HJGKG_032gXvptbPpEH1Fuxc5mvkGLlWeRhaU2Fqcg/edit
