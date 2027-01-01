@@ -9,3 +9,6 @@
 2. ADHD / can't take in text on a screen: not found as a pitch; size unproven, long documents costly.
 Taken: parents with a form due tomorrow (10+ Trivana scripts), rare printers with dried ink (TEKi, Thalique, others), teachers, truckers, trades, church, recipes, gardeners, crosswords.
 CORRECTION: a Meta keyword zero is weak proof here. Trivana names the buyer only in the video, so keyword search misses it. Trust the transcript read instead.
+
+## DEMAND CHECK (1 Jan 2027): crafter angle NOT validated, parked
+See demand-crafters.md. 204 people counted in 10 yarn threads: 44% print, 12% both, 42% screen. Only about 8 (4%) want paper but can't print = roughly 1.1M of 28.8M (rough, Reddit sample). Losing your place is mostly fixed for $0-30. US$149 looks unrealistic for this buyer. Do not quote 7.2M as the buyer count: that is people who print, most of whom already can.
