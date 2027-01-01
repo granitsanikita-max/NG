@@ -8,7 +8,7 @@ Goal: always one product live, one prepared, one being checked.
 Seen it before? Would it stop you? Who else would want it, in one sentence?
 ## Only on a yes (Claude), stop at the first fail
 1. Proof: store mainly selling this, US$300K+ a month, 10+ live ads for this product in the Meta Ad Library, not past peak.
-2. Cost: one-piece supplier, lands at a third of the price or less.
+2. Supplier: NOT a reason to reject (Nikita, 1 Jan 2027: "I do not want you to care about suppliers most products can be sourced"). Nikita does the sourcing. Only give the target: the most it can cost delivered for 3x. Never mark a product out, maybe or parked for supplier, MOQ or shipping cost.
 3. Ads and stores: who is targeted, sellers at scale in the country (3+ on the same angle = change it or drop it), patents.
 4. Buyers: 8+ real comments with the exact pain, in their words. Audience 5M+.
 5. Write the edge in one sentence.
