@@ -25,3 +25,6 @@ Seen it before? Would it stop you? Who else would want it, in one sentence?
 - https://reddit.com/r/Parenting/comments/1n0j0pv/is_the_need_for_a_home_printer_gone : "ink cartridge dries up. Then it's 9pm and I need to buy new ink that will be dry in a few more months after being used once." / "We chose not to deal with having a printer after the ink dried up because we used it so seldom." / "Planning to print things at work is fine until it's 10:00 at night and something is..." (excerpts)
 - Ads, 1 Jan: Meta US "inkless printer kids worksheets" = 4 ads, all general no-ink titles (Trivana-style pages, Nanityone); bodies not opened. Trivana has a grandkids worksheets line; Best E-Store and Jadenspro ran homeschool ads and stopped. Phomemo posts homework content organically.
 - Open: same thread recommends laser printers; nobody asks for an inkless one by name. Real landed cost, Letter size, paper cost. Share of the 26M families who rarely print is unknown.
+
+## Nikita's ruling, 1 Jan 2027: bedding
+No duvets, fitted sheets, blankets or other bulky bedding ("we will pretty much always be beaten"). The furthest into beds is pillows and supports for backs, necks and similar. Zip-off sheet and coverless duvet are OUT.
