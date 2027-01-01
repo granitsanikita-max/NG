@@ -1,0 +1,21 @@
+# Pest pods: groups that get hit more (1 Jan 2027)
+Reddit = search excerpts only. Ads = keyword searches, not every ad.
+
+## Base rates
+- 11.8% of US homes saw signs of mice/rats in 12 months (2023 American Housing Survey); 77% of those only a few times.
+- Pre-1940 homes 23.9% (16.9M such units, ACS 2023 5-yr via hyreroof.com). Mobile homes 17.6%.
+
+## Ranked
+1. **Hot tub owners.** 10.1M homes (EIA RECS 2024, via poolconstructionandservice.com); ~31% unused in the past year. Warm, dark, sealed-ish cabinet. About 11 r/hottub threads: nests, chewed wires and hoses, warranty said not to cover it. "I had them eat every wire in my old tub except the pump power" (17dycsp). "mice are a common winter hot tub issue" (1atamyx). Owners already buy sachets, peppermint spray, mothballs, dryer sheets. Pouch belongs inside a small closed cabinet, its best use case. AGAINST: several say nothing works / seal it; share of tubs hit unknown; peaks in winter; extend to pool heaters, heat pumps, AC (warranty exclusions there too: Bryant US$2,500 board, 1qx68es). Adtext "hot tub mice" = 0 US; "rodent repellent hot tub pool heater" = 0. Meta search "hot tub rodents" returned 2 Vamoose Pro (BugMD) ads, copy NOT read. Generic Amazon affiliate "hot tub rodent guard" lists exist. Check heat/safety near electrics before claiming.
+2. **Bird feeders.** ~59M Americans feed wild birds (USFWS, older). Repeated nightly problem; ~20+ threads; "I absolutely, categorically do not want to stop feeding the birds" (UK, 1hdbnc2). "our mouse issues were amplified x10 when we were feeding birds" (o8y7gh). Pouch protects garage/seed store/house, NOT the feeder. TAKEN LIGHTLY: Future Nest ran 2 bird-lover ads from 14 Nov (last seen 16 Nov). Sofyre's AMCA story mentions a feeder in passing. AGAINST: free fixes (sweep up, sealed bin, no-mess seed), little spend shown.
+3. **People terrified of mice** (can't touch a trap). YouGov: 9% very afraid, 17% a little (2,088 adults). Very strong pain, ~20 threads. BugMD (29 Oct) and Fugelyn (18 Oct) each have a "terrified of mice" ad; EverStem has child too scared to sleep. AGAINST: pods don't remove mice already inside, so one sighting = refund.
+
+## Out
+- Chicken keepers: hit hard, but BugMD and Helora already lead; oil safety near hens disputed; peppermint failed for posters with heavy infestations.
+- Old houses: Sofyre already runs "it's just an old house" to over-60s.
+- Apartments: Sofyre runs it (5 Nov).
+- Mobile homes: about 1.2M affected, too small.
+- Older people who can't set traps: real but few threads, usually an active infestation pods won't clear.
+
+## Product truth
+Mixed to poor reviews: several call Sofyre useless; others say BugMD worked. Sell as prevention + seal gaps, never removal.
