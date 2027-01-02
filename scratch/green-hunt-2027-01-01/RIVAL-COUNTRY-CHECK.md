@@ -29,3 +29,10 @@
 
 ## Sheet with only these 4 (Nikita asked, 1 Jan)
 Pods US fear, plush UK living alone, gym bar US jab users, vest US ADHD women: https://docs.google.com/spreadsheets/d/14HJGKG_032gXvptbPpEH1Fuxc5mvkGLlWeRhaU2Fqcg/edit
+
+## Decision data added to the top-4 sheet, 2 Jan 2027
+- Google Trends, 5 years, monthly average: "mouse repellent" US 20-23 Jan-Mar, 40-47 Sep-Nov (all year). "weighted teddy" GB 4-6 May-Jun, 50-58 Nov-Dec (GIFT SEASON, breaks the no-seasonal rule). "resistance bands" US flat with an Apr 2026 jump. "weighted vest" US fairly flat, includes fitness vests.
+- Brease: 684 active ads; Danish and Finnish ads say "something to hold, every evening", close to our plush angle. No GB-targeted Brease ads in Winning Hunter.
+- Sereni visits: France 51%, Spain 27%, Canada 22%, no US listed. 133 active ads on 28 Sep.
+- Bravion: 132 active ads, US$5.0-8.1M in Nov (tool), newest ads lead with roaches and bed bugs.
+- Gymproluxe US: Jul 238K spike, Nov 65K.
